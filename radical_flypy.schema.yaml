@@ -4,13 +4,13 @@
 schema:
   schema_id: radical_flypy
   name: "部件拆字 | 全拼双拼"
-  version: "2.0.0"
+  version: "3.1.1"
   author: Mirtle
   description: |
     用拼音按顺序打出偏旁部件，组合出汉字
     码表：开放词典 / henrysting / Mirtle
     注音、校对、方案：Mirtle
-    仓库：https://github.com/mirtlecn/rime_radical_pinyin
+    仓库：https://github.com/mirtlecn/rime-radical-pinyin
 
 engine:
   processors:
@@ -71,5 +71,6 @@ speller:
     - xform/'|<|>//
 
 translator:
-  dictionary: radical_flypy
+  dictionary: radical_pinyin
+  prism: radical_flypy
   enable_user_dict: false

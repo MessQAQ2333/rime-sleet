@@ -1,0 +1,6418 @@
+# Rime dictionary
+# encoding: utf-8
+# Upstream: https://github.com/gaboolic/rime-frost/blob/master/cn_dicts/others.dict.yaml (sha: 4299e453c27d)
+# Tone-annotated: Unicode diacritics via scripts/update_rime.py
+#
+# https://github.com/iDvel/rime-ice
+# ------- 一些杂项，按需选择 -------
+---
+name: others
+version: "2024-05-21"
+sort: by_weight
+...
+##### 容错词
+# 一些口语读音
+空落落	kōng luò luò	16
+空落落	kōng lào lào	16
+空落落的	kōng luò luò de	87
+空落落的	kōng lào lào de	87
+# 「阿房宫」的注音争议比较大
+阿房宫	ē páng gōng	180
+阿房宫	ā páng gōng	180
+阿房宫	ē fáng gōng	180
+阿房宫	ā fáng gōng	180
+阿房宫赋	ē páng gōng fù	44
+阿房宫赋	ā páng gōng fù	44
+阿房宫赋	ē fáng gōng fù	44
+阿房宫赋	ā fáng gōng fù	44
+# 「伯伯」方言
+伯伯	bó bo	464
+伯伯	bǎi bǎi	464
+# 「斜」的古音
+远上寒山石径斜	yuǎn shàng hán shān shí jìng xié	23
+远上寒山石径斜	yuǎn shàng hán shān shí jìng xiá	23
+# 「骑」目前统读 qi
+坐骑	zuò qí	942
+坐骑	zuò jì	942
+铁骑	tiě qí	287
+铁骑	tiě jì	287
+一骑绝尘	yī qí jué chén	654
+一骑绝尘	yí jì jué chén	654
+一骑当千	yī qí dāng qiān	53
+一骑当千	yí jì dāng qiān	53
+一骑红尘妃子笑	yī qí hóng chén fēi zǐ xiào	37
+一骑红尘妃子笑	yí jì hóng chén fēi zǐ xiào	37
+走单骑	zǒu dān qí	0
+走单骑	zǒu dān jì	0
+千里走单骑	qiān lǐ zǒu dān qí	95
+千里走单骑	qiān lǐ zǒu dān jì	95
+# 「街」的粤语和东北话读音及常见的两种写法
+仆街	pū jiē	37
+仆街	pú gai	37
+扑街	pū jiē	1188
+扑街	pū gai	1188
+扑街仔	pū jiē zǎi	20
+扑街仔	pū gai zǎi	20
+仆街仔	pū jiē zǎi	0
+仆街仔	pú gai zǎi	0
+街溜子	jiē liū zi	70
+街溜子	gai liū zi	70
+# 「錤」这个字念 ji，但是台湾媒体都会念成 qi，他的英文名 Ming-Chi Kuo 也是接近 qi
+郭明錤	guō míng jī	31
+郭明錤	guō míng qi	31
+# 「镐 gao hao」的发音，多为韩国人名，不知道 🤷‍♂️，词库里为 gao，这里额外加上 hao 音
+李昌镐	lǐ chāng hào	237
+曹世镐	cáo shì hào	0
+张镐哲	zhāng gǎo zhé	0
+姜成镐	jiāng chéng hào	5
+姜镐童	jiāng hào tóng	0
+张镐濂	zhāng hào lián	7
+李敏镐	lǐ mǐn hào	28
+李陈镐	lǐ chén hào	2
+赵亮镐	zhào liàng hào	5
+郑俊镐	zhèng jùn hào	1
+##### 错音错字提示。与 corrector.lua 配合，上面的是正确的，下面是错误的
+### 错音
+馄饨	hún tun	698
+馄饨	hún dùn	698
+主角	zhǔ jué	23465
+主角	zhǔ jiǎo	23465
+角色	jué sè	32382
+角色	jiǎo sè	32382
+比萨	bǐ sà	163
+比萨	pí sà	163
+比萨饼	bǐ sà bǐng	23
+比萨饼	pí sà bǐng	23
+吃比萨	chī bǐ sà	5
+吃比萨	chī pí sà	5
+说服	shuō fú	5104
+说服	shuì fú	5104
+道行	dào héng	275
+道行	dào háng	275
+模样	mú yàng	5184
+模样	mó yàng	5184
+有模有样	yǒu mú yǒu yàng	277
+有模有样	yǒu mó yǒu yàng	277
+一模一样	yì mú yí yàng	5052
+一模一样	yì mó yí yàng	5052
+装模作样	zhuāng mú zuò yàng	485
+装模作样	zhuāng mó zuò yàng	485
+人模狗样	rén mú gǒu yàng	146
+人模狗样	rén mó gǒu yàng	146
+模板	mú bǎn	16735
+模板	mó bǎn	16735
+阿弥陀佛	ē mí tuó fó	371
+阿弥陀佛	ā mí tuó fó	371
+南无阿弥陀佛	nā mó ē mí tuó fó	42
+南无阿弥陀佛	nā mó ā mí tuó fó	42
+南无阿弥陀佛	nán wú ē mí tuó fó	42
+南无阿弥陀佛	nán wú ā mí tuó fó	42
+给予	jǐ yǔ	11261
+给予	gěi yǔ	11261
+槟榔	bīng láng	475
+槟榔	bīn láng	475
+张柏芝	zhāng bó zhī	680
+张柏芝	zhāng bǎi zhī	680
+藤蔓	téng wàn	322
+藤蔓	téng màn	322
+弄堂	lòng táng	126
+弄堂	nòng táng	126
+心宽体胖	xīn kuān tǐ pán	36
+心宽体胖	xīn kuān tǐ pàng	36
+埋怨	mán yuàn	1140
+埋怨	mái yuàn	1140
+虚与委蛇	xū yǔ wēi yí	93
+虚与委蛇	xū yǔ wěi shé	93
+木讷	mù nè	425
+木讷	mù nà	425
+独乐乐	dú yuè lè	13
+独乐乐	dú lè lè	13
+众乐乐	zhòng yuè lè	20
+众乐乐	zhòng lè lè	20
+荨麻	qián má	71
+荨麻	xún má	71
+荨麻疹	xún má zhěn	198
+荨麻疹	qián má zhěn	198
+模具	mú jù	1935
+模具	mó jù	1935
+草薙	cǎo tì	88
+草薙	cǎo zhì	88
+草薙京	cǎo tì jīng	134
+草薙京	cǎo zhì jīng	134
+草薙剑	cǎo tì jiàn	17
+草薙剑	cǎo zhì jiàn	17
+贾平凹	jiǎ píng wā	238
+贾平凹	jiǎ píng āo	238
+雪佛兰	xuě fú lán	373
+雪佛兰	xuě fó lán	373
+强劲	qiáng jìng	1505
+强劲	qiáng jìn	1505
+胴体	dòng tǐ	80
+胴体	tóng tǐ	80
+力能扛鼎	lì néng gāng dǐng	26
+力能扛鼎	lì néng káng dǐng	26
+鸭绿江	yā lù jiāng	153
+鸭绿江	yā lǜ jiāng	153
+大腹便便	dà fù pián pián	144
+大腹便便	dà fù biàn biàn	144
+卡脖子	qiǎ bó zi	298
+卡脖子	kǎ bó zǐ	298
+吱声	zī shēng	116
+吱声	zhī shēng	116
+掺和	chān huo	548
+掺和	chān hé	548
+掺和	càn huò	548
+掺和	càn hé	548
+称职	chèn zhí	86
+称职	chēng zhí	86
+螺蛳粉	luó sī fěn	532
+螺蛳粉	luó shī fěn	532
+调换	diào huàn	592
+调换	tiáo huàn	592
+太行山	tài háng shān	389
+太行山	tài xíng shān	389
+歇斯底里	xiē sī dǐ lǐ	878
+歇斯底里	jiē sī dǐ lǐ	878
+暖和	nuǎn huo	685
+暖和	nuǎn hé	685
+模棱两可	mó léng liǎng kě	847
+模棱两可	mó líng liǎng kě	847
+鄱阳湖	pó yáng hú	1054
+鄱阳湖	pán yáng hú	1054
+脖颈	bó gěng	480
+脖颈	bó jǐng	480
+脖颈儿	bó gěng er	0
+脖颈儿	bó jǐng ér	0
+结扎	jié zā	126
+结扎	jié zhā	126
+海参崴	hǎi shēn wǎi	289
+海参崴	hǎi shēn wēi	289
+厚朴	hòu pò	52
+厚朴	hòu pǔ	52
+大宛马	dà yuān mǎ	9
+大宛马	dà wǎn mǎ	9
+龇牙	zī yá	60
+龇牙	cī yá	60
+龇着牙	zī zhe yá	14
+龇着牙	cī zhe yá	14
+龇牙咧嘴	zī yá liě zuǐ	166
+龇牙咧嘴	cī yá liě zuǐ	166
+头皮屑	tóu pí xiè	460
+头皮屑	tóu pí xuè	460
+六安	lù ān	108
+六安	liù ān	108
+六安县	lù ān xiàn	4
+六安县	liù ān xiàn	4
+六安市	lù ān shì	25
+六安市	liù ān shì	25
+六合区	lù hé qū	3
+六合区	liù hé qū	3
+安徽六安	ān huī lù ān	10
+安徽六安	ān huī liù ān	10
+安徽六安市	ān huī lù ān shì	3
+安徽六安市	ān huī liù ān shì	3
+安徽省六安市	ān huī shěng lù ān shì	8
+安徽省六安市	ān huī shěng liù ān shì	8
+南京六合	nán jīng lù hé	5
+南京六合	nán jīng liù hé	5
+南京六合区	nán jīng lù hé qū	1
+南京六合区	nán jīng liù hé qū	1
+南京市六合区	nán jīng shì lù hé qū	2
+南京市六合区	nán jīng shì liù hé qū	2
+偌大	ruò dà	640
+偌大	nuò dà	640
+饮鸩止渴	yǐn zhèn zhǐ kě	348
+饮鸩止渴	yǐn jiù zhǐ kě	348
+饮鸩解渴	yǐn zhèn jiě kě	0
+饮鸩解渴	yǐn jiù jiě kě	0
+### 错字
+曾经	céng jīng	39396
+曾今	céng jīn	0
+按捺	àn nà	75
+按耐	àn nài	14
+按捺不住	àn nà bú zhù	295
+按耐不住	àn nài bú zhù	206
+别价	bié jie	1
+别介	bié jiè	31
+甭价	béng jie	0
+甭介	béng jiè	0
+血脉贲张	xuè mài bēn zhāng	0
+血脉偾张	xuè mài fèn zhāng	85
+血脉喷张	xuè mài pēn zhāng	86
+契诃夫	qì hē fū	416
+契科夫	qī kē fū	65
+凑合	còu he	1456
+凑活	còu huó	314
+巨惠	jù huì	0
+钜惠	jù huì	15
+摩羯座	mó jié zuò	101
+魔蝎座	mó xiē zuò	0
+##### 叠字
+# 数据来源： https://zh.wikipedia.org/zh-cn/%E4%BA%8C%E5%8F%A0%E5%AD%97 https://zh.wikipedia.org/wiki/%E4%B8%89%E5%8F%A0%E5%AD%97 https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%8F%A0%E5%AD%97
+# 二叠字
+两个火	liǎng gè huǒ	0
+两个土	liǎng gè tǔ	0
+两个一	liǎng gè yī	0
+两个二	liǎng gè èr	0
+两个山	liǎng gè shān	0
+两个口	liǎng gè kǒu	0
+两个田	liǎng gè tián	0
+两个九	liǎng gè jiǔ	0
+两个人	liǎng gè rén	16591
+两个飞	liǎng gè fēi	0
+两个戈	liǎng gè gē	0
+两个厶	liǎng gè sī	0
+两个厶	liǎng gè mǒu	0
+两个又	liǎng gè yòu	0
+两个香	liǎng gè xiāng	0
+两个面	liǎng gè miàn	0
+两个兀	liǎng gè wù	0
+两个女	liǎng gè nǚ	0
+两个𡥦	liǎng gè nǐ	0
+两个臣	liǎng gè chén	0
+两个巾	liǎng gè jīn	0
+两个左	liǎng gè zuǒ	0
+两个母	liǎng gè mǔ	1
+两个来	liǎng gè lái	0
+两个凡	liǎng gè fán	0
+两个夕	liǎng gè xī	0
+两个彐	liǎng gè jì	0
+两个𢎘	liǎng gè hàn	0
+两个魚	liǎng gè yú	0
+两个明	liǎng gè míng	1
+两个朿	liǎng gè cì	0
+两个乂	liǎng gè yì	0
+两个曰	liǎng gè yuē	0
+两个尸	liǎng gè shī	0
+两个户	liǎng gè hù	2
+两个大	liǎng gè dà	464
+两个八	liǎng gè bā	11
+两个而	liǎng gè ér	0
+两个羊	liǎng gè yáng	1
+两个吉	liǎng gè jí	1
+两个马	liǎng gè mǎ	0
+两个卅	liǎng gè sà	0
+两个巛	liǎng gè chuān	0
+两个止	liǎng gè zhǐ	0
+两个比	liǎng gè bǐ	0
+两个言	liǎng gè yán	0
+两个申	liǎng gè shēn	1
+两个牛	liǎng gè niú	0
+两个余	liǎng gè yú	0
+两个束	liǎng gè shù	0
+两个罒	liǎng gè mù	0
+两个㐅	liǎng gè wǔ	0
+两个金	liǎng gè jīn	0
+两个木	liǎng gè mù	0
+两个水	liǎng gè shuǐ	0
+两个風	liǎng gè fēng	0
+两个石	liǎng gè shí	0
+两个日	liǎng gè rì	0
+两个月	liǎng gè yuè	6003
+两个目	liǎng gè mù	3
+两个白	liǎng gè bái	0
+两个百	liǎng gè bǎi	0
+两个耳	liǎng gè ěr	1
+两个屮	liǎng gè chè	0
+两个屮	liǎng gè cǎo	0
+两个廿	liǎng gè niàn	0
+两个卄	liǎng gè niàn	0
+两个虫	liǎng gè chóng	2
+两个虎	liǎng gè hǔ	1
+两个龍	liǎng gè lóng	1
+两个馬	liǎng gè mǎ	0
+两个犬	liǎng gè quǎn	1
+两个入	liǎng gè rù	0
+两个习	liǎng gè xí	0
+两个卪	liǎng gè jié	0
+两个㔾	liǎng gè jié	0
+两个几	liǎng gè jǐ	0
+两个乙	liǎng gè yǐ	0
+两个夫	liǎng gè fū	1
+两个禾	liǎng gè hé	0
+两个干	liǎng gè gàn	0
+两个井	liǎng gè jǐng	1
+两个斤	liǎng gè jīn	0
+两个片	liǎng gè piàn	0
+两个牙	liǎng gè yá	0
+两个炎	liǎng gè yán	0
+两个弓	liǎng gè gōng	0
+两个永	liǎng gè yǒng	0
+两个亦	liǎng gè yì	0
+两个手	liǎng gè shǒu	0
+两个毛	liǎng gè máo	0
+两个王	liǎng gè wáng	0
+两个男	liǎng gè nán	0
+两个支	liǎng gè zhī	1
+两个隻	liǎng gè zhī	0
+两个古	liǎng gè gǔ	0
+两个舌	liǎng gè shé	0
+两个启	liǎng gè qǐ	0
+两个來	liǎng gè lái	0
+两个桼	liǎng gè qī	0
+两个旡	liǎng gè jì	0
+两个歹	liǎng gè dǎi	0
+两个匕	liǎng gè bǐ	1
+两个幺	liǎng gè yāo	0
+两个玄	liǎng gè xuán	1
+两个心	liǎng gè xīn	0
+两个力	liǎng gè lì	0
+两个欠	liǎng gè qiàn	0
+两个子	liǎng gè zi	0
+两个予	liǎng gè yǔ	0
+两个享	liǎng gè xiǎng	0
+两个立	liǎng gè lì	0
+两个音	liǎng gè yīn	0
+两个竟	liǎng gè jìng	0
+两个竞	liǎng gè jìng	0
+两个兄	liǎng gè xiōng	1
+两个見	liǎng gè jiàn	0
+两个貝	liǎng gè bèi	0
+两个辛	liǎng gè xīn	0
+两个瓜	liǎng gè guā	11
+两个呆	liǎng gè dāi	0
+两个果	liǎng gè guǒ	2
+两个鸟	liǎng gè niǎo	0
+两个巢	liǎng gè cháo	1
+两个禺	liǎng gè yú	0
+两个巿	liǎng gè fú	0
+两个句	liǎng gè jù	0
+两个奇	liǎng gè qí	1
+两个真	liǎng gè zhēn	0
+两个尹	liǎng gè yǐn	0
+两个昔	liǎng gè xī	0
+两个易	liǎng gè yì	0
+两个先	liǎng gè xiān	0
+两个老	liǎng gè lǎo	0
+两个示	liǎng gè shì	0
+两个至	liǎng gè zhì	0
+两个生	liǎng gè shēng	0
+两个車	liǎng gè chē	0
+两个車	liǎng gè jū	0
+两个足	liǎng gè zú	0
+两个區	liǎng gè qū	0
+两个隹	liǎng gè zhuī	0
+两个牟	liǎng gè móu	0
+两个豕	liǎng gè shǐ	0
+两个𠂢	liǎng gè pài	0
+两个畐	liǎng gè fú	0
+两个㣇	liǎng gè yì	0
+两个邑	liǎng gè yì	0
+两个堯	liǎng gè yáo	0
+两个秉	liǎng gè bǐng	0
+两个倉	liǎng gè cāng	0
+两个東	liǎng gè dōng	0
+两个善	liǎng gè shàn	0
+两个僉	liǎng gè qiān	0
+两个齒	liǎng gè chǐ	0
+两个喜	liǎng gè xǐ	0
+两个走	liǎng gè zǒu	0
+两个昌	liǎng gè chāng	0
+两个串	liǎng gè chuàn	3
+两个米	liǎng gè mǐ	0
+两个隶	liǎng gè lì	0
+两个不	liǎng gè bù	0
+两个龙	liǎng gè lóng	0
+两个乞	liǎng gè qǐ	0
+两个夋	liǎng gè qūn	0
+两个天	liǎng gè tiān	0
+# 三叠字
+三个生	sān gè shēng	3
+三个秦	sān gè qín	4
+三个若	sān gè ruò	0
+三个雲	sān gè yún	0
+三个人	sān gè rén	4171
+三个刀	sān gè dāo	0
+三个十	sān gè shí	1
+三个力	sān gè lì	0
+三个原	sān gè yuán	0
+三个厶	sān gè sī	0
+三个厶	sān gè mǒu	0
+三个又	sān gè yòu	0
+三个口	sān gè kǒu	5
+三个七	sān gè qī	0
+三个吉	sān gè jí	1
+三个土	sān gè tǔ	0
+三个士	sān gè shì	0
+三个女	sān gè nǚ	0
+三个子	sān gè zi	0
+三个小	sān gè xiǎo	0
+三个心	sān gè xīn	0
+三个手	sān gè shǒu	0
+三个日	sān gè rì	0
+三个木	sān gè mù	1
+三个止	sān gè zhǐ	0
+三个毛	sān gè máo	0
+三个水	sān gè shuǐ	0
+三个泉	sān gè quán	0
+三个火	sān gè huǒ	0
+三个牛	sān gè niú	0
+三个犬	sān gè quǎn	0
+三个田	sān gè tián	0
+三个白	sān gè bái	0
+三个目	sān gè mù	0
+三个直	sān gè zhí	1
+三个石	sān gè shí	1
+三个羊	sān gè yáng	1
+三个耳	sān gè ěr	0
+三个舌	sān gè shé	0
+三个屮	sān gè chè	0
+三个屮	sān gè cǎo	0
+三个虫	sān gè chóng	0
+三个言	sān gè yán	0
+三个贝	sān gè bèi	0
+三个車	sān gè chē	0
+三个金	sān gè jīn	0
+三个隹	sān gè zhuī	0
+三个雷	sān gè léi	4
+三个風	sān gè fēng	0
+三个飛	sān gè fēi	0
+三个香	sān gè xiāng	0
+三个马	sān gè mǎ	0
+三个魚	sān gè yú	0
+三个鹿	sān gè lù	0
+三个龍	sān gè lóng	2
+三个个	sān gè gè	0
+三个丶	sān gè zhǔ	0
+三个丶	sān gè dian	0
+三个了	sān gè le	0
+三个介	sān gè jiè	0
+三个企	sān gè qǐ	0
+三个舍	sān gè shě	0
+三个圥	sān gè lù	0
+三个光	sān gè guāng	0
+三个兔	sān gè tù	0
+三个全	sān gè quán	0
+三个𠙽	sān gè kuai	0
+三个𠧪	sān gè tiáo	0
+三个𠧪	sān gè yǒu	0
+三个㔾	sān gè jié	0
+三个厡	sān gè yuán	0
+三个可	sān gè kě	0
+三个因	sān gè yīn	0
+三个夏	sān gè xià	0
+三个大	sān gè dà	0
+三个天	sān gè tiān	0
+三个太	sān gè tài	0
+三个𦉼	sān gè ku	0
+三个宝	sān gè bǎo	1
+三个宜	sān gè yí	0
+三个客	sān gè kè	0
+三个寒	sān gè hán	0
+三个少	sān gè shǎo	0
+三个山	sān gè shān	2
+三个市	sān gè shì	3
+三个文	sān gè wén	0
+三个斗	sān gè dòu	0
+三个朿	sān gè cì	0
+三个束	sān gè shù	0
+三个林	sān gè lín	0
+三个果	sān gè guǒ	2
+三个欠	sān gè qiàn	0
+三个𣥚	sān gè zou	0
+三个爪	sān gè zhǎo	7
+三个妥	sān gè tuǒ	0
+三个用	sān gè yòng	0
+三个甲	sān gè jiǎ	0
+三个百	sān gè bǎi	0
+三个盖	sān gè gài	2
+三个県	sān gè xiàn	0
+三个空	sān gè kōng	5
+三个亇	sān gè gè	0
+三个竹	sān gè zhú	0
+三个罒	sān gè mù	0
+三个羗	sān gè qiāng	0
+三个老	sān gè lǎo	0
+三个月	sān gè yuè	7715
+三个至	sān gè zhì	0
+三个興	sān gè xìng	0
+三个足	sān gè zú	4
+三个㖖	sān gè niè	0
+三个門	sān gè mén	0
+三个面	sān gè miàn	0
+三个頁	sān gè yè	0
+三个鳥	sān gè niǎo	0
+三个男	sān gè nán	0
+三个立	sān gè lì	0
+三个九	sān gè jiǔ	3
+三个也	sān gè yě	0
+三个加	sān gè jiā	0
+三个動	sān gè dòng	0
+三个千	sān gè qiān	0
+三个方	sān gè fāng	0
+三个朔	sān gè shuò	0
+三个玉	sān gè yù	0
+三个申	sān gè shēn	0
+三个𡿨	sān gè quǎn	0
+三个去	sān gè qù	0
+三个弓	sān gè gōng	1
+三个䖝	sān gè chóng	0
+三个丿	sān gè piě	0
+三个户	sān gè hù	0
+三个瓜	sān gè guā	0
+三个鸟	sān gè niǎo	0
+三个米	sān gè mǐ	0
+# 四叠字
+四个乂	sì gè yì	0
+四个人	sì gè rén	2230
+四个厶	sì gè sī	0
+四个厶	sì gè mǒu	0
+四个又	sì gè yòu	0
+四个匕	sì gè bǐ	0
+四个工	sì gè gōng	0
+四个口	sì gè kǒu	2
+四个天	sì gè tiān	0
+四个小	sì gè xiǎo	0
+四个屮	sì gè chè	0
+四个屮	sì gè cǎo	0
+四个火	sì gè huǒ	0
+四个牛	sì gè niú	0
+四个魚	sì gè yú	0
+四个月	sì gè yuè	1470
+四个日	sì gè rì	0
+四个林	sì gè lín	0
+四个水	sì gè shuǐ	0
+四个石	sì gè shí	0
+四个田	sì gè tián	1
+四个甲	sì gè jiǎ	1
+四个且	sì gè qiě	0
+四个囚	sì gè qiú	0
+四个困	sì gè kùn	0
+四个竹	sì gè zhú	0
+四个老	sì gè lǎo	0
+四个朿	sì gè cì	0
+四个先	sì gè xiān	0
+四个金	sì gè jīn	2
+四个泉	sì gè quán	0
+四个言	sì gè yán	0
+四个門	sì gè mén	0
+四个果	sì gè guǒ	0
+四个春	sì gè chūn	0
+四个車	sì gè chē	0
+四个風	sì gè fēng	0
+四个雷	sì gè léi	13
+四个雲	sì gè yún	0
+四个興	sì gè xìng	0
+四个龍	sì gè lóng	1
+四个土	sì gè tǔ	0
+# 2026-08-27 新增：热榜新词/专名/影视人名（来自 zhihu_hot_top10x10 分词缺失高频词）
+拼假	pīn jiǎ	0
+热索瓦	rè suǒ wǎ	0
+凹晶溪馆	āo jīng xī guǎn	0
+老扎	lǎo zhā	0
+赛夫	sài fū	0
+# 2026-09-01 新增：热榜新词/游戏术语/专名（来自 zhihu_missing_2026-09-01 分词缺失词）
+梦战	mèng zhàn	0
+固伤	gù shāng	0
+神契	shén qì	0
+魔导石	mó dǎo shí	0
+结婴	jié yīng	0
+粮储库	liáng chǔ kù	0
+色选	sè xuǎn	0
+套保	tào bǎo	0
+剧王	jù wáng	0
+卡差	kǎ chà	0
+娘化	niáng huà	0
+起号	qǐ hào	0
+歌川国芳	gē chuān guó fāng	0
+抢客	qiǎng kè	0
+# 2026-09-02 新增：热榜新词/专名（来自 zhihu_missing_2026-09-02 分词缺失词）
+特努斯	tè nǔ sī	0
+帖文	tiē wén	0
+涉华	shè huá	0
+美伊	měi yī	0
+# 2026-09-03 新增：热榜新词/专名/技术术语（来自 zhihu_missing_2026-09-03 分词缺失词）
+沙德尔	shā dé ěr	0
+阿西莫格鲁	ā xī mò gé lǔ	0
+狠活	hěn huó	0
+上量	shàng liàng	0
+偏强	piān qiáng	0
+曜星社	yào xīng shè	0
+白牌	bái pái	0
+钝化工艺	dùn huà gōng yì	0
+# 2026-09-05 新增：热榜新词/角色名/专名（来自 zhihu_missing_2026-09-05 分词缺失词）
+敖白	áo bái	0
+矿潮	kuàng cháo	0
+仲树	zhòng shù	0
+九斤	jiǔ jīn	0
+接尿	jiē niào	0
+花臂	huā bì	0
+宗生	zōng shēng	0
+矿卡	kuàng kǎ	0
+鸡仔	jī zǎi	0
+步亭	bù tíng	0
+猴侠	hóu xiá	0
+# 2026-09-06 新增：热榜新词/专名/技术术语（来自 zhihu_missing_2026-09-06 分词缺失词）
+加朵	jiā duǒ	0
+二壮	èr zhuàng	0
+访存	fǎng cún	0
+位线	wèi xiàn	0
+派蒂	pài dì	0
+涉师	shè shī	0
+硕蠊	shuò lián	0
+超调	chāo tiáo	0
+三贼	sān zéi	0
+吕家篇	lǚ jiā piān	0
+回破	huí pò	0
+恋陪	liàn péi	0
+林禄	lín lù	0
+残涡	cán wō	0
+泰思妥	tài sī tuǒ	0
+浙闽	zhè mǐn	0
+牛河	niú hé	0
+老肖	lǎo xiāo	0
+育囊	yù náng	0
+# 2026-09-07 新增：热榜新词/专名/技术术语（来自 zhihu_missing_2026-09-07 分词缺失词）
+默茨	mò cí	0
+湿擦	shī cā	0
+亲欧	qīn ōu	0
+压胜	yā shèng	0
+吉伯	jí bó	0
+夏窗	xià chuāng	0
+硅脑	guī nǎo	0
+票型	piào xíng	0
+选制	xuǎn zhì	0
+采销	cǎi xiāo	0
+首锅	shǒu guō	0
+老圣迷	lǎo shèng mí	0
+芙琳	fú lín	0
+帝景	dì jǐng	0
+# 2026-09-08 新增：热榜新词/专名（来自 zhihu_missing_2026-09-08 分词缺失词）
+石兽	shí shòu	0
+乘联	chéng lián	0
+# 2026-09-09 新增：热榜新词/专名/技术术语（来自 zhihu_missing_2026-09-09 分词缺失词）
+指廊	zhǐ láng	0
+两文	liǎng wén	0
+三语	sān yǔ	0
+卡塞姆	kǎ sāi mǔ	0
+中伦	zhōng lún	0
+优青	yōu qīng	0
+李帅	lǐ shuài	0
+短临	duǎn lín	0
+硬切	yìng qiè	0
+致同	zhì tóng	0
+西木	xī mù	0
+阿塔图尔克	ā tǎ tú ěr kè	0
+龙甲	lóng jiǎ	0
+# 2026-09-10 新增：热榜新词/专名/技术术语（来自 zhihu_missing_2026-09-10 分词缺失词）
+刚峰	gāng fēng	0
+民机	mín jī	0
+沪爷	hù yé	0
+军航	jūn háng	0
+化债	huà zhài	0
+商飞	shāng fēi	0
+喂球	wèi qiú	0
+穿裆	chuān dāng	0
+阔出	kuò chū	0
+# 2026-09-10 补：奶茶去冰微糖/口语 & 爪牙多音（用户指定）
+坏菜	huài cài	0
+沙嗲	shā diē	0
+去冰微糖	qù bīng wēi táng	0
+去冰	qù bīng	0
+微糖	wēi táng	0
+爪牙	zhuǎ yá	0
+# 2026-09-10 补2：方言蹲姿（用户指定）
+跍蹲	gu dūn	0
+圪蹴	gē jiù	0
+# 2026-09-11 新增：热榜新词/专名/技术术语（来自 zhihu_missing_2026-09-11 分词缺失词）
+瑞浦兰钧	ruì pǔ lán jūn	0
+姜后	jiāng hòu	0
+根因	gēn yīn	0
+带元	dài yuán	0
+淮东	huái dōng	0
+长债	cháng zhài	0
+陆聚	lù jù	0
+弈子	yì zǐ	0
+贝森特	bèi sēn tè	0
+沃什	wò shí	0
+金忠	jīn zhōng	0
+武阳	wǔ yáng	0
+走公账	zǒu gōng zhàng	0
+# 2026-09-12 新增：热榜新词/专名/技术术语（来自 zhihu_missing_2026-09-12 分词缺失词）
+味型	wèi xíng	0
+底味	dǐ wèi	0
+穆瓦法格	mù wǎ fǎ gé	0
+脸模	liǎn mó	0
+振金	zhèn jīn	0
+# 2026-09-13 新增：热榜新词/专名/技术术语（来自 zhihu_missing_2026-09-13 分词缺失词）
+哈马	hā mǎ	0
+刷量	shuā liàng	0
+感统	gǎn tǒng	0
+长剧	cháng jù	0
+书测	shū cè	0
+函评	hán píng	0
+剧方	jù fāng	0
+双床	shuāng chuáng	0
+择主而仕	zé zhǔ ér shì	0
+控干	kòng gān	0
+搜打撤	sōu dǎ chè	0
+摇绳	yáo shéng	0
+断生	duàn shēng	0
+现偶	xiàn ǒu	0
+监视哨	jiān shì shào	0
+设谋	shè móu	0
+# 2026-09-14 新增：热榜新词/专名/技术术语（来自 zhihu_missing_2026-09-14 分词缺失词）
+见性峰	jiàn xìng fēng	0
+仪琳	yí lín	0
+定静师太	dìng jìng shī tài	0
+百厨	bǎi chú	0
+糟蛋	zāo dàn	0
+鬼蟹	guǐ xiè	0
+吉盖克斯	jí gài kè sī	0
+维库人	wéi kù rén	0
+铁穹	tiě qióng	0
+签表	qiān biǎo	0
+美以	měi yǐ	0
+宪制	xiàn zhì	0
+清帝	qīng dì	0
+黑猴	hēi hóu	0
+自嬷	zì mó	0
+亿级	yì jí	0
+收招	shōu zhāo	0
+盘末	pán mò	0
+变湿	biàn shī	0
+# 2026-09-15 新增：热榜新词/人名/历史官职/食品与化工术语（来自 zhihu_missing_2026-09-15 分词缺失词）
+水饴	shuǐ yí	0
+东传	dōng chuán	0
+护色	hù sè	0
+井宝	jǐng bǎo	0
+京州	jīng zhōu	0
+史集	shǐ jí	0
+太官令	tài guān lìng	0
+宁王	níng wáng	0
+岩钉	yán dīng	0
+无薪	wú xīn	0
+盆土	pén tǔ	0
+羊糕	yáng gāo	0
+造富	zào fù	0
+邻醌	lín kūn	0
+非酶促	fēi méi cù	0
+预研	yù yán	0
+褐云玛瑙螺	hè yún mǎ nǎo luó	0
+败决	bài jué	0
+# 2026-09-16 新增：知乎热榜热词（葱类蔬菜/人名/鸟类解剖/术语，来自 zhihu_missing_2026-09-16 分词缺失词）
+胡葱	hú cōng	0
+火葱	huǒ cōng	0
+氧望	yǎng wàng	0
+肌胃	jī wèi	0
+葱根	cōng gēn	0
+鸡哥	jī gē	0
+星神	xīng shén	0
+沙伊	shā yī	0
+福玻斯	fú bō sī	0
+腺胃	xiàn wèi	0
+葱叶	cōng yè	0
+鸡胃	jī wèi	0
+五辛	wǔ xīn	0
+内业	nèi yè	0
+冬葱	dōng cōng	0
+北葱	běi cōng	0
+单聊	dān liáo	0
+双增	shuāng zēng	0
+小蒜	xiǎo suàn	0
+珠葱	zhū cōng	0
+脆甜	cuì tián	0
+葱丝	cōng sī	0
+葱科	cōng kē	0
+葱类	cōng lèi	0
+葱香	cōng xiāng	0
+蒿子秆	hāo zi gǎn	0
+野葱	yě cōng	0
+韭葱	jiǔ cōng	0
+# 2026-09-17 新增：知乎热榜热词（人名/金融/地质与技术术语，来自 zhihu_missing_2026-09-17 分词缺失词）
+南博	nán bó	0
+备餐量	bèi cān liàng	0
+达洛	dá luò	0
+两工	liǎng gōng	0
+四税	sì shuì	0
+国羽	guó yǔ	0
+坡体	pō tǐ	0
+坡脚	pō jiǎo	0
+备餐	bèi cān	0
+富碳	fù tàn	0
+幅值	fú zhí	0
+弱波	ruò bō	0
+晚修	wǎn xiū	0
+机酒	jī jiǔ	0
+机鼻	jī bí	0
+灾前	zāi qián	0
+留港	liú gǎng	0
+登味	dēng wèi	0
+短端	duǎn duān	0
+长端	cháng duān	0
+卡表	kǎ biǎo	0
+# 2026-09-18 新增：知乎热榜热词（人名/新闻简称，来自 zhihu_missing_2026-09-18 分词缺失词）
+姜略	jiāng lüè	0
+若琳	ruò lín	0
+菲方	fēi fāng	0
+# 2026-09-19 新增：知乎热榜热词（人名/术语，来自 zhihu_missing_2026-09-19 分词缺失词）
+缩至	suō zhì	0
+# 2026-09-20 新增：知乎热榜热词（人名，来自 zhihu_missing_2026-09-20 分词缺失词）
+# 2026-09-21 新增：知乎热榜热词（人物名/术语/新闻与网络简称，来自 zhihu_missing_2026-09-21 分词缺失词）
+敬妃	jìng fēi	0
+留役	liú yì	0
+美众议院	měi zhòng yì yuàn	0
+自宣	zì xuān	0
+# 2026-09-21 补充：知乎热榜热词（正文版分词缺失词，人物名/术语/简称等）
+尸皮针	shī pí zhēn	0
+谭某	tán mǒu	0
+祖宅	zǔ zhái	0
+严家	yán jiā	0
+短收	duǎn shōu	0
+苏超	sū chāo	0
+闪蒸	shǎn zhēng	0
+骗奖	piàn jiǎng	0
+尸皮	shī pí	0
+楚梅	chǔ méi	0
+穆鸟	mù niǎo	0
+袁槐	yuán huái	0
+足篮排	zú lán pái	0
+钦江	qīn jiāng	0
+锁车	suǒ chē	0
+乳企	rǔ qǐ	0
+人源	rén yuán	0
+人源性	rén yuán xìng	0
+仙酒	xiān jiǔ	0
+任取	rèn qǔ	0
+单针	dān zhēn	0
+原奶	yuán nǎi	0
+均量	jūn liàng	0
+坠河	zhuì hé	0
+埃斯皮	āi sī pí	0
+外卷	wài juǎn	0
+娟姗奶	juān shān nǎi	0
+富江	fù jiāng	0
+崇佛	chóng fó	0
+开季	kāi jì	0
+根腐	gēn fǔ	0
+直联	zhí lián	0
+空饷	kōng xiǎng	0
+竞合	jìng hé	0
+经视	jīng shì	0
+美高	měi gāo	0
+苦训	kǔ xùn	0
+茅尾海	máo wěi hǎi	0
+货种	huò zhǒng	0
+贫者	pín zhě	0
+金丹元婴	jīn dān yuán yīng	0
+金佛	jīn fó	0
+隐学	yǐn xué	0
+食虫	shí chóng	0
+黑暴	hēi bào	0
+# 2026-09-21 补充：热词
+野榜	yě bǎng	0
+层纹	céng wén	0
+# 2026-09-03 新增：高频缺失词（来自 知频_当前词库缺失_2字，已剔除分词碎片）
+阿牧	ā mù	0
+阿神	ā shén	0
+阿宅	ā zhái	0
+爱信	ài xìn	0
+暗池	àn chí	0
+安室	ān shì	0
+安永	ān yǒng	0
+昂热	áng rè	0
+奥父	ào fù	0
+奥王	ào wáng	0
+霸陵	bà líng	0
+巴神	bā shén	0
+巴政	bā zhèng	0
+白毅	bái yì	0
+班课	bān kè	0
+班型	bān xíng	0
+宝玑	bǎo jī	0
+包胶	bāo jiāo	0
+宝具	bǎo jù	0
+爆哭	bào kū	0
+包块	bāo kuài	0
+宝珀	bǎo pò	0
+背键	bèi jiàn	0
+贝姐	bèi jiě	0
+贝九	bèi jiǔ	0
+杯体	bēi tǐ	0
+本传	běn chuán	0
+本调	běn diào	0
+崩三	bēng sān	0
+比冲	bǐ chōng	0
+边裁	biān cái	0
+表活	biǎo huó	0
+表径	biǎo jìng	0
+飙泪	biāo lèi	0
+表友	biǎo yǒu	0
+宾格	bīn gé	0
+宾虚	bīn xū	0
+兵击	bīng jī	0
+秉昆	bǐng kūn	0
+波包	bō bāo	0
+玻色	bō sè	0
+波矢	bō shǐ	0
+伯贤	bó xián	0
+波箱	bō xiāng	0
+博越	bó yuè	0
+布玛	bù mǎ	0
+步美	bù měi	0
+财通	cái tōng	0
+灿烈	càn liè	0
+舱外	cāng wài	0
+曹公	cáo gōng	0
+草间	cǎo jiān	0
+草太	cǎo tài	0
+侧键	cè jiàn	0
+测图	cè tú	0
+策展	cè zhǎn	0
+茶颜	chá yán	0
+产率	chǎn lǜ	0
+昌珉	chāng mín	0
+唱商	chàng shāng	0
+长五	cháng wǔ	0
+长屋	cháng wū	0
+超广	chāo guǎng	0
+超炮	chāo pào	0
+超赛	chāo sài	0
+潮骚	cháo sāo	0
+超纤	chāo xiān	0
+车评	chē píng	0
+车万	chē wàn	0
+成帝	chéng dì	0
+成键	chéng jiàn	0
+成膜	chéng mó	0
+冲超	chōng chāo	0
+抽佣	chōu yōng	0
+楚简	chǔ jiǎn	0
+触键	chù jiàn	0
+触乐	chù lè	0
+出愿	chū yuàn	0
+传火	chuán huǒ	0
+床帘	chuáng lián	0
+创生	chuàng shēng	0
+吹罚	chuī fá	0
+锤科	chuí kē	0
+垂类	chuí lèi	0
+纯数	chún shù	0
+纯饮	chún yǐn	0
+次轮	cì lún	0
+大导	dà dǎo	0
+打灯	dǎ dēng	0
+大酱	dà jiàng	0
+打金	dǎ jīn	0
+达利	dá lì	0
+大切	dà qiē	0
+大物	dà wù	0
+大误	dà wù	0
+达西	dá xī	0
+带课	dài kè	0
+带练	dài liàn	0
+单标	dān biāo	0
+单级	dān jí	0
+导带	dǎo dài	0
+德皇	dé huáng	0
+德日	dé rì	0
+登哥	dēng gē	0
+帝舵	dì duò	0
+低杆	dī gān	0
+地景	dì jǐng	0
+底噪	dǐ zào	0
+电次	diàn cì	0
+电分	diàn fēn	0
+店匠	diàn jiàng	0
+电通	diàn tōng	0
+点校	diǎn xiào	0
+电院	diàn yuàn	0
+冬堡	dōng bǎo	0
+动保	dòng bǎo	0
+动捕	dòng bǔ	0
+冬窗	dōng chuāng	0
+东决	dōng jué	0
+动视	dòng shì	0
+肚财	dù cái	0
+都乐	dū lè	0
+杜伦	dù lún	0
+毒唯	dú wéi	0
+端侧	duān cè	0
+短融	duǎn róng	0
+二刺	èr cì	0
+二发	èr fā	0
+二清	èr qīng	0
+帆高	fān gāo	0
+梵几	fàn jǐ	0
+反键	fǎn jiàn	0
+帆软	fān ruǎn	0
+翻硕	fān shuò	0
+方波	fāng bō	0
+放克	fàng kè	0
+费纳	fèi nà	0
+费脑	fèi nǎo	0
+分答	fēn dá	0
+分轨	fēn guǐ	0
+粉碗	fěn wǎn	0
+分卫	fēn wèi	0
+风噪	fēng zào	0
+傅聪	fù cōng	0
+妇好	fù hǎo	0
+富奸	fù jiān	0
+芙兰	fú lán	0
+伏念	fú niàn	0
+复配	fù pèi	0
+负熵	fù shāng	0
+富途	fù tú	0
+富者	fù zhě	0
+麸质	fū zhì	0
+干茶	gān chá	0
+赶人	gǎn rén	0
+干型	gān xíng	0
+刚兑	gāng duì	0
+港科	gǎng kē	0
+冈伦	gāng lún	0
+高代	gāo dài	0
+高弹	gāo dàn	0
+高瓴	gāo líng	0
+高魔	gāo mó	0
+高杉	gāo shān	0
+公大	gōng dà	0
+弓道	gōng dào	0
+攻壳	gōng ké	0
+攻框	gōng kuàng	0
+弓片	gōng piàn	0
+公卫	gōng wèi	0
+工院	gōng yuàn	0
+狗焕	gǒu huàn	0
+固废	gù fèi	0
+鼓机	gǔ jī	0
+谷崎	gǔ qí	0
+瓜帅	guā shuài	0
+冠单	guān dān	0
+冠道	guān dào	0
+观铃	guān líng	0
+冠佑	guān yòu	0
+管院	guǎn yuàn	0
+光比	guāng bǐ	0
+广财	guǎng cái	0
+光彦	guāng yàn	0
+圭多	guī duō	0
+归曼	guī màn	0
+贵英	guì yīng	0
+国青	guó qīng	0
+锅身	guō shēn	0
+国寿	guó shòu	0
+国象	guó xiàng	0
+国证	guó zhèng	0
+海本	hǎi běn	0
+海拉	hǎi lā	0
+韩餐	hán cān	0
+喝法	hē fǎ	0
+黑腐	hēi fǔ	0
+黑塞	hēi sài	0
+宏包	hóng bāo	0
+洪七	hóng qī	0
+后朋	hòu péng	0
+后验	hòu yàn	0
+护戒	hù jiè	0
+华帝	huá dì	0
+花胶	huā jiāo	0
+华米	huá mǐ	0
+华研	huá yán	0
+患方	huàn fāng	0
+环量	huán liàng	0
+荒川	huāng chuān	0
+荒木	huāng mù	0
+回坑	huí kēng	0
+惠人	huì rén	0
+魂印	hún yìn	0
+继保	jì bǎo	0
+机盖	jī gài	0
+棘龙	jí lóng	0
+基纽	jī niǔ	0
+基矢	jī shǐ	0
+机试	jī shì	0
+家办	jiā bàn	0
+加币	jiā bì	0
+家徽	jiā huī	0
+嘉旅	jiā lǚ	0
+价内	jià nèi	0
+减淡	jiǎn dàn	0
+健哥	jiàn gē	0
+肩键	jiān jiàn	0
+肩袖	jiān xiù	0
+角川	jiǎo chuān	0
+狡啮	jiǎo niè	0
+校色	jiào sè	0
+交收	jiāo shōu	0
+轿厢	jiào xiāng	0
+捷德	jié dé	0
+接发	jiē fā	0
+截骨	jié gǔ	0
+颉利	jié lì	0
+杰迷	jié mí	0
+解算	jiě suàn	0
+界王	jiè wáng	0
+金杜	jīn dù	0
+进近	jìn jìn	0
+金数	jīn shù	0
+惊队	jīng duì	0
+精二	jīng èr	0
+惊鲵	jīng ní	0
+景品	jǐng pǐn	0
+景琰	jǐng yǎn	0
+酒都	jiǔ dū	0
+酒评	jiǔ píng	0
+举铁	jǔ tiě	0
+举腿	jǔ tuǐ	0
+句意	jù yì	0
+菊酯	jú zhǐ	0
+觉远	jué yuǎn	0
+君名	jūn míng	0
+君越	jūn yuè	0
+卡二	kǎ èr	0
+凯度	kǎi dù	0
+坎爷	kǎn yé	0
+抗敏	kàng mǐn	0
+考虫	kǎo chóng	0
+考频	kǎo pín	0
+刻滑	kè huá	0
+刻奇	kè qí	0
+课设	kè shè	0
+坑产	kēng chǎn	0
+空净	kōng jìng	0
+空性	kōng xìng	0
+库卡	kù kǎ	0
+跨校	kuà xiào	0
+宽客	kuān kè	0
+亏电	kuī diàn	0
+奎爷	kuí yé	0
+昆丁	kūn dīng	0
+廓形	kuò xíng	0
+莱杰	lái jié	0
+蓝湖	lán hú	0
+蓝量	lán liàng	0
+烂路	làn lù	0
+烂事	làn shì	0
+烂俗	làn sú	0
+郎导	láng dǎo	0
+雷点	léi diǎn	0
+雷总	léi zǒng	0
+离焦	lí jiāo	0
+力线	lì xiàn	0
+离域	lí yù	0
+连段	lián duàn	0
+廉航	lián háng	0
+联培	lián péi	0
+亮部	liàng bù	0
+凉宫	liáng gōng	0
+劣后	liè hòu	0
+灵笼	líng lóng	0
+领型	lǐng xíng	0
+令咒	lìng zhòu	0
+留考	liú kǎo	0
+流媒	liú méi	0
+流心	liú xīn	0
+六学	liù xué	0
+路感	lù gǎn	0
+陆权	lù quán	0
+路书	lù shū	0
+罗总	luó zǒng	0
+绿魔	lǜ mó	0
+绿幕	lǜ mù	0
+率土	lǜ tǔ	0
+略磨	lüè mó	0
+马院	mǎ yuàn	0
+买人	mǎi rén	0
+迈瑞	mài ruì	0
+迈雅	mài yǎ	0
+麦汁	mài zhī	0
+曼大	màn dà	0
+慢门	màn mén	0
+盲听	máng tīng	0
+梅奔	méi bēn	0
+妹岛	mèi dǎo	0
+妹红	mèi hóng	0
+魅蓝	mèi lán	0
+美末	měi mò	0
+蒙板	méng bǎn	0
+梦校	mèng xiào	0
+米板	mǐ bǎn	0
+麋芳	mí fāng	0
+免师	miǎn shī	0
+民刑	mín xíng	0
+民哲	mín zhé	0
+名朋	míng péng	0
+明亚	míng yà	0
+鸣佐	míng zuǒ	0
+墨案	mò àn	0
+墨大	mò dà	0
+魔多	mó duō	0
+摩飞	mó fēi	0
+模进	mó jìn	0
+摹客	mó kè	0
+模联	mó lián	0
+母队	mǔ duì	0
+母盒	mǔ hé	0
+幕末	mù mò	0
+木暮	mù mù	0
+那巴	nà bā	0
+耐泡	nài pào	0
+男表	nán biǎo	0
+南法	nán fǎ	0
+南淮	nán huái	0
+南科	nán kē	0
+南移	nán yí	0
+南艺	nán yì	0
+内馅	nèi xiàn	0
+泥萌	ní méng	0
+碾核	niǎn hé	0
+年考	nián kǎo	0
+鸟居	niǎo jū	0
+鸟样	niǎo yàng	0
+纽北	niǔ běi	0
+牛姐	niú jiě	0
+牛米	niú mǐ	0
+诺华	nuò huá	0
+帕南	pà nán	0
+旁友	páng yǒu	0
+配土	pèi tǔ	0
+朋也	péng yě	0
+皮料	pí liào	0
+僻义	pì yì	0
+票圈	piào quān	0
+票息	piào xī	0
+品丝	pǐn sī	0
+品饮	pǐn yǐn	0
+平涂	píng tú	0
+普货	pǔ huò	0
+谱尼	pǔ ní	0
+齐地	qí dì	0
+气儿	qì er	0
+气罐	qì guàn	0
+起形	qǐ xíng	0
+谦哥	qiān gē	0
+千玺	qiān xǐ	0
+强侧	qiáng cè	0
+枪花	qiāng huā	0
+强投	qiáng tóu	0
+巧舟	qiǎo zhōu	0
+清国	qīng guó	0
+青空	qīng kōng	0
+青千	qīng qiān	0
+清田	qīng tián	0
+丘丘	qiū qiū	0
+球线	qiú xiàn	0
+权健	quán jiàn	0
+热巴	rè bā	0
+热单	rè dān	0
+热寂	rè jì	0
+人骨	rén gǔ	0
+人艺	rén yì	0
+日厂	rì chǎng	0
+日亚	rì yà	0
+容妃	róng fēi	0
+荣迷	róng mí	0
+入圈	rù quān	0
+入试	rù shì	0
+软屏	ruǎn píng	0
+瑞波	ruì bō	0
+瑞文	ruì wén	0
+锐舞	ruì wǔ	0
+润玉	rùn yù	0
+赛高	sài gāo	0
+赛题	sài tí	0
+三冠	sān guàn	0
+三忍	sān rěn	0
+三宅	sān zhái	0
+莎木	shā mù	0
+闪轨	shǎn guǐ	0
+杉果	shān guǒ	0
+商大	shāng dà	0
+上脑	shàng nǎo	0
+上杉	shàng shān	0
+少羽	shǎo yǔ	0
+社内	shè nèi	0
+社融	shè róng	0
+慎二	shèn èr	0
+神海	shén hǎi	0
+申卡	shēn kǎ	0
+神外	shén wài	0
+伸膝	shēn xī	0
+神夏	shén xià	0
+渗血	shèn xuè	0
+神专	shén zhuān	0
+神子	shén zǐ	0
+生科	shēng kē	0
+盛趣	shèng qù	0
+升维	shēng wéi	0
+生医	shēng yī	0
+诗化	shī huà	0
+失焦	shī jiāo	0
+试举	shì jǔ	0
+视口	shì kǒu	0
+势垒	shì lěi	0
+十冷	shí lěng	0
+石峁	shí mǎo	0
+侍萍	shì píng	0
+实审	shí shěn	0
+湿式	shī shì	0
+室韦	shì wéi	0
+实性	shí xìng	0
+世勋	shì xūn	0
+始源	shǐ yuán	0
+师者	shī zhě	0
+手杀	shǒu shā	0
+授薪	shòu xīn	0
+首专	shǒu zhuān	0
+数二	shù èr	0
+书立	shū lì	0
+束流	shù liú	0
+数三	shù sān	0
+暑校	shǔ xiào	0
+暑研	shǔ yán	0
+输注	shū zhù	0
+刷酸	shuā suān	0
+摔法	shuāi fǎ	0
+双碳	shuāng tàn	0
+双指	shuāng zhǐ	0
+双肘	shuāng zhǒu	0
+税筹	shuì chóu	0
+水膜	shuǐ mó	0
+水硕	shuǐ shuò	0
+颂莲	sòng lián	0
+苏牙	sū yá	0
+肃宗	sù zōng	0
+碎星	suì xīng	0
+索帅	suǒ shuài	0
+太吾	tài wú	0
+泰妍	tài yán	0
+探歌	tàn gē	0
+弹速	tán sù	0
+谈薪	tán xīn	0
+探岳	tàn yuè	0
+汤哥	tāng gē	0
+汤神	tāng shén	0
+汤屋	tāng wū	0
+滔博	tāo bó	0
+藤井	téng jǐng	0
+题感	tí gǎn	0
+题设	tí shè	0
+题眼	tí yǎn	0
+天斧	tiān fǔ	0
+甜感	tián gǎn	0
+田冈	tián gāng	0
+天基	tiān jī	0
+甜区	tián qū	0
+条索	tiáo suǒ	0
+跳戏	tiào xì	0
+头哥	tóu gē	0
+透纳	tòu nà	0
+头腔	tóu qiāng	0
+图传	tú chuán	0
+涂卡	tú kǎ	0
+途乐	tú lè	0
+团饭	tuán fàn	0
+团魂	tuán hún	0
+脱矿	tuō kuàng	0
+驼奶	tuó nǎi	0
+陀氏	tuó shì	0
+拖影	tuō yǐng	0
+外所	wài suǒ	0
+网教	wǎng jiào	0
+网龙	wǎng lóng	0
+网配	wǎng pèi	0
+网杀	wǎng shā	0
+王叔	wáng shū	0
+维保	wéi bǎo	0
+卫练	wèi liàn	0
+围抢	wéi qiǎng	0
+韦氏	wéi shì	0
+伟同	wěi tóng	0
+文白	wén bái	0
+文雀	wén què	0
+问主	wèn zhǔ	0
+握杆	wò gān	0
+沃卓	wò zhuó	0
+无惨	wú cǎn	0
+无冬	wú dōng	0
+五迷	wǔ mí	0
+无印	wú yìn	0
+舞种	wǔ zhǒng	0
+希澈	xī chè	0
+悉大	xī dà	0
+席琳	xí lín	0
+吸能	xī néng	0
+膝伤	xī shāng	0
+细思	xì sī	0
+西索	xī suǒ	0
+西尾	xī wěi	0
+息衍	xī yǎn	0
+习语	xí yǔ	0
+夏校	xià xiào	0
+下斜	xià xié	0
+下修	xià xiū	0
+线床	xiàn chuáng	0
+线雕	xiàn diāo	0
+现券	xiàn quàn	0
+咸鲜	xián xiān	0
+箱庭	xiāng tíng	0
+项王	xiàng wáng	0
+象印	xiàng yìn	0
+湘玉	xiāng yù	0
+小分	xiǎo fēn	0
+小加	xiǎo jiā	0
+笑匠	xiào jiàng	0
+小目	xiǎo mù	0
+小娜	xiǎo nà	0
+晓说	xiǎo shuō	0
+小斯	xiǎo sī	0
+小物	xiǎo wù	0
+信创	xìn chuàng	0
+新户	xīn hù	0
+信野	xìn yě	0
+新游	xīn yóu	0
+星芒	xīng máng	0
+性温	xìng wēn	0
+兄贵	xiōng guì	0
+胸声	xiōng shēng	0
+凶真	xiōng zhēn	0
+秀吉	xiù jí	0
+秀米	xiù mǐ	0
+秀一	xiù yī	0
+旋死	xuán sǐ	0
+选位	xuǎn wèi	0
+学段	xué duàn	0
+雪服	xuě fú	0
+雪具	xuě jù	0
+雪友	xuě yǒu	0
+压暗	yā àn	0
+牙叔	yá shū	0
+牙体	yá tǐ	0
+烟点	yān diǎn	0
+颜粉	yán fěn	0
+验机	yàn jī	0
+验配	yàn pèi	0
+岩田	yán tián	0
+眼头	yǎn tóu	0
+仰拍	yǎng pāi	0
+叶插	yè chā	0
+野吹	yě chuī	0
+叶底	yè dǐ	0
+野格	yě gé	0
+夜王	yè wáng	0
+壹伴	yī bàn	0
+一财	yì cái	0
+衣长	yī cháng	0
+易车	yì chē	0
+医工	yī gōng	0
+亿航	yì háng	0
+亿健	yì jiàn	0
+异尖	yì jiān	0
+翼尖	yì jiān	0
+依萍	yī píng	0
+遗式	yí shì	0
+宜信	yí xìn	0
+一造	yī zào	0
+音墙	yīn qiáng	0
+银桑	yín sāng	0
+银手	yín shǒu	0
+音头	yīn tóu	0
+银心	yín xīn	0
+硬地	yìng dì	0
+鹰酱	yīng jiàng	0
+英朗	yīng lǎng	0
+应然	yīng rán	0
+影拓	yǐng tuò	0
+勇度	yǒng dù	0
+永徽	yǒng huī	0
+永艺	yǒng yì	0
+幽王	yōu wáng	0
+油屋	yóu wū	0
+优信	yōu xìn	0
+幽助	yōu zhù	0
+优作	yōu zuò	0
+羽川	yǔ chuān	0
+余票	yú piào	0
+鱼身	yú shēn	0
+御田	yù tián	0
+鱼柱	yú zhù	0
+院队	yuàn duì	0
+原贴	yuán tiē	0
+月线	yuè xiàn	0
+运化	yùn huà	0
+杂味	zá wèi	0
+在岸	zài àn	0
+早大	zǎo dà	0
+早庆	zǎo qìng	0
+早醒	zǎo xǐng	0
+增味	zēng wèi	0
+债法	zhài fǎ	0
+詹密	zhān mì	0
+詹蜜	zhān mì	0
+爪机	zhǎo jī	0
+昭王	zhāo wáng	0
+折木	zhé mù	0
+浙师	zhè shī	0
+浙音	zhè yīn	0
+折跃	zhé yuè	0
+哲宗	zhé zōng	0
+真力	zhēn lì	0
+真物	zhēn wù	0
+真宵	zhēn xiāo	0
+争顶	zhēng dǐng	0
+正峰	zhèng fēng	0
+正焕	zhèng huàn	0
+治法	zhì fǎ	0
+置景	zhì jǐng	0
+智控	zhì kòng	0
+制曲	zhì qǔ	0
+纸书	zhǐ shū	0
+智爷	zhì yé	0
+中特	zhōng tè	0
+注电	zhù diàn	0
+柱间	zhù jiān	0
+主美	zhǔ měi	0
+主舞	zhǔ wǔ	0
+主役	zhǔ yì	0
+转博	zhuǎn bó	0
+专排	zhuān pái	0
+庄神	zhuāng shén	0
+桌角	zhuō jiǎo	0
+卓威	zhuó wēi	0
+紫姬	zǐ jī	0
+自融	zì róng	0
+总师	zǒng shī	0
+总悟	zǒng wù	0
+纵置	zòng zhì	0
+走通	zǒu tōng	0
+租宝	zū bǎo	0
+组局	zǔ jú	0
+祖源	zǔ yuán	0
+钻展	zuàn zhǎn	0
+做单	zuò dān	0
+佐德	zuǒ dé	0
+左公	zuǒ gōng	0
+做球	zuò qiú	0
+做市	zuò shì	0
+# 2026-09-04 新增：高频缺失词（第二轮，词频50-99，已剔除分词碎片）
+阿离	ā lí	0
+爱隆	ài lóng	0
+癌栓	ái shuān	0
+癌痛	ái tòng	0
+安胖	ān pàng	0
+安史	ān shǐ	0
+昂撒	áng sā	0
+奥恩	ào ēn	0
+奥迷	ào mí	0
+奥日	ào rì	0
+傲腾	ào téng	0
+拔叔	bá shū	0
+白酱	bái jiàng	0
+白卡	bái kǎ	0
+摆拳	bǎi quán	0
+百天	bǎi tiān	0
+摆头	bǎi tóu	0
+班导	bān dǎo	0
+班夫	bān fū	0
+班规	bān guī	0
+板腱	bǎn jiàn	0
+半目	bàn mù	0
+板头	bǎn tóu	0
+斑爷	bān yé	0
+帮唱	bāng chàng	0
+蚌式	bàng shì	0
+爆兵	bào bīng	0
+包材	bāo cái	0
+保兑	bǎo duì	0
+爆改	bào gǎi	0
+保供	bǎo gōng	0
+煲剧	bāo jù	0
+保冷	bǎo lěng	0
+保理	bǎo lǐ	0
+保录	bǎo lù	0
+暴漫	bào màn	0
+宝能	bǎo néng	0
+爆盆	bào pén	0
+保平	bǎo píng	0
+薄切	báo qiē	0
+抱石	bào shí	0
+包体	bāo tǐ	0
+薄涂	báo tú	0
+爆珠	bào zhū	0
+背标	bèi biāo	0
+备菜	bèi cài	0
+杯测	bēi cè	0
+背德	bèi dé	0
+背夫	bèi fū	0
+背壳	bèi ké	0
+北迁	běi qiān	0
+贝松	bèi sōng	0
+本构	běn gòu	0
+本音	běn yīn	0
+泵感	bèng gǎn	0
+碧梨	bì lí	0
+壁面	bì miàn	0
+鼻喷	bí pēn	0
+笔身	bǐ shēn	0
+笔仙	bǐ xiān	0
+鼻痒	bí yǎng	0
+避战	bì zhàn	0
+蝙超	biān chāo	0
+边柜	biān guì	0
+扁肉	biǎn ròu	0
+边形	biān xíng	0
+变砖	biàn zhuān	0
+边桌	biān zhuō	0
+标答	biāo dá	0
+别府	bié fǔ	0
+髌腱	bìn jiàn	0
+冰湖	bīng hú	0
+冰迷	bīng mí	0
+冰鲜	bīng xiān	0
+冰演	bīng yǎn	0
+博丽	bó lì	0
+波前	bō qián	0
+拨球	bō qiú	0
+脖圈	bó quān	0
+玻纤	bō xiān	0
+不柴	bù chái	0
+补番	bǔ fān	0
+补钾	bǔ jiǎ	0
+补卡	bǔ kǎ	0
+补虚	bǔ xū	0
+补招	bǔ zhāo	0
+裁边	cái biān	0
+菜量	cài liàng	0
+彩六	cǎi liù	0
+猜题	cāi tí	0
+蔡州	cài zhōu	0
+彩子	cǎi zǐ	0
+残剑	cán jiàn	0
+残军	cán jūn	0
+残死	cán sǐ	0
+灿星	càn xīng	0
+漕工	cáo gōng	0
+草龟	cǎo guī	0
+侧腹	cè fù	0
+测年	cè nián	0
+侧弯	cè wān	0
+侧吸	cè xī	0
+侧写	cè xiě	0
+茶宠	chá chǒng	0
+查血	chá xuè	0
+柴院	chái yuàn	0
+产研	chǎn yán	0
+肠漏	cháng lòu	0
+长州	cháng zhōu	0
+超白	chāo bái	0
+超吹	chāo chuī	0
+潮酷	cháo kù	0
+炒料	chǎo liào	0
+超配	chāo pèi	0
+车品	chē pǐn	0
+车托	chē tuō	0
+辰东	chén dōng	0
+陈香	chén xiāng	0
+趁夜	chèn yè	0
+城限	chéng xiàn	0
+成株	chéng zhū	0
+池袋	chí dài	0
+尺缩	chǐ suō	0
+冲杯	chōng bēi	0
+虫师	chóng shī	0
+臭宝	chòu bǎo	0
+抽贷	chōu dài	0
+抽绳	chōu shéng	0
+出川	chū chuān	0
+出歌	chū gē	0
+出脚	chū jiǎo	0
+出坑	chū kēng	0
+出汤	chū tāng	0
+出膛	chū táng	0
+川皇	chuān huáng	0
+传接	chuán jiē	0
+川农	chuān nóng	0
+穿深	chuān shēn	0
+穿脱	chuān tuō	0
+创富	chuàng fù	0
+创赛	chuàng sài	0
+创想	chuàng xiǎng	0
+纯奶	chún nǎi	0
+春衫	chūn shān	0
+纯生	chún shēng	0
+春物	chūn wù	0
+纯元	chún yuán	0
+词包	cí bāo	0
+词风	cí fēng	0
+磁荷	cí hé	0
+词伙	cí huǒ	0
+刺拳	cì quán	0
+词书	cí shū	0
+从心	cóng xīn	0
+粗纹	cū wén	0
+催单	cuī dān	0
+催付	cuī fù	0
+崔克	cuī kè	0
+寸屏	cùn píng	0
+村小	cūn xiǎo	0
+打标	dǎ biāo	0
+打感	dǎ gǎn	0
+打口	dǎ kǒu	0
+大日	dà rì	0
+大俗	dà sú	0
+打线	dǎ xiàn	0
+带读	dài dú	0
+代叫	dài jiào	0
+带量	dài liàng	0
+带妹	dài mèi	0
+贷前	dài qián	0
+带隙	dài xì	0
+带英	dài yīng	0
+贷中	dài zhōng	0
+淡奶	dàn nǎi	0
+档杆	dàng gān	0
+盗笔	dào bǐ	0
+盗播	dào bō	0
+导剪	dǎo jiǎn	0
+岛津	dǎo jīn	0
+导联	dǎo lián	0
+盗梦	dào mèng	0
+倒幕	dǎo mù	0
+导学	dǎo xué	0
+德表	dé biǎo	0
+德岛	dé dǎo	0
+德乙	dé yǐ	0
+德裔	dé yì	0
+帝大	dì dà	0
+帝丹	dì dān	0
+低粉	dī fěn	0
+底盖	dǐ gài	0
+低光	dī guāng	0
+低轨	dī guǐ	0
+低钾	dī jiǎ	0
+滴加	dī jiā	0
+底胶	dǐ jiāo	0
+低模	dī mó	0
+地母	dì mǔ	0
+低钠	dī nà	0
+地票	dì piào	0
+递签	dì qiān	0
+帝舜	dì shùn	0
+笛头	dí tóu	0
+低危	dī wēi	0
+帝系	dì xì	0
+低佣	dī yōng	0
+典出	diǎn chū	0
+点触	diǎn chù	0
+典例	diǎn lì	0
+电票	diàn piào	0
+点刹	diǎn shā	0
+电塔	diàn tǎ	0
+电性	diàn xìng	0
+电诈	diàn zhà	0
+雕牌	diāo pái	0
+掉速	diào sù	0
+叠压	dié yā	0
+丁次	dīng cì	0
+定频	dìng pín	0
+顶校	dǐng xiào	0
+定薪	dìng xīn	0
+顶置	dǐng zhì	0
+丢勒	diū lēi	0
+动科	dòng kē	0
+东迁	dōng qiān	0
+东师	dōng shī	0
+斗柜	dòu guì	0
+斗琴	dòu qín	0
+斗神	dòu shén	0
+豆友	dòu yǒu	0
+读解	dú jiě	0
+读库	dú kù	0
+堵奶	dǔ nǎi	0
+渡人	dù rén	0
+毒师	dú shī	0
+读帖	dú tiē	0
+独悬	dú xuán	0
+断触	duàn chù	0
+断尾	duàn wěi	0
+队魂	duì hún	0
+堆味	duī wèi	0
+盾山	dùn shān	0
+蹲姿	dūn zī	0
+多径	duō jìng	0
+多轴	duō zhóu	0
+俄城	é chéng	0
+鹅岛	é dǎo	0
+鹅足	é zú	0
+耳虫	ěr chóng	0
+二型	èr xíng	0
+耳压	ěr yā	0
+二造	èr zào	0
+二作	èr zuò	0
+发币	fā bì	0
+发博	fā bó	0
+发钞	fā chāo	0
+法刺	fǎ cì	0
+发改	fā gǎi	0
+发寒	fā hán	0
+罚篮	fá lán	0
+发药	fā yào	0
+翻拌	fān bàn	0
+泛醇	fàn chún	0
+反俄	fǎn é	0
+犯二	fàn èr	0
+反蒋	fǎn jiǎng	0
+返款	fǎn kuǎn	0
+返钱	fǎn qián	0
+返税	fǎn shuì	0
+返图	fǎn tú	0
+饭友	fàn yǒu	0
+翻折	fān zhé	0
+反中	fǎn zhōng	0
+纺大	fǎng dà	0
+防刮	fáng guā	0
+仿货	fǎng huò	0
+仿牌	fǎng pái	0
+房缺	fáng quē	0
+放缩	fàng suō	0
+飞单	fēi dān	0
+扉间	fēi jiān	0
+非晶	fēi jīng	0
+菲迷	fēi mí	0
+废奴	fèi nú	0
+匪气	fěi qì	0
+废宅	fèi zhái	0
+分锅	fēn guō	0
+分裤	fēn kù	0
+分奴	fēn nú	0
+粉雪	fěn xuě	0
+粉质	fěn zhì	0
+粪作	fèn zuò	0
+封店	fēng diàn	0
+封胶	fēng jiāo	0
+佛脚	fó jiǎo	0
+富弼	fù bì	0
+副导	fù dǎo	0
+复飞	fù fēi	0
+腐海	fǔ hǎi	0
+负例	fù lì	0
+福奇	fú qí	0
+服设	fú shè	0
+腹压	fù yā	0
+福耀	fú yào	0
+复映	fù yìng	0
+服主	fú zhǔ	0
+改车	gǎi chē	0
+概统	gài tǒng	0
+改宗	gǎi zōng	0
+干拌	gān bàn	0
+干碟	gàn dié	0
+杆面	gān miàn	0
+肝内	gān nèi	0
+干区	gàn qū	0
+干声	gàn shēng	0
+杆数	gān shù	0
+甘爽	gān shuǎng	0
+港浸	gǎng jìn	0
+港圈	gǎng quān	0
+缸数	gāng shù	0
+高轨	gāo guǐ	0
+高糊	gāo hú	0
+高甲	gāo jiǎ	0
+高模	gāo mó	0
+高途	gāo tú	0
+高转	gāo zhuǎn	0
+高坠	gāo zhuì	0
+个险	gè xiǎn	0
+跟防	gēn fáng	0
+耕战	gēng zhàn	0
+弓臂	gōng bì	0
+共病	gòng bìng	0
+贡茶	gòng chá	0
+工船	gōng chuán	0
+弓法	gōng fǎ	0
+共感	gòng gǎn	0
+宫格	gōng gé	0
+攻角	gōng jiǎo	0
+共融	gòng róng	0
+供图	gōng tú	0
+公屋	gōng wū	0
+勾弦	gōu xián	0
+沽空	gū kōng	0
+谷圈	gǔ quān	0
+固碳	gù tàn	0
+古帖	gǔ tiē	0
+固液	gù yè	0
+孤月	gū yuè	0
+拐头	guǎi tóu	0
+管科	guǎn kē	0
+官修	guān xiū	0
+管综	guǎn zōng	0
+广佛	guǎng fú	0
+广工	guǎng gōng	0
+光质	guāng zhì	0
+贵腐	guì fǔ	0
+硅料	guī liào	0
+鬼切	guǐ qiè	0
+鬼市	guǐ shì	0
+圭贤	guī xián	0
+滚圈	gǔn quān	0
+滚阻	gǔn zǔ	0
+过保	guò bǎo	0
+锅壁	guō bì	0
+过充	guò chōng	0
+国创	guó chuàng	0
+国单	guó dān	0
+过顶	guò dǐng	0
+过肩	guò jiān	0
+锅面	guō miàn	0
+国配	guó pèi	0
+锅气	guō qì	0
+过桶	guò tǒng	0
+国摇	guó yáo	0
+国誉	guó yù	0
+哈工	hā gōng	0
+海昌	hǎi chāng	0
+海后	hǎi hòu	0
+骇入	hài rù	0
+汉教	hàn jiào	0
+汉晋	hàn jìn	0
+汉卿	hàn qīng	0
+焊死	hàn sǐ	0
+韩泰	hán tài	0
+韩影	hán yǐng	0
+寒族	hán zú	0
+航发	háng fā	0
+杭师	háng shī	0
+合焦	hé jiāo	0
+核赔	hé péi	0
+荷赛	hé sài	0
+荷西	hé xī	0
+黑稿	hēi gǎo	0
+黑泥	hēi ní	0
+黑圈	hēi quān	0
+黑仪	hēi yí	0
+黑泽	hēi zé	0
+横画	héng huà	0
+红会	hóng huì	0
+洪拳	hóng quán	0
+红汤	hóng tāng	0
+红糟	hóng zāo	0
+红轴	hóng zhóu	0
+厚积	hòu jī	0
+候考	hòu kǎo	0
+后壳	hòu ké	0
+后伸	hòu shēn	0
+后装	hòu zhuāng	0
+互爆	hù bào	0
+湖仓	hú cāng	0
+互关	hù guān	0
+糊脸	hú liǎn	0
+互免	hù miǎn	0
+护龈	hù yín	0
+互作	hù zuò	0
+滑档	huá dàng	0
+画外	huà wài	0
+化用	huà yòng	0
+画者	huà zhě	0
+幻读	huàn dú	0
+环科	huán kē	0
+换命	huàn mìng	0
+换刃	huàn rèn	0
+换声	huàn shēng	0
+患肢	huàn zhī	0
+黄符	huáng fú	0
+黄喉	huáng hóu	0
+黄焖	huáng mèn	0
+皇萨	huáng sà	0
+皇嗣	huáng sì	0
+皇孙	huáng sūn	0
+慧差	huì chà	0
+回寝	huí qǐn	0
+回输	huí shū	0
+回甜	huí tián	0
+回听	huí tīng	0
+回译	huí yì	0
+惠誉	huì yù	0
+挥重	huī zhòng	0
+魂器	hún qì	0
+货银	huò yín	0
+祸源	huò yuán	0
+剂次	jì cì	0
+极道	jí dào	0
+继科	jì kē	0
+季默	jì mò	0
+极兔	jí tù	0
+肌友	jī yǒu	0
+基元	jī yuán	0
+激子	jī zǐ	0
+价保	jià bǎo	0
+架点	jià diǎn	0
+加粉	jiā fěn	0
+甲供	jiǎ gōng	0
+甲功	jiǎ gōng	0
+贾湖	jiǎ hú	0
+假花	jiǎ huā	0
+驾控	jià kòng	0
+价量	jià liàng	0
+健侧	jiàn cè	0
+减记	jiǎn jì	0
+剑戟	jiàn jǐ	0
+见刊	jiàn kān	0
+简欧	jiǎn ōu	0
+监区	jiān qū	0
+谏山	jiàn shān	0
+箭塔	jiàn tǎ	0
+箭体	jiàn tǐ	0
+建投	jiàn tóu	0
+建图	jiàn tú	0
+肩线	jiān xiàn	0
+建信	jiàn xìn	0
+键型	jiàn xíng	0
+减盐	jiǎn yán	0
+桨频	jiǎng pín	0
+讲者	jiǎng zhě	0
+交强	jiāo qiáng	0
+脚贴	jiǎo tiē	0
+脚托	jiǎo tuō	0
+街斗	jiē dòu	0
+街健	jiē jiàn	0
+借楼	jiè lóu	0
+阶数	jiē shù	0
+捷信	jié xìn	0
+阶跃	jiē yuè	0
+金标	jīn biāo	0
+金服	jīn fú	0
+近光	jìn guāng	0
+金控	jīn kòng	0
+进库	jìn kù	0
+今石	jīn shí	0
+进藤	jìn téng	0
+金芽	jīn yá	0
+静步	jìng bù	0
+京大	jīng dà	0
+京外	jīng wài	0
+净味	jìng wèi	0
+精析	jīng xī	0
+荆襄	jīng xiāng	0
+警院	jǐng yuàn	0
+旧币	jiù bì	0
+九界	jiǔ jiè	0
+九连	jiǔ lián	0
+旧神	jiù shén	0
+旧题	jiù tí	0
+酒托	jiǔ tuō	0
+酒王	jiǔ wáng	0
+举盾	jǔ dùn	0
+狙神	jū shén	0
+拒水	jù shuǐ	0
+橘园	jú yuán	0
+卷度	juǎn dù	0
+绝平	jué píng	0
+绝赞	jué zàn	0
+觉者	jué zhě	0
+君度	jūn dù	0
+菌粉	jūn fěn	0
+菌毯	jūn tǎn	0
+卡方	kǎ fāng	0
+卡粉	kǎ fěn	0
+卡奴	kǎ nú	0
+卡戎	kǎ róng	0
+开棺	kāi guān	0
+开画	kāi huà	0
+砍单	kǎn dān	0
+抗糖	kàng táng	0
+抗阻	kàng zǔ	0
+考霸	kǎo bà	0
+客单	kè dān	0
+课费	kè fèi	0
+客路	kè lù	0
+科属	kē shǔ	0
+磕药	kē yào	0
+可育	kě yù	0
+客战	kè zhàn	0
+空窗	kōng chuāng	0
+控价	kòng jià	0
+空天	kōng tiān	0
+空炸	kōng zhà	0
+跨店	kuà diàn	0
+跨库	kuà kù	0
+跨链	kuà liàn	0
+跨膜	kuà mó	0
+跨式	kuà shì	0
+宽面	kuān miàn	0
+宽握	kuān wò	0
+宽油	kuān yóu	0
+矿道	kuàng dào	0
+狂铁	kuáng tiě	0
+框线	kuàng xiàn	0
+矿冶	kuàng yě	0
+亏货	kuī huò	0
+溃缩	kuì suō	0
+拉吊	lā diào	0
+拉二	lā èr	0
+拉尼	lā ní	0
+拉通	lā tōng	0
+赖茅	lài máo	0
+莱托	lái tuō	0
+烂根	làn gēn	0
+揽境	lǎn jìng	0
+蓝票	lán piào	0
+烂书	làn shū	0
+老番	lǎo fān	0
+老烧	lǎo shāo	0
+老腰	lǎo yāo	0
+乐刻	lè kè	0
+乐色	lè sè	0
+类脑	lèi nǎo	0
+泪洒	lèi sǎ	0
+冷车	lěng chē	0
+冷泡	lěng pào	0
+冷启	lěng qǐ	0
+冷意	lěng yì	0
+立裁	lì cái	0
+历峰	lì fēng	0
+立回	lì huí	0
+礼敬	lǐ jìng	0
+立牌	lì pái	0
+立刃	lì rèn	0
+立删	lì shān	0
+利湿	lì shī	0
+犁式	lí shì	0
+力训	lì xùn	0
+连板	lián bǎn	0
+练鼓	liàn gǔ	0
+联影	lián yǐng	0
+链状	liàn zhuàng	0
+连奏	lián zòu	0
+亮斑	liàng bān	0
+量房	liàng fáng	0
+量足	liàng zú	0
+辽篮	liáo lán	0
+辽饷	liáo xiǎng	0
+鳞癌	lín ái	0
+临牌	lín pái	0
+邻牙	lín yá	0
+凌派	líng pài	0
+零碳	líng tàn	0
+零维	líng wéi	0
+零战	líng zhàn	0
+零轴	líng zhóu	0
+六档	liù dàng	0
+留档	liú dàng	0
+六缸	liù gāng	0
+留京	liú jīng	0
+流控	liú kòng	0
+六肽	liù tài	0
+流油	liú yóu	0
+六轴	liù zhóu	0
+龙系	lóng xì	0
+漏人	lòu rén	0
+楼体	lóu tǐ	0
+卢恩	lú ēn	0
+录课	lù kè	0
+禄来	lù lái	0
+露养	lù yǎng	0
+路噪	lù zào	0
+乱炖	luàn dùn	0
+乱马	luàn mǎ	0
+论武	lùn wǔ	0
+伦艺	lún yì	0
+洛谷	luò gǔ	0
+洛马	luò mǎ	0
+裸色	luǒ sè	0
+绿凯	lǜ kǎi	0
+绿米	lǜ mǐ	0
+旅欧	lǚ ōu	0
+绿屏	lǜ píng	0
+绿日	lǜ rì	0
+麻椒	má jiāo	0
+麻味	má wèi	0
+卖飞	mài fēi	0
+满绩	mǎn jì	0
+慢镜	màn jìng	0
+慢烤	màn kǎo	0
+慢练	màn liàn	0
+满蒙	mǎn méng	0
+慢牛	màn niú	0
+满星	mǎn xīng	0
+曼桢	màn zhēn	0
+盲评	máng píng	0
+盲山	máng shān	0
+猫舍	māo shě	0
+帽针	mào zhēn	0
+美硕	měi shuò	0
+美业	měi yè	0
+魅友	mèi yǒu	0
+媚宅	mèi zhái	0
+门线	mén xiàn	0
+萌出	méng chū	0
+萌化	méng huà	0
+蒙军	méng jūn	0
+勐库	měng kù	0
+梦女	mèng nǚ	0
+蜜茶	mì chá	0
+民户	mín hù	0
+名局	míng jú	0
+明亡	míng wáng	0
+缪缪	miù miù	0
+摩点	mó diǎn	0
+磨骨	mó gǔ	0
+磨课	mó kè	0
+魔塔	mó tǎ	0
+抹药	mǒ yào	0
+眸光	móu guāng	0
+母巢	mǔ cháo	0
+木牍	mù dú	0
+母上	mǔ shàng	0
+木性	mù xìng	0
+母族	mǔ zú	0
+拿督	ná dū	0
+纳帕	nà pà	0
+奶沫	nǎi mò	0
+南墙	nán qiáng	0
+男寝	nán qǐn	0
+南逃	nán táo	0
+南外	nán wài	0
+脑癌	nǎo ái	0
+脑仁	nǎo rén	0
+内筒	nèi tǒng	0
+内芯	nèi xīn	0
+内亚	nèi yà	0
+内隐	nèi yǐn	0
+内缘	nèi yuán	0
+内账	nèi zhàng	0
+能垒	néng lěi	0
+能率	néng lǜ	0
+泥膜	ní mó	0
+逆足	nì zú	0
+年冠	nián guān	0
+年缴	nián jiǎo	0
+年款	nián kuǎn	0
+黏连	nián lián	0
+年线	nián xiàn	0
+尿多	niào duō	0
+宁诺	níng nuò	0
+扭秤	niǔ chèng	0
+牛基	niú jī	0
+牛散	niú sàn	0
+纽特	niǔ tè	0
+农残	nóng cán	0
+农企	nóng qǐ	0
+农信	nóng xìn	0
+脓性	nóng xìng	0
+怒射	nù shè	0
+怒音	nù yīn	0
+暖宝	nuǎn bǎo	0
+女寝	nǚ qǐn	0
+趴体	pā tǐ	0
+排插	pái chā	0
+排产	pái chǎn	0
+牌力	pái lì	0
+排湿	pái shī	0
+排酸	pái suān	0
+拍图	pāi tú	0
+拍线	pāi xiàn	0
+排协	pái xié	0
+牌序	pái xù	0
+盘状	pán zhuàng	0
+胖五	pàng wǔ	0
+佩普	pèi pǔ	0
+配信	pèi xìn	0
+皮腔	pí qiāng	0
+皮神	pí shén	0
+皮头	pí tóu	0
+票仓	piào cāng	0
+票钱	piào qián	0
+频点	pín diǎn	0
+拼酒	pīn jiǔ	0
+品宣	pǐn xuān	0
+拼桌	pīn zhuō	0
+评车	píng chē	0
+平花	píng huā	0
+平击	píng jī	0
+平举	píng jǔ	0
+屏显	píng xiǎn	0
+评星	píng xīng	0
+破窗	pò chuāng	0
+破点	pò diǎn	0
+破零	pò líng	0
+葡超	pú chāo	0
+朴朴	pǔ pǔ	0
+普心	pǔ xīn	0
+气感	qì gǎn	0
+棋界	qí jiè	0
+弃猫	qì māo	0
+七普	qī pǔ	0
+气室	qì shì	0
+棋摊	qí tān	0
+企微	qǐ wēi	0
+齐舞	qí wǔ	0
+七侠	qī xiá	0
+棋形	qí xíng	0
+气液	qì yè	0
+奇艺	qí yì	0
+弃游	qì yóu	0
+汽院	qì yuàn	0
+气柱	qì zhù	0
+掐点	qiā diǎn	0
+恰空	qià kōng	0
+恰钱	qià qián	0
+浅度	qiǎn dù	0
+千嬅	qiān huà	0
+千焦	qiān jiāo	0
+前南	qián nán	0
+前摄	qián shè	0
+前凸	qián tū	0
+前装	qián zhuāng	0
+前桌	qián zhuō	0
+抢板	qiǎng bǎn	0
+墙固	qiáng gù	0
+抢课	qiǎng kè	0
+枪迷	qiāng mí	0
+抢食	qiǎng shí	0
+秦吏	qín lì	0
+琴箱	qín xiāng	0
+琴型	qín xíng	0
+青霭	qīng ǎi	0
+清包	qīng bāo	0
+青柑	qīng gān	0
+轻混	qīng hùn	0
+清货	qīng huò	0
+晴女	qíng nǚ	0
+青协	qīng xié	0
+青汁	qīng zhī	0
+穷病	qióng bìng	0
+酋邦	qiú bāng	0
+球具	qiú jù	0
+球品	qiú pǐn	0
+曲包	qǔ bāo	0
+区队	qū duì	0
+驱力	qū lì	0
+全俄	quán é	0
+全友	quán yǒu	0
+全装	quán zhuāng	0
+缺觉	quē jué	0
+燃机	rán jī	0
+热统	rè tǒng	0
+忍村	rěn cūn	0
+忍龙	rěn lóng	0
+人外	rén wài	0
+人择	rén zé	0
+日餐	rì cān	0
+日音	rì yīn	0
+日债	rì zhài	0
+融梗	róng gěng	0
+肉量	ròu liàng	0
+肉沫	ròu mò	0
+肉友	ròu yǒu	0
+入菜	rù cài	0
+入题	rù tí	0
+入正	rù zhèng	0
+软弹	ruǎn dàn	0
+软垢	ruǎn gòu	0
+软胶	ruǎn jiāo	0
+软著	ruǎn zhù	0
+瑞表	ruì biǎo	0
+锐界	ruì jiè	0
+若曦	ruò xī	0
+弱校	ruò xiào	0
+萨根	sà gēn	0
+散点	sǎn diǎn	0
+三箭	sān jiàn	0
+散景	sàn jǐng	0
+三幕	sān mù	0
+三雄	sān xióng	0
+三赢	sān yíng	0
+三轴	sān zhóu	0
+杀殿	shā diàn	0
+杀降	shā jiàng	0
+莎娃	shā wá	0
+闪付	shǎn fù	0
+商保	shāng bǎo	0
+上冰	shàng bīng	0
+上博	shàng bó	0
+商单	shāng dān	0
+上稿	shàng gǎo	0
+上贡	shàng gòng	0
+上警	shàng jǐng	0
+上美	shàng měi	0
+伤缺	shāng quē	0
+尚算	shàng suàn	0
+上译	shàng yì	0
+绍圣	shào shèng	0
+少糖	shǎo táng	0
+舌侧	shé cè	0
+奢品	shē pǐn	0
+涉诉	shè sù	0
+审丑	shěn chǒu	0
+神锋	shén fēng	0
+深烘	shēn hōng	0
+神价	shén jià	0
+神卡	shén kǎ	0
+沈马	shěn mǎ	0
+神内	shén nèi	0
+渗人	shèn rén	0
+审图	shěn tú	0
+深外	shēn wài	0
+神校	shén xiào	0
+神选	shén xuǎn	0
+渗液	shèn yè	0
+神准	shén zhǔn	0
+圣桑	shèng sāng	0
+生图	shēng tú	0
+视标	shì biāo	0
+尸潮	shī cháo	0
+视传	shì chuán	0
+史地	shǐ dì	0
+市调	shì diào	0
+识读	shí dú	0
+史稿	shǐ gǎo	0
+石猴	shí hóu	0
+视后	shì hòu	0
+师匠	shī jiàng	0
+侍酒	shì jiǔ	0
+诗酒	shī jiǔ	0
+时频	shí pín	0
+试色	shì sè	0
+食肆	shí sì	0
+势微	shì wēi	0
+时相	shí xiāng	0
+实刑	shí xíng	0
+试译	shì yì	0
+豉油	shì yóu	0
+失智	shī zhì	0
+首版	shǒu bǎn	0
+收边	shōu biān	0
+首冲	shǒu chōng	0
+守方	shǒu fāng	0
+狩技	shòu jì	0
+手磨	shǒu mó	0
+受迫	shòu pò	0
+手欠	shǒu qiàn	0
+收球	shōu qiú	0
+首杀	shǒu shā	0
+瘦素	shòu sù	0
+手形	shǒu xíng	0
+首医	shǒu yī	0
+首赞	shǒu zàn	0
+首诊	shǒu zhěn	0
+书币	shū bì	0
+庶长	shù cháng	0
+鼠绘	shǔ huì	0
+书剑	shū jiàn	0
+数媒	shù méi	0
+熟普	shú pǔ	0
+术者	shù zhě	0
+刷课	shuā kè	0
+刷脂	shuā zhī	0
+双翅	shuāng chì	0
+双阀	shuāng fá	0
+双缝	shuāng fèng	0
+双骄	shuāng jiāo	0
+双廊	shuāng láng	0
+水德	shuǐ dé	0
+水刊	shuǐ kān	0
+水液	shuǐ yè	0
+水爷	shuǐ yé	0
+水钟	shuǐ zhōng	0
+顺逆	shùn nì	0
+私单	sī dān	0
+司康	sī kāng	0
+死徒	sǐ tú	0
+四专	sì zhuān	0
+宿华	sù huá	0
+速览	sù lǎn	0
+速热	sù rè	0
+速弹	sù tán	0
+素体	sù tǐ	0
+苏修	sū xiū	0
+宿友	sù yǒu	0
+素振	sù zhèn	0
+算例	suàn lì	0
+蒜苔	suàn tái	0
+酸枝	suān zhī	0
+隧穿	suì chuān	0
+随挥	suí huī	0
+孙刘	sūn liú	0
+损招	sǔn zhāo	0
+梭菌	suō jūn	0
+梭默	suō mò	0
+踏频	tà pín	0
+胎纹	tāi wén	0
+谈单	tán dān	0
+碳税	tàn shuì	0
+汤品	tāng pǐn	0
+烫染	tàng rǎn	0
+唐史	táng shǐ	0
+逃单	táo dān	0
+特曲	tè qū	0
+题面	tí miàn	0
+体前	tǐ qián	0
+提膝	tí xī	0
+题源	tí yuán	0
+甜白	tián bái	0
+天胡	tiān hú	0
+天能	tiān néng	0
+天舟	tiān zhōu	0
+条框	tiáo kuàng	0
+跳音	tiào yīn	0
+贴防	tiē fáng	0
+铁剂	tiě jì	0
+铁钱	tiě qián	0
+铁卫	tiě wèi	0
+贴文	tiē wén	0
+听损	tīng sǔn	0
+停招	tíng zhāo	0
+挺转	tǐng zhuǎn	0
+铜鼎	tóng dǐng	0
+桐花	tóng huā	0
+统军	tǒng jūn	0
+偷家	tōu jiā	0
+头身	tóu shēn	0
+突前	tū qián	0
+图瓦	tú wǎ	0
+屠鸭	tú yā	0
+土摇	tǔ yáo	0
+突友	tū yǒu	0
+退卡	tuì kǎ	0
+退社	tuì shè	0
+推胸	tuī xiōng	0
+退治	tuì zhì	0
+屯币	tún bì	0
+挖机	wā jī	0
+外版	wài bǎn	0
+外保	wài bǎo	0
+外底	wài dǐ	0
+外管	wài guǎn	0
+外呼	wài hū	0
+外机	wài jī	0
+外录	wài lù	0
+外审	wài shěn	0
+外神	wài shén	0
+万智	wàn zhì	0
+王虫	wáng chóng	0
+网工	wǎng gōng	0
+网协	wǎng xié	0
+网战	wǎng zhàn	0
+微保	wēi bǎo	0
+位错	wèi cuò	0
+尾单	wěi dān	0
+危废	wēi fèi	0
+位份	wèi fèn	0
+伪距	wěi jù	0
+威朗	wēi lǎng	0
+魏牌	wèi pái	0
+唯三	wéi sān	0
+尾速	wěi sù	0
+尾箱	wěi xiāng	0
+微元	wēi yuán	0
+微众	wēi zhòng	0
+尾奏	wěi zòu	0
+位阻	wèi zǔ	0
+文保	wén bǎo	0
+温感	wēn gǎn	0
+问计	wèn jì	0
+文钱	wén qián	0
+文野	wén yě	0
+温语	wēn yǔ	0
+沃柑	wò gān	0
+涡量	wō liàng	0
+握姿	wò zī	0
+捂汗	wǔ hàn	0
+五黑	wǔ hēi	0
+物距	wù jù	0
+雾面	wù miàn	0
+五强	wǔ qiáng	0
+午市	wǔ shì	0
+无始	wú shǐ	0
+无尾	wú wěi	0
+乌央	wū yāng	0
+五影	wǔ yǐng	0
+西厨	xī chú	0
+西递	xī dì	0
+西凤	xī fèng	0
+戏感	xì gǎn	0
+系解	xì jiě	0
+吸猫	xī māo	0
+细面	xì miàn	0
+西浦	xī pǔ	0
+吸痰	xī tán	0
+膝痛	xī tòng	0
+系外	xì wài	0
+夕雾	xī wù	0
+西油	xī yóu	0
+西邮	xī yóu	0
+系综	xì zōng	0
+下播	xià bō	0
+虾线	xiā xiàn	0
+下证	xià zhèng	0
+先攻	xiān gōng	0
+线径	xiàn jìng	0
+仙七	xiān qī	0
+险企	xiǎn qǐ	0
+献声	xiàn shēng	0
+鲜叶	xiān yè	0
+先制	xiān zhì	0
+贤治	xián zhì	0
+相线	xiàng xiàn	0
+详写	xiáng xiě	0
+降卒	xiáng zú	0
+小测	xiǎo cè	0
+小前	xiǎo qián	0
+消强	xiāo qiáng	0
+萧铣	xiāo xǐ	0
+校线	xiào xiàn	0
+小协	xiǎo xié	0
+咲夜	xiào yè	0
+卸力	xiè lì	0
+写码	xiě mǎ	0
+信安	xìn ān	0
+信工	xìn gōng	0
+信科	xìn kē	0
+信审	xìn shěn	0
+辛香	xīn xiāng	0
+信院	xìn yuàn	0
+新砖	xīn zhuān	0
+行波	xíng bō	0
+性价	xìng jià	0
+星瑞	xīng ruì	0
+星型	xīng xíng	0
+星越	xīng yuè	0
+性转	xìng zhuǎn	0
+胸背	xiōng bèi	0
+匈人	xiōng rén	0
+秀策	xiù cè	0
+续班	xù bān	0
+续报	xù bào	0
+血包	xuè bāo	0
+雪宝	xuě bǎo	0
+血钾	xuè jiǎ	0
+血沫	xuè mò	0
+学情	xué qíng	0
+询单	xún dān	0
+巡考	xún kǎo	0
+崖柏	yá bǎi	0
+牙洞	yá dòng	0
+亚服	yà fú	0
+压胶	yā jiāo	0
+压塔	yā tǎ	0
+芽庄	yá zhuāng	0
+岩板	yán bǎn	0
+燕地	yān dì	0
+盐价	yán jià	0
+掩膜	yǎn mó	0
+烟水	yān shuǐ	0
+延用	yán yòng	0
+研院	yán yuàn	0
+养肤	yǎng fū	0
+养基	yǎng jī	0
+扬基	yáng jī	0
+阳康	yáng kāng	0
+央票	yāng piào	0
+洋平	yáng píng	0
+养肉	yǎng ròu	0
+养士	yǎng shì	0
+羊尾	yáng wěi	0
+姚班	yáo bān	0
+药考	yào kǎo	0
+药明	yào míng	0
+要石	yào shí	0
+叶菜	yè cài	0
+椰香	yē xiāng	0
+野象	yě xiàng	0
+易宝	yì bǎo	0
+一冠	yī guān	0
+椅脚	yǐ jiǎo	0
+意军	yì jūn	0
+医考	yī kǎo	0
+遗鸥	yí ōu	0
+易武	yì wǔ	0
+医械	yī xiè	0
+异星	yì xīng	0
+弈星	yì xīng	0
+乙游	yǐ yóu	0
+意语	yì yǔ	0
+银保	yín bǎo	0
+印厂	yìn chǎng	0
+银赫	yín hè	0
+音教	yīn jiào	0
+印卡	yìn kǎ	0
+音梁	yīn liáng	0
+引拍	yǐn pāi	0
+音院	yīn yuàn	0
+英版	yīng bǎn	0
+英菲	yīng fēi	0
+英荷	yīng hé	0
+映客	yìng kè	0
+樱龙	yīng lóng	0
+影票	yǐng piào	0
+硬屏	yìng píng	0
+影市	yǐng shì	0
+硬摇	yìng yáo	0
+硬照	yìng zhào	0
+永璞	yǒng pú	0
+咏物	yǒng wù	0
+庸众	yōng zhòng	0
+泳姿	yǒng zī	0
+油碟	yóu dié	0
+右滑	yòu huá	0
+油卡	yóu kǎ	0
+优课	yōu kè	0
+攸伦	yōu lún	0
+友校	yǒu xiào	0
+幽燕	yōu yàn	0
+雨崩	yǔ bēng	0
+玉琮	yù cóng	0
+愈后	yù hòu	0
+预填	yù tián	0
+语域	yǔ yù	0
+元歌	yuán gē	0
+渊虹	yuān hóng	0
+远角	yuǎn jiǎo	0
+院生	yuàn shēng	0
+园土	yuán tǔ	0
+月表	yuè biǎo	0
+运弓	yùn gōng	0
+云化	yún huà	0
+云鲸	yún jīng	0
+云米	yún mǐ	0
+云纹	yún wén	0
+云隐	yún yǐn	0
+早八	zǎo bā	0
+造点	zào diǎn	0
+早申	zǎo shēn	0
+曾公	zēng gōng	0
+增购	zēng gòu	0
+曾国	zēng guó	0
+增税	zēng shuì	0
+增鲜	zēng xiān	0
+炸物	zhá wù	0
+炸制	zhá zhì	0
+摘镜	zhāi jìng	0
+债性	zhài xìng	0
+战兵	zhàn bīng	0
+占点	zhàn diǎn	0
+詹黑	zhān hēi	0
+站会	zhàn huì	0
+詹眉	zhān méi	0
+战象	zhàn xiàng	0
+招飞	zhāo fēi	0
+找矿	zhǎo kuàng	0
+找虐	zhǎo nüè	0
+照烧	zhào shāo	0
+浙传	zhè chuán	0
+褶线	zhě xiàn	0
+真粉	zhēn fěn	0
+真酒	zhēn jiǔ	0
+振型	zhèn xíng	0
+整鸡	zhěng jī	0
+整劲	zhěng jìn	0
+政史	zhèng shǐ	0
+整屋	zhěng wū	0
+证型	zhèng xíng	0
+直充	zhí chōng	0
+直岛	zhí dǎo	0
+指肚	zhǐ dù	0
+执飞	zhí fēi	0
+窒化	zhì huà	0
+智计	zhì jì	0
+直客	zhí kè	0
+纸壳	zhǐ ké	0
+植眉	zhí méi	0
+智米	zhì mǐ	0
+置气	zhì qì	0
+职前	zhí qián	0
+直腿	zhí tuǐ	0
+指握	zhǐ wò	0
+值友	zhí yǒu	0
+智造	zhì zào	0
+中厂	zhōng chǎng	0
+忠粉	zhōng fěn	0
+中腹	zhōng fù	0
+中交	zhōng jiāo	0
+中哲	zhōng zhé	0
+重注	zhòng zhù	0
+周测	zhōu cè	0
+轴体	zhóu tǐ	0
+舟游	zhōu yóu	0
+驻村	zhù cūn	0
+主防	zhǔ fáng	0
+主刊	zhǔ kān	0
+铸钱	zhù qián	0
+主伞	zhǔ sǎn	0
+主奏	zhǔ zòu	0
+篆法	zhuàn fǎ	0
+转粉	zhuǎn fěn	0
+转黑	zhuǎn hēi	0
+转介	zhuǎn jiè	0
+转考	zhuǎn kǎo	0
+转牌	zhuǎn pái	0
+转山	zhuǎn shān	0
+转势	zhuǎn shì	0
+撞款	zhuàng kuǎn	0
+浊化	zhuó huà	0
+自刀	zì dāo	0
+自渡	zì dù	0
+自机	zì jī	0
+紫女	zǐ nǚ	0
+自启	zì qǐ	0
+自驱	zì qū	0
+自噬	zì shì	0
+自悟	zì wù	0
+自引	zì yǐn	0
+总述	zǒng shù	0
+总选	zǒng xuǎn	0
+奏法	zòu fǎ	0
+奏事	zòu shì	0
+走姿	zǒu zī	0
+祖屋	zǔ wū	0
+组学	zǔ xué	0
+尊主	zūn zhǔ	0
+做表	zuò biǎo	0
+作监	zuò jiān	0
+作结	zuò jié	0
+坐面	zuò miàn	0
+作派	zuò pài	0
+做实	zuò shí	0
+做债	zuò zhài	0
+# 2026-09-22 新增：知乎热榜热词（足球术语/书面语，来自 zhihu_missing_2026-09-22 分词缺失词）
+守平	shǒu píng	0
+常怀	cháng huái	0
+# 2026-09-22 补充：知乎热榜热词（游泳/产科/历史与网络口语，来自正文版 zhihu_missing_2026-09-22 分词缺失词）
+触壁	chù bì	0
+陪产	péi chǎn	0
+全层	quán céng	0
+多半儿	duō bàn ér	0
+强运	qiáng yùn	0
+洛奥	luò ào	0
+苏福省	sū fú shěng	0
+钳产	qián chǎn	0
+顶锅	dǐng guō	0
+黑嘴	hēi zuǐ	0
+新神	xīn shén	0
+# 2026-09-22 补：漏屎（用户指定）
+漏屎	lòu shǐ	0
+# 2026-09-23 新增：知乎热榜热词（人物名/封神演义与丹道术语/历史地名/品牌与技术简称，来自 zhihu_missing_2026-09-23 分词缺失词）
+鹿姐	lù jiě	0
+翠平	cuì píng	0
+殷氏	yīn shì	0
+丹道	dān dào	0
+凡胎	fán tāi	0
+心猿	xīn yuán	0
+截教	jié jiào	0
+阐教	chǎn jiào	0
+内丹派	nèi dān pài	0
+杀劫	shā jié	0
+成圣	chéng shèng	0
+临淮	lín huái	0
+洮西	táo xī	0
+互搏	hù bó	0
+品阶	pǐn jiē	0
+触顶	chù dǐng	0
+添油	tiān yóu	0
+满租	mǎn zū	0
+普铁	pǔ tiě	0
+周限	zhōu xiàn	0
+羚居	líng jū	0
+途羚	tú líng	0
+火枣	huǒ zǎo	0
+花狐貂	huā hú diāo	0
+# 2026-09-24 新增：知乎热榜热词（人物名/游戏角色名/影视游戏术语/汽车系列名，来自 zhihu_missing_2026-09-24 分词缺失词）
+兔娘	tù niáng	0
+若娜瓦	ruò nà wǎ	0
+影游	yǐng yóu	0
+澎程	péng chéng	0
+# 2026-09-26 新增：知乎热榜热词（人物名/体育术语/教育术语/封神演义与西游记术语/饮食与网络用语，来自 zhihu_missing_2026-09-26 分词缺失词）
+台儿沟	tái ér gōu	0
+汶颂	wèn sòng	0
+凤娇	fèng jiāo	0
+综高派	zōng gāo pài	0
+综高	zōng gāo	0
+普职	pǔ zhí	0
+职普	zhí pǔ	0
+楚圣	chǔ shèng	0
+二单	èr dān	0
+团赛	tuán sài	0
+恶用	è yòng	0
+普里查扬	pǔ lǐ chá yáng	0
+短保	duǎn bǎo	0
+纯咸	chún xián	0
+东厅	dōng tīng	0
+众仙	zhòng xiān	0
+作辞	zuò cí	0
+兼项	jiān xiàng	0
+冤愆	yuān qiān	0
+分功	fēn gōng	0
+华策	huá cè	0
+咸党	xián dǎng	0
+咸点	xián diǎn	0
+多枪制	duō qiāng zhì	0
+夺牌	duó pái	0
+台内	tái nèi	0
+提浆	tí jiāng	0
+爱菊	ài jú	0
+玄功	xuán gōng	0
+现烤	xiàn kǎo	0
+美空	měi kōng	0
+苔条	tái tiáo	0
+茶居	chá jū	0
+解化	jiě huà	0
+速败论	sù bài lùn	0
+道祖	dào zǔ	0
+饼店	bǐng diàn	0
+马位	mǎ wèi	0
+杀运	shā yùn	0
+发驾	fā jià	0
+二角	èr jiǎo	0
+鼠星	shǔ xīng	0
+硬坎	yìng kǎn	0
+# 2026-09-27 新增：知乎热榜热词（影视人物与机构名/蹄类演化术语/生物与天文术语/饮食与网络用语，来自 zhihu_missing_2026-09-27 分词缺失词）
+明典	míng diǎn	0
+蹄靴	tí xuē	0
+人蹄	rén tí	0
+有蹄	yǒu tí	0
+鲸豚	jīng tún	0
+专病	zhuān bìng	0
+优绩主义	yōu jì zhǔ yì	0
+天卫三	tiān wèi sān	0
+滇式	diān shì	0
+趾行性	zhǐ xíng xìng	0
+阔节裂头绦虫	kuò jié liè tóu tāo chóng	0
+遇窃	yù qiè	0
+道爷	dào yé	0
+# 2026-09-25 新增：知乎热榜热词（秦末汉初人物名/历史地名与术语/教育体育与网络用语，来自 zhihu_missing_2026-09-25 分词缺失词）
+王贲	wáng bēn	0
+丢金	diū jīn	0
+臧荼	zāng tú	0
+韩广	hán guǎng	0
+三犀	sān xī	0
+伯有	bó yǒu	0
+刘敬	liú jìng	0
+刘武	liú wǔ	0
+半声	bàn shēng	0
+家委	jiā wěi	0
+夹桌	jiā zhuō	0
+嫌热	xián rè	0
+小课	xiǎo kè	0
+曾志	zēng zhì	0
+汉郡	hàn jùn	0
+潘鹤	pān hè	0
+炭步	tàn bù	0
+热醒	rè xǐng	0
+老墟	lǎo xū	0
+良止	liáng zhǐ	0
+良霄	liáng xiāo	0
+赵地	zhào dì	0
+赵歇	zhào xiē	0
+金银滩	jīn yín tān	0
+项氏	xiàng shì	0
+装反	zhuāng fǎn	0
+西康	xī kāng	0
+# 2026-09-28 新增：知乎热榜热词（影视人物与机构名/国际时事与网络用语/生物与天文术语/科技与饮食用语，来自 zhihu_missing_2026-09-28 分词缺失词）
+左蓝	zuǒ lán	0
+冯剑	féng jiàn	0
+二保小	èr bǎo xiǎo	0
+归建	guī jiàn	0
+汪伪政保总署	wāng wěi zhèng bǎo zǒng shǔ	0
+沉塘	chén táng	0
+塞国	sāi guó	0
+入欧	rù ōu	0
+小党	xiǎo dǎng	0
+俄伊	é yī	0
+西媒	xī méi	0
+赢学	yíng xué	0
+普梅	pǔ méi	0
+产供链	chǎn gōng liàn	0
+防窥	fáng kuī	0
+防窥屏	fáng kuī píng	0
+钻排	zuàn pái	0
+微纳	wēi nà	0
+冲日	chōng rì	0
+合日	hé rì	0
+满相	mǎn xiāng	0
+蝇虫霉	yíng chóng méi	0
+蝉团孢霉	chán tuán bāo méi	0
+裸盖菇	luǒ gài gū	0
+裸盖菇素	luǒ gài gū sù	0
+雄蝇	xióng yíng	0
+雌蝇	cí yíng	0
+灭商	miè shāng	0
+迁周	qiān zhōu	0
+会评	huì píng	0
+青基	qīng jī	0
+公区	gōng qū	0
+赛训	sài xùn	0
+赛训组	sài xùn zǔ	0
+野辅	yě fǔ	0
+转线期	zhuǎn xiàn qī	0
+圣枪	shèng qiāng	0
+熟酱	shú jiàng	0
+生酱	shēng jiàng	0
+咸腥	xián xīng	0
+脂香	zhī xiāng	0
+鲜汁	xiān zhī	0
+发灰	fā huī	0
+耐饿	nài è	0
+软乎	ruǎn hū	0
+张雪	zhāng xuě	0
+布东戈	bù dōng gē	0
+边保	biān bǎo	0
+跨代	kuà dài	0
+四冠	sì guān	0
+# 2026-09-29 补：戟把、闹嚷、挠攘、舞见、乌角鲨（用户指定；唱见已在 cn_dicts/base.dict.yaml，注音 chang jian）
+戟把	jǐ bǎ	0
+闹嚷	nào rāng	0
+挠攘	náo rǎng	0
+舞见	wǔ jiàn	0
+乌角鲨	wū jiǎo shā	0
+# 2026-09-29 新增：知乎热榜热词（体育人物与教练名/网络昵称/金融监管与车务术语/历史军事与武术术语，来自 zhihu_missing_2026-09-29 分词缺失词）
+队短	duì duǎn	0
+苟局	gǒu jú	0
+白户	bái hù	0
+背户	bèi hù	0
+金监	jīn jiān	0
+德意军	dé yì jūn	0
+批贷	pī dài	0
+泳队	yǒng duì	0
+身管	shēn guǎn	0
+闯禁	chuǎng jìn	0
+鞭锏	biān jiǎn	0
+# 2026-09-30 新增：知乎热榜热词（明末历史人物与科技人物名/古建访古与文史术语/网络航空与金融房产用语，来自 zhihu_missing_2026-09-30 分词缺失词）
+肖弘	xiào hóng	0
+栾剑	luán jiàn	0
+窟区	kū qū	0
+券门	quàn mén	0
+塔基	tǎ jī	0
+特窟	tè kū	0
+时思寺	shí sī sì	0
+辽构	liáo gòu	0
+市舶务	shì bó wù	0
+经世文编	jīng shì wén biān	0
+宋金	sòng jīn	0
+崧泽村	sōng zé cūn	0
+僧舍	sēng shě	0
+军褂	jūn guà	0
+文管员	wén guǎn yuán	0
+前向	qián xiàng	0
+叠甲	dié jiǎ	0
+摔机	shuāi jī	0
+尾钩	wěi gōu	0
+去化	qù huà	0
+转盈	zhuǎn yíng	0
+# 2026-10-01 新增：知乎热榜热词（文学人物名与媒体/网络博主名，来自 zhihu_missing_2026-10-01 分词缺失词）
+文春	wén chūn	0
+星无	xīng wú	0
+# 2026-10-02 新增：知乎热榜热词（交通驾驶与新闻用语/漫画家名/文本用语，来自 zhihu_missing_2026-10-02 分词缺失词）
+别车	bié chē	0
+压速	yā sù	0
+外电报道	wài diàn bào dào	0
+文内	wén nèi	0
+# 2026-10-03 新增：知乎热榜热词（新闻媒体名，来自 zhihu_missing_2026-10-03 分词缺失词）
+财闻	cái wén	0
+# 2026-10-04 新增：知乎热榜热词（机构名与新闻用语/历史与学术术语/人物名，来自 zhihu_missing_2026-10-04 分词缺失词）
+尚思	shàng sī	0
+全法	quán fǎ	0
+官帑	guān tǎng	0
+幻刃	huàn rèn	0
+正刊	zhèng kān	0
+# 2026-10-05 新增：知乎热榜热词（地名/人物名/经济与航运用语，来自 zhihu_missing_2026-10-05 分词缺失词）
+库皮扬斯克	kù pí yáng sī kè	0
+油运	yóu yùn	0
+# 2026-10-07 新增：知乎热榜热词（科技术语/时政经济用语/人物名，来自 zhihu_missing_2026-10-07 分词缺失词）
+三值	sān zhí	0
+二值	èr zhí	0
+噪声容限	zào shēng róng xiàn	0
+存储阵列	cún chǔ zhèn liè	0
+对端	duì duān	0
+眼图	yǎn tú	0
+板内	bǎn nèi	0
+英债	yīng zhài	0
+中右	zhōng yòu	0
+转右	zhuǎn yòu	0
+嘴替	zuǐ tì	0
+退意	tuì yì	0
+长戟	cháng jǐ	0
+此沙	cǐ shā	0
+代露娃	dài lù wá	0
+卤汤	lǔ tāng	0
+赖上	lài shàng	0
+椎牛	zhuī niú	0
+罗粉	luó fěn	0
+首作	shǒu zuò	0
+键值	jiàn zhí	0
+# 2026-10-08 新增：知乎热榜热词（缅北时政人物与地名/美国时政与网络用语/铁路与医疗术语，来自 zhihu_missing_2026-10-08 分词缺失词）
+缅军	miǎn jūn	0
+缅方	miǎn fāng	0
+缅中	miǎn zhōng	0
+丹穗	dān suì	0
+莫乔图	mò qiáo tú	0
+莫艾河	mò ài hé	0
+苍盛	cāng shèng	0
+红州	hóng zhōu	0
+蓝州	lán zhōu	0
+牢美	láo měi	0
+沙壁	shā bì	0
+苟命	gǒu mìng	0
+辱主	rǔ zhǔ	0
+普速	pǔ sù	0
+合武段	hé wǔ duàn	0
+宁蓉线	níng róng xiàn	0
+排图	pái tú	0
+时间槽	shí jiān cáo	0
+诊查	zhěn chá	0
+首责	shǒu zé	0
+深柜	shēn guì	0
+联排	lián pái	0
+担事	dān shì	0
+满房	mǎn fáng	0
+电显	diàn xiǎn	0
+汪达尔人	wāng dá ěr rén	0
+# 2026-10-09 新增：知乎热榜热词（唐末与民国军政人物/国际人物与民族/汉服与时尚术语/体育与网络用语/生活与生物医药用语，来自 zhihu_missing_2026-10-09 分词缺失词）
+荔非元礼	lì fēi yuán lǐ	0
+刘峙	liú zhì	0
+黄维	huáng wéi	0
+凯申	kǎi shēn	0
+蒋宋孔陈	jiǎng sòng kǒng chén	0
+田湖	tián hú	0
+赫雷罗	hè léi luó	0
+纳马人	nà mǎ rén	0
+木姐	mù jiě	0
+云州	yún zhōu	0
+泾原	jīng yuán	0
+文班	wén bān	0
+薄肌	báo jī	0
+仙服	xiān fú	0
+挂谷	guà gǔ	0
+冷鲜	lěng xiān	0
+冲框	chōng kuàng	0
+下球	xià qiú	0
+咽齿	yàn chǐ	0
+低仿	dī fǎng	0
+厚赏	hòu shǎng	0
+欠饷	qiàn xiǎng	0
+牙兵	yá bīng	0
+防雹	fáng báo	0
+禁映	jìn yìng	0
+趋严	qū yán	0
+备婚	bèi hūn	0
+腰旗	yāo qí	0
+触式	chù shì	0
+技犯	jì fàn	0
+斜襟	xié jīn	0
+鬼服	guǐ fú	0
+鸡架	jī jià	0
+菲奖	fēi jiǎng	0
+中登	zhōng dēng	0
+单绕	dān rào	0
+双绕	shuāng rào	0
+九锦司	jiǔ jǐn sī	0
+鹿韵记	lù yùn jì	0
+华姿仪赏	huá zī yí shǎng	0
+衔泥小筑	xián ní xiǎo zhù	0
+# 2026-10-10 新增：知乎热榜热词（希腊神话人物/明代宫廷史人物与术语/核电与化工术语/科技时政与网络用语，来自 zhihu_missing_2026-10-10 分词缺失词）
+伊娥	yī é	0
+塞墨勒	sāi mò lè	0
+迈亚	mài yà	0
+勒托	lè tuō	0
+勒达	lè dá	0
+珀耳修斯	pò ěr xiū sī	0
+欧律斯透斯	ōu lǜ sī tòu sī	0
+摩涅莫绪涅	mó niè mò xù niè	0
+阿尔克墨涅	ā ěr kè mò niè	0
+得洛斯	de luò sī	0
+京营	jīng yíng	0
+宫婢	gōng bì	0
+闯宫	chuǎng gōng	0
+断键	duàn jiàn	0
+氢脆	qīng cuì	0
+炼厂	liàn chǎng	0
+核优势	hé yōu shì	0
+补能	bǔ néng	0
+梁赞州	liáng zàn zhōu	0
+萨索沃	sà suǒ wò	0
+懂子	dǒng zǐ	0
+超雄	chāo xióng	0
+美签	měi qiān	0
+科企	kē qǐ	0
+产痛	chǎn tòng	0
+暗账	àn zhàng	0
+篡取	cuàn qǔ	0
+# 2026-10-12 新增：知乎热榜热词（明代宫廷史人物与术语/两宋文史与谥号/国漫影视与体育网络用语/化工与医学术语，来自 zhihu_missing_2026-10-12 分词缺失词）
+壮缪侯	zhuàng miù hòu	0
+芬顿	fēn dùn	0
+辛几何	xīn jǐ hé	0
+郭爱	guō ài	0
+妻眷	qī juàn	0
+无冠	wú guān	0
+熹宗	xī zōng	0
+邵妃	shào fēi	0
+陈素	chén sù	0
+内壮功	nèi zhuàng gōng	0
+千问	qiān wèn	0
+失独	shī dú	0
+女教	nǚ jiào	0
+宋末	sòng mò	0
+慈安	cí ān	0
+憨货	hān huò	0
+扩店	kuò diàn	0
+显宗	xiǎn zōng	0
+漫剧	màn jù	0
+濮议	pú yì	0
+猛猛	měng měng	0
+留力	liú lì	0
+空击	kōng jī	0
+端妃	duān fēi	0
+精严	jīng yán	0
+脂醇	zhī chún	0
+西李	xī lǐ	0
+谭斌	tán bīn	0
+邓皇后	dèng huáng hòu	0
+邓绥	dèng suí	0
+释意	shì yì	0
+马圣	mǎ shèng	0
+骨量	gǔ liàng	0
+魔丸	mó wán	0
+魔童	mó tóng	0
+# 2026-10-13 新增：知乎热榜热词（游戏与游戏社区用语/网文用语/生物防治与建筑环境术语/睡眠类型术语/汽车科技品牌与人物名，来自 zhihu_missing_2026-10-13 分词缺失词）
+卵卡	luǎn kǎ	0
+魂游	hún yóu	0
+切书	qiè shū	0
+晚型	wǎn xíng	0
+树池	shù chí	0
+坐火	zuò huǒ	0
+掰持	bāi chí	0
+赋魅	fù mèi	0
+连廊	lián láng	0
+互害	hù hài	0
+加洞	jiā dòng	0
+吉瓦级	jí wǎ jí	0
+宇树	yǔ shù	0
+导则	dǎo zé	0
+尊界	zūn jiè	0
+开书	kāi shū	0
+推流	tuī liú	0
+早型	zǎo xíng	0
+晨型	chén xíng	0
+曼娘	màn niáng	0
+杀虫药剂	shā chóng yào jì	0
+类魂	lèi hún	0
+爆量	bào liàng	0
+邓煜	dèng yù	0
+战点	zhàn diǎn	0
+冬契军	dōng qì jūn	0
+老菊	lǎo jú	0
+铁梅	tiě méi	0
+除霉	chú méi	0
+霉点	méi diǎn	0
+# 2026-10-14 新增：知乎热榜热词（还珠格格第三部角色与演员/网球赛事与人物/电竞与网络社区用语/科技时政与网络用语/职业与生活术语，来自 zhihu_missing_2026-10-14 分词缺失词）
+知画	zhī huà	0
+萧剑	xiāo jiàn	0
+慕沙	mù shā	0
+书桓	shū huán	0
+尔泰	ěr tài	0
+蒙丹	méng dān	0
+吴祯	wú zhēn	0
+施晗	shī hán	0
+武网	wǔ wǎng	0
+王右	wáng yòu	0
+重球	zhòng qiú	0
+刘神	liú shén	0
+牢田	láo tián	0
+祁驴	qí lǘ	0
+突脸	tū liǎn	0
+软辅	ruǎn fǔ	0
+五源	wǔ yuán	0
+判测胜券本征	pàn cè shèng quàn běn zhēng	0
+姆伯莫	mǔ bó mò	0
+钉蹄师	dīng tí shī	0
+网批	wǎng pī	0
+误射	wù shè	0
+委聘	wěi pìn	0
+批地	pī dì	0
+香度	xiāng dù	0
+韩杰	hán jié	0
+# 2026-10-15 新增：知乎热榜热词（红楼梦人物与器物/三国与两宋文史人物及官制术语/国考围岗与职场网络用语/电竞与体育人物名/科技用语，来自 zhihu_missing_2026-10-15 分词缺失词）
+贾家	jiǎ jiā	0
+围岗	wéi gǎng	0
+萧元	xiāo yuán	0
+责授	zé shòu	0
+广美	guǎng měi	0
+秀昕	xiù xīn	0
+云光	yún guāng	0
+围考	wéi kǎo	0
+宁远军	níng yuǎn jūn	0
+赵谦	zhào qiān	0
+交圈	jiāo quān	0
+恰米	qià mǐ	0
+杜埃	dù āi	0
+炕屏	kàng píng	0
+罪臣	zuì chén	0
+赞诗	zàn shī	0
+吴简	wú jiǎn	0
+周妃	zhōu fēi	0
+周忠	zhōu zhōng	0
+周晖	zhōu huī	0
+攒局	cuán jú	0
+曹粉	cáo fěn	0
+朝奉郎	cháo fèng láng	0
+灰测	huī cè	0
+甄家	zhēn jiā	0
+皇商	huáng shāng	0
+血皮	xuè pí	0
+许哥	xǔ gē	0
+# 2026-10-16 新增：知乎热榜热词（一人之下角色与武术术语/英雄联盟赛事选手与游戏用语/围棋赛事与文史人物术语/网络用语与生活科技用语，来自 zhihu_missing_2026-10-16 分词缺失词）
+陶山公	táo shān gōng	0
+阮丰	ruǎn fēng	0
+虎爷	hǔ yé	0
+横练	héng liàn	0
+竖练	shù liàn	0
+通臂	tōng bì	0
+柴派	chái pài	0
+德杯	dé bēi	0
+冰鸟	bīng niǎo	0
+许秀	xǔ xiù	0
+泰勇	tài yǒng	0
+云露	yún lù	0
+送头	sòng tóu	0
+加德士	jiā dé shì	0
+麦馨杯	mài xīn bēi	0
+触龙	chù lóng	0
+燕后	yàn hòu	0
+讨董	tǎo dǒng	0
+四春	sì chūn	0
+封妃	fēng fēi	0
+鬼本	guǐ běn	0
+装杯	zhuāng bēi	0
+零帧	líng zhēn	0
+颠佬	diān lǎo	0
+李柯	lǐ kē	0
+命元	mìng yuán	0
+三白妆	sān bái zhuāng	0
+莲青	lián qīng	0
+短假	duǎn jiǎ	0
+家校	jiā xiào	0
+禁带	jìn dài	0
+马铃	mǎ líng	0
+# 2026-10-17 新增：知乎热榜热词（洛阳博物馆简称与文博术语/影视演员与体育教练及动漫人物名/证券交易与网络用语/航空航天与法律术语，来自 zhihu_missing_2026-10-17 分词缺失词）
+洛博	luò bó	0
+米特	mǐ tè	0
+夜盘	yè pán	0
+日盘	rì pán	0
+汪顺	wāng shùn	0
+马人	mǎ rén	0
+漆床	qī chuáng	0
+火迷	huǒ mí	0
+日足	rì zú	0
+军子	jūn zǐ	0
+前司	qián sī	0
+外协	wài xié	0
+官设	guān shè	0
+带外	dài wài	0
+舵面	duò miàn	0
+殖人	zhí rén	0
+跳脸	tiào liǎn	0
+限消	xiàn xiāo	0
+站间	zhàn jiān	0
+# 2026-10-18 新增：知乎热榜热词（网络用语与政治绰号/影视体育与围棋人物名/文史地理与风物术语/时间计量与生物学术语/汽车品牌与方言日常用语，来自 zhihu_missing_2026-10-18 分词缺失词）
+牢尹	láo yǐn	0
+盛帆	shèng fān	0
+丁奕	dīng yì	0
+两蒋	liǎng jiǎng	0
+临江楼	lín jiāng lóu	0
+水证	shuǐ zhèng	0
+汀江	tīng jiāng	0
+凤鸟	fèng niǎo	0
+刘劲	liú jìn	0
+叶帅	yè shuài	0
+大冰	dà bīng	0
+姐俩	jiě liǎ	0
+小申	xiǎo shēn	0
+尾须	wěi xū	0
+极越	jí yuè	0
+残碑	cán bēi	0
+福里曼	fú lǐ màn	0
+粗看	cū kàn	0
+边军	biān jūn	0
+闰分	rùn fēn	0
+闰时	rùn shí	0
+麻爪	má zhǎo	0
+# 2026-10-19 新增：知乎热榜热词（赛车手与足球球员人名/影视演员与角色及导演绰号/俱乐部与赛事术语/卫星与电子散热术语/搜索互联网黑话/医疗农业与方言日常用语，来自 zhihu_missing_2026-10-19 分词缺失词）
+德比斯	dé bǐ sī	0
+沈放	shěn fàng	0
+英博	yīng bó	0
+治牙	zhì yá	0
+罚分	fá fēn	0
+丞磊	chéng lěi	0
+划扣	huà kòu	0
+卡里卡苏洛	kǎ lǐ kǎ sū luò	0
+开产	kāi chǎn	0
+智行	zhì xíng	0
+棍哥	gùn gē	0
+艺谋	yì móu	0
+骆寒	luò hán	0
+两跳	liǎng tiào	0
+冲甲	chōng jiǎ	0
+单星	dān xīng	0
+单轮	dān lún	0
+博查	bó chá	0
+卡主	kǎ zhǔ	0
+卡段	kǎ duàn	0
+厂队	chǎng duì	0
+双赛	shuāng sài	0
+国马	guó mǎ	0
+岳爷爷	yuè yé ye	0
+弃车	qì chē	0
+惨样	cǎn yàng	0
+抗振	kàng zhèn	0
+摔车	shuāi chē	0
+星间	xīng jiān	0
+民偶	mín ǒu	0
+热磁	rè cí	0
+田协	tián xié	0
+白本	bái běn	0
+祸祸	huò huò	0
+竖切	shù qiè	0
+结温	jié wēn	0
+翁库	wēng kù	0
+肠油	cháng yóu	0
+胡尘	hú chén	0
+艾泽	ài zé	0
+蓝链	lán liàn	0
+蛀空	zhù kōng	0
+西马	xī mǎ	0
+观演	guān yǎn	0
+诺姆	nuò mǔ	0
+轻刀快马	qīng dāo kuài mǎ	0
+进赫哥	jìn hè gē	0
+雨战	yǔ zhàn	0
+零薪	líng xīn	0
+飞图	fēi tú	0
+餐碟	cān dié	0
+# 2026-10-20 新增：知乎热榜热词（博主与网络主播/三国与文史人物术语/半导体存储与股市用语/装修与医学及生活术语/艺术与俄餐饮食用语，来自 zhihu_missing_2026-10-20 分词缺失词）
+王扁	wáng biǎn	0
+齐枫	qí fēng	0
+长鑫	cháng xīn	0
+大虎	dà hǔ	0
+华邦	huá bāng	0
+南苹派	nán píng pài	0
+南苹	nán píng	0
+太奶	tài nǎi	0
+晋华	jìn huá	0
+猪女	zhū nǚ	0
+雷绪	léi xù	0
+图桑卡	tú sāng kǎ	0
+袁朗	yuán lǎng	0
+视外谊海	shì wài yì hǎi	0
+余飞	yú fēi	0
+郝蕾	hǎo lěi	0
+阿宇	ā yǔ	0
+夏夏	xià xià	0
+川博	chuān bó	0
+引望	yǐn wàng	0
+封脸	fēng liǎn	0
+小登	xiǎo dēng	0
+互嘴	hù zuǐ	0
+俄餐	é cān	0
+旧骨	jiù gǔ	0
+新骨	xīn gǔ	0
+柴枝	chái zhī	0
+气膜	qì mó	0
+漏项	lòu xiàng	0
+空鼓	kōng gǔ	0
+血钙	xuè gài	0
+阳角	yáng jiǎo	0
+院体	yuàn tǐ	0
+伴驾	bàn jià	0
+偏军	piān jūn	0
+卷吸	juǎn xī	0
+固投	gù tóu	0
+图生	tú shēng	0
+基装	jī zhuāng	0
+富氧	fù yǎng	0
+属人	shǔ rén	0
+弃书	qì shū	0
+损耗费	sǔn hào fèi	0
+换筹	huàn chóu	0
+换道	huàn dào	0
+摹习	mó xí	0
+极危	jí wēi	0
+正铺	zhèng pù	0
+死腔	sǐ qiāng	0
+泥瓦	ní wǎ	0
+游户	yóu hù	0
+满编	mǎn biān	0
+社零	shè líng	0
+稳焰	wěn yàn	0
+线权	xiàn quán	0
+结息	jié xī	0
+著籍	zhù jí	0
+裕度	yù dù	0
+走熊	zǒu xióng	0
+酸水	suān shuǐ	0
+顺直	shùn zhí	0
+送氧	sòng yǎng	0
+黑流	hēi liú	0
+进塔	jìn tǎ	0
+# 2026-10-20 补充：知乎热榜热词（网文与游戏用语/古诗与签名技术用语）
+小卷	xiǎo juàn	0
+古诗二首	gǔ shī èr shǒu	0
+三字二词	sān zì èr cí	0
+破限	pò xiàn	0
+愚行	yú xíng	0
+功力散尽	gōng lì sàn jìn	0
+预签名	yù qiān míng	0
+# 2026-10-21 新增：知乎热榜热词（法国时政人物与巴黎地名/人物名与网络绰号/足球篮球与游戏用语/饮食与生活术语/政法经济与教育术语，来自 zhihu_missing_2026-10-21 分词缺失词）
+吴芝	wú zhī	0
+霍某	huò mǒu	0
+莫某	mò mǒu	0
+复氧	fù yǎng	0
+安子	ān zǐ	0
+矫臭	jiǎo chòu	0
+马真塔	mǎ zhēn tǎ	0
+玛德莲	mǎ dé lián	0
+利摩日	lì mó rì	0
+左刚	zuǒ gāng	0
+梁圣	liáng shèng	0
+老詹	lǎo zhān	0
+你乎	nǐ hū	0
+某手	mǒu shǒu	0
+梅贝马	méi bèi mǎ	0
+罗黑	luó hēi	0
+英糙	yīng cāo	0
+糙哥	cāo gē	0
+补锅	bǔ guō	0
+贪刀	tān dāo	0
+虐女	nüè nǚ	0
+老破大	lǎo pò dà	0
+两犯	liǎng fàn	0
+顶人	dǐng rén	0
+吹票	chuī piào	0
+逼单	bī dān	0
+入表	rù biǎo	0
+生均	shēng jūn	0
+省税	shěng shuì	0
+密考	mì kǎo	0
+一罪	yí zuì	0
+同悲	tóng bēi	0
+嘴巧	zuǐ qiǎo	0
+失子	shī zǐ	0
+待选	dài xuǎn	0
+有托	yǒu tuō	0
+亲命	qīn mìng	0
+调版	tiáo bǎn	0
+皮冻	pí dòng	0
+羊腩	yáng nǎn	0
+扒制	bā zhì	0
+撇净	piē jìng	0
+滑散	huá sàn	0
+现烫	xiàn tàng	0
+现片	xiàn piàn	0
+选肉	xuǎn ròu	0
+离骨	lí gǔ	0
+压瘪	yā biě	0
+微咸	wēi xián	0
+微糊	wēi hú	0
+汤清	tāng qīng	0
+锅开	guō kāi	0
+发渣	fā zhā	0
+# 2026-10-22 新增：知乎热榜热词（游戏公司与游戏人物/影视文学人物名/时政财经科技术语/饮食烹饪/网络用语，来自 zhihu_missing_2026-10-22 分词缺失词）
+黑岛	hēi dǎo	0
+斯安威斯坦	sī ān wēi sī tǎn	0
+康陶	kāng táo	0
+金爷	jīn yé	0
+赖希	lài xī	0
+世贞	shì zhēn	0
+王抒	wáng shū	0
+葛珍	gé zhēn	0
+伯金	bó jīn	0
+茹伯特	rú bó tè	0
+奎迪	kuí dí	0
+恭子	gōng zǐ	0
+尤烈尔	yóu liè ěr	0
+曼因	màn yīn	0
+奥米	ào mǐ	0
+斯泰内	sī tài nèi	0
+西摩	xī mó	0
+鲁布革	lǔ bù gé	0
+石龙坝	shí lóng bà	0
+古泉	gǔ quán	0
+阿拉法	ā lā fǎ	0
+俄梅戛	é méi jiá	0
+乌东	wū dōng	0
+左右派	zuǒ yòu pài	0
+政斗	zhèng dòu	0
+星盾	xīng dùn	0
+甘浙	gān zhè	0
+阀厅	fá tīng	0
+电科	diàn kē	0
+汉麻	hàn má	0
+万播	wàn bō	0
+转负	zhuǎn fù	0
+转重	zhuǎn zhòng	0
+知致	zhī zhì	0
+刷评	shuā píng	0
+国动	guó dòng	0
+撕奖	sī jiǎng	0
+棕衫	zōng shān	0
+主桌	zhǔ zhuō	0
+下入	xià rù	0
+少油	shǎo yóu	0
+浑汤	hún tāng	0
+瓦锅	wǎ guō	0
+产气	chǎn qì	0
+煲制	bāo zhì	0
+现煎	xiàn jiān	0
+点浆	diǎn jiāng	0
+温菜	wēn cài	0
+糯口	nuò kǒu	0
+鲜辣	xiān là	0
+甜薄撑	tián bó chēng	0
+鱼获	yú huò	0
+冰阔乐	bīng kuò lè	0
+血妈	xuè mā	0
+屁王	pì wáng	0
+闷屁	mēn pì	0
+残篇	cán piān	0
+喜食	xǐ shí	0
+兼带	jiān dài	0
+探实	tàn shí	0
+走桥	zǒu qiáo	0
+# 2026-10-23 新增：知乎热榜热词（时政军事与科技术语/人物名与网络用语/体育竞技/饮食烹饪/生活与经济术语，来自 zhihu_missing_2026-10-23 分词缺失词）
+专博	zhuān bó	0
+哥姐	gē jiě	0
+切粒	qiē lì	0
+寓军	yù jūn	0
+花螺	huā luó	0
+补赛	bǔ sài	0
+西太	xī tài	0
+长痛	cháng tòng	0
+鸭脯	yā fǔ	0
+丝麻	sī má	0
+主尊	zhǔ zūn	0
+亲乌	qīn wū	0
+偏咸	piān xián	0
+停线	tíng xiàn	0
+入祀	rù sì	0
+全欧	quán ōu	0
+全电	quán diàn	0
+全齐	quán qí	0
+前季	qián jì	0
+单舰	dān jiàn	0
+反乌	fǎn wū	0
+发震	fā zhèn	0
+取分	qǔ fēn	0
+四系	sì xì	0
+均重	jūn zhòng	0
+坡底	pō dǐ	0
+子祺	zǐ qí	0
+宏胜	hóng shèng	0
+封浆	fēng jiāng	0
+带气	dài qì	0
+手冷	shǒu lěng	0
+手热	shǒu rè	0
+提色	tí sè	0
+收干	shōu gàn	0
+斩块	zhǎn kuài	0
+新舰	xīn jiàn	0
+暴锤	bào chuí	0
+杭绍	háng shào	0
+无刻	wú kè	0
+气价	qì jià	0
+水企	shuǐ qǐ	0
+油热	yóu rè	0
+泰超	tài chāo	0
+润人	rùn rén	0
+渣石	zhā shí	0
+炒散	chǎo sàn	0
+炸干	zhà gàn	0
+瓶片	píng piàn	0
+禁航	jìn háng	0
+罗迷	luó mí	0
+脱浆	tuō jiāng	0
+腻乎	nì hū	0
+自卸	zì xiè	0
+至熟	zhì shú	0
+节末	jié mò	0
+贝马	bèi mǎ	0
+败敌	bài dí	0
+赣联	gàn lián	0
+跪迎	guì yíng	0
+馆方	guǎn fāng	0
+红迪	hóng dí	0
+拉张	lā zhāng	0
+户子	hù zǐ	0
+# 2026-10-24 新增：知乎热榜热词（时政军事与科技术语/人物名与网络用语/体育竞技/饮食烹饪/生活与经济术语，来自 zhihu_missing_2026-10-24 分词缺失词）
+涨租	zhǎng zū	0
+插问	chā wèn	0
+冯朵	féng duǒ	0
+千球	qiān qiú	0
+巴奥	bā ào	0
+打卷	dǎ juǎn	0
+援乌	yuán wū	0
+楼契	lóu qì	0
+水开	shuǐ kāi	0
+滔搏	tāo bó	0
+蒜白	suàn bái	0
+邀测	yāo cè	0
+万斯	wàn sī	0
+三饷	sān xiǎng	0
+位姿	wèi zī	0
+借衣	jiè yī	0
+免审	miǎn shěn	0
+博一	bó yī	0
+市监	shì jiān	0
+干香	gān xiāng	0
+扣字	kòu zì	0
+挑翻	tiǎo fān	0
+搅锅	jiǎo guō	0
+摊饼	tān bǐng	0
+散味	sàn wèi	0
+新包	xīn bāo	0
+日装	rì zhuāng	0
+标黄	biāo huáng	0
+泽音	zé yīn	0
+画崩	huà bēng	0
+科以	kē yǐ	0
+脆感	cuì gǎn	0
+花厨	huā chú	0
+葱末	cōng mò	0
+蒜叶	suàn yè	0
+补脾	bǔ pí	0
+赛评	sài píng	0
+赫格塞思	hè gé sài sī	0
+铁誓	tiě shì	0
+锅热	guō rè	0
+一鱼三吃	yī yú sān chī	0
+恩塔	ēn tǎ	0
+鸽鸽	gē gē	0
+# 2026-10-25 新增：知乎热榜热词（盐业史与历史人物/时政军事/科技术语与人物名/游戏与体育/饮食烹饪/生活与经济术语，来自 zhihu_missing_2026-10-25 分词缺失词）
+灶户	zào hù	0
+盐丁	yán dīng	0
+盐院	yán yuàn	0
+盐码	yán mǎ	0
+盐堆	yán duī	0
+亭民	tíng mín	0
+漕丁	cáo dīng	0
+官鬻法	guān yù fǎ	0
+免议	miǎn yì	0
+县吏	xiàn lì	0
+销地	xiāo dì	0
+私制	sī zhì	0
+产盐	chǎn yán	0
+碧潼	bì tóng	0
+瓮津	wèng jīn	0
+驻朝	zhù cháo	0
+陶母	táo mǔ	0
+湛氏	zhàn shì	0
+三电	sān diàn	0
+长协	cháng xié	0
+含锂	hán lǐ	0
+托位	tuō wèi	0
+涉诈	shè zhà	0
+成飞	chéng fēi	0
+东润	dōng rùn	0
+东润杯	dōng rùn bēi	0
+三球	sān qiú	0
+诸星弹	zhū xīng dàn	0
+溝呂木	gōu lǚ mù	0
+毒敌山	dú dí shān	0
+玉真观	yù zhēn guān	0
+黄眉	huáng méi	0
+金阙云宫	jīn què yún gōng	0
+禽星	qín xīng	0
+粪怪	fèn guài	0
+出胶	chū jiāo	0
+激香	jī xiāng	0
+粗丝	cū sī	0
+翻匀	fān yún	0
+看火	kàn huǒ	0
+粮米	liáng mǐ	0
+种子粮	zhǒng zi liáng	0
+眼王	yǎn wáng	0
+渔游蛇	yú yóu shé	0
+噬蛇	shì shé	0
+怀娃	huái wá	0
+抄检	chāo jiǎn	0
+顺走	shùn zǒu	0
+怨憎	yuàn zēng	0
+排精	pái jīng	0
+贪爱	tān ài	0
+双栏	shuāng lán	0
+发奖仪式	fā jiǎng yí shì	0
+菲翔	fēi xiáng	0
+# 2026-10-26 新增：知乎热榜热词（时政选举/电影票房/游戏与电竞/篮球与足球/嗅觉科学/生活与消费，来自 zhihu_missing_2026-10-26 分词缺失词）
+武铁	wǔ tiě	0
+菜鹅	cài é	0
+库库	kù kù	0
+芸璐	yún lù	0
+卡烈	kǎ liè	0
+狼母	láng mǔ	0
+甄家班	zhēn jiā bān	0
+两波	liǎng bō	0
+为质	wèi zhì	0
+嗅裂	xiù liè	0
+嗅吸	xiù xī	0
+滥诉	làn sù	0
+选前	xuǎn qián	0
+票冠	piào guàn	0
+开分	kāi fēn	0
+映前	yìng qián	0
+逆跌	nì diē	0
+流三	liú sān	0
+次周	cì zhōu	0
+名梗	míng gěng	0
+双召	shuāng zhào	0
+抓单	zhuā dān	0
+线优	xiàn yōu	0
+短顺下	duǎn shùn xià	0
+顺下	shùn xià	0
+外弹	wài tán	0
+爆分	bào fēn	0
+萜烯	tiē xī	0
+扇闻	shàn wén	0
+扇闻法	shàn wén fǎ	0
+卡料	kǎ liào	0
+半番	bàn fān	0
+出壳	chū ké	0
+苗企	miáo qǐ	0
+禁限	jìn xiàn	0
+炒鞋	chǎo xié	0
+磨脚	mó jiǎo	0
+挤脚	jǐ jiǎo	0
+断底	duàn dǐ	0
+偏宽	piān kuān	0
+魏派	wèi pài	0
+残尘	cán chén	0
+狠犟	hěn jiàng	0
+庭后	tíng hòu	0
+州级	zhōu jí	0
+蚌住	bàng zhù	0
+# 2026-10-27 新增：知乎热榜热词（人物名/常用词，来自 zhihu_missing_2026-10-27 分词缺失词）
+刘忍	liú rěn	0
+独撑	dú chēng	0
+# 2026-10-28 新增：知乎热榜热词（人物名/外交用语/科技热词，来自 zhihu_missing_2026-10-28 分词缺失词）
+以媒	yǐ méi	0
+欧方	ōu fāng	0
+玄戒	xuán jiè	0
+阔直板	kuò zhí bǎn	0
+蜜水	mì shuǐ	0
+# 2026-10-29 新增：知乎热榜热词（游戏厂商名，来自 zhihu_missing_2026-10-29 分词缺失词）
+灵游坊	líng yóu fáng	0
+# 2026-10-30 新增：知乎热榜热词（游戏世界观名/游戏名，来自 zhihu_missing_2026-10-30 分词缺失词）
+影境	yǐng jìng	0
+影之刃零	yǐng zhī rèn líng	0
+# 2026-10-31 新增：知乎热榜热词（波兰总统名/游戏角色名/常用词，来自 zhihu_missing_2026-10-31 分词缺失词）
+纳夫罗茨基	nà fū luó cí jī	0
+冥主	míng zhǔ	0
+左殇	zuǒ shāng	0
+摔烂	shuāi làn	0
+秦攀	qín pān	0
+# 2026-11-01 新增：知乎热榜热词（文学表达「叠响」，来自 zhihu_missing_2026-11-01 分词缺失词）
+叠响	dié xiǎng	0
+# 2026-11-02 新增：知乎热榜热词（常用词「同乘」「评教」，来自 zhihu_missing_2026-11-02 分词缺失词）
+同乘	tóng chéng	0
+评教	píng jiào	0
+# 2026-11-03 新增：知乎热榜热词（人物名「侯卓成」「杨汝晴」「周沁瑶」，品牌名「鸿蒙智行」，常用词「开谈」，来自 zhihu_missing_2026-11-03 分词缺失词）
+鸿蒙智行	hóng méng zhì xíng	0
+开谈	kāi tán	0
+# 2026-11-04 新增：知乎热榜热词（医学术语「心脏压塞」、团队名「永达智诚」、院校简称「鲁艺」、常用词「多省」「疑因」「预载」，来自 zhihu_missing_2026-11-04 分词缺失词）
+心脏压塞	xīn zàng yā sè	0
+永达智诚	yǒng dá zhì chéng	0
+鲁艺	lǔ yì	0
+多省	duō shěng	0
+疑因	yí yīn	0
+预载	yù zǎi	0
+# 2026-11-07 新增：知乎热榜热词（美国众议员名「亚萨明」，来自 zhihu_missing_2026-11-07 分词缺失词；「宮本茂」为「宫本茂」繁体异体，已在 base.dict.yaml，不重复收录）
+亚萨明	yà sà míng	0
+# 2026-11-07 补录热词（时政安全「暴恐」、人物名「任冲昊」、通信常用词「来显」）
+暴恐	bào kǒng	0
+来显	lái xiǎn	0
+# 2026-11-08 新增：知乎热榜热词（原神与《影之刃零》角色/电竞与体育/军事枪械/超冷原子与生物/影视综艺人物/历史与网络用语，来自 zhihu_missing_2026-11-08 分词缺失词）
+达妮卡	dá nī kǎ	0
+安娜丝塔夏	ān nà sī tǎ xià	0
+安娜斯塔夏	ān nà sī tǎ xià	0
+别捷尼茨卡娅	bié jié ní cí kǎ yà	0
+生之执政	shēng zhī zhí zhèng	0
+白赤练	bái chì liàn	0
+庞镇	páng zhèn	0
+花千笑	huā qiān xiào	0
+魂大人	hún dà rén	0
+忍杀	rěn shā	0
+拼刀	pīn dāo	0
+打龙	dǎ lóng	0
+推关	tuī guān	0
+盾怪	dùn guài	0
+罚失	fá shī	0
+闷平	mèn píng	0
+零冠	líng guàn	0
+退排	tuì pái	0
+唐田	táng tián	0
+备弹	bèi dàn	0
+突防	tū fáng	0
+节套	jié tào	0
+造枪	zào qiāng	0
+军盲	jūn máng	0
+螅状体	xī zhuàng tǐ	0
+光阱	guāng jǐng	0
+磁阱	cí jǐng	0
+冷垫	lěng diàn	0
+成鸟	chéng niǎo	0
+幼雀	yòu què	0
+剩谷	shèng gǔ	0
+灭雀	miè què	0
+藏冰	cáng bīng	0
+魏娆	wèi ráo	0
+剧粉	jù fěn	0
+组讯	zǔ xùn	0
+餐损	cān sǔn	0
+七鲜	qī xiān	0
+老印	lǎo yìn	0
+老钟	lǎo zhōng	0
+普帝	pǔ dì	0
+少民	shǎo mín	0
+本博连读	běn bó lián dú	0
+搏至无憾	bó zhì wú hàn	0
+办赛	bàn sài	0
+空杆	kōng gān	0
+卸片	xiè piàn	0
+即时清结	jí shí qīng jié	0
+# 2026-11-09 新增：知乎热榜热词（游戏与网络用语/消费维权与品牌/实验猴与猴价/太原建筑与历史地名/明史人物/影视角色，来自 zhihu_missing_2026-11-09 分词缺失词）
+瞬身	shùn shēn	0
+躲招	duǒ zhāo	0
+锻体	duàn tǐ	0
+宅宅	zhái zhái	0
+软剑	ruǎn jiàn	0
+卡蓓诺	kǎ bèi nuò	0
+平辰	píng chén	0
+昌通	chāng tōng	0
+猴场	hóu chǎng	0
+猴价	hóu jià	0
+幼猴	yòu hóu	0
+种猴	zhǒng hóu	0
+唐槐	táng huái	0
+散租	sàn zū	0
+石太线	shí tài xiàn	0
+张垣	zhāng yuán	0
+崇简王	chóng jiǎn wáng	0
+村碑	cūn bēi	0
+竹匠	zhú jiàng	0
+扇凉	shàn liáng	0
+唐贵	táng guì	0
+花音	huā yīn	0
+# 2026-11-10 新增：知乎热榜热词（秦陵考古与丧葬制度/儿童营养/畜牧养殖/网络用语/人物名，来自 zhihu_missing_2026-11-10 分词缺失词）
+头箱	tóu xiāng	0
+边箱	biān xiāng	0
+秦墓	qín mù	0
+告地书	gào dì shū	0
+遣册	qiǎn cè	0
+竹牍	zhú dú	0
+阴嫚	yīn màn	0
+阳滋	yáng zī	0
+晚长	wǎn zhǎng	0
+畜肉	chù ròu	0
+爬跨台	pá kuà tái	0
+欧裔	ōu yì	0
+梅斯蒂索	méi sī dì suǒ	0
+降本增笑	jiàng běn zēng xiào	0
+阿越	ā yuè	0
+吴博	wú bó	0
+# 2026-11-11 新增：知乎热榜热词（企业/人口/粤语/影视人物/网络用语，来自 zhihu_missing_2026-11-11 分词缺失词）
+闻泰	wén tài	0
+达峰	dá fēng	0
+契弟	qì dì	0
+傅隆生	fù lóng shēng	0
+恬妞	tián niū	0
+演法	yǎn fǎ	0
+微焦	wēi jiāo	0
+三低	sān dī	0
+改戏	gǎi xì	0
+野核	yě hé	0
+青稚	qīng zhì	0
+圈米	quān mǐ	0
+硬造	yìng zào	0
+# 2026-11-12 新增：知乎热榜热词（足球人物/手作玩具/食品工业/制造工艺/相声人物/神话角色/游戏角色/企业，来自 zhihu_missing_2026-11-12 分词缺失词）
+拼豆	pīn dòu	0
+拼豆店	pīn dòu diàn	0
+菌数	jūn shù	0
+劣变	liè biàn	0
+错装	cuò zhuāng	0
+深沙神	shēn shā shén	0
+蛊鹤	gǔ hè	0
+恩喜村	ēn xǐ cūn	0
+# 2026-11-13 新增：知乎热榜热词（基层政务/考古/影视人物/医疗/司法/澳洲地名/企业，来自 zhihu_missing_2026-11-13 分词缺失词）
+乡党委	xiāng dǎng wěi	0
+墓群	mù qún	0
+维州	wéi zhōu	0
+范家庄	fàn jiā zhuāng	0
+洛丽	luò lì	0
+曼伦	màn lún	0
+瞬视	shùn shì	0
+赫格塞斯	hè gé sāi sī	0
+添柴	tiān chái	0
+监居	jiān jū	0
+脱管	tuō guǎn	0
+储尿	chǔ niào	0
+借卡	jiè kǎ	0
+店方	diàn fāng	0
+# 2026-11-13 补充：技术/开发用语（示例值、重跑）
+示例值	shì lì zhí	0
+重跑	chóng pǎo	0
+# 2026-11-13 补充：网络流行语（百万漕工衣食所系）
+百万漕工衣食所系	bǎi wàn cáo gōng yī shí suǒ xì	0
+百万漕工	bǎi wàn cáo gōng	0
+衣食所系	yī shí suǒ xì	0
+# 2026-11-14 新增：知乎热榜热词（影视人物/企业历史/金融航空/工艺文化/医疗口语，来自 zhihu_missing_2026-11-14 分词缺失词）
+潘樾	pān yuè	0
+基尔比	jī ěr bǐ	0
+维嘉	wéi jiā	0
+豆姐	dòu jiě	0
+世大	shì dà	0
+世大半导体	shì dà bàn dǎo tǐ	0
+康国	kāng guó	0
+麻鹰婆	má yīng pó	0
+虹蓝恋	hóng lán liàn	0
+购金	gòu jīn	0
+净购	jìng gòu	0
+净购金	jìng gòu jīn	0
+驻厂	zhù chǎng	0
+塔架	tǎ jià	0
+空管员	kōng guǎn yuán	0
+衔接航班	xián jiē háng bān	0
+再访	zài fǎng	0
+制瓷	zhì cí	0
+烧造	shāo zào	0
+粗瓷	cū cí	0
+宅斗	zhái dòu	0
+拒婚	jù hūn	0
+随餐	suí cān	0
+身系	shēn xì	0
+盲开	máng kāi	0
+玩崩	wán bēng	0
+推活	tuī huó	0
+# 2026-11-15 新增：知乎热榜热词（英雄联盟/影视人物/遗传统计/法律金融/游戏文化，来自 zhihu_missing_2026-11-15 分词缺失词）
+珀尔	pò ěr	0
+尺帝	chǐ dì	0
+世一上	shì yí shàng	0
+母鼠	mǔ shǔ	0
+幼鼠	yòu shǔ	0
+年际	nián jì	0
+子辈	zǐ bèi	0
+乌方	wū fāng	0
+变价款	biàn jià kuǎn	0
+控图	kòng tú	0
+续火	xù huǒ	0
+爆剧	bào jù	0
+拉盘	lā pán	0
+影心	yǐng xīn	0
+# 2026-11-15 补充：游戏名（咚奇刚，Donkey Kong）
+咚奇刚	dōng qí gāng	0
+# 2026-11-16 新增：知乎热榜热词（英雄联盟/航空/通信/金融/钢笔/怀旧，来自 zhihu_missing_2026-11-16 分词缺失词）
+下桌	xià zhuō	0
+笔口	bǐ kǒu	0
+告洋状	gào yáng zhuàng	0
+官号	guān hào	0
+续卡	xù kǎ	0
+续卡率	xù kǎ lǜ	0
+蓝区	lán qū	0
+芸阿娜	yún ā nà	0
+酒糖	jiǔ táng	0
+金尖	jīn jiān	0
+铜缆	tóng lǎn	0
+# 2026-11-17 新增：知乎热榜热词（AI 视频提示词/摄影用光/影之刃零/哈利波特剧版/医疗/三国，来自 zhihu_missing_2026-11-17 分词缺失词）
+冷青	lěng qīng	0
+绢面	juàn miàn	0
+梦差	mèng chà	0
+枷笼山	jiā lóng shān	0
+画案	huà àn	0
+受光处	shòu guāng chǔ	0
+影版	yǐng bǎn	0
+硬光	yìng guāng	0
+落幅	luò fú	0
+起幅	qǐ fú	0
+宫檐	gōng yán	0
+尼子	ní zǐ	0
+暮风	mù fēng	0
+拥汉	yōng hàn	0
+杂豆	zá dòu	0
+深青	shēn qīng	0
+粪袋	fèn dài	0
+绒子	róng zǐ	0
+耐暑	nài shǔ	0
+耐盐	nài yán	0
+芮儿	ruì ér	0
+蜀主	shǔ zhǔ	0
+衬色	chèn sè	0
+邓湘	dèng xiāng	0
+阴邪	yīn xié	0
+雷当	léi dāng	0
+青橙	qīng chéng	0
+马导	mǎ dǎo	0
+窗光	chuāng guāng	0
+细尘	xì chén	0
+残光	cán guāng	0
+墨珠	mò zhū	0
+逮人	dài rén	0
+# 2026-11-18 新增：知乎热榜热词（国足/Doggo 抢女友事件/LOL 主播/再见爱人/三国，来自 zhihu_missing_2026-11-18 分词缺失词）
+庭米	tíng mǐ	0
+冠纬	guàn wěi	0
+咖哥	kā gē	0
+我勒个	wǒ lei gè	0
+移宠	yí chǒng	0
+# 2026-11-18 补充热词（董督/治孤/乳首）
+董督	dǒng dū	0
+治孤	zhì gū	0
+乳首	rǔ shǒu	0
+# 2026-11-18 新增：整理自 rime-ice issue #666 词库贡献评论（倒序近半年建议词，已剔除分词碎片、英文词及已收录词）
+# 品牌/产品
+昇腾	shēng téng	0
+达美乐	dá měi lè	0
+韶音	sháo yīn	0
+乾崑智驾	qián kūn zhì jià	0
+宝开	bǎo kāi	0
+# 网络流行语
+燥候	zào hòu	0
+嘉豪	jiā háo	0
+自有大儒为我辩经	zì yǒu dà rú wèi wǒ biàn jīng	0
+比耶	bǐ yé	0
+楪祈	yè qí	0
+# 生活/饮食/交通
+藤椒	téng jiāo	0
+试香	shì xiāng	0
+梅香咸鱼	méi xiāng xián yú	0
+广东四大名鹅	guǎng dōng sì dà míng é	0
+阿嬷	ā mā	0
+给阿嬷的情书	gěi ā mā de qíng shū	0
+滑索	huá suǒ	0
+快降绳	kuài jiàng shéng	0
+左舵	zuǒ duò	0
+右舵	yòu duò	0
+蓝思值	lán sī zhí	0
+梅大高速	méi dà gāo sù	0
+梅大高速公路	méi dà gāo sù gōng lù	0
+梅龙高速	méi lóng gāo sù	0
+梅龙高速公路	méi lóng gāo sù gōng lù	0
+# 心理/医学
+微睡眠	wēi shuì mián	0
+热量缺口	rè liàng quē kǒu	0
+热量盈余	rè liàng yíng yú	0
+安全型依恋	ān quán xíng yī liàn	0
+焦虑型依恋	jiāo lǜ xíng yī liàn	0
+回避型依恋	huí bì xíng yī liàn	0
+恐惧型依恋	kǒng jù xíng yī liàn	0
+混乱型依恋	hùn luàn xíng yī liàn	0
+屈公病	qū gōng bìng	0
+再喂食综合征	zài wèi shí zōng hé zhēng	0
+再喂食症候群	zài wèi shí zhèng hòu qún	0
+# 历史/文化/地名
+八佾	bā yì	0
+折钵山	zhé bō shān	0
+滇军	diān jūn	0
+法械师	fǎ xiè shī	0
+监察院	jiān chá yuàn	0
+字喃	zì nán	0
+喃字	nán zì	0
+小仓	xiǎo cāng	0
+终幕	zhōng mù	0
+核废土	hé fèi tǔ	0
+储才	chǔ cái	0
+储才计划	chǔ cái jì huà	0
+尸群	shī qún	0
+单格漫画	dān gé màn huà	0
+# 2026-11-19 新增：知乎热榜热词（生物/羽绒服/水浒与佛学/网络用语/人物，来自 zhihu_missing_2026-11-19 分词缺失词）
+# 生物
+壶菌	hú jūn	0
+蛙壶菌	wā hú jūn	0
+原牛	yuán niú	0
+加湾鼠海豚	jiā wān shǔ hǎi tún	0
+黄胸鹀	huáng xiōng wú	0
+# 羽绒服
+充绒	chōng róng	0
+坦博尔	tǎn bó ěr	0
+# 水浒与佛学
+提辖	tí xiá	0
+颂子	sòng zǐ	0
+金绳	jīn shéng	0
+玉锁	yù suǒ	0
+金绳玉锁	jīn shéng yù suǒ	0
+物执	wù zhí	0
+名执	míng zhí	0
+法执	fǎ zhí	0
+# 网络用语/常用语
+纯卷	chún juǎn	0
+自醒	zì xǐng	0
+严抓	yán zhuā	0
+生柴	shēng chái	0
+礼规	lǐ guī	0
+成名立万	chéng míng lì wàn	0
+选边	xuǎn biān	0
+选边站	xuǎn biān zhàn	0
+非常设	fēi cháng shè	0
+平独镇露	píng dú zhèn lù	0
+# 人物
+# 2026-11-19 补充网络热词（破壁机梗）
+日的一声	rì de yì shēng	0
+打成糊糊	dǎ chéng hū hū	0
+日的一声打成糊糊	rì de yì shēng dǎ chéng hū hū	0
+# 2026-11-20 新增：知乎热榜热词（中国古代数学与数字起源/采暖/美股与电竞/人物/常用词，来自 zhihu_missing_2026-11-20 分词缺失词）
+# 中国古代数学与数字起源
+古算	gǔ suàn	0
+中算	zhōng suàn	0
+进位制	jìn wèi zhì	0
+位值制	wèi zhí zhì	0
+十进位值制	shí jìn wèi zhí zhì	0
+合文	hé wén	0
+小盂鼎	xiǎo yú dǐng	0
+商鞅量	shāng yāng liàng	0
+商鞅量铭	shāng yāng liàng míng	0
+居延新简	jū yán xīn jiǎn	0
+夏侯阳算经	xià hóu yáng suàn jīng	0
+刘徽注	liú huī zhù	0
+数符	shù fú	0
+数形	shù xíng	0
+土盘	tǔ pán	0
+牙尺	yá chǐ	0
+骨尺	gǔ chǐ	0
+册次	cè cì	0
+柳湾	liǔ wān	0
+柳湾遗址	liǔ wān yí zhǐ	0
+周初	zhōu chū	0
+西传	xī chuán	0
+# 人物
+傅仁昀	fù rén yún	0
+王大令	wáng dà lìng	0
+韩援	hán yuán	0
+# 采暖与热泵
+热惰性	rè duò xìng	0
+回油	huí yóu	0
+水机	shuǐ jī	0
+# 美股与游戏
+牛末熊初	niú mò xióng chū	0
+带崩	dài bēng	0
+蹲行	dūn xíng	0
+# 常用词
+今者	jīn zhě	0
+余寒	yú hán	0
+相叠	xiāng dié	0
+一冬	yī dōng	0
+老书	lǎo shū	0
+# 2026-11-21 新增：知乎热榜热词（时政与金融/气候与海洋/肠道与微生物/影视与人物/地名，来自 zhihu_missing_2026-11-21 分词缺失词）
+# 时政与金融
+印太	yìn tài	0
+卡量	kǎ liàng	0
+单客	dān kè	0
+摊回	tān huí	0
+# 气候与海洋
+距平	jù píng	0
+暖水	nuǎn shuǐ	0
+菲东	fēi dōng	0
+# 肠道与微生物
+古菌	gǔ jūn	0
+肠腔	cháng qiāng	0
+护肠	hù cháng	0
+掺毒	chān dú	0
+# 影视与人物
+# 地名
+尾道	wěi dào	0
+# 2026-11-21 补充：口语与数码用语
+充会电	chōng huì diàn	0
+软解	ruǎn jiě	0
+# 2026-11-22 新增：知乎热榜热词（影视与人物/饮食品牌/常用与网络用语，来自 zhihu_missing_2026-11-22 分词缺失词）
+# 影视与人物
+京烁	jīng shuò	0
+徐牧	xú mù	0
+时穗	shí suì	0
+智允	zhì yǔn	0
+棍夫	gùn fū	0
+# 人物
+# 饮食与品牌
+冰煮鲜羊	bīng zhǔ xiān yáng	0
+天边羊多	tiān biān yáng duō	0
+# 常用与网络用语
+阴界	yīn jiè	0
+冲稀	chōng xī	0
+刀乐	dāo lè	0
+垂肩	chuí jiān	0
+拼式	pīn shì	0
+水盐平衡	shuǐ yán píng héng	0
+犯蠢	fàn chǔn	0
+错选	cuò xuǎn	0
+
+# 语料新词发现（本地热榜语料）
+# 电竞与赛事
+瑞士轮	ruì shì lún	0
+先锋赛	xiān fēng sài	0
+# 饮食
+干菜汤	gàn cài tāng	0
+蟑螂粉	zhāng láng fěn	0
+# 网络与文娱
+连载权	lián zǎi quán	0
+刷短剧	shuā duǎn jù	0
+二期生	èr qī shēng	0
+亲友卡	qīn yǒu kǎ	0
+# 科技与历史
+参数量	cān shù liàng	0
+伪史料	wěi shǐ liào	0
+青训班	qīng xùn bān	0
+双曲拱	shuāng qū gǒng	0
+窗户税	chuāng hu shuì	0
+
+# 2026-11-23 新增：知乎热榜热词（游泳与运动/科技与人物/地名/常用与网络用语，来自 zhihu_missing_2026-11-23 分词缺失词）
+# 游泳与运动
+池壁	chí bì	0
+仰漂	yǎng piào	0
+助浮	zhù fú	0
+泳手	yǒng shǒu	0
+浮物	fú wù	0
+乒丝	pīng sī	0
+竞体	jìng tǐ	0
+# 科技与人物
+跳数	tiào shù	0
+防割	fáng gē	0
+副绳	fù shéng	0
+验错	yàn cuò	0
+博二	bó èr	0
+王波	wáng bō	0
+凝动	níng dòng	0
+# 地名
+青岗岭	qīng gǎng lǐng	0
+洒渔镇	sǎ yú zhèn	0
+鸡翼角	jī yì jiǎo	0
+# 常用与网络用语
+真料	zhēn liào	0
+# 语料新词发现（MNBVC 知乎语料）
+# 医学与生物
+升白针	shēng bái zhēn	0
+致热原	zhì rè yuán	0
+猫藓	māo xiǎn	0
+芫荽籽	yán suī zǐ	0
+# 科技与数码
+残幅机	cán fú jī	0
+飞控板	fēi kòng bǎn	0
+低色域	dī sè yù	0
+冷萃液	lěng cuì yè	0
+售药机	shòu yào jī	0
+数智人	shù zhì rén	0
+表活剂	biǎo huó jì	0
+星下点	xīng xià diǎn	0
+独显版	dú xiǎn bǎn	0
+简中版	jiǎn zhōng bǎn	0
+劣化版	liè huà bǎn	0
+混联式	hùn lián shì	0
+# 学术与教育
+音系学	yīn xì xué	0
+正态性	zhèng tài xìng	0
+乘子法	chéng zǐ fǎ	0
+信效度	xìn xiào dù	0
+性数格	xìng shù gé	0
+超纲词	chāo gāng cí	0
+分镜师	fēn jìng shī	0
+产培生	chǎn péi shēng	0
+行研岗	háng yán gǎng	0
+校招季	xiào zhāo jì	0
+毕设展	bì shè zhǎn	0
+预推免	yù tuī miǎn	0
+教培班	jiào péi bān	0
+大子刊	dà zǐ kān	0
+老干体	lǎo gàn tǐ	0
+美漫界	měi màn jiè	0
+粉圈化	fěn quān huà	0
+抽离感	chōu lí gǎn	0
+# 金融
+开普票	kāi pǔ piào	0
+建空单	jiàn kōng dān	0
+开多单	kāi duō dān	0
+# 游戏与动漫
+八人局	bā rén jú	0
+通级赛	tōng jí sài	0
+狗球流	gǒu qiú liú	0
+主忠内	zhǔ zhōng nèi	0
+抓根宝	zhuā gēn bǎo	0
+星界军	xīng jiè jūn	0
+补天士	bǔ tiān shì	0
+野太刀	yě tài dāo	0
+猪人塔	zhū rén tǎ	0
+小喷菇	xiǎo pēn gū	0
+寒冰菇	hán bīng gū	0
+七肢桶	qī zhī tǒng	0
+抱脸虫	bào liǎn chóng	0
+圣盔谷	shèng kuī gǔ	0
+马莱国	mǎ lái guó	0
+辛达语	xīn dá yǔ	0
+# 历史与考古
+喀喇汗	kā lǎ hàn	0
+乌古斯	wū gǔ sī	0
+庙底沟	miào dǐ gōu	0
+# 品牌与机构
+蚂蜂窝	mǎ fēng wō	0
+老白汾	lǎo bái fén	0
+美皮护	měi pí hù	0
+深高金	shēn gāo jīn	0
+新格伦	xīn gé lún	0
+# 生活与网络
+多肉土	duō ròu tǔ	0
+泡脚药	pào jiǎo yào	0
+诱蚊剂	yòu wén jì	0
+盎撒人	àng sā rén	0
+伪摇	wěi yáo	0
+胖友	pàng yǒu	0
+麻溜地	má liū de	0
+刊文	kān wén	0
+
+# 2026-11-24 新增：知乎热榜热词（时政与人物/科技与交通/金融/体育/影视/地名/社会与教育/常用与网络用语，来自 zhihu_missing_2026-11-24 分词缺失词）
+# 时政与人物
+麻某	má mǒu	0
+# 科技与交通
+供风	gōng fēng	0
+# 金融
+收高	shōu gāo	0
+# 体育
+罗威	luó wēi	0
+万项	wàn xiàng	0
+克林根	kè lín gēn	0
+通卡拉	tōng kǎ lā	0
+保三争二	bǎo sān zhēng èr	0
+# 影视
+纳摩	nà mó	0
+# 地名
+古墟	gǔ xū	0
+藏寨	zàng zhài	0
+# 社会与教育
+托班	tuō bān	0
+# 常用与网络用语
+候着	hòu zhe	0
+吉列豆蒸	jí liè dòu zhēng	0
+# 医学与生物
+散瞳药	sàn tóng yào	0
+肠脑轴	cháng nǎo zhóu	0
+羊膜卵	yáng mó luǎn	0
+硫磺皂	liú huáng zào	0
+盾皮鱼	dùn pí yú	0
+真骨鱼	zhēn gǔ yú	0
+刃齿虎	rèn chǐ hǔ	0
+蚊母树	wén mǔ shù	0
+鸡枞菌	jī zōng jùn	0
+升白片	shēng bái piàn	0
+止血棉	zhǐ xuè mián	0
+小耳症	xiǎo ěr zhèng	0
+髋膝踝	kuān xī huái	0
+邻面龋	lín miàn qǔ	0
+耵聍栓	dīng níng shuān	0
+捕虫堇	bǔ chóng jǐn	0
+蔗蟾蜍	zhè chán chú	0
+厌氧性	yàn yǎng xìng	0
+
+# 科技与数码
+空键程	kōng jiàn chéng	0
+隔电墙	gé diàn qiáng	0
+翼尖涡	yì jiān wō	0
+馈源舱	kuì yuán cāng	0
+抗混叠	kàng hùn dié	0
+恒压源	héng yā yuán	0
+波阵面	bō zhèn miàn	0
+紫电改	zǐ diàn gǎi	0
+键线式	jiàn xiàn shì	0
+指星笔	zhǐ xīng bǐ	0
+诱蚊灯	yòu wén dēng	0
+助眠仪	zhù mián yí	0
+抗炫光	kàng xuàn guāng	0
+集显版	jí xiǎn bǎn	0
+文青版	wén qīng bǎn	0
+光线枪	guāng xiàn qiāng	0
+拆弹器	chāi dàn qì	0
+地平仪	dì píng yí	0
+声全息	shēng quán xī	0
+列存表	liè cún biǎo	0
+氟化氙	fú huà xiān	0
+基性岩	jī xìng yán	0
+直积态	zhí jī tài	0
+轻子数	qīng zǐ shù	0
+高红移	gāo hóng yí	0
+电弱力	diàn ruò lì	0
+准稳态	zhǔn wěn tài	0
+非定常	fēi dìng cháng	0
+测年法	cè nián fǎ	0
+黄经差	huáng jīng chà	0
+肌源性	jī yuán xìng	0
+核意面	hé yì miàn	0
+土卫七	tǔ wèi qī	0
+坡印廷	pō yìn tíng	0
+
+# 学术与教育
+卡方值	kǎ fāng zhí	0
+特值法	tè zhí fǎ	0
+唯分论	wéi fēn lùn	0
+教培课	jiào péi kè	0
+清北班	qīng běi bān	0
+联培生	lián péi shēng	0
+眼保操	yǎn bǎo cāo	0
+启海话	qǐ hǎi huà	0
+莆仙话	pú xiān huà	0
+舆服志	yú fú zhì	0
+铜活字	tóng huó zì	0
+超忆症	chāo yì zhèng	0
+坦培拉	tǎn péi lā	0
+峄山碑	yì shān bēi	0
+琉特琴	liú tè qín	0
+延留音	yán liú yīn	0
+兽亚纲	shòu yà gāng	0
+溶度积	róng dù jī	0
+色阶图	sè jiē tú	0
+蟹工船	xiè gōng chuán	0
+
+# 金融与保险
+汇缴	huì jiǎo	0
+开空单	kāi kōng dān	0
+回售权	huí shòu quán	0
+领售权	lǐng shòu quán	0
+柴犬币	chái quǎn bì	0
+空逼多	kōng bī duō	0
+包邮税	bāo yóu shuì	0
+孕中险	yùn zhōng xiǎn	0
+备孕险	bèi yùn xiǎn	0
+赢利性	yíng lì xìng	0
+
+# 游戏与动漫
+搓招	cuō zhāo	0
+混天豹	hùn tiān bào	0
+通灵板	tōng líng bǎn	0
+异想体	yì xiǎng tǐ	0
+奥苏安	ào sū ān	0
+忍义手	rěn yì shǒu	0
+夜魇方	yè yǎn fāng	0
+少狼主	shǎo láng zhǔ	0
+大合萨	dà hé sà	0
+源石病	yuán shí bìng	0
+攻壳车	gōng ké chē	0
+推凶本	tuī xiōng běn	0
+群内局	qún nèi jú	0
+归票位	guī piào wèi	0
+高费牌	gāo fèi pái	0
+哑鼓垫	yǎ gǔ diàn	0
+玩乙女	wán yǐ nǚ	0
+亥伯龙	hài bó lóng	0
+
+# 历史与考古
+兴隆洼	xīng lóng wā	0
+放马滩	fàng mǎ tān	0
+轮台诏	lún tái zhào	0
+土佐藩	tǔ zuǒ fān	0
+波尼族	bō ní zú	0
+怯薛歹	qiè xuē dǎi	0
+绰斯甲	chuò sī jiǎ	0
+冥古宙	míng gǔ zhòu	0
+流石滩	liú shí tān	0
+穹甲	qióng jiǎ	0
+清弓	qīng gōng	0
+辛达族	xīn dá zú	0
+凡雅族	fán yǎ zú	0
+帖勒瑞	tiē lēi ruì	0
+
+# 品牌与机构
+猫途鹰	māo tú yīng	0
+政务司	zhèng wù sī	0
+食安法	shí ān fǎ	0
+开卡礼	kāi kǎ lǐ	0
+
+# 生活与网络
+丑萌	chǒu méng	0
+甜糯	tián nuò	0
+冷榨	lěng zhà	0
+浓醇	nóng chún	0
+狮群	shī qún	0
+颈窝	jǐng wō	0
+假洋牌	jiǎ yáng pái	0
+白嫖怪	bái piáo guài	0
+大飒蜜	dà sà mì	0
+美漫迷	měi màn mí	0
+大棋党	dà qí dǎng	0
+洋芋粑	yáng yù bā	0
+枣花酥	zǎo huā sū	0
+蒸鹿尾	zhēng lù wěi	0
+挡沙墙	dǎng shā qiáng	0
+隔烟屏	gé yān píng	0
+哨戒炮	shào jiè pào	0
+筒形拱	tǒng xíng gǒng	0
+圆棒榫	yuán bàng sǔn	0
+救生毯	jiù shēng tǎn	0
+分模线	fēn mó xiàn	0
+行李厢	xíng li xiāng	0
+摇表器	yáo biǎo qì	0
+补光量	bǔ guāng liàng	0
+丢球权	diū qiú quán	0
+热噪点	rè zào diǎn	0
+低半档	dī bàn dàng	0
+大羊驼	dà yáng tuó	0
+小灰人	xiǎo huī rén	0
+干金酒	gàn jīn jiǔ	0
+执裁	zhí cái	0
+玻纤箭	bō xiān jiàn	0
+面筐	miàn kuāng	0
+产检费	chǎn jiǎn fèi	0
+
+# 2026-11-24 新增：MNBVC 知乎语料新词（2 字词，共 94 词）
+# 医学与生物
+踝部	huái bù	0
+穴兔	xué tù	0
+雌蚊	cí wén	0
+猫瘟	māo wēn	0
+耳螨	ěr mǎn	0
+痘肌	dòu jī	0
+痰检	tán jiǎn	0
+泵血	bèng xuè	0
+氧供	yǎng gōng	0
+屈髋	qū kuān	0
+伸髋	shēn kuān	0
+谷饲	gǔ sì	0
+草饲	cǎo sì	0
+# 科技与数码
+锐捷	ruì jié	0
+截幅	jié fú	0
+预燃	yù rán	0
+氘氚	dāo chuān	0
+氦闪	hài shǎn	0
+熵值	shāng zhí	0
+低熵	dī shāng	0
+锂矿	lǐ kuàng	0
+矿企	kuàng qǐ	0
+厚釜	hòu fǔ	0
+钢弦	gāng xián	0
+# 学术与教育
+港硕	gǎng shuò	0
+蹭课	cèng kè	0
+圆唇	yuán chún	0
+汉匈	hàn xiōng	0
+嬴姓	yíng xìng	0
+姒姓	sì xìng	0
+# 金融与保险
+妖债	yāo zhài	0
+留抵	liú dǐ	0
+募投	mù tóu	0
+# 游戏与动漫
+圣树	shèng shù	0
+灵灾	líng zāi	0
+龙吼	lóng hǒu	0
+侧闪	cè shǎn	0
+溜鬼	liū guǐ	0
+龙狙	lóng jū	0
+骗氪	piàn kè	0
+盲操	máng cāo	0
+# 品牌与机构
+叠纸	dié zhǐ	0
+美柚	měi yòu	0
+洁碧	jié bì	0
+蜂花	fēng huā	0
+虎嗅	hǔ xiù	0
+# 生活与网络
+皇汉	huáng hàn	0
+锈色	xiù sè	0
+打碟	dǎ dié	0
+鸡冻	jī dòng	0
+烂牌	làn pái	0
+服盆	fú pén	0
+陪娃	péi wá	0
+夜骑	yè qí	0
+桌板	zhuō bǎn	0
+抗揍	kàng zòu	0
+减档	jiǎn dàng	0
+铁汁	tiě zhī	0
+豆馅	dòu xiàn	0
+冰饮	bīng yǐn	0
+嘴欠	zuǐ qiàn	0
+粗剪	cū jiǎn	0
+棚拍	péng pāi	0
+炭包	tàn bāo	0
+伞绳	sǎn shéng	0
+弹舌	tán shé	0
+耻感	chǐ gǎn	0
+耽改	dān gǎi	0
+旋盖	xuán gài	0
+撇捺	piē nà	0
+麦饼	mài bǐng	0
+残糖	cán táng	0
+铝箭	lǚ jiàn	0
+短横	duǎn héng	0
+冒痘	mào dòu	0
+晒青	shài qīng	0
+木筷	mù kuài	0
+青芒	qīng máng	0
+护胃	hù wèi	0
+饼皮	bǐng pí	0
+酸啤	suān pí	0
+胎宽	tāi kuān	0
+跑姿	pǎo zī	0
+弦枕	xián zhěn	0
+弦距	xián jù	0
+扒谱	bā pǔ	0
+拢烟	lǒng yān	0
+浅烘	qiǎn hōng	0
+夹胸	jiā xiōng	0
+撸铁	lū tiě	0
+刮蹭	guā cèng	0
+漆水	qī shuǐ	0
+瑰夏	guī xià	0
+哼鸣	hēng míng	0
+
+# 2026-11-24 新增：MNBVC 知乎语料专业术语长尾（3 字词，共 52 词）
+# 科技与数码
+集烟腔	jí yān qiāng	0
+叠瓦式	dié wǎ shì	0
+全嵌式	quán qiàn shì	0
+双风叶	shuāng fēng yè	0
+缓震囊	huǎn zhèn náng	0
+缓震胶	huǎn zhèn jiāo	0
+测控网	cè kòng wǎng	0
+硅氧键	guī yǎng jiàn	0
+单翼机	dān yì jī	0
+半加器	bàn jiā qì	0
+# 医学与生物
+增敏剂	zēng mǐn jì	0
+# 学术与教育
+长英质	cháng yīng zhì	0
+直翅类	zhí chì lèi	0
+侵填体	qīn tián tǐ	0
+异养型	yì yǎng xíng	0
+带绦虫	dài tāo chóng	0
+金腰燕	jīn yāo yàn	0
+喷发物	pēn fā wù	0
+法罗语	fǎ luó yǔ	0
+壮侗语	zhuàng dòng yǔ	0
+令制国	lìng zhì guó	0
+六花阵	liù huā zhèn	0
+均输法	jūn shū fǎ	0
+斡罗思	wò luó sī	0
+兀鲁斯	wù lǔ sī	0
+水达达	shuǐ dá dá	0
+盐运司	yán yùn sī	0
+大司乐	dà sī yuè	0
+路德教	lù dé jiào	0
+提坦神	tí tǎn shén	0
+新阴流	xīn yīn liú	0
+全共斗	quán gòng dòu	0
+# 金融与保险
+差离值	chà lí zhí	0
+值博率	zhí bó lǜ	0
+# 游戏与动漫
+绯想天	fēi xiǎng tiān	0
+拔刀斋	bá dāo zhāi	0
+猎命师	liè mìng shī	0
+歼星炮	jiān xīng pào	0
+超曲速	chāo qǔ sù	0
+# 社会与机构
+公参民	gōng cān mín	0
+渔业部	yú yè bù	0
+拆车匠	chāi chē jiàng	0
+# 生活与网络
+残糖量	cán táng liàng	0
+低粘度	dī nián dù	0
+长尖领	cháng jiān lǐng	0
+信销票	xìn xiāo piào	0
+寄物柜	jì wù guì	0
+老球痞	lǎo qiú pǐ	0
+男唱见	nán chàng jiàn	0
+铸剑坊	zhù jiàn fāng	0
+减时线	jiǎn shí xiàn	0
+增时线	zēng shí xiàn	0
+
+# 2026-11-24 补录：高置信度固定搭配（含虚词但已成词）
+氘和氚	dāo hé chuān	0
+拽了拽	zhuāi le zhuāi	0
+锂铍硼	lǐ pī péng	0
+慨而慷	kǎi ér kāng	0
+
+# 2026-11-24 补录：高置信度固定搭配（续）
+咂了咂	zā le zā	0
+捅了捅	tǒng le tǒng	0
+扭了扭	niǔ le niǔ	0
+铍和硼	pī hé péng	0
+碳和氮	tàn hé dàn	0
+
+# 2026-11-25 新增：知乎热榜补充热词与容错读音
+# 时政与人物
+# 网络与游戏
+磊哥游戏	lěi gē yóu xì	0
+磊哥	lěi gē	0
+又是类魂	yòu shì lèi hún	0
+双厨	shuāng chú	0
+# 开发与工具
+合入	hé rù	0
+# 宗教与常用
+告解室	gào jiě shì	0
+告解	gào jiě	0
+# 容错读音
+迫击炮	pò jī pào	0
+
+# 2026-11-25 补充热词
+高市	gāo shì	0
+
+# 2026-11-25 新增：MNBVC 知乎语料四字词（219 词，3 个人名移至 name.dict.yaml，4 个地名移至 place.dict.yaml）
+# 科技与数码
+翼尖小翼	yì jiān xiǎo yì	0
+碳板跑鞋	tàn bǎn pǎo xié	0
+摇杆漂移	yáo gān piāo yí	0
+飞梭旋钮	fēi suō xuán niǔ	0
+倒易点阵	dào yì diǎn zhèn	0
+密度泛函	mì dù fàn hán	0
+液氧煤油	yè yǎng méi yóu	0
+曲率引擎	qū lǜ yǐn qíng	0
+离线渲染	lí xiàn xuàn rǎn	0
+独显直连	dú xiǎn zhí lián	0
+离线数仓	lí xiàn shù cāng	0
+光学取景	guāng xué qǔ jǐng	0
+眼控对焦	yǎn kòng duì jiāo	0
+峰值对焦	fēng zhí duì jiāo	0
+黄斑对焦	huáng bān duì jiāo	0
+联动测距	lián dòng cè jù	0
+双塔模型	shuāng tǎ mó xíng	0
+泛化误差	fàn huà wù chā	0
+排序数组	pái xù shù zǔ	0
+冗余字段	rǒng yú zì duàn	0
+读出噪声	dú chū zào shēng	0
+拓扑超导	tuò pū chāo dǎo	0
+聚变电站	jù biàn diàn zhàn	0
+超导线圈	chāo dǎo xiàn quān	0
+残差网络	cán chà wǎng luò	0
+均值方差	jūn zhí fāng chā	0
+激光封边	jī guāng fēng biān	0
+温感变频	wēn gǎn biàn pín	0
+挥手智控	huī shǒu zhì kòng	0
+底盘加热	dǐ pán jiā rè	0
+涂层内胆	tú céng nèi dǎn	0
+塑钢框架	sù gāng kuàng jià	0
+贴皮家具	tiē pí jiā jù	0
+建筑隔声	jiàn zhù gé shēng	0
+跑带面积	pǎo dài miàn jī	0
+坡度调节	pō dù tiáo jié	0
+智能调阻	zhì néng diào zǔ	0
+热力学熵	rè lì xué shāng	0
+引力红移	yǐn lì hóng yí	0
+氦原子核	hài yuán zǐ hé	0
+黑洞吸积	hēi dòng xī jī	0
+磷酸基团	lín suān jī tuán	0
+双盲对照	shuāng máng duì zhào	0
+# 医学与生物
+麸质过敏	fū zhì guò mǐn	0
+鼻头鼻翼	bí tóu bí yì	0
+异尖线虫	yì jiān xiàn chóng	0
+鼻腔粘膜	bí qiāng zhān mó	0
+垂体分泌	chuí tǐ fēn mì	0
+晚期骨癌	wǎn qī gǔ ái	0
+胃癌筛查	wèi ái shāi chá	0
+髌骨软骨	bìn gǔ ruǎn gǔ	0
+枕下肌群	zhěn xià jī qún	0
+胸肌内侧	xiōng jī nèi cè	0
+双眼皮褶	shuāng yǎn pí zhě	0
+角膜散光	jiǎo mó sǎn guāng	0
+层流病房	céng liú bìng fáng	0
+病理会诊	bìng lǐ huì zhěn	0
+封存病历	fēng cún bìng lì	0
+颈后大包	jǐng hòu dà bāo	0
+造口形态	zào kǒu xíng tài	0
+诊室美白	zhěn shì měi bái	0
+鼻喷激素	bí pēn jī sù	0
+肠道粘膜	cháng dào zhān mó	0
+省级三甲	shěng jí sān jiǎ	0
+思维反刍	sī wéi fǎn chú	0
+反刍思维	fǎn chú sī wéi	0
+阿尼姆斯	ā ní mǔ sī	0
+荣格八维	róng gé bā wéi	0
+# 学术与教育
+清北华五	qīng běi huá wǔ	0
+北大软微	běi dà ruǎn wēi	0
+央财上财	yāng cái shàng cái	0
+北清复交	běi qīng fù jiāo	0
+复旦经院	fù dàn jīng yuàn	0
+协和北医	xié hé běi yī	0
+首都经贸	shǒu dū jīng mào	0
+剑桥学派	jiàn qiáo xué pài	0
+官话方言	guān huà fāng yán	0
+南通方言	nán tōng fāng yán	0
+连读弱读	lián dú ruò dú	0
+熟词僻义	shú cí pì yì	0
+标日初级	biāo rì chū jí	0
+简答论述	jiǎn dá lùn shù	0
+毕设答辩	bì shè dá biàn	0
+招收调剂	zhāo shōu tiáo jì	0
+低分高录	dī fēn gāo lù	0
+竞赛保送	jìng sài bǎo sòng	0
+押题讲义	yā tí jiǎng yì	0
+核心考案	hé xīn kǎo àn	0
+读博深造	dú bó shēn zào	0
+顶会顶刊	dǐng huì dǐng kān	0
+央美造型	yāng měi zào xíng	0
+职业九段	zhí yè jiǔ duàn	0
+恋练有词	liàn liàn yǒu cí	0
+# 金融与保险
+激进加息	jī jìn jiā xī	0
+抄底摸顶	chāo dǐ mō dǐng	0
+潜在卖盘	qián zài mài pán	0
+潜在买盘	qián zài mǎi pán	0
+吸筹建仓	xī chóu jiàn cāng	0
+临近交割	lín jìn jiāo gē	0
+股债平衡	gǔ zhài píng héng	0
+股债利差	gǔ zhài lì chā	0
+浦发转债	pǔ fā zhuǎn zhài	0
+季度营收	jì dù yíng shōu	0
+券商直投	quàn shāng zhí tóu	0
+股东配售	gǔ dōng pèi shòu	0
+晨星评级	chén xīng píng jí	0
+固收自营	gù shōu zì yíng	0
+食利阶层	shí lì jiē céng	0
+盐业专营	yán yè zhuān yíng	0
+盐业改革	yán yè gǎi gé	0
+减保规则	jiǎn bǎo guī zé	0
+寿险保额	shòu xiǎn bǎo é	0
+票据质押	piào jù zhì yā	0
+独家版权	dú jiā bǎn quán	0
+霸王条款	bà wáng tiáo kuǎn	0
+# 游戏与动漫
+波克布林	bō kè bù lín	0
+怨恨之鬼	yuàn hèn zhī guǐ	0
+亚顿之矛	yà dùn zhī máo	0
+虚空大君	xū kōng dà jūn	0
+启灵元神	qǐ líng yuán shén	0
+奈拉齐姆	nài lā qí mǔ	0
+伊甸碎片	yī diàn suì piàn	0
+风暴斗篷	fēng bào dǒu peng	0
+精灵三戒	jīng líng sān jiè	0
+辛达精灵	xīn dá jīng líng	0
+护送魔戒	hù sòng mó jiè	0
+御林铁卫	yù lín tiě wèi	0
+神界原罪	shén jiè yuán zuì	0
+神罗皇帝	shén luó huáng dì	0
+未元物质	wèi yuán wù zhì	0
+超兽战队	chāo shòu zhàn duì	0
+恰图兰卡	qià tú lán kǎ	0
+火红叶绿	huǒ hóng yè lǜ	0
+湘北五虎	xiāng běi wǔ hǔ	0
+双手大剑	shuāng shǒu dà jiàn	0
+希卡之石	xī kǎ zhī shí	0
+泰坦之灵	tài tǎn zhī líng	0
+荒野女巫	huāng yě nǚ wū	0
+荒地魔女	huāng dì mó nǚ	0
+免罪体质	miǎn zuì tǐ zhì	0
+# 历史与人文
+隋末大乱	suí mò dà luàn	0
+江南士绅	jiāng nán shì shēn	0
+楚系外戚	chǔ xì wài qī	0
+江东大族	jiāng dōng dà zú	0
+军功集团	jūn gōng jí tuán	0
+灭东突厥	miè dōng tū jué	0
+波斯骑兵	bō sī qí bīng	0
+波黑塞族	bō hēi sāi zú	0
+旧式军队	jiù shì jūn duì	0
+住吉长屋	zhù jí cháng wū	0
+光之教堂	guāng zhī jiào táng	0
+# 生活与网络
+啰里啰嗦	luō li luō suo	0
+翘二郎腿	qiào èr láng tuǐ	0
+堆砌辞藻	duī qì cí zǎo	0
+吹牛打屁	chuī niú dǎ pì	0
+厨房湿巾	chú fáng shī jīn	0
+硬式壶铃	yìng shì hú líng	0
+壶铃摆荡	hú líng bǎi dàng	0
+抖个机灵	dǒu gè jī líng	0
+深蹲硬拉	shēn dūn yìng lā	0
+硬拉深蹲	yìng lā shēn dūn	0
+哑铃深蹲	yǎ líng shēn dūn	0
+双倍燃脂	shuāng bèi rán zhī	0
+燃脂心率	rán zhī xīn lǜ	0
+拳击拳套	quán jī quán tào	0
+竞技反曲	jìng jì fǎn qū	0
+板头板尾	bǎn tóu bǎn wěi	0
+赛道圈速	sài dào quān sù	0
+泰山原浆	tài shān yuán jiāng	0
+帝国世涛	dì guó shì tāo	0
+淡色艾尔	dàn sè ài ěr	0
+德式小麦	dé shì xiǎo mài	0
+德国黑啤	dé guó hēi pí	0
+坤沙工艺	kūn shā gōng yì	0
+纯粮固态	chún liáng gù tài	0
+六大基酒	liù dà jī jiǔ	0
+精酿酒馆	jīng niàng jiǔ guǎn	0
+滴滤咖啡	dī lǜ kā fēi	0
+冻干咖啡	dòng gān kā fēi	0
+低因咖啡	dī yīn kā fēi	0
+浅度烘焙	qiǎn dù hōng bèi	0
+牛肉盖饭	niú ròu gài fàn	0
+调理牛排	tiáo lǐ niú pái	0
+熟铁炒锅	shú tiě chǎo guō	0
+桃花芯木	táo huā xīn mù	0
+豌豆颠儿	wān dòu diān er	0
+蓝调口琴	lán diào kǒu qín	0
+柱式和弦	zhù shì hé xián	0
+调式音阶	diào shì yīn jiē	0
+右手拨弦	yòu shǒu bō xián	0
+吉他指板	jí tā zhǐ bǎn	0
+吉他扫弦	jí tā sǎo xián	0
+哥特金属	gē tè jīn shǔ	0
+厄运金属	è yùn jīn shǔ	0
+激流金属	jī liú jīn shǔ	0
+硬核朋克	yìng hé péng kè	0
+柴油朋克	chái yóu péng kè	0
+芭乐情歌	bā lè qíng gē	0
+抒情慢歌	shū qíng màn gē	0
+拉格泰姆	lā gé tài mǔ	0
+鼓和贝斯	gǔ hé bèi sī	0
+懒人花盆	lǎn rén huā pén	0
+海绵坐垫	hǎi mián zuò diàn	0
+超轻粘土	chāo qīng nián tǔ	0
+固体水彩	gù tǐ shuǐ cǎi	0
+抗敏牙膏	kàng mǐn yá gāo	0
+画册排版	huà cè pái bǎn	0
+简体横排	jiǎn tǐ héng pái	0
+竖屏影视	shù píng yǐng shì	0
+英剧美剧	yīng jù měi jù	0
+苏南浙北	sū nán zhè běi	0
+氪金抽卡	kè jīn chōu kǎ	0
+删评拉黑	shān píng lā hēi	0
+付费入圈	fù fèi rù quān	0
+带薪拉屎	dài xīn lā shǐ	0
+逼逼叨叨	bī bī dāo dao	0
+神神叨叨	shén shen dāo dāo	0
+盐选会员	yán xuǎn huì yuán	0
+盐选专栏	yán xuǎn zhuān lán	0
+
+# 2026-11-25 新增：知乎热榜缺词补录（人名已移至 name.dict.yaml）
+# 网络与热词
+丑狐	chǒu hú	0
+老特	lǎo tè	0
+战恐局	zhàn kǒng jú	0
+干废	gàn fèi	0
+# 常用与术语
+偏帮	piān bāng	0
+徒耗	tú hào	0
+镜映	jìng yìng	0
+
+# 2026-11-25 补：用户指定
+工作树	gōng zuò shù	0
+
+# 2026-11-26 新增：知乎热榜缺词（4 词）
+拉爆	lā bào	0
+日娱	rì yú	0
+鱼灯	yú dēng	0
+回以	huí yǐ	0
+
+# 2026-11-27 新增：知乎热榜缺词（4 词）
+神七	shén qī	0
+登子	dēng zǐ	0
+简文	jiǎn wén	0
+蜡牌	là pái	0
+
+# 2026-11-28 新增：知乎热榜缺词（7 词）
+注气	zhù qì	0
+光凝术	guāng níng shù	0
+融脸	róng liǎn	0
+畸高	jī gāo	0
+连阳	lián yáng	0
+食安	shí ān	0
+贝普若韦生	bèi pǔ ruò wéi shēng	0
+
+# 2026-11-29 新增：知乎热榜缺词（5 词）
+变灯	biàn dēng	0
+首辆	shǒu liàng	0
+四者	sì zhě	0
+同责	tóng zé	0
+跨城	kuà chéng	0
+
+# 2026-11-30 新增：知乎热榜缺词（13 词）
+劳育	láo yù	0
+办院	bàn yuàn	0
+宝武	bǎo wǔ	0
+拉皇	lā huáng	0
+爆屏	bào píng	0
+待转	dài zhuǎn	0
+俄剧	é jù	0
+套刻	tào kè	0
+灶盖	zào gài	0
+生断	shēng duàn	0
+百模大战	bǎi mó dà zhàn	0
+鬼宅	guǐ zhái	0
+黑障	hēi zhàng	0
+
+# 2026-12-01 新增：知乎热榜缺词（7 词）
+签判	qiān pàn	0
+雅化	yǎ huà	0
+初仕	chū shì	0
+应证	yīng zhèng	0
+恶邻	è lín	0
+按实	àn shí	0
+签书	qiān shū	0
+
+# 2026-12-02 新增：知乎热榜缺词（20 词）
+家师	jiā shī	0
+雷将	léi jiāng	0
+云粉	yún fěn	0
+下宾	xià bīn	0
+主墓	zhǔ mù	0
+主棺	zhǔ guān	0
+主椁	zhǔ guǒ	0
+四帝	sì dì	0
+墨滴	mò dī	0
+常存	cháng cún	0
+批站	pī zhàn	0
+报号	bào hào	0
+泵入	bèng rù	0
+漆箱	qī xiāng	0
+特请	tè qǐng	0
+独属	dú shǔ	0
+盗洞	dào dòng	0
+致渴	zhì kě	0
+闭户	bì hù	0
+防呆	fáng dāi	0
+
+# 2026-12-02 补录：用户指定（5 词）
+孙割	sūn gē	0
+混币器	hùn bì qì	0
+混币	hùn bì	0
+萌宝	méng bǎo	0
+细纲	xì gāng	0
+
+# 2026-12-02 新增：ethereum.org 中文站缺词（107 词）
+链下	liàn xià	0
+链外	liàn wài	0
+主网	zhǔ wǎng	0
+主链	zhǔ liàn	0
+父链	fù liàn	0
+根链	gēn liàn	0
+多链	duō liàn	0
+链头	liàn tóu	0
+叔块	shū kuài	0
+废块	fèi kuài	0
+出块	chū kuài	0
+逐块	zhú kuài	0
+双签	shuāng qiān	0
+盲签	máng qiān	0
+下溢	xià yì	0
+零层	líng céng	0
+卷叠	juǎn dié	0
+喂价	wèi jià	0
+模幂	mó mì	0
+元币	yuán bì	0
+标头	biāo tóu	0
+吉瓦	jí wǎ	0
+负碳	fù tàn	0
+跨层	kuà céng	0
+芬尼	fēn ní	0
+原像	yuán xiàng	0
+黑入	hēi rù	0
+端序	duān xù	0
+大端序	dà duān xù	0
+小端序	xiǎo duān xù	0
+说明符	shuō míng fú	0
+质押者	zhì yā zhě	0
+质押池	zhì yā chí	0
+梦幻体育	mèng huàn tǐ yù	0
+一层网络	yì céng wǎng luò	0
+独立质押	dú lì zhì yā	0
+联合质押	lián hé zhì yā	0
+跨链桥	kuà liàn qiáo	0
+包含列表	bāo hán liè biǎo	0
+分叉选择	fēn chà xuǎn zé	0
+提款地址	tí kuǎn dì zhǐ	0
+提款凭证	tí kuǎn píng zhèng	0
+提款密钥	tí kuǎn mì yào	0
+提款请求	tí kuǎn qǐng qiú	0
+抗审查性	kàng shěn chá xìng	0
+无须信任	wú xū xìn rèn	0
+欺诈证明	qī zhà zhèng míng	0
+密码短语	mì mǎ duǎn yǔ	0
+有效余额	yǒu xiào yú é	0
+见证数据	jiàn zhèng shù jù	0
+默克尔树	mò kè ěr shù	0
+授权额度	shòu quán é dù	0
+非同质化	fēi tóng zhì huà	0
+区块生产	qū kuài shēng chǎn	0
+斑点空间	bān diǎn kōng jiān	0
+权威证明	quán wēi zhèng míng	0
+归档节点	guī dàng jié diǎn	0
+信任假设	xìn rèn jiǎ shè	0
+弱主观性	ruò zhǔ guān xìng	0
+引导节点	yǐn dǎo jié diǎn	0
+沃克尔树	wò kè ěr shù	0
+诈骗代币	zhà piàn dài bì	0
+漏洞赏金	lòu dòng shǎng jīn	0
+隐形地址	yǐn xíng dì zhǐ	0
+外围合约	wài wéi hé yuē	0
+执行负载	zhí xíng fù zài	0
+费用市场	fèi yong shì chǎng	0
+怠工泄漏	dài gōng xiè lòu	0
+乐观汇总	lè guān huì zǒng	0
+攻击向量	gōng jī xiàng liàng	0
+边缘情况	biān yuán qíng kuàng	0
+无效化器	wú xiào huà qì	0
+社交图谱	shè jiāo tú pǔ	0
+恢复短语	huī fù duǎn yǔ	0
+双重支付	shuāng chóng zhī fù	0
+状态过期	zhuàng tài guò qī	0
+女巫攻击	nǚ wū gōng jī	0
+碳信用额	tàn xìn yòng é	0
+瞬态存储	shùn tài cún chǔ	0
+钻石模式	zuàn shí mó shì	0
+广义索引	guǎng yì suǒ yǐn	0
+流言传播	liú yán chuán bō	0
+事前重组	shì qián chóng zǔ	0
+事后重组	shì hòu chóng zǔ	0
+雪崩攻击	xuě bēng gōng jī	0
+跳转目标	tiào zhuǎn mù biāo	0
+去信任化	qù xìn rèn huà	0
+丹克分片	dān kè fēn piàn	0
+登昆升级	dēng kūn shēng jí	0
+伦敦升级	lún dūn shēng jí	0
+箭形冰川	jiàn xíng bīng chuān	0
+缪尔冰川	miù ěr bīng chuān	0
+佩克特拉	pèi kè tè lā	0
+弗萨卡	fú sà kǎ	0
+登昆	dēng kūn	0
+德内布	dé nèi bù	0
+尤尼斯瓦普	yóu ní sī wǎ pǔ	0
+切恩林克	qiè ēn lín kè	0
+埃基德纳	āi jī dé nà	0
+莱特豪斯	lái tè háo sī	0
+尼姆巴斯	ní mǔ bā sī	0
+普莱斯姆	pǔ lái sī mǔ	0
+洛德斯塔	luò dé sī tǎ	0
+泰库	tài kù	0
+贝苏	bèi sū	0
+埃里贡	āi lǐ gòng	0
+奈瑟曼德	nài sè màn dé	0
+
+# 2026-12-02 补录：用户指定（2 词）
+多签	duō qiān	0
+小端	xiǎo duān	0
+
+# 2026-12-03 新增：知乎热词（7 词）
+结球期	jié qiú qī	0
+营养体	yíng yǎng tǐ	0
+书末	shū mò	0
+双班	shuāng bān	0
+后斗	hòu dòu	0
+后锁	hòu suǒ	0
+迪子	dí zǐ	0
+
+# 2026-12-03 补录：用户指定（1 词）
+蓝牌	lán pái	0
+
+# 2026-12-04 新增：知乎热榜缺词（12 词）
+渤健	bó jiàn	0
+梯瓦	tī wǎ	0
+美光	měi guāng	0
+神帖	shén tiē	0
+明算科	míng suàn kē	0
+楼王	lóu wáng	0
+朝方	cháo fāng	0
+电压钳	diàn yā qián	0
+垫图	diàn tú	0
+追视	zhuī shì	0
+撞图	zhuàng tú	0
+俄叙	é xù	0
+
+# 2026-12-05 新增：知乎热榜缺词（8 词）
+阳神	yáng shén	0
+家马	jiā mǎ	0
+厌童	yàn tóng	0
+涉核	shè hé	0
+首堆	shǒu duī	0
+拖期	tuō qī	0
+森永	sēn yǒng	0
+后蹄	hòu tí	0
+
+# 2026-12-05 新增：知乎热榜缺词（5 词）
+土铳	tǔ chòng	0
+炸膛	zhà táng	0
+爆座	bào zuò	0
+神锤	shén chuí	0
+全司	quán sī	0
+
+# 2026-12-05 新增：腾讯词库清理（404 词）
+专业书籍	zhuān yè shū jí	0
+串并口	chuàn bìng kǒu	0
+乌桕树	wū jiù shù	0
+交易类型	jiāo yì lèi xíng	0
+产品代理	chǎn pǐn dài lǐ	0
+产品品质	chǎn pǐn pǐn zhì	0
+产品型号	chǎn pǐn xíng hào	0
+产品描述	chǎn pǐn miáo shù	0
+产品目录	chǎn pǐn mù lù	0
+产品类别	chǎn pǐn lèi bié	0
+代建制	dài jiàn zhì	0
+企业目录	qǐ yè mù lù	0
+作业点	zuò yè diǎn	0
+作家列表	zuò jiā liè biǎo	0
+供应器	gōng yìng qì	0
+供气站	gōng qì zhàn	0
+保温套	bǎo wēn tào	0
+信号楼	xìn hào lóu	0
+储气库	chǔ qì kù	0
+储集层	chǔ jí céng	0
+偶合器	ǒu hé qì	0
+光致溶血	guāng zhì róng xuè	0
+党员意识	dǎng yuán yì shí	0
+党员素质	dǎng yuán sù zhì	0
+公寓床	gōng yù chuáng	0
+养鱼户	yǎng yú hù	0
+再侵染	zài qīn rǎn	0
+写作方法	xiě zuò fāng fǎ	0
+农林牧业	nóng lín mù yè	0
+冬油菜	dōng yóu cài	0
+冲片机	chōng piàn jī	0
+冷冲压	lěng chòng yā	0
+减速马达	jiǎn sù mǎ dá	0
+凝汽式	níng qì shì	0
+刑事侦察	xíng shì zhēn chá	0
+列车信息	liè chē xìn xī	0
+制动阀	zhì dòng fá	0
+刮粪机	guā fèn jī	0
+加油器	jiā yóu qì	0
+动力站	dòng lì zhàn	0
+包缝机	bāo fèng jī	0
+化工填料	huà gōng tián liào	0
+卡他性	kǎ tā xìng	0
+印染机械	yìn rǎn jī xiè	0
+卷烟机	juǎn yān jī	0
+历史书籍	lì shǐ shū jí	0
+历史教案	lì shǐ jiào àn	0
+历史论文	lì shǐ lùn wén	0
+厚薄规	hòu báo guī	0
+原油分析	yuán yóu fēn xī	0
+双钢轮	shuāng gāng lún	0
+双面绒	shuāng miàn róng	0
+反应类型	fǎn yìng lèi xíng	0
+反应罐	fǎn yìng guàn	0
+发光粉	fā guāng fěn	0
+发射结	fā shè jié	0
+发热板	fā rè bǎn	0
+可焊性	kě hàn xìng	0
+号子声	hào zi shēng	0
+合成照	hé chéng zhào	0
+合金刀具	hé jīn dāo jù	0
+吊装带	diào zhuāng dài	0
+吱吱响声	zī zī xiǎng shēng	0
+吸入压力	xī rù yā lì	0
+吸水机	xī shuǐ jī	0
+吹氧管	chuī yǎng guǎn	0
+品牌策略	pǐn pái cè lüè	0
+品牌设计	pǐn pái shè jì	0
+商务师	shāng wù shī	0
+商标纸	shāng biāo zhǐ	0
+喷射性	pēn shè xìng	0
+回流阀	huí liú fá	0
+回转台	huí zhuǎn tái	0
+国际护士节	guó jì hù shì jié	0
+圆筒筛	yuán tǒng shāi	0
+圆跳动	yuán tiào dòng	0
+圆锯片	yuán jù piàn	0
+土工膜	tǔ gōng mó	0
+城市更新	chéng shì gēng xīn	0
+培养料	péi yǎng liào	0
+塑胶产品	sù jiāo chǎn pǐn	0
+增压风机	zēng yā fēng jī	0
+壁纸漆	bì zhǐ qī	0
+复制技术	fù zhì jì shù	0
+复卷机	fù juǎn jī	0
+复合袋	fù hé dài	0
+复式票	fù shì piào	0
+复膜机	fù mó jī	0
+大输液	dà shū yè	0
+大口井	dà kǒu jǐng	0
+大接访	dà jiē fǎng	0
+天元赛	tiān yuán sài	0
+夹轨器	jiā guǐ qì	0
+学生奶	xué shēng nǎi	0
+安全柜	ān quán guì	0
+安全栅	ān quán zhà	0
+定影膜	dìng yǐng mó	0
+宽屏版	kuān píng bǎn	0
+密集架	mì jí jià	0
+封切机	fēng qiè jī	0
+屋顶风机	wū dǐng fēng jī	0
+属性数据	shǔ xìng shù jù	0
+工业统计	gōng yè tǒng jì	0
+工程装饰	gōng chéng zhuāng shì	0
+工艺美术家	gōng yì měi shù jiā	0
+带锯床	dài jù chuáng	0
+干热岩	gān rè yán	0
+干燥塔	gān zào tǎ	0
+干腐病	gān fǔ bìng	0
+平台车	píng tái chē	0
+并条机	bìng tiáo jī	0
+广告装饰	guǎng gào zhuāng shì	0
+广告设备	guǎng gào shè bèi	0
+庭荫树	tíng yīn shù	0
+建材机械	jiàn cái jī xiè	0
+开炼机	kāi liàn jī	0
+开门机	kāi mén jī	0
+引纸绳	yǐn zhǐ shéng	0
+弥雾机	mí wù jī	0
+彩印包装	cǎi yìn bāo zhuāng	0
+彩涂卷	cǎi tú juǎn	0
+彩涂板	cǎi tú bǎn	0
+彩瓦机	cǎi wǎ jī	0
+彩绘机	cǎi huì jī	0
+彩色钢板	cǎi sè gāng bǎn	0
+影片资料	yǐng piàn zī liào	0
+悄悄儿	qiāo qiāo ér	0
+成才观	chéng cái guān	0
+成熟酶	chéng shú méi	0
+房管员	fáng guǎn yuán	0
+手挽袋	shǒu wǎn dài	0
+手术过程	shǒu shù guò chéng	0
+手绘鞋	shǒu huì xié	0
+打井队	dǎ jǐng duì	0
+打桩船	dǎ zhuāng chuán	0
+扶助金	fú zhù jīn	0
+技术资格	jì shù zī gé	0
+抓钢机	zhuā gāng jī	0
+护理专科	hù lǐ zhuān kē	0
+护理职业	hù lǐ zhí yè	0
+报告文学集	bào gào wén xué jí	0
+抽屉锁	chōu ti suǒ	0
+拆包机	chāi bāo jī	0
+拘禁罪	jū jìn zuì	0
+挂瓦条	guà wǎ tiáo	0
+挤压加工	jǐ yā jiā gōng	0
+挤奶机	jǐ nǎi jī	0
+振动磨	zhèn dòng mó	0
+振捣器	zhèn dǎo qì	0
+捐资助教	juān zī zhù jiào	0
+排列三	pái liè sān	0
+排列五	pái liè wǔ	0
+排水器	pái shuǐ qì	0
+排队机	pái duì jī	0
+探亲流	tàn qīn liú	0
+接口方式	jiē kǒu fāng shì	0
+接吻鱼	jiē wěn yú	0
+控制目标	kòng zhì mù biāo	0
+描述语言	miáo shù yǔ yán	0
+援助团	yuán zhù tuán	0
+摇摆式	yáo bǎi shì	0
+收获机	shōu huò jī	0
+收费机	shōu fèi jī	0
+政治论文	zhèng zhì lùn wén	0
+救护队员	jiù hù duì yuán	0
+教学信息	jiào xué xìn xī	0
+教学要求	jiào xué yāo qiú	0
+教育网络	jiào yù wǎng luò	0
+数学论文	shù xué lùn wén	0
+数控铣	shù kòng xǐ	0
+整体面层	zhěng tǐ miàn céng	0
+文化礼品	wén huà lǐ pǐn	0
+文字广告	wén zì guǎng gào	0
+文字描述	wén zì miáo shù	0
+文字效果	wén zì xiào guǒ	0
+文章生成	wén zhāng shēng chéng	0
+断电器	duàn diàn qì	0
+新力军	xīn lì jūn	0
+新论断	xīn lùn duàn	0
+新攻势	xīn gōng shì	0
+旅客通道	lǚ kè tōng dào	0
+旅游包	lǚ yóu bāo	0
+旋涡泵	xuán wō bèng	0
+无焊缝	wú hàn fèng	0
+无车日	wú chē rì	0
+日灼病	rì zhuó bìng	0
+日用玻璃	rì yòng bō li	0
+服务器资源	fú wù qì zī yuán	0
+服务室	fú wù shì	0
+木炭机	mù tàn jī	0
+未成年工	wèi chéng nián gōng	0
+本科文化	běn kē wén huà	0
+本科课程	běn kē kè chéng	0
+机修钳工	jī xiū qián gōng	0
+机螺钉	jī luó dīng	0
+杀菌锅	shā jūn guō	0
+杂色蛤	zá sè há	0
+杜仲茶	dù zhòng chá	0
+松明子	sōng míng zǐ	0
+松鹤图	sōng hè tú	0
+林木业	lín mù yè	0
+柿子皮	shì zi pí	0
+标准源	biāo zhǔn yuán	0
+核心点	hé xīn diǎn	0
+树脂砂	shù zhī shā	0
+棉帐篷	mián zhàng péng	0
+橡胶配件	xiàng jiāo pèi jiàn	0
+次级绕组	cì jí rào zǔ	0
+毛驴车	máo lǘ chē	0
+民用气	mín yòng qì	0
+气体设备	qì tǐ shè bèi	0
+气象仪	qì xiàng yí	0
+氟碳漆	fú tàn qī	0
+水利科学	shuǐ lì kē xué	0
+水家电	shuǐ jiā diàn	0
+水暖配件	shuǐ nuǎn pèi jiàn	0
+水泥机械	shuǐ ní jī xiè	0
+汽车塑料	qì chē sù liào	0
+沉沙池	chén shā chí	0
+沥青泵	lì qīng bèng	0
+泌乳期	mì rǔ qī	0
+注塑级	zhù sù jí	0
+注油孔	zhù yóu kǒng	0
+浇注料	jiāo zhù liào	0
+测定器	cè dìng qì	0
+测试状态	cè shì zhuàng tài	0
+测试项目	cè shì xiàng mù	0
+涌水量	yǒng shuǐ liàng	0
+混合血清	hùn hé xuè qīng	0
+混合阀	hùn hé fá	0
+清净剂	qīng jìng jì	0
+渗水量	shèn shuǐ liàng	0
+游览点	yóu lǎn diǎn	0
+湿气流	shī qì liú	0
+溶洞群	róng dòng qún	0
+滑子菇	huá zǐ gū	0
+灰砂砖	huī shā zhuān	0
+炼胶机	liàn jiāo jī	0
+热力设备	rè lì shè bèi	0
+热挤压	rè jǐ yā	0
+热油循环	rè yóu xún huán	0
+热能设备	rè néng shè bèi	0
+热风幕	rè fēng mù	0
+焊接式	hàn jiē shì	0
+焙烧炉	bèi shāo lú	0
+焦宝石	jiāo bǎo shí	0
+煅烧炉	duàn shāo lú	0
+煤末子	méi mò zi	0
+熟不拘礼	shú bù jū lǐ	0
+爪蟾肽	zhǎo chán tài	0
+片状材料	piàn zhuàng cái liào	0
+特效代码	tè xiào dài mǎ	0
+甘菊花	gān jú huā	0
+甘露水	gān lù shuǐ	0
+生日花	shēng rì huā	0
+甲醇溶液	jiǎ chún róng yè	0
+电力通信	diàn lì tōng xìn	0
+电动滚筒	diàn dòng gǔn tǒng	0
+电子制品	diàn zǐ zhì pǐn	0
+电子工具	diàn zǐ gōng jù	0
+电子礼炮	diàn zǐ lǐ pào	0
+电工机械	diàn gōng jī xiè	0
+电感式	diàn gǎn shì	0
+电机车	diàn jī chē	0
+电机配件	diàn jī pèi jiàn	0
+电渣焊	diàn zhā hàn	0
+电源层	diàn yuán céng	0
+电站设备	diàn zhàn shè bèi	0
+电缆设备	diàn lǎn shè bèi	0
+电脑线	diàn nǎo xiàn	0
+电脑设计	diàn nǎo shè jì	0
+电解车间	diàn jiě chē jiān	0
+电讯器材	diàn xùn qì cái	0
+电阻炉	diàn zǔ lú	0
+疏散出口	shū sàn chū kǒu	0
+病毒信息	bìng dú xìn xī	0
+登山节	dēng shān jié	0
+白三叶	bái sān yè	0
+白枕鹤	bái zhěn hè	0
+百米桩	bǎi mǐ zhuāng	0
+皮革化工	pí gé huà gōng	0
+皮革机械	pí gé jī xiè	0
+相溶性	xiāng róng xìng	0
+真空设备	zhēn kōng shè bèi	0
+督察室	dū chá shì	0
+石材制品	shí cái zhì pǐn	0
+硅微粉	guī wēi fěn	0
+磁电式	cí diàn shì	0
+禁飞令	jìn fēi lìng	0
+科学教案	kē xué jiào àn	0
+空气幕	kōng qì mù	0
+空间信息	kōng jiān xìn xī	0
+空间组成	kōng jiān zǔ chéng	0
+立功喜报	lì gōng xǐ bào	0
+站台雨棚	zhàn tái yǔ péng	0
+策略管理	cè lüè guǎn lǐ	0
+管理卡	guǎn lǐ kǎ	0
+管理对象	guǎn lǐ duì xiàng	0
+管道配件	guǎn dào pèi jiàn	0
+类型信息	lèi xíng xìn xī	0
+粉末涂料	fěn mò tú liào	0
+粗滤器	cū lǜ qì	0
+粮油机械	liáng yóu jī xiè	0
+纺织器材	fǎng zhī qì cái	0
+线号机	xiàn hào jī	0
+组分分析	zǔ fèn fēn xī	0
+结构限制	jié gòu xiàn zhì	0
+绝对运动	jué duì yùn dòng	0
+缓释肥料	huǎn shì féi liào	0
+耐火泥	nài huǒ ní	0
+耐磨钢	nài mó gāng	0
+聚光器	jù guāng qì	0
+胶粘带	jiāo zhān dài	0
+膨胀节	péng zhàng jié	0
+自熄性	zì xī xìng	0
+艺术专科	yì shù zhuān kē	0
+艺术瓷	yì shù cí	0
+节气表	jié qì biǎo	0
+苦荞麦	kǔ qiáo mài	0
+苦麻菜	kǔ má cài	0
+英语教材	yīng yǔ jiào cái	0
+英语论文	yīng yǔ lùn wén	0
+药包材	yào bāo cái	0
+荷兰菊	hé lán jú	0
+莲座期	lián zuò qī	0
+营养枝	yíng yǎng zhī	0
+葡萄节	pú tao jié	0
+薄壁菌	báo bì jūn	0
+薄片形	báo piàn xíng	0
+薄膜袋	báo mó dài	0
+薄隔板	báo gé bǎn	0
+血枯病	xuè kū bìng	0
+血浆车	xuè jiāng chē	0
+血统工人	xuè tǒng gōng rén	0
+裁剪机	cái jiǎn jī	0
+装饰玻璃	zhuāng shì bō li	0
+解酒茶	jiě jiǔ chá	0
+计算环境	jì suàn huán jìng	0
+计算资源	jì suàn zī yuán	0
+认股证	rèn gǔ zhèng	0
+记录时间	jì lù shí jiān	0
+设备设计	shè bèi shè jì	0
+访问信息	fǎng wèn xìn xī	0
+课程管理	kè chéng guǎn lǐ	0
+购买过程	gòu mǎi guò chéng	0
+贯流式	guàn liú shì	0
+贵宾票	guì bīn piào	0
+资助款	zī zhù kuǎn	0
+跳舞草	tiào wǔ cǎo	0
+跳跳床	tiào tiào chuáng	0
+车票价	chē piào jià	0
+车载台	chē zài tái	0
+轮纹病	lún wén bìng	0
+输送泵	shū sòng bèng	0
+达克罗	dá kè luó	0
+连接结构	lián jiē jié gòu	0
+速测仪	sù cè yí	0
+速生柳	sù shēng liǔ	0
+道路灯	dào lù dēng	0
+配线箱	pèi xiàn xiāng	0
+采购师	cǎi gòu shī	0
+金属产品	jīn shǔ chǎn pǐn	0
+金星奖	jīn xīng jiǎng	0
+金色花	jīn sè huā	0
+金针虫	jīn zhēn chóng	0
+金银木	jīn yín mù	0
+针刺毡	zhēn cì zhān	0
+针织纱	zhēn zhī shā	0
+钻井工程	zuàn jǐng gōng chéng	0
+钻铣床	zuàn xǐ chuáng	0
+钾血症	jiǎ xuè zhèng	0
+铜板纸	tóng bǎn zhǐ	0
+铣刨机	xǐ páo jī	0
+银粉漆	yín fěn qī	0
+铸锻件	zhù duàn jiàn	0
+销货单	xiāo huò dān	0
+锦纶丝	jǐn lún sī	0
+镂空雕	lòu kōng diāo	0
+防火剂	fáng huǒ jì	0
+防火堤	fáng huǒ dī	0
+防火层	fáng huǒ céng	0
+防爆设备	fáng bào shè bèi	0
+阻力点	zǔ lì diǎn	0
+除铁器	chú tiě qì	0
+陶瓷封装	táo cí fēng zhuāng	0
+陶瓷球	táo cí qiú	0
+隆胸术	lóng xiōng shù	0
+障碍灯	zhàng ài dēng	0
+难民所	nàn mín suǒ	0
+集气站	jí qì zhàn	0
+雷击火	léi jī huǒ	0
+零时许	líng shí xǔ	0
+青釉瓷器	qīng yòu cí qì	0
+项目风险	xiàng mù fēng xiǎn	0
+风景树	fēng jǐng shù	0
+风格特征	fēng gé tè zhēng	0
+饮料机械	yǐn liào jī xiè	0
+饱和器	bǎo hé qì	0
+高压硅堆	gāo yā guī duī	0
+鬼子姜	guǐ zi jiāng	0
+麻花钻	má huā zuān	0
+黄水疮	huáng shuǐ chuāng	0
+黄金梨	huáng jīn lí	0
+黄金槐	huáng jīn huái	0
+
+# 2026-12-05 新增：腾讯词库清理（技术词及常见站点 141 词）
+专业厂	zhuān yè chǎng	0
+专用箱	zhuān yòng xiāng	0
+中文舞曲	zhōng wén wǔ qǔ	0
+中青班	zhōng qīng bān	0
+互联网内容	hù lián wǎng nèi róng	0
+产加销	chǎn jiā xiāo	0
+人像卡	rén xiàng kǎ	0
+促销服	cù xiāo fú	0
+分析测试	fēn xī cè shì	0
+创意作品	chuàng yì zuò pǐn	0
+功能属性	gōng néng shǔ xìng	0
+双学双比	shuāng xué shuāng bǐ	0
+周边产品	zhōu biān chǎn pǐn	0
+唐山陶瓷	táng shān táo cí	0
+商业空间	shāng yè kōng jiān	0
+图标工具	tú biāo gōng jù	0
+塑料市场	sù liào shì chǎng	0
+外汇新闻	wài huì xīn wén	0
+外资来源	wài zī lái yuán	0
+女性手机	nǚ xìng shǒu jī	0
+学习性	xué xí xìng	0
+寒露风	hán lù fēng	0
+尼龙管	ní lóng guǎn	0
+巡更机	xún gēng jī	0
+建交国	jiàn jiāo guó	0
+心腹爪牙	xīn fù zhǎo yá	0
+慢走丝	màn zǒu sī	0
+收市报	shōu shì bào	0
+机要处	jī yào chù	0
+条幅机	tiáo fú jī	0
+汽车精品	qì chē jīng pǐn	0
+沈阳房产	shěn yáng fáng chǎn	0
+消防船	xiāo fáng chuán	0
+涤纶纱	dí lún shā	0
+环境设备	huán jìng shè bèi	0
+环湖赛	huán hú sài	0
+玻璃产品	bō li chǎn pǐn	0
+玻璃设备	bō li shè bèi	0
+电子型	diàn zǐ xíng	0
+监狱检察	jiān yù jiǎn chá	0
+直罗镇战役	zhí luó zhèn zhàn yì	0
+礼品玩具	lǐ pǐn wán jù	0
+礼赠品	lǐ zèng pǐn	0
+职业服	zhí yè fú	0
+肤轻松	fū qīng sōng	0
+舞蹈节	wǔ dǎo jié	0
+英文舞曲	yīng wén wǔ qǔ	0
+蒋氏家族	jiǎng shì jiā zú	0
+观赏鸽	guān shǎng gē	0
+计算机领域	jì suàn jī lǐng yù	0
+语文版	yǔ wén bǎn	0
+贫困帽子	pín kùn mào zi	0
+轻生女	qīng shēng nǚ	0
+防务展	fáng wù zhǎn	0
+预聚物	yù jù wù	0
+领导品牌	lǐng dǎo pǐn pái	0
+高档礼品	gāo dàng lǐ pǐn	0
+鸽子花	gē zi huā	0
+龙血玄黄	lóng xuè xuán huáng	0
+龙血凤髓	lóng xuè fèng suǐ	0
+血风肉雨	xuè fēng ròu yǔ	0
+天同星	tiān tóng xīng	0
+大福晋	dà fú jìn	0
+热力管网	rè lì guǎn wǎng	0
+供暖管网	gòng nuǎn guǎn wǎng	0
+蜂窝移动通信网	fēng wō yí dòng tōng xìn wǎng	0
+初效过滤网	chū xiào guò lǜ wǎng	0
+边坡防护网	biān pō fáng hù wǎng	0
+千兆位以太网	qiān zhào wèi yǐ tài wǎng	0
+智能微网	zhì néng wēi wǎng	0
+智能微电网	zhì néng wēi diàn wǎng	0
+二次滤网	èr cì lǜ wǎng	0
+二次管网	èr cì guǎn wǎng	0
+消防管网	xiāo fáng guǎn wǎng	0
+综合管网	zōng hé guǎn wǎng	0
+输水管网	shū shuǐ guǎn wǎng	0
+雨污管网	yǔ wū guǎn wǎng	0
+集中供热管网	jí zhōng gōng rè guǎn wǎng	0
+市政供水管网	shì zhèng gōng shuǐ guǎn wǎng	0
+老旧管网	lǎo jiù guǎn wǎng	0
+截污管网	jié wū guǎn wǎng	0
+庭院管网	tíng yuàn guǎn wǎng	0
+区域路网	qū yù lù wǎng	0
+支路网	zhī lù wǎng	0
+主干路网	zhǔ gàn lù wǎng	0
+主管网	zhǔ guǎn wǎng	0
+干线路网	gàn xiàn lù wǎng	0
+全路网	quán lù wǎng	0
+农村路网	nóng cūn lù wǎng	0
+周边路网	zhōu biān lù wǎng	0
+城区路网	chéng qū lù wǎng	0
+片区路网	piàn qū lù wǎng	0
+骨干路网	gǔ gàn lù wǎng	0
+骨架路网	gǔ jià lù wǎng	0
+城际铁路网	chéng jì tiě lù wǎng	0
+快速铁路网	kuài sù tiě lù wǎng	0
+体育围网	tǐ yù wéi wǎng	0
+球场围网	qiú chǎng wéi wǎng	0
+篮球场围网	lán qiú chǎng wéi wǎng	0
+足球场围网	zú qiú chǎng wéi wǎng	0
+网球场围网	wǎng qiú chǎng wéi wǎng	0
+羽毛球场围网	yǔ máo qiú chǎng wéi wǎng	0
+排球场围网	pái qiú chǎng wéi wǎng	0
+运动场围网	yùn dòng chǎng wéi wǎng	0
+钢丝绳网	gāng sī shéng wǎng	0
+不锈钢丝网	bú xiù gāng sī wǎng	0
+不锈钢筛网	bú xiù gāng shāi wǎng	0
+不锈钢绳网	bú xiù gāng shéng wǎng	0
+金属筛网	jīn shǔ shāi wǎng	0
+锰钢筛网	měng gāng shāi wǎng	0
+镀锌钢丝网	dù xīn gāng sī wǎng	0
+焊接钢丝网	hàn jiē gāng sī wǎng	0
+外墙钢丝网	wài qiáng gāng sī wǎng	0
+防裂钢丝网	fáng liè gāng sī wǎng	0
+振动筛网	zhèn dòng shāi wǎng	0
+振动筛筛网	zhèn dòng shāi shāi wǎng	0
+气液过滤网	qì yè guò lǜ wǎng	0
+汽液过滤网	qì yè guò lǜ wǎng	0
+血液滤网	xuè yè lǜ wǎng	0
+矿筛网	kuàng shāi wǎng	0
+柔性防护网	róu xìng fáng hù wǎng	0
+主动防护网	zhǔ dòng fáng hù wǎng	0
+被动防护网	bèi dòng fáng hù wǎng	0
+主动边坡防护网	zhǔ dòng biān pō fáng hù wǎng	0
+被动边坡防护网	bèi dòng biān pō fáng hù wǎng	0
+菱形边坡防护网	líng xíng biān pō fáng hù wǎng	0
+爬架防护网	pá jià fáng hù wǎng	0
+电梯物联网	diàn tī wù lián wǎng	0
+消防物联网	xiāo fáng wù lián wǎng	0
+智慧消防物联网	zhì huì xiāo fáng wù lián wǎng	0
+配电物联网	pèi diàn wù lián wǎng	0
+天基物联网	tiān jī wù lián wǎng	0
+供应链物联网	gōng yìng liàn wù lián wǎng	0
+党建网	dǎng jiàn wǎng	0
+红网	hóng wǎng	0
+鲁网	lǔ wǎng	0
+水母网	shuǐ mǔ wǎng	0
+北京日报网	běi jīng rì bào wǎng	0
+工博会	gōng bó huì	0
+陶博会	táo bó huì	0
+体博会	tǐ bó huì	0
+
+# 2026-12-05 新增：腾讯词库清理（词条 69 词）
+中共中央台办	zhōng gòng zhōng yāng tái bàn	0
+中共中央纪委	zhōng gòng zhōng yāng jì wěi	0
+为泰党	wéi tài dǎng	0
+伸展台	shēn zhǎn tái	0
+倡棋杯	chàng qí bēi	0
+共青团中央书记处	gòng qīng tuán zhōng yāng shū jì chù	0
+北京市委教育工委	běi jīng shì wěi jiào yù gōng wěi	0
+南京路上好八连	nán jīng lù shàng hǎo bā lián	0
+变叶木	biàn yè mù	0
+可倾式	kě qīng shì	0
+哈尼人	hā ní rén	0
+四巫日	sì wū rì	0
+国民党中常委	guó mín dǎng zhōng cháng wěi	0
+大型软件	dà xíng ruǎn jiàn	0
+大自在天	dà zì zài tiān	0
+太瓦时	tài wǎ shí	0
+导光条	dǎo guāng tiáo	0
+抱鼓石	bào gǔ shí	0
+撒尼人	sā ní rén	0
+无锡市委	wú xī shì wěi	0
+欲界天	yù jiè tiān	0
+气控阀	qì kòng fá	0
+海扶刀	hǎi fú dāo	0
+爪脚兽	zhǎo jiǎo shòu	0
+猝倒病	cù dǎo bìng	0
+纯血种	chún xuè zhǒng	0
+纯质阳炎	chún zhì yáng yán	0
+美人草	měi rén cǎo	0
+美菱电器	měi líng diàn qì	0
+老挝人民革命党	lǎo wō rén mín gé mìng dǎng	0
+菲仕兰	fēi shì lán	0
+萨珊人	sà shān rén	0
+葡联杯	pú lián bēi	0
+裂腹鱼	liè fù yú	0
+西水股份	xī shuǐ gǔ fèn	0
+赶黄草	gǎn huáng cǎo	0
+输稿器	shū gǎo qì	0
+过货量	guò huò liàng	0
+野樱莓	yě yīng méi	0
+隔震层	gé zhèn céng	0
+鞍山人	ān shān rén	0
+风之刀	fēng zhī dāo	0
+横置式	héng zhì shì	0
+印海军	yìn hǎi jūn	0
+伏魔剑	fú mó jiàn	0
+扩繁场	kuò fán chǎng	0
+印空军	yìn kōng jūn	0
+南男北女	nán nán běi nǚ	0
+印陆军	yìn lù jūn	0
+正官格	zhèng guān gé	0
+鲁苏界	lǔ sū jiè	0
+茧居族	jiǎn jū zú	0
+极点五笔	jí diǎn wǔ bǐ	0
+幸福花	xìng fú huā	0
+张应力	zhāng yìng lì	0
+泵浦源	bèng pǔ yuán	0
+反莱猪	fǎn lái zhū	0
+坎高犬	kǎn gāo quǎn	0
+真姬菇	zhēn jī gū	0
+红凤菜	hóng fèng cài	0
+余仁生	yú rén shēng	0
+屏里狐	píng lǐ hú	0
+宗镜录	zōng jìng lù	0
+愿检尽检	yuàn jiǎn jìn jiǎn	0
+寿全斋	shòu quán zhāi	0
+北京翻译	běi jīng fān yì	0
+山丁子	shān dīng zi	0
+中国高科	zhōng guó gāo kē	0
+梅赛德	méi sài dé	0
+
+# 2026-12-06 新增：腾讯词库分词校验词（词条 26 词）
+东方公司	dōng fāng gōng sī	0
+个人艺术	gè rén yì shù	0
+产品图片	chǎn pǐn tú piàn	0
+产品软件	chǎn pǐn ruǎn jiàn	0
+仙魔录	xiān mó lù	0
+公司版权	gōng sī bǎn quán	0
+关于软件	guān yú ruǎn jiàn	0
+南方人才	nán fāng rén cái	0
+回收公司	huí shōu gōng sī	0
+安全软件	ān quán ruǎn jiàn	0
+宝来车	bǎo lái chē	0
+家具公司	jiā jù gōng sī	0
+小说作品	xiǎo shuō zuò pǐn	0
+手机软件	shǒu jī ruǎn jiàn	0
+测试软件	cè shì ruǎn jiàn	0
+漫威史	màn wēi shǐ	0
+瑞典公司	ruì diǎn gōng sī	0
+股票软件	gǔ piào ruǎn jiàn	0
+英国公司	yīng guó gōng sī	0
+视频产品	shì pín chǎn pǐn	0
+视频工具	shì pín gōng jù	0
+计算机相关	jì suàn jī xiāng guān	0
+软件世界	ruǎn jiàn shì jiè	0
+酵菌酸	jiào jūn suān	0
+阳上亢	yáng shàng kàng	0
+黄金世界	huáng jīn shì jiè	0
+
+# 2026-12-06 新增：知乎热榜缺词（8 词）
+弃疗	qì liáo	0
+楷化	kǎi huà	0
+流审	liú shěn	0
+离轴	lí zhóu	0
+紫波	zǐ bō	0
+纯雪	chún xuě	0
+扇飞	shàn fēi	0
+峰学蔚来	fēng xué wèi lái	0
+
+# 2026-12-07 新增：知乎热榜缺词（3 词）
+军采	jūn cǎi	0
+四川舰	sì chuān jiàn	0
+长鹰	cháng yīng	0
+
+# 2026-12-08 新增：知乎热榜缺词（12 词）
+高伙	gāo huǒ	0
+大所	dà suǒ	0
+抢座	qiǎng zuò	0
+食饭	shí fàn	0
+国台	guó tái	0
+国游	guó yóu	0
+成势	chéng shì	0
+收寄	shōu jì	0
+易普力	yì pǔ lì	0
+民爆	mín bào	0
+绕飞	rào fēi	0
+补看	bǔ kàn	0
+
+# 2026-12-09 新增：知乎热榜缺词（10 词）
+擦碰	cā pèng	0
+停供	tíng gōng	0
+初生叶	chū shēng yè	0
+受光	shòu guāng	0
+合食	hé shí	0
+洗茶	xǐ chá	0
+种间	zhǒng jiān	0
+车规	chē guī	0
+适坠性	shì zhuì xìng	0
+逐季	zhú jì	0
+
+# 2026-12-10 新增：知乎热榜缺词（4 词）
+包餐制	bāo cān zhì	0
+基药	jī yào	0
+三辞三让	sān cí sān ràng	0
+绿标	lǜ biāo	0
+
+# 2026-12-11 新增：知乎热榜缺词（8 词）
+老埃	lǎo āi	0
+老内	lǎo nèi	0
+胃袋	wèi dài	0
+逛展	guàng zhǎn	0
+上舰	shàng jiàn	0
+探馆	tàn guǎn	0
+挑图	tiǎo tú	0
+过脑	guò nǎo	0
+
+# 2026-12-12 新增：知乎热榜缺词（12 词）
+清图	qīng tú	0
+固排	gù pái	0
+响枪	xiǎng qiāng	0
+变菜	biàn cài	0
+造痕	zào hén	0
+上播	shàng bō	0
+两说	liǎng shuō	0
+伤眼	shāng yǎn	0
+构罪	gòu zuì	0
+起刑	qǐ xíng	0
+挖心	wā xīn	0
+恃靓行凶	shì liàng xíng xiōng	0
+
+# 2026-12-13 新增：知乎热榜缺词（7 词）
+全败	quán bài	0
+冻存	dòng cún	0
+貂儿	diāo ér	0
+中温菌	zhōng wēn jūn	0
+初平	chū píng	0
+护崽	hù zǎi	0
+跨州	kuà zhōu	0
+
+# 2026-12-13 补充：手动补词（5 词）
+聚合站	jù hé zhàn	0
+半残疾	bàn cán jí	0
+半残	bàn cán	0
+呛住	qiāng zhù	0
+呛住了	qiāng zhù le	0
+
+# 2026-12-14 新增：知乎热榜缺词（11 词）
+弗迪	fú dí	0
+政争	zhèng zhēng	0
+上收	shàng shōu	0
+抽引	chōu yǐn	0
+渗渠	shèn qú	0
+激桶	jī tǒng	0
+京钱	jīng qián	0
+倒锥壳水塔	dào zhuī ké shuǐ tǎ	0
+双蒸法	shuāng zhēng fǎ	0
+指增	zhǐ zēng	0
+掺半	chān bàn	0
+
+# 2026-12-15 新增：知乎热榜缺词（15 词）
+键合	jiàn hé	0
+园方	yuán fāng	0
+鸭群	yā qún	0
+幼螺	yòu luó	0
+持时	chí shí	0
+楔体	xiē tǐ	0
+磨花	mó huā	0
+稻鸭共作	dào yā gòng zuò	0
+穆黑	mù hēi	0
+脱锁	tuō suǒ	0
+训宠	xùn chǒng	0
+逆冲	nì chōng	0
+鞭梢	biān shāo	0
+日龄	rì líng	0
+抬笔	tái bǐ	0
+
+# 2026-12-16 新增：AIHOT 语料挖词（205 词）
+提示注入	tí shì zhù rù	0
+红队测试	hóng duì cè shì	0
+红队人员	hóng duì rén yuán	0
+红队演练	hóng duì yǎn liàn	0
+思维链	sī wéi liàn	0
+链式思维	liàn shì sī wéi	0
+链式推理	liàn shì tuī lǐ	0
+多步推理	duō bù tuī lǐ	0
+混合专家	hùn hé zhuān jiā	0
+路由专家	lù yóu zhuān jiā	0
+专家并行	zhuān jiā bìng xíng	0
+共享专家	gòng xiǎng zhuān jiā	0
+投机解码	tóu jī jiě mǎ	0
+推测解码	tuī cè jiě mǎ	0
+预填充	yù tián chōng	0
+预填充池	yù tián chōng chí	0
+预取	yù qǔ	0
+指令遵循	zhǐ lìng zūn xún	0
+指令跟随	zhǐ lìng gēn suí	0
+指令层级	zhǐ lìng céng jí	0
+指令微调	zhǐ lìng wēi tiáo	0
+奖励黑客	jiǎng lì hēi kè	0
+奖励作弊	jiǎng lì zuò bì	0
+奖励函数	jiǎng lì hán shù	0
+沙箱逃逸	shā xiāng táo yì	0
+沙箱隔离	shā xiāng gé lí	0
+深伪	shēn wěi	0
+越狱攻击	yuè yù gōng jī	0
+通用越狱	tōng yòng yuè yù	0
+注入防御	zhù rù fáng yù	0
+后门攻击	hòu mén gōng jī	0
+投毒样本	tóu dú yàng běn	0
+数据投毒	shù jù tóu dú	0
+蒸馏攻击	zhēng liú gōng jī	0
+模型蒸馏	mó xíng zhēng liú	0
+知识蒸馏	zhī shi zhēng liú	0
+监督微调	jiān dū wēi tiáo	0
+全量微调	quán liàng wēi tiáo	0
+中期训练	zhōng qī xùn liàn	0
+重训	chóng xùn	0
+灾难性遗忘	zāi nàn xìng yí wàng	0
+机器遗忘	jī qì yí wàng	0
+对齐审计	duì qí shěn jì	0
+对齐失败	duì qí shī bài	0
+对齐事故	duì qí shì gù	0
+安全对齐	ān quán duì qí	0
+失准报告	shī zhǔn bào gào	0
+失准事件	shī zhǔn shì jiàn	0
+失准监控	shī zhǔn jiān kòng	0
+审计博弈	shěn jì bó yì	0
+越权访问	yuè quán fǎng wèn	0
+最小权限	zuì xiǎo quán xiàn	0
+数据驻留	shù jù zhù liú	0
+数据飞轮	shù jù fēi lún	0
+凭据窃取	píng jù qiè qǔ	0
+侧信道	cè xìn dào	0
+内容溯源	nèi róng sù yuán	0
+文本水印	wén běn shuǐ yìn	0
+水印技术	shuǐ yìn jì shù	0
+评估器	píng gū qì	0
+评分器	píng fēn qì	0
+规划器	guī huà qì	0
+标注者	biāo zhù zhě	0
+子代理	zǐ dài lǐ	0
+子智能体	zǐ zhì néng tǐ	0
+自主代理	zì zhǔ dài lǐ	0
+编码代理	biān mǎ dài lǐ	0
+编程助手	biān chéng zhù shǒu	0
+工具调用	gōng jù diào yòng	0
+代码围栏	dài mǎ wéi lán	0
+斜杠命令	xié gàng mìng lìng	0
+函数签名	hán shù qiān míng	0
+上下文窗口	shàng xià wén chuāng kǒu	0
+长上下文	cháng shàng xià wén	0
+上下文腐化	shàng xià wén fǔ huà	0
+上下文长度	shàng xià wén cháng dù	0
+上下文压缩	shàng xià wén yā suō	0
+前缀缓存	qián zhuì huǎn cún	0
+缓存命中	huǎn cún mìng zhōng	0
+缓存读取	huǎn cún dú qǔ	0
+缓存过期	huǎn cún guò qī	0
+共享缓存	gòng xiǎng huǎn cún	0
+首字延迟	shǒu zì yán chí	0
+解码速度	jiě mǎ sù dù	0
+推理效率	tuī lǐ xiào lǜ	0
+推理栈	tuī lǐ zhàn	0
+推理强度	tuī lǐ qiáng dù	0
+推理档位	tuī lǐ dàng wèi	0
+推理框架	tuī lǐ kuàng jià	0
+约束解码	yuē shù jiě mǎ	0
+拒绝采样	jù jué cǎi yàng	0
+测试时计算	cè shì shí jì suàn	0
+推理时扩展	tuī lǐ shí kuò zhǎn	0
+长思考	cháng sī kǎo	0
+努力级别	nǔ lì jí bié	0
+长时程	cháng shí chéng	0
+长程任务	cháng chéng rèn wù	0
+跨会话	kuà huì huà	0
+跨端	kuà duān	0
+跨云	kuà yún	0
+周活	zhōu huó	0
+周活跃	zhōu huó yuè	0
+竞态	jìng tài	0
+逐位	zhú wèi	0
+秒级	miǎo jí	0
+去标识化	qù biāo zhì huà	0
+检索增强	jiǎn suǒ zēng qiáng	0
+向量搜索	xiàng liàng sōu suǒ	0
+向量检索	xiàng liàng jiǎn suǒ	0
+向量嵌入	xiàng liàng qiàn rù	0
+私测	sī cè	0
+持久记忆	chí jiǔ jì yì	0
+生产就绪	shēng chǎn jiù xù	0
+研究预览	yán jiū yù lǎn	0
+首帧	shǒu zhēn	0
+尾帧	wěi zhēn	0
+末帧	mò zhēn	0
+图生视频	tú shēng shì pín	0
+文生图	wén shēng tú	0
+视频生成	shì pín shēng chéng	0
+文生视频	wén shēng shì pín	0
+图生图	tú shēng tú	0
+文生语音	wén shēng yǔ yīn	0
+语音克隆	yǔ yīn kè lóng	0
+声音克隆	shēng yīn kè lóng	0
+唇形同步	chún xíng tóng bù	0
+口型同步	kǒu xíng tóng bù	0
+大语言模型	dà yǔ yán mó xíng	0
+开源模型	kāi yuán mó xíng	0
+闭源模型	bì yuán mó xíng	0
+前沿模型	qián yán mó xíng	0
+后训练	hòu xùn liàn	0
+模型权重	mó xíng quán zhòng	0
+多模态模型	duō mó tài mó xíng	0
+编码模型	biān mǎ mó xíng	0
+视频模型	shì pín mó xíng	0
+语音模型	yǔ yīn mó xíng	0
+音乐模型	yīn yuè mó xíng	0
+开源大模型	kāi yuán dà mó xíng	0
+基座模型	jī zuò mó xíng	0
+基模	jī mó	0
+世界模型	shì jiè mó xíng	0
+具身智能	jù shēn zhì néng	0
+扩散模型	kuò sàn mó xíng	0
+开放权重	kāi fàng quán zhòng	0
+开源权重	kāi yuán quán zhòng	0
+万亿参数	wàn yì cān shù	0
+活跃参数	huó yuè cān shù	0
+智能指数	zhì néng zhǐ shù	0
+线性注意力	xiàn xìng zhù yì lì	0
+稀疏注意力	xī shū zhù yì lì	0
+混合精度	hùn hé jīng dù	0
+张量并行	zhāng liàng bìng xíng	0
+流水线并行	liú shuǐ xiàn bìng xíng	0
+内核融合	nèi hé róng hé	0
+注意力头	zhù yì lì tóu	0
+前向传播	qián xiàng chuán bō	0
+激活探针	jī huó tàn zhēn	0
+消融实验	xiāo róng shí yàn	0
+幻觉率	huàn jué lǜ	0
+失败模式	shī bài mó shì	0
+知识工作	zhī shi gōng zuò	0
+知识截止	zhī shi jié zhǐ	0
+波次	bō cì	0
+增员	zēng yuán	0
+配水	pèi shuǐ	0
+嵌字	qiàn zì	0
+盲品	máng pǐn	0
+砖红	zhuān hóng	0
+暖光	nuǎn guāng	0
+脑暴	nǎo bào	0
+抽帧	chōu zhēn	0
+插桩	chā zhuāng	0
+锁页内存	suǒ yè nèi cún	0
+主机内存	zhǔ jī nèi cún	0
+主机存储	zhǔ jī cún chǔ	0
+显存占用	xiǎn cún zhàn yòng	0
+存内计算	cún nèi jì suàn	0
+限缩	xiàn suō	0
+回灌	huí guàn	0
+检入	jiǎn rù	0
+正类	zhèng lèi	0
+示教	shì jiào	0
+无袖带	wú xiù dài	0
+袖带	xiù dài	0
+万卡级	wàn kǎ jí	0
+弱到强	ruò dào qiáng	0
+马特廖什卡	mǎ tè liào shí kǎ	0
+湿实验室	shī shí yàn shì	0
+虚拟试穿	xū nǐ shì chuān	0
+私募配售	sī mù pèi shòu	0
+投前估值	tóu qián gū zhí	0
+循环融资	xún huán róng zī	0
+年化营收	nián huà yíng shōu	0
+年化收入	nián huà shōu rù	0
+软件工厂	ruǎn jiàn gōng chǎng	0
+网络靶场	wǎng luò bǎ chǎng	0
+监管俘获	jiān guǎn fú huò	0
+版权诉讼	bǎn quán sù sòng	0
+全息对偶	quán xī duì ǒu	0
+火山方舟	huǒ shān fāng zhōu	0
+腾讯元宝	téng xùn yuán bǎo	0
+硅基流动	guī jī liú dòng	0
+灵波	líng bō	0
+蚂蚁灵波	mǎ yǐ líng bō	0
+# 2026-12-17 新增：知乎热榜缺词（1 词）
+水分亏缺	shuǐ fèn kuī quē	0
+
+# 2026-12-17 新增：AIHOT 开放接口语料挖词（26 词）
+词错率	cí cuò lǜ	0
+高噪耳语	gāo zào ěr yǔ	0
+涉黄案	shè huáng àn	0
+稀宇科技	xī yǔ kē jì	0
+亚秒级	yà miǎo jí	0
+词级	cí jí	0
+裸片	luǒ piàn	0
+财季	cái jì	0
+归母	guī mǔ	0
+共置	gòng zhì	0
+矿商	kuàng shāng	0
+二改	èr gǎi	0
+声画	shēng huà	0
+首包	shǒu bāo	0
+日榜	rì bǎng	0
+削峰	xuē fēng	0
+长会话	cháng huì huà	0
+扩画	kuò huà	0
+蓝潮	lán cháo	0
+数据摄取	shù jù shè qǔ	0
+受限模式	shòu xiàn mó shì	0
+身份感知	shēn fèn gǎn zhī	0
+推理钩子	tuī lǐ gōu zi	0
+弹幕翻译	dàn mù fān yì	0
+禾赛	hé sài	0
+近失	jìn shī	0
+
+# 2026-12-17 补充：手动补词（5 词）
+对敲	duì qiāo	0
+扩列	kuò liè	0
+闻味	wén wèi	0
+闻闻味	wén wén wèi	0
+装糖	zhuāng táng	0
+
+# 2026-12-17 补充：手动补词（1 词）
+检疫区	jiǎn yì qū	0
+
+# 2026-12-18 新增：知乎热榜缺词（4 词）
+中系	zhōng xì	0
+保壳	bǎo ké	0
+铁锂	tiě lǐ	0
+伪人感	wěi rén gǎn	0
+
+# 2026-12-19 新增：知乎热榜缺词（7 词）
+弓网	gōng wǎng	0
+代账	dài zhàng	0
+博资	bó zī	0
+献替	xiàn tì	0
+词臣	cí chén	0
+界车	jiè chē	0
+班助	bān zhù	0
+
+# 2026-12-20 新增：知乎热榜缺词（25 词）
+借展	jiè zhǎn	0
+器身	qì shēn	0
+方尊	fāng zūn	0
+铸有	zhù yǒu	0
+串标	chuàn biāo	0
+全器	quán qì	0
+分铸法	fēn zhù fǎ	0
+判责	pàn zé	0
+彩釉陶	cǎi yòu táo	0
+残石	cán shí	0
+封断	fēng duàn	0
+蛇钮	shé niǔ	0
+表义	biǎo yì	0
+酒尊	jiǔ zūn	0
+陪标	péi biāo	0
+绘有	huì yǒu	0
+圈足	quān zú	0
+鼎身	dǐng shēn	0
+鼎腹	dǐng fù	0
+陶鹰鼎	táo yīng dǐng	0
+滇王之印	diān wáng zhī yìn	0
+琅琊刻石	láng yá kè shí	0
+利簋	lì guǐ	0
+妇好鸮尊	fù hǎo xiāo zūn	0
+纵目面具	zòng mù miàn jù	0
+
+# 2026-12-20 补充：币圈热词（1 词）
+貔貅币	pí xiū bì	0
+
+# 2026-12-21 新增：知乎热榜缺词（5 词）
+流率	liú lǜ	0
+失压	shī yā	0
+舱体	cāng tǐ	0
+阻塞状态	zǔ sè zhuàng tài	0
+私养	sī yǎng	0
+
+# 2026-12-22 新增：知乎热榜缺词（9 词）
+化骨水	huà gǔ shuǐ	0
+敌氟灵	dí fú líng	0
+桃农	táo nóng	0
+误饮	wù yǐn	0
+讲戏	jiǎng xì	0
+厮战	sī zhàn	0
+玩赖	wán lài	0
+机窗	jī chuāng	0
+验牌	yàn pái	0
+
+# 2026-12-23 新增：知乎热榜缺词（5 词）
+追觅	zhuī mì	0
+巡林	xún lín	0
+土卫一	tǔ wèi yī	0
+吻部	wěn bù	0
+老倌	lǎo guān	0
+
+# 2026-12-24 新增：知乎热榜缺词（8 词）
+停暖	tíng nuǎn	0
+尸臭	shī chòu	0
+热表	rè biǎo	0
+腐胺	fǔ àn	0
+劝婚	quàn hūn	0
+尸液	shī yè	0
+全卡	quán kǎ	0
+美奸	měi jiān	0
+
+# 2026-12-25 新增：知乎热榜缺词（7 词）
+落袋	luò dài	0
+送样	sòng yàng	0
+通倭	tōng wō	0
+短会	duǎn huì	0
+马血	mǎ xuè	0
+押错	yā cuò	0
+认亏	rèn kuī	0

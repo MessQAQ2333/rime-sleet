@@ -1,0 +1,21 @@
+# Rime dictionary
+# encoding: utf-8
+# Upstream: https://github.com/gaboolic/rime-frost/blob/master/cn_dicts_cell/media.dict.yaml (sha: 26606b4f5202)
+# Tone-annotated: Unicode diacritics via scripts/update_rime.py
+# 自媒体
+#
+---
+name: media
+version: "1.0"
+sort: by_weight
+use_preset_vocabulary: false
+...
+完读	wán dú	6
+完读率	wán dú lǜ	10
+完播	wán bō	31
+完播率	wán bō lǜ	100
+大神码字	dà shén mǎ zì	3
+橙瓜	chéng guā	33
+飞卢	fēi lú	229
+七猫	qī māo	45
+橙光	chéng guāng	538

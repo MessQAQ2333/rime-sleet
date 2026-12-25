@@ -1,0 +1,14 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 經濟學詞庫.
+#
+# Created by MessQAQ2333.
+#
+
+---
+name: economics
+version: "rolling"
+sort: by_weight
+...
+

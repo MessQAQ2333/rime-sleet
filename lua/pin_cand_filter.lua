@@ -72,7 +72,7 @@ function M.init(env)
     local set = {}
     for i = 0, list.size - 1 do
         local preedit, texts = list:get_value_at(i).value:match("([^\t]+)\t(.+)")
-        if #preedit > 0 and #texts > 0 then
+        if preedit and texts and #preedit > 0 and #texts > 0 then
             set[preedit:gsub(" ", "")] = true
         end
     end
@@ -107,7 +107,7 @@ function M.init(env)
     env.pin_cands = {}
     for i = 0, list.size - 1 do
         local preedit, texts = list:get_value_at(i).value:match("([^\t]+)\t(.+)")
-        if #preedit > 0 and #texts > 0 then
+        if preedit and texts and #preedit > 0 and #texts > 0 then
             -- 按照 " > " 或 " " 分割词汇
             local delimiter = "\0"
             if texts:find(" > ") then
@@ -141,7 +141,11 @@ function M.init(env)
                                 table.insert(env.pin_cands[p], text)
                             end
                         else
-                            env.pin_cands[p] = env.pin_cands[preedit_no_spaces]
+                            local copy = {}
+                            for _, t in ipairs(env.pin_cands[preedit_no_spaces]) do
+                                table.insert(copy, t)
+                            end
+                            env.pin_cands[p] = copy
                         end
                     end
                 end
@@ -154,8 +158,8 @@ function M.func(input, env)
     -- 当前输入框的 preedit，未经过方案 translator/preedit_format 转换
     -- 输入 nihaoshij 则为 nihaoshij，选择了「你好」后变成 你好shij
     local full_preedit = env.engine.context:get_preedit().text
-    -- 非汉字部分的 preedit，如 shij
-    local letter_only_preedit = string.gsub(full_preedit, "[^a-zA-Z]", "")
+    -- 非汉字部分的 preedit，如 shij（保留 ü）
+    local letter_only_preedit = full_preedit:gsub("ü", "\1"):gsub("[^a-zA-Z\1]", ""):gsub("\1", "ü")
 
     if env.pin_cands == nil or next(env.pin_cands) == nil or #letter_only_preedit == 0 then
         for cand in input:iter() do yield(cand) end
@@ -185,9 +189,14 @@ function M.func(input, env)
     local pined = {}  -- 提升的候选项
     local others = {} -- 其余候选项
     local pined_count = 0
+    local active_preedit = nil
 
     for cand in input:iter() do
         local preedit = cand.preedit:gsub(" ", "") -- 对比去掉空格的 cand.preedit
+        if active_preedit ~= nil and preedit ~= active_preedit then
+            table.insert(others, cand)
+            break
+        end
         local texts = env.pin_cands[preedit]
 
         if texts == nil then
@@ -200,15 +209,16 @@ function M.func(input, env)
             end
             break
         else
+            active_preedit = preedit
             -- 给 pined 几个空字符串占位元素，后面直接 pined[idx] = cand 确保 pined 与 texts 顺序一致
-            if #pined < #texts then
+            if #pined == 0 then
                 for _ = 1, #texts do
                     table.insert(pined, "")
                 end
             end
             -- 要置顶的放到 pined 中，其余的放到 others
             local idx = find_index(texts, cand.text)
-            if idx ~= 0 then
+            if idx ~= 0 and pined[idx] == "" then
                 pined[idx] = cand
                 pined_count = pined_count + 1
             else

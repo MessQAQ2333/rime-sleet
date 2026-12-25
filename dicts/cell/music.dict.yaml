@@ -1,0 +1,36 @@
+# Rime dictionary
+# encoding: utf-8
+# Upstream: https://github.com/gaboolic/rime-frost/blob/master/cn_dicts_cell/music.dict.yaml (sha: a1ee68344022)
+# Tone-annotated: Unicode diacritics via scripts/update_rime.py
+#
+# 音乐相关
+
+---
+name: music
+version: "1.0"
+sort: by_weight
+use_preset_vocabulary: false
+...
+点弦	diǎn xián	0
+琶音	pá yīn	359
+中央音	zhōng yāng yīn	0
+纯律	chún lǜ	266
+协和音程	xié hé yīn chéng	38
+不协和音程	bù xié hé yīn chéng	38
+无调性	wú diào xìng	197
+平行五度	píng xíng wǔ dù	13
+单调音乐	dān diào yīn yuè	0
+复调音乐	fù tiáo yīn lè	233
+复调	fù diào	840
+滑奏	huá zòu	9
+符头	fú tóu	35
+符干	fú gàn	48
+延音线	yán yīn xiàn	18
+连音线	lián yīn xiàn	19
+延音	yán yīn	198
+还原记号	huán yuán jì hào	7
+歌芮拉	gē ruì lā	18
+拿火	ná huǒ	148
+瑞声	ruì shēng	22
+打品	dǎ pǐn	158
+云宫迅音	yún gōng xùn yīn	4

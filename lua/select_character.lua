@@ -27,21 +27,29 @@ function select.func(key, env)
         local input = context.input
         local selected_candidate = context:get_selected_candidate()
         selected_candidate = selected_candidate and selected_candidate.text or input
+        if not selected_candidate or #selected_candidate == 0 then
+            return 2
+        end
 
         local selected_char = ""
         if (key:repr() == env.first_key) then
-            selected_char = selected_candidate:sub(1, utf8.offset(selected_candidate, 2) - 1)
+            local next_pos = utf8.offset(selected_candidate, 2)
+            selected_char = next_pos and selected_candidate:sub(1, next_pos - 1) or selected_candidate
         elseif (key:repr() == env.last_key) then
-            selected_char = selected_candidate:sub(utf8.offset(selected_candidate, -1))
+            local last_pos = utf8.offset(selected_candidate, -1)
+            selected_char = last_pos and selected_candidate:sub(last_pos) or selected_candidate
         else
             return 2
         end
 
         local commit_text = context:get_commit_text()
-        local _, end_pos = commit_text:find(selected_candidate)
+        local start_pos, end_pos = commit_text:find(selected_candidate, 1, true)
+        if not start_pos then
+            return 2
+        end
         local caret_pos = context.caret_pos
 
-        local part1 = commit_text:sub(1, end_pos):gsub(selected_candidate, selected_char)
+        local part1 = commit_text:sub(1, start_pos - 1) .. selected_char
         local part2 = commit_text:sub(end_pos + 1)
 
         engine:commit_text(part1)

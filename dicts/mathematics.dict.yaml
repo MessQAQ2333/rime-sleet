@@ -1,0 +1,14 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 數學詞庫.
+#
+# Created by MessQAQ2333.
+#
+
+---
+name: mathematics
+version: "rolling"
+sort: by_weight
+...
+

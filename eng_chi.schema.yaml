@@ -17,8 +17,7 @@ switches:
     states: [ 中文, 英文 ]
 
 engine:
-  filters:
-    # - uniquifier
+  filters: []
   processors:
     - ascii_composer
     - recognizer
@@ -65,4 +64,3 @@ key_binder:
 
 recognizer:
   import_preset: default
-

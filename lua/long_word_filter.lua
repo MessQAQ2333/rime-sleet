@@ -9,23 +9,23 @@ function M.init(env)
     -- 提升 count 个词语，插入到第 idx 个位置，默认 2、4。
     local config = env.engine.schema.config
     env.name_space = env.name_space:gsub("^*", "")
-    M.count = config:get_int(env.name_space .. "/count") or 2
-    M.idx = config:get_int(env.name_space .. "/idx") or 4
+    env.count = config:get_int(env.name_space .. "/count") or 2
+    env.idx = config:get_int(env.name_space .. "/idx") or 4
 end
 
-function M.func(input)
+function M.func(input, env)
     local l = {}
     local firstWordLength = 0 -- 记录第一个候选词的长度，提前的候选词至少要比第一个候选词长
     local done = 0         -- 记录筛选了多少个词条(只提升 count 个词的权重)
     local i = 1
     for cand in input:iter() do
-        local leng = utf8.len(cand.text)
+        local leng = utf8.len(cand.text) or 0
         -- 只以第一个候选项的长度作为参考
         if firstWordLength < 1 then
             firstWordLength = leng
         end
-        -- 不处理 M.idx 之前的候选项
-        if i < M.idx then
+        -- 不处理 env.idx 之前的候选项
+        if i < env.idx then
             i = i + 1
             yield(cand)
         -- 长词直接 yield，其余的放到 l 里
@@ -36,7 +36,7 @@ function M.func(input)
             done = done + 1
         end
         -- 找齐了或者 l 太大了，就不找了，一般前 50 个就够了
-        if done == M.count or #l > 50 then
+        if done == env.count or #l > 50 then
             break
         end
     end

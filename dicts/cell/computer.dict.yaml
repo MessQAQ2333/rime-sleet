@@ -1,0 +1,46 @@
+# Rime dictionary
+# encoding: utf-8
+# Upstream: https://github.com/gaboolic/rime-frost/blob/master/cn_dicts_cell/computer.dict.yaml (sha: 0a9592d65d3b)
+# Tone-annotated: Unicode diacritics via scripts/update_rime.py
+# 计算机 互联网相关
+#
+---
+name: computer
+version: "2024-07-19"
+sort: by_weight
+...
+入参	rù cān	50
+出参	chū cān	10
+强依赖	qiáng yī lài	26
+弱依赖	ruò yī lài	4
+发版	fā bǎn	109
+竞业	jìng yè	191
+父级目录	fù jí mù lù	0
+会邀	huì yāo	0
+主域名	zhǔ yù míng	21
+训练集	xùn liàn jí	1
+测试集	cè shì jí	1
+特判	tè pàn	4
+限频	xiàn pín	7
+系统会话	xì tǒng huì huà	1
+编程计划	biān chéng jì huà	1
+项目级	xiàng mù jí	1
+议价文件	yì jià wén jiàn	1
+废标	fèi biāo	15
+必传	bì chuán	50
+智谱	zhì pǔ	50
+深度求索	shēn dù qiú suǒ	50
+科大讯飞	kē dà xùn fēi	50
+百川智能	bǎi chuān zhì néng	50
+零一万物	líng yí wàn wù	30
+阶跃星辰	jiē yuè xīng chén	30
+面壁智能	miàn bì zhì néng	20
+生数科技	shēng shù kē jì	20
+旷视科技	kuàng shì kē jì	50
+商汤科技	shāng tāng kē jì	50
+拓竹	tuò zhú	50
+世界书	shì jiè shū	30
+全站加速	quán zhàn jiā sù	0
+全站客户端	quán zhàn kè hù duān	0
+全站导航	quán zhàn dǎo háng	0
+源站	yuán zhàn	20

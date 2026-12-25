@@ -1,5 +1,5 @@
 {
-	"name": "Simplified Chinese to MessTG Standard Traditional Chinese",
+	"name": "Simplified Chinese to MessTG Standard Traditional Chinese (SMTGTC / 䋣)",
 	"segmentation": {
 		"type": "mmseg",
 		"dict": {

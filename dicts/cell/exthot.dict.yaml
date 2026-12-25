@@ -1,0 +1,2096 @@
+# Rime dictionary
+# encoding: utf-8
+# Upstream: https://github.com/gaboolic/rime-frost/blob/master/cn_dicts_cell/exthot.dict.yaml (sha: d1a08842911f)
+# Tone-annotated: Unicode diacritics via scripts/update_rime.py
+#
+# ext 网络热词
+
+---
+name: exthot
+version: "1.0"
+sort: by_weight
+use_preset_vocabulary: true
+...
+阿贝贝	ā bèi bèi	17
+阿黛尔采访	ā dài ěr cǎi fǎng	0
+阿尔图罗	ā ěr tú luó	0
+阿拉梅	ā lā méi	0
+阿米诺斯	ā mǐ nuò sī	0
+阿其那	ā qí nà	3
+阿散	ā sàn	1
+埃安	āi ān	29
+爱哥的美女	ài gē de měi nǚ	0
+艾莲	ài lián	8
+爱意随风起	ài yì suí fēng qǐ	8
+按背	àn bèi	0
+暗河传	àn hé chuán	1
+暗区突围	àn qū tū wéi	1
+安三胖	ān sān pàng	1
+傲娇美	ào jiāo měi	0
+奥司他韦	ào sī tā wéi	130
+敖隐	áo yǐn	0
+八宝罗盘	bā bǎo luó pán	0
+八大局	bā dà jú	0
+八方来财	bā fāng lái cái	3
+吧唧托	bā jī tuō	1
+八升九	bā shēng jiǔ	3
+巴太	bā tài	1
+霸王茶姬	bà wáng chá jī	0
+霸王茶姬口令	bà wáng chá jī kǒu lìng	0
+白利群	bái lì qún	0
+百炼英雄	bǎi liàn yīng xióng	0
+百乔	bǎi qiáo	0
+白人饭	bái rén fàn	0
+白森	bái sēn	1
+白雾红尘	bái wù hóng chén	0
+柏源	bǎi yuán	0
+白云站	bái yún zhàn	0
+半生雪	bàn shēng xuě	1
+半贴	bàn tiē	5
+搬位	bān wèi	0
+班味	bān wèi	1
+半扎	bàn zhā	2
+帮布	bāng bù	0
+棒打鲜橙	bàng dǎ xiān chéng	2
+帮开	bāng kāi	6
+帮我助力一下	bāng wǒ zhù lì yí xià	0
+绑一下	bǎng yí xià	2
+绑玉	bǎng yù	0
+绑凿	bǎng záo	0
+报白	bào bái	19
+报吃	bào chī	0
+包单	bāo dān	1
+包的呀	bāo de yā	0
+爆点金币	bào diǎn jīn bì	0
+爆肚面	bào dǔ miàn	1
+宝怪	bǎo guài	0
+包过的	bāo guò de	0
+抱盒	bào hé	4
+暴击卡	bào jī kǎ	0
+报看	bào kàn	0
+包口	bāo kǒu	4
+宝了个贝	bǎo le gè bèi	0
+爆米花电影	bào mǐ huā diàn yǐng	248
+保姆级	bǎo mǔ jí	363
+爆条	bào tiáo	1
+爆笑了	bào xiào le	0
+抱一丝	bào yì sī	4
+包赢的	bāo yíng de	0
+煲珠公	bāo zhū gōng	0
+宝子们	bǎo zǐ men	292
+背刺我	bèi cì wǒ	0
+贝德美	bèi dé měi	0
+北队	běi duì	1
+贝洛伯格	bèi luò bó gé	0
+备赛	bèi sài	151
+悲伤剧情	bēi shāng jù qíng	0
+北夜	běi yè	0
+贝易	bèi yì	1
+备战席	bèi zhàn xí	1
+背着善宰跑	bēi zhe shàn zǎi pǎo	0
+笨宝宝	bèn bǎo bao	0
+笨蛋宝宝	bèn dàn bǎo bao	0
+本甲	běn jiǎ	2
+本来上班就烦	běn lái shàng bān jiù fán	0
+笨萝卜	bèn luó bo	1
+蚌埠住	bèng bù zhù	10
+蚌埠住了	bèng bù zhù le	82
+崩铁	bēng tiě	9
+毕津浩	bì jīn hào	1
+避雷了	bì léi le	0
+笔面	bǐ miàn	32
+必鲨一击	bì shā yì jī	0
+碧血营	bì xuè yíng	0
+变换卡	biàn huàn kǎ	0
+边佑锡	biān yòu xī	0
+边狱巴士	biān yù bā shì	0
+标准糖	biāo zhǔn táng	0
+别尬黑	bié gà hēi	18
+别太离谱	bié tài lí pǔ	18
+冰萃	bīng cuì	11
+冰豆花	bīng dòu huā	3
+饼干人	bǐng gān rén	0
+冰冷心事	bīng lěng xīn shì	0
+播播间	bō bō jiān	0
+波刚	bō gāng	6
+薄荷奶绿	bò he nǎi lǜ	1
+波加查	bō jiā chá	0
+勃肯鞋	bó kěn xié	1
+博纳财报	bó nà cái bào	0
+波提欧	bō tí ōu	0
+伯远	bó yuǎn	58
+不暧昧	bú ài mèi	6
+布班迪	bù bān dí	0
+不报价	bú bào jià	0
+不踩坑	bù cǎi kēng	106
+不吃谷	bù chī gǔ	1
+不鸡丢	bù jī diū	0
+不交社保	bù jiāo shè bǎo	71
+不离职	bù lí zhí	0
+不内耗	bù nèi hào	10
+不泡茶	bù pào chá	0
+不如短痛	bù rú duǎn tòng	1
+不设防禁区	bú shè fáng jìn qū	0
+不社恐	bù shè kǒng	20
+不是老弟	bú shì lǎo dì	0
+不嘻嘻	bù xī xī	0
+不学的	bù xué de	0
+不要内耗	bú yào nèi hào	7
+不允洗	bù yǔn xǐ	0
+不置换	bù zhì huàn	0
+菜就多练	cài jiù duō liàn	10
+裁判报告	cái pàn bào gào	24
+财务造假	cái wù zào jiǎ	348
+菜鱼	cài yú	3
+藏海	cáng hǎi	11
+苍角	cāng jiǎo	4
+玱玹	cāng xuán	0
+曹髦	cáo máo	188
+草神	cǎo shén	39
+曾三仙	céng sān xiān	0
+曾婉之	céng wǎn zhī	0
+茶杯狐	chá bēi hú	2
+茶粹	chá cuì	0
+查的严	chá de yán	44
+差分宇宙	chā fēn yǔ zhòu	0
+茶话弄	chá huà nòng	0
+插混	chā hùn	292
+茶理宜世	chá lǐ yí shì	1
+查头盔	chá tóu kuī	0
+拆袋	chāi dài	13
+拆卡	chāi kǎ	5
+铲不铲	chǎn bù chǎn	1
+铲一把	chǎn yì bǎ	0
+畅吃	chàng chī	19
+场观	chǎng guān	13
+长离	cháng lí	4
+畅跑	chàng pǎo	25
+长相思断更	cháng xiāng sī duàn gèng	0
+超击破	chāo jī pò	0
+超龄老木	chāo líng lǎo mù	0
+超然楼	chāo rán lóu	1
+超声炮	chāo shēng pào	103
+超世界	chāo shì jiè	0
+超天酱	chāo tiān jiàng	17
+超雄银渐层	chāo xióng yín jiàn céng	0
+超休	chāo xiū	0
+车币	chē bì	0
+彻底疯狂	chè dǐ fēng kuáng	44
+尘白	chén bái	0
+尘白禁区	chén bái jìn qū	0
+尘歌壶	chén gē hú	13
+陈浚铭	chén jùn míng	0
+陈少熙	chén shǎo xī	0
+陈奕恒	chén yì héng	0
+陈院	chén yuàn	0
+陈泽抽奖	chén zé chōu jiǎng	0
+成分复杂	chéng fèn fù zá	0
+橙戒	chéng jiè	6
+乘区	chéng qū	1
+澄闪	chéng shǎn	5
+诚实一口	chéng shí yì kǒu	0
+城市捉迷藏	chéng shì zhuō mí cáng	0
+程霜	chéng shuāng	1
+成毅工作室	chéng yì gōng zuò shì	0
+吃谷	chī gǔ	5
+吃哪家	chī nǎ jiā	11
+赤水丰隆	chì shuǐ fēng lóng	0
+仇白	chóu bái	0
+楚阿梅尼	chǔ ā méi ní	13
+出成绩啦	chū chéng jì la	9
+出金了	chū jīn le	5
+厨力	chú lì	83
+出完分	chū wán fēn	4
+川麻	chuān má	12
+创威	chuàng wēi	0
+创造吧	chuàng zào ba	0
+创作官	chuàng zuò guān	0
+唇泥	chún ní	0
+词典笔	cí diǎn bǐ	432
+次抛	cì pāo	10
+雌小鬼	cí xiǎo guǐ	1
+凑套	còu tào	3
+脆升升	cuì shēng shēng	2
+崔十八	cuī shí bā	0
+存不住钱	cún bú zhù qián	25
+村超	cūn chāo	0
+存护	cún hù	0
+错位开播	cuò wèi kāi bō	0
+大宝箱	dà bǎo xiāng	4
+大差不大	dà chà bú dà	5
+大馋丫头	dà chán yā tou	0
+大单元	dà dān yuán	0
+打断施法	dǎ duàn shī fǎ	14
+打歌卡	dǎ gē kǎ	0
+大骨架	dà gǔ jià	26
+大国标	dà guó biāo	0
+大口茶	dà kǒu chá	0
+打螺丝	dǎ luó sī	111
+大马丁	dà mǎ dīng	25
+大梦归离	dà mèng guī lí	0
+哒咩	dā miē	12
+达咩	dá miē	45
+大傻春	dà shǎ chūn	25
+大顺大财大吉祥	dà shùn dà cái dà jí xiáng	0
+打瓦	dǎ wǎ	2
+大王姬	dà wáng jī	0
+达线	dá xiàn	36
+打压式	dǎ yā shì	8
+大油边	dà yóu biān	0
+大于五个字	dà yú wǔ gè zì	0
+打直球	dǎ zhí qiú	15
+带编	dài biān	27
+代播	dài bō	4
+代吃	dài chī	0
+代号鸢	dài hào yuān	0
+代喝	dài hē	18
+蛋不肉	dàn bù ròu	0
+弹反	dàn fǎn	174
+丹夫	dān fū	5
+单挂	dān guà	28
+丹恒	dān héng	0
+丹瑾	dān jǐn	0
+单领	dān lǐng	3
+淡人	dàn rén	5
+单依纯	dān yī chún	45
+单珠	dān zhū	1
+挡风被	dǎng fēng bèi	4
+党纪学习教育	dǎng jì xué xí jiào yù	0
+到仓	dào cāng	0
+导弹维修	dǎo dàn wéi xiū	0
+刀刀烈火	dāo dāo liè huǒ	14
+到的早	dào de zǎo	8
+刀房	dāo fáng	0
+稻妻	dào qī	177
+道心破碎	dào xīn pò suì	2
+倒余额	dào yú é	6
+刀宗	dāo zōng	6
+得闲谨制	dé xián jǐn zhì	0
+德训鞋	dé xùn xié	48
+德佑	dé yòu	12
+登记的	dēng jì de	0
+登陆计划	dēng lù jì huà	2
+登录日	dēng lù rì	0
+登陆日	dēng lù rì	0
+等你的回答	děng nǐ de huí dá	0
+邓为	dèng wéi	0
+邓为提灯剧照	dèng wéi tí dēng jù zhào	0
+迪丽热巴活动	dí lì rè bā huó dòng	0
+地铁逃生	dì tiě táo shēng	0
+低消	dī xiāo	31
+第一后裔	dì yī hòu yì	0
+地栽	dì zāi	84
+电队	diàn duì	0
+淀粉肠	diàn fěn cháng	7
+巅峰极速	diān fēng jí sù	0
+癫公	diān gōng	0
+颠公	diān gōng	0
+店管家	diàn guǎn jiā	0
+颠锅	diān guō	105
+电幻	diàn huàn	1
+癫火	diān huǒ	75
+点淘	diǎn táo	23
+电助力	diàn zhù lì	13
+电自	diàn zì	9
+电子医保	diàn zǐ yī bǎo	1
+电子专	diàn zǐ zhuān	2
+掉称	diào chēng	11
+吊图	diào tú	6
+吊五	diào wǔ	0
+钓鱼佬	diào yú lǎo	51
+叠戴	dié dài	15
+叠满了	dié mǎn le	33
+爹咪	diē mī	0
+喋血复仇	dié xuè fù chóu	16
+定轨	dìng guǐ	21
+顶级理解	dǐng jí lǐ jiě	0
+定缺	dìng quē	0
+定向士官	dìng xiàng shì guān	0
+东安湖	dōng ān hú	14
+董奉	dǒng fèng	0
+东更道	dōng gèng dào	2
+冬瓜刺客	dōng guā cì kè	0
+东梯	dōng tī	0
+动物奶	dòng wù nǎi	13
+抖币	dǒu bì	15
+抖店	dǒu diàn	81
+斗魂竞技场	dòu hún jìng jì chǎng	0
+豆橛子	dòu jué zi	0
+都取了	dōu qǔ le	0
+豆沙了	dòu shā le	0
+肚包肉	dù bāo ròu	2
+独户	dú hù	10
+度华年	dù huá nián	0
+度年华	dù nián huá	0
+杜预	dù yù	173
+渡月	dù yuè	2
+独珍	dú zhēn	3
+断金戈	duàn jīn gē	0
+断卡	duàn kǎ	5
+锻造石	duàn zào shí	38
+对不己	duì bù jǐ	0
+对伐	duì fá	31
+怼友	duì yǒu	0
+盾戳	dùn chuō	2
+吨吨桶	dūn dūn tǒng	9
+钝感	dùn gǎn	81
+多栋	duō dòng	19
+夺夺粉	duó duó fěn	0
+多多买菜	duō duō mǎi cài	98
+朵莉亚	duǒ lì yà	0
+多冒昧	duō mào mèi	0
+多益	duō yì	137
+恩巴洛	ēn bā luò	0
+嗯啾嘟	èn jiū dū	0
+尔滨	ěr bīn	7
+二搭	èr dā	10
+二宫格	èr gōng gé	0
+二金	èr jīn	46
+二命	èr mìng	13
+二十届	èr shí jiè	0
+二趟	èr tàng	3
+二箱	èr xiāng	12
+二游	èr yóu	85
+发发	fā fā	431
+发缝	fā fèng	28
+珐露珊	fà lù shān	2
+发卖	fā mài	47
+发小红书	fā xiǎo hóng shū	11
+范琦	fàn qí	1
+凡希亚	fán xī yà	0
+泛用	fàn yòng	150
+烦炸	fán zhà	1
+放菜鸟	fàng cài niǎo	1
+防风邶	fáng fēng bèi	0
+防风铃	fáng fēng líng	0
+放门口就行	fàng mén kǒu jiù xíng	3
+仿赛	fǎng sài	42
+方协文	fāng xié wén	0
+放心借	fàng xīn jiè	1
+方圆脸	fāng yuán liǎn	4
+放纵餐	fàng zòng cān	5
+放纵日	fàng zòng rì	10
+肥鹅	féi é	10
+非凡大师	fēi fán dà shī	0
+非柜面	fēi guì miàn	41
+飞机大厨	fēi jī dà chú	0
+飞拉达	fēi lā dá	8
+菲伦	fēi lún	6
+菲米尼	fēi mǐ ní	0
+肥妻	féi qī	0
+废土风	fèi tǔ fēng	13
+飞霄	fēi xiāo	0
+粉荔枝	fěn lì zhī	1
+分奶夺嫡	fēn nǎi duó dí	0
+粉牛	fěn niú	0
+粉丝灯牌	fěn sī dēng pái	2
+纷玩岛	fēn wán dǎo	0
+氛围感	fēn wéi gǎn	0
+风吹半夏	fēng chuī bàn xià	26
+凤凰蛋	fèng huáng dàn	13
+封神番外篇	fēng shén fān wài piān	0
+风套	fēng tào	0
+风系	fēng xì	37
+封训	fēng xùn	1
+馥碧诗	fù bì shī	0
+福灯	fú dēng	0
+福登	fú dēng	76
+负负	fù fù	10
+伏黑	fú hēi	6
+傅家明	fù jiā míng	0
+芙莉莲	fú lì lián	49
+辅瞄	fǔ miáo	1
+芙宁娜	fú níng nà	0
+傅融	fù róng	0
+福瑞控	fú ruì kòng	2
+赴山海	fù shān hǎi	0
+辐射板	fú shè bǎn	2
+副套	fù tào	0
+福团	fú tuán	0
+符玄	fú xuán	0
+嘎嘎好吃	gā gā hǎo chī	3
+嘎嘎好看	gā gā hǎo kàn	1
+嘎嘎热	gā gā rè	0
+嘎嘎瘦	gā gā shòu	0
+嘎嘎帅	gā gā shuài	1
+盖可	gài kě	0
+干包	gàn bāo	0
+干饭啦	gàn fàn la	2
+干饭去	gàn fàn qù	1
+肝活	gān huó	2
+甘棠驿怪谈	gān táng yì guài tán	0
+刚洗漱好	gāng xǐ shù hǎo	0
+港中深	gǎng zhōng shēn	538
+告别诗	gào bié shī	2
+高端购物	gāo duān gòu wù	1
+高颅顶	gāo lú dǐng	18
+糕手	gāo shǒu	0
+高消	gāo xiāo	7
+高压监狱	gāo yā jiān yù	0
+歌查德	gē chá dé	0
+各号	gè hào	0
+格拉默	gé lā mò	15
+格莉丝	gé lì sī	0
+个人池	gè rén chí	0
+格瑞维亚	gé ruì wéi yà	0
+歌手出场顺序	gē shǒu chū chǎng shùn xù	0
+歌手突围赛	gē shǒu tū wéi sài	1
+歌手直播	gē shǒu zhí bō	5
+戈娅	gē yà	5
+哥远	gē yuǎn	0
+给个皮肤	gěi gè pí fū	1
+给您添麻烦了	gěi nín tiān má fan le	21
+根本花不完	gēn běn huā bù wán	5
+根本睡不醒	gēn běn shuì bù xǐng	0
+跟播	gēn bō	3
+跟练	gēn liàn	226
+根蔓	gēn màn	0
+梗图	gěng tú	50
+梗指南	gěng zhǐ nán	1
+拱出去	gǒng chū qù	7
+公共地图	gōng gòng dì tú	4
+工学云	gōng xué yún	0
+工业油	gōng yè yóu	2
+公钟	gōng zhōng	4
+沟槽的	gōu cáo de	0
+狗狗祟祟	gǒu gou suì suì	5
+狗卷	gǒu juǎn	2
+狗卡	gǒu kǎ	102
+够上	gòu shàng	0
+勾石	gōu shí	0
+钩索	gōu suǒ	23
+狗阵	gǒu zhèn	0
+孤雏	gū chú	17
+谷店	gǔ diàn	0
+孤独摇滚	gū dú yáo gǔn	97
+咕卡	gū kǎ	0
+固卡	gù kǎ	1
+固配	gù pèi	0
+顾清寒	gù qīng hán	0
+顾时夜	gù shí yè	0
+古相思曲	gǔ xiāng sī qǔ	0
+孤战迷城	gū zhàn mí chéng	0
+孤爪研磨	gū zhǎo yán mó	3
+谷子店	gǔ zi diàn	0
+挂链接	guà liàn jiē	31
+怪好嘞	guài hǎo lei	0
+拐求	guǎi qiú	1
+掼蛋	guàn dàn	11
+官谷	guān gǔ	4
+莞莞类卿	guǎn guǎn lèi qīng	13
+关关难过关关过	guān guān nán guò guān guān guò	26
+观影团	guān yǐng tuán	22
+光夜	guāng yè	8
+广子	guǎng zi	15
+桂哥	guì gē	0
+闺闺	guī guī	0
+硅基	guī jī	110
+鬼狙	guǐ jū	0
+贵女杀青	guì nǚ shā qīng	0
+桂瑞	guì ruì	1
+贵十	guì shí	0
+过保了	guò bǎo le	33
+国谷	guó gǔ	3
+国国	guó guó	10
+过加成	guò jiā chéng	0
+果立方	guǒ lì fāng	0
+果型	guǒ xíng	20
+国乙	guó yǐ	22
+郭有才	guō yǒu cái	0
+果真吗	guǒ zhēn ma	1
+果子熟了	guǒ zi shú le	4
+哈雷特	hā léi tè	0
+哈圈	hā quān	4
+哈西娜	hā xī nà	0
+海岱楼	hǎi dài lóu	0
+嗨放派	hāi fàng pài	0
+海公牛	hǎi gōng niú	0
+海关战线	hǎi guān zhàn xiàn	0
+还卷	hái juǎn	0
+海来阿木	hǎi lái ā mù	2
+还是会想你	hái shì huì xiǎng nǐ	3
+海嗣	hǎi sì	5
+海棠角	hǎi táng jiǎo	3
+海天雄鹰	hǎi tiān xióng yīng	0
+汗流浃背了	hàn liú jiā bèi le	0
+旱死了	hàn sǐ le	5
+韩廷	hán tíng	24
+韩维辰	hán wéi chén	0
+含运	hán yùn	0
+杭盖替身	háng gài tì shēn	0
+好货节	hǎo huò jié	0
+好看爱看	hǎo kàn ài kàn	0
+薅了	hāo le	0
+好逆天	hǎo nì tiān	0
+薅起来	hāo qǐ lái	23
+好社死	hǎo shè sǐ	1
+好素	hǎo sù	1
+好特卖	hǎo tè mài	19
+好下头	hǎo xià tou	1
+好想来	hǎo xiǎng lái	0
+好小众	hǎo xiǎo zhòng	0
+好腥	hǎo xīng	1
+好有实力	hǎo yǒu shí lì	0
+皓月从来多古意	hào yuè cóng lái duō gǔ yì	0
+好炸裂	hǎo zhà liè	0
+好抓马	hǎo zhuā mǎ	1
+河北彩花	hé běi cǎi huā	1
+何浩楠	hé hào nán	0
+和和	hé hé	0
+禾伙人	hé huǒ rén	0
+禾念	hé niàn	47
+和平小店	hé píng xiǎo diàn	0
+河头老街	hé tóu lǎo jiē	0
+合养	hé yǎng	2
+合养精灵	hé yǎng jīng líng	0
+河野华	hé yě huá	1
+合作码	hé zuò mǎ	0
+黑金帮	hēi jīn bāng	0
+黑尾	hēi wěi	28
+黑乌龙	hēi wū lóng	2
+黑夜告白	hēi yè gào bái	0
+很出片	hěn chū piàn	7
+很卷	hěn juǎn	147
+很难评	hěn nán píng	2
+很难评价	hěn nán píng jià	0
+很炸裂	hěn zhà liè	14
+红底照	hóng dǐ zhào	0
+弘凡	hóng fán	0
+鸿福	hóng fú	13
+红梅杏	hóng méi xìng	0
+弘石	hóng shí	1
+红毯先生	hóng tǎn xiān shēng	0
+红温	hóng wēn	2
+红温了	hóng wēn le	1
+红夜	hóng yè	3
+候补了	hòu bǔ le	0
+厚礼蟹	hòu lǐ xiè	3
+厚米	hòu mǐ	5
+厚乳	hòu rǔ	30
+互互	hù hù	0
+胡塞	hú sài	16
+互赏	hù shǎng	1
+沪上阿姨	hù shàng ā yí	10
+滑蛋饭	huá dàn fàn	3
+花合斗	huā hé dòu	0
+化气	huà qì	28
+花小龙	huā xiǎo lóng	0
+画之灵	huà zhī líng	0
+坏杀手	huài shā shǒu	0
+换乘了	huàn chéng le	0
+幻兽帕鲁	huàn shòu pà lǔ	0
+换帅	huàn shuài	223
+幻塔	huàn tǎ	146
+幻星	huàn xīng	3
+环氧彩砂	huán yǎng cǎi shā	6
+缓一天	huǎn yì tiān	3
+欢迎来到我身边	huān yíng lái dào wǒ shēn biān	0
+欢迎普京	huān yíng pǔ jīng	0
+黄版	huáng bǎn	28
+皇帝驾到	huáng dì jià dào	0
+黄荷娜	huáng hè nà	0
+黄金微针	huáng jīn wēi zhēn	5
+黄朔	huáng shuò	0
+黄宣	huáng xuān	12
+黄宣秒了	huáng xuān miǎo le	0
+黄亦玫	huáng yì méi	0
+黄油小熊	huáng yóu xiǎo xióng	0
+汇报的	huì bào de	0
+会出手	huì chū shǒu	0
+回款了	huí kuǎn le	0
+回流票	huí liú piào	2
+惠闽宝	huì mǐn bǎo	0
+回森	huí sēn	0
+绘想游迹	huì xiǎng yóu jì	0
+会谢	huì xiè	1
+回诊	huí zhěn	13
+混池	hùn chí	2
+魂类	hún lèi	31
+魂三	hún sān	47
+活爹	huó diē	1
+藿藿	huò huò	0
+祸津神	huò jīn shén	9
+火炬八街	huǒ jù bā jiē	0
+霍希	huò xī	3
+活侠传	huó xiá chuán	0
+鸡哔你	jī bì nǐ	0
+极恶老大	jí è lǎo dà	0
+技攻	jì gōng	0
+极核	jí hé	12
+极狐	jí hú	41
+几加几	jǐ jiā jǐ	3
+集卡社	jí kǎ shè	0
+极氪	jí kè	267
+几命	jǐ mìng	1
+济南车	jì nán chē	0
+基尼奇	jī ní qí	0
+击破队	jī pò duì	0
+击破特攻	jī pò tè gōng	0
+机器人之梦	jī qì rén zhī mèng	0
+积食了	jī shí le	2
+集帅	jí shuài	0
+急推	jí tuī	3
+极限闪避	jí xiàn shǎn bì	5
+姬小满	jī xiǎo mǎn	0
+机械动力	jī xiè dòng lì	15
+纪星	jì xīng	1
+忌炎	jì yán	0
+吉伊	jí yī	1
+吉伊卡哇	jí yī kǎ wa	0
+季莹莹	jì yíng yíng	1
+极禹	jí yǔ	23
+鸡爪流	jī zhuǎ liú	0
+夹包哥	jiā bāo gē	0
+佳代子	jiā dài zǐ	0
+加菲猫家族	jiā fēi māo jiā zú	0
+佳和城	jiā hé chéng	0
+加金币	jiā jīn bì	9
+甲卷	jiǎ juàn	25
+加拉赫	jiā lā hè	0
+假努力	jiǎ nǔ lì	0
+假千金	jiǎ qiān jīn	12
+嘉然	jiā rán	181
+捡金币	jiǎn jīn bì	4
+健康作业本	jiàn kāng zuò yè běn	0
+剑梦	jiàn mèng	0
+健敏思	jiàn mǐn sī	0
+剪秋	jiǎn qiū	46
+碱水面包	jiǎn shuǐ miàn bāo	20
+鉴心	jiàn xīn	1
+菅原	jiān yuán	24
+菅原孝支	jiān yuán xiào zhī	9
+酱醋茶	jiàng cù chá	11
+降的	jiàng de	0
+讲故事大赛	jiǎng gù shi dà sài	0
+江恪	jiāng kè	0
+姜梨	jiāng lí	1
+江南韵	jiāng nán yùn	1
+江心白	jiāng xīn bái	0
+姜爷爷	jiāng yé ye	8
+交付中心	jiāo fù zhōng xīn	12
+浇给	jiāo gěi	1
+嚼嚼嚼	jiáo jiáo jiáo	7
+蕉绿	jiāo lǜ	4
+焦虑型	jiāo lǜ xíng	0
+椒丘	jiāo qiū	2
+角人	jiǎo rén	0
+酵色	jiào sè	0
+焦香	jiāo xiāng	334
+解斑	jiě bān	0
+解班	jiě bān	0
+捷风	jié fēng	0
+接接接	jiē jiē jiē	1
+桀桀桀	jié jié jié	25
+接接接接	jiē jiē jiē jiē	0
+捷尼赛思	jié ní sài sī	6
+杰帕德	jié pà dé	0
+杰青	jié qīng	332
+洁世一	jié shì yī	0
+接姨妈	jiē yí mā	0
+近的很	jìn de hěn	0
+金豆芽	jīn dòu yá	0
+金九封面预告	jīn jiǔ fēng miàn yù gào	0
+金九含金量	jīn jiǔ hán jīn liàng	0
+金奎彬	jīn kuí bīn	0
+筋膜刀	jīn mó dāo	13
+金善旴	jīn shàn xū	0
+今汐	jīn xī	0
+尽享美味	jìn xiǎng měi wèi	6
+禁娱	jìn yú	3
+精板	jīng bǎn	18
+惊封	jīng fēng	0
+净汉	jìng hàn	0
+京沪对决	jīng hù duì jué	0
+镜流	jìng liú	2
+惊心妒怨	jīng xīn dù yuàn	0
+婧祎	jìng yī	0
+精粤	jīng yuè	2
+囧次元	jiǒng cì yuán	0
+囧囧囧	jiǒng jiǒng jiǒng	5
+酒搭子	jiǔ dā zi	0
+就放假啦	jiù fàng jià la	1
+玖福记	jiǔ fú jì	0
+九黎城	jiǔ lí chéng	1
+就凉快了	jiù liáng kuài le	7
+九龙城寨之围城	jiǔ lóng chéng zhài zhī wéi chéng	0
+就跑路了	jiù pǎo lù le	0
+旧赛季	jiù sài jì	0
+旧珍宝	jiù zhēn bǎo	1
+桔钓沙	jú diào shā	1
+桔多多	jú duō duō	0
+居莱尔	jū lái ěr	0
+巨省电	jù shěng diàn	5
+巨香	jù xiāng	21
+卷不动	juǎn bú dòng	49
+卷死	juǎn sǐ	237
+军八	jūn bā	180
+君霄	jūn xiāo	0
+卡比龙	kǎ bǐ lóng	0
+卡点到	kǎ diǎn dào	3
+咖啡液	kā fēi yè	448
+卡芙卡	kǎ fú kǎ	0
+卡卡罗	kǎ kǎ luó	1
+卡卡尼亚	kǎ kǎ ní yà	0
+卡拉彼丘	kǎ lā bǐ qiū	0
+卡拉米	kǎ lā mǐ	0
+卡码	kǎ mǎ	5
+卡摸	kǎ mō	0
+卡膜	kǎ mó	1
+卡皮巴拉	kǎ pí bā lā	0
+卡维	kǎ wéi	10
+卡砖	kǎ zhuān	1
+开抽	kāi chōu	1
+开货车	kāi huò chē	51
+开看	kāi kàn	4
+凯茜娅	kǎi qiàn yà	0
+开始推理吧	kāi shǐ tuī lǐ ba	4
+开睡	kāi shuì	1
+看短剧	kàn duǎn jù	0
+坎特洛特	kǎn tè luò tè	3
+康娘	kāng niáng	0
+抗闪	kàng shǎn	0
+康熙与路易十四	kāng xī yǔ lù yì shí sì	0
+抗遗忘	kàng yí wàng	33
+考的高	kǎo de gāo	70
+烤盘饭	kǎo pán fàn	5
+烤苕皮	kǎo sháo pí	0
+可爱鼠了	kě ài shǔ le	0
+可画	kě huà	114
+可可莉克	kě kě lì kè	0
+克拉盘	kè lā pán	0
+柯莱	kē lái	19
+珂蕾妲	kē lěi dá	0
+可琳	kě lín	1
+克洛琳德	kè luò lín dé	0
+刻魔	kè mó	0
+可颂猫	kě sòng māo	0
+可以嘟	kě yǐ dū	0
+磕一个	kē yí gè	0
+肯德基原神联动	kěn dé jī yuán shén lián dòng	0
+孔凤春	kǒng fèng chūn	0
+空腹有氧	kōng fù yǒu yǎng	18
+空悬	kōng xuán	192
+口碑分	kǒu bēi fēn	0
+扣地	kòu dì	15
+苦茶子	kǔ chá zǐ	11
+库蒂	kù dì	2
+库迪	kù dí	15
+库迪咖啡	kù dí kā fēi	0
+酷二狗	kù èr gǒu	0
+快乐老友记	kuài lè lǎo yǒu jì	0
+快团团	kuài tuán tuán	37
+狂暴女神	kuáng bào nǚ shén	0
+狂飙兄弟	kuáng biāo xiōng di	0
+狂欢之椅	kuáng huān zhī yǐ	12
+狂炫	kuáng xuàn	8
+奎八	kuí bā	1
+奎桑提	kuí sāng tí	0
+亏贼	kuī zéi	1
+困飞了	kùn fēi le	1
+困晕	kùn yūn	0
+困晕了	kùn yūn le	0
+扩图	kuò tú	5
+拉爆了	lā bào le	15
+拉拉队员	lā lā duì yuán	14
+拉流	lā liú	3
+拉露恩	lā lù ēn	0
+菈妮	lā nī	136
+辣评	là píng	10
+拉乌	lā wū	13
+徕芬	lái fēn	1
+来福大酒店	lái fú dà jiǔ diàn	0
+莱卡恩	lái kǎ ēn	0
+莱欧	lái ōu	0
+莱欧斯利	lái ōu sī lì	0
+莱西奥	lái xī ào	8
+莱伊	lái yī	9
+来优品	lái yōu pǐn	0
+懒得喷	lǎn de pēn	11
+烂柯山	làn kē shān	0
+蓝锁	lán suǒ	0
+岚图	lán tú	52
+兰湘子	lán xiāng zǐ	1
+蓝星花	lán xīng huā	0
+蓝盈莹演技	lán yíng yíng yǎn jì	0
+老白不喝酒	lǎo bái bù hē jiǔ	0
+牢弟	láo dì	0
+牢芬	láo fēn	0
+老高考	lǎo gāo kǎo	0
+老股	lǎo gǔ	86
+老鲤	lǎo lǐ	3
+老破小	lǎo pò xiǎo	363
+老深渊	lǎo shēn yuān	1
+老天奶	lǎo tiān nǎi	0
+老头杯	lǎo tóu bēi	0
+老碗会	lǎo wǎn huì	0
+劳资蜀道山	láo zī shǔ dào shān	0
+累的很	lèi de hěn	13
+擂饭	léi fàn	1
+累麻了	lěi má le	1
+镭射票	léi shè piào	1
+累鼠	lěi shǔ	0
+镭塔	léi tǎ	0
+雷兹	léi zī	68
+冷龙峰	lěng lóng fēng	0
+离别开出花	lí bié kāi chū huā	0
+里芙	lǐ fú	0
+李耕耘	lǐ gēng yún	0
+李火旺	lǐ huǒ wàng	0
+立减金	lì jiǎn jīn	15
+李凯尔	lǐ kǎi ěr	0
+立库	lì kù	1
+离了个大谱	lí le gè dà pǔ	18
+李莲花	lǐ lián huā	2
+李梦承认恋情	lǐ mèng chéng rèn liàn qíng	0
+李慕婉	lǐ mù wǎn	0
+李炮	lǐ pào	0
+离谱不	lí pǔ bù	0
+黎深	lí shēn	0
+历史最大规模	lì shǐ zuì dà guī mó	2
+黎医生	lí yī shēng	0
+俩个月	liǎ gè yuè	31
+俩件	liǎ jiàn	4
+联动套餐	lián dòng tào cān	2
+练肩	liàn jiān	110
+链接地	liàn jiē dì	0
+连金	lián jīn	0
+连麻	lián má	1
+恋与深空	liàn yǔ shēn kōng	0
+链在一起	liàn zài yì qǐ	6
+连赞	lián zàn	9
+恋综	liàn zōng	13
+两癌	liǎng ái	3
+量大管饱	liàng dà guǎn bǎo	61
+两荤一素	liǎng hūn yí sù	26
+两命	liǎng mìng	23
+晾完了	liàng wán le	1
+两晚上	liǎng wǎn shàng	23
+两卸	liǎng xiè	0
+廖朵朵	liào duǒ duǒ	0
+林俊杰原唱	lín jùn jié yuán chàng	0
+林尼	lín ní	4
+林致	lín zhì	3
+绫华	líng huá	24
+菱花白	líng huā bái	0
+领结猫	lǐng jié māo	0
+铃兰花	líng lán huā	9
+灵鹿	líng lù	3
+零命	líng mìng	33
+绫人	líng rén	19
+令人感叹	lìng rén gǎn tàn	74
+令使	lìng shǐ	6
+零食很忙	líng shí hěn máng	0
+零食有鸣	líng shí yǒu míng	0
+零糖	líng táng	21
+玲王	líng wáng	3
+灵悦币	líng yuè bì	0
+领展	lǐng zhǎn	17
+六格	liù gé	29
+刘回	liú huí	4
+刘佳梁	liú jiā liáng	0
+榴莲的	liú lián de	0
+流麻	liú má	0
+六命	liù mìng	24
+柳条人	liǔ tiáo rén	2
+柳星闻	liǔ xīng wén	0
+留子	liú zǐ	17
+泷泷	lóng lóng	0
+龙茅	lóng máo	0
+漏音	lòu yīn	60
+陆放	lù fàng	6
+卤货	lǔ huò	11
+陆景和	lù jǐng hé	3
+鹿茸菇	lù róng gū	4
+炉岩碳	lú yán tàn	0
+卢昱晓	lú yù xiǎo	0
+鹭卓	lù zhuó	0
+乱回	luàn huí	2
+萝卜快跑	luó bo kuài pǎo	14
+罗彩	luó cǎi	0
+罗彩签	luó cǎi qiān	0
+落地醒	luò dì xǐng	4
+落匪	luò fěi	0
+洛琪希	luò qí xī	1
+螺丝咕姆	luó sī gū mǔ	0
+罗言	luó yán	0
+绿老头	lǜ lǎo tóu	0
+旅行必备搭子	lǚ xíng bì bèi dā zi	0
+旅游搭子	lǚ yóu dā zi	0
+玛恩纳	mǎ ēn nà	0
+麻妃	má fēi	0
+马记永	mǎ jì yǒng	1
+玛琅	mǎ láng	0
+马立奥	mǎ lì ào	0
+吗喽	ma lóu	0
+妈沫	mā mò	2
+玛薇卡	mǎ wēi kǎ	0
+马伍旺	mǎ wǔ wàng	0
+卖车的	mài chē de	0
+麦恩莉	mài ēn lì	0
+买咖啡	mǎi kā fēi	0
+麦门	mài mén	0
+卖西瓜	mài xī guā	41
+迈泽裕丰	mài zé yù fēng	0
+曼波	màn bō	10
+漫播	màn bō	6
+漫长的季节	màn cháng de jì jié	0
+满阶	mǎn jiē	6
+满米	mǎn mǐ	0
+满穗	mǎn suì	0
+曼塔	màn tǎ	5
+漫蛙	màn wā	0
+满小饱	mǎn xiǎo bǎo	0
+满油	mǎn yóu	35
+满油满电	mǎn yóu mǎn diàn	5
+盲抽	máng chōu	6
+冒大仙	mào dà xiān	0
+猫雷	māo léi	2
+猫猫虫	māo māo chóng	4
+猫猫祟祟	māo māo suì suì	0
+茅子	máo zǐ	6
+妹宝	mèi bǎo	6
+没超时	méi chāo shí	6
+梅冻	méi dòng	2
+玫瑰的故事	méi gui de gù shi	3
+美国女人	měi guó nǚ rén	0
+魅惑菇	mèi huò gū	25
+没苦硬吃	méi kǔ yìng chī	0
+没捏	méi niē	1
+梅努	méi nǔ	16
+梅瑟莫	méi sè mò	0
+没啥车	méi shá chē	6
+没审	méi shěn	9
+没逝	méi shì	1
+美团优选	měi tuán yōu xuǎn	122
+美团月付	měi tuán yuè fù	2
+没舞台	méi wǔ tái	0
+蒙格	méng gé	38
+萌兰	méng lán	2
+猛兽派对	měng shòu pài duì	0
+萌探	méng tàn	4
+孟宴臣	mèng yàn chén	0
+梦中情车	mèng zhōng qíng chē	3
+觅长生	mì cháng shēng	3
+米池	mǐ chí	1
+米村拌饭	mǐ cūn bàn fàn	0
+迷宫饭	mí gōng fàn	13
+米哈游的	mǐ hā yóu de	0
+米家游戏	mǐ jiā yóu xì	7
+眯觉	mī jué	1
+米利欧	mǐ lì ōu	0
+米米嘟	mǐ mǐ dū	0
+米桑	mǐ sāng	2
+秘塔	mì tǎ	14
+蜜桃四季春	mì táo sì jì chūn	2
+迷妄之塔	mí wàng zhī tǎ	0
+米学长	mǐ xué zhǎng	2
+米游	mǐ yóu	2
+迷之操作	mí zhī cāo zuò	44
+面刀	miàn dāo	3
+免胶	miǎn jiāo	8
+免拉手	miǎn lā shǒu	0
+免五	miǎn wǔ	36
+喵梵思	miāo fàn sī	0
+喵斯	miāo sī	6
+乜嘢	miē yě	7
+鸣草	míng cǎo	8
+鸣潮	míng cháo	4
+鸣女	míng nǚ	2
+明神亚贵	míng shén yà guì	0
+鸣式	míng shì	5
+名字快闪挑战	míng zì kuài shǎn tiǎo zhàn	0
+命座	mìng zuò	62
+膜拜膜拜你	mó bài mó bài nǐ	0
+魔方新世界	mó fāng xīn shì jiè	0
+摸会鱼	mō huì yú	18
+抹角	mǒ jiǎo	5
+茉莉白	mò lì bái	1
+茉莉奶白	mò lì nǎi bái	0
+茉莉奶绿	mò lì nǎi lǜ	9
+末路狂花钱	mò lù kuáng huā qián	0
+莫米松	mò mǐ sōng	2
+默杀	mò shā	3
+魔术特调	mó shù tè tiáo	0
+茉酸奶	mò suān nǎi	0
+模玩熊	mó wán xióng	2
+墨雨云间	mò yǔ yún jiān	0
+墨之影	mò zhī yǐng	0
+暮蝶	mù dié	0
+母鸡卡	mǔ jī kǎ	0
+木偶师	mù ǒu shī	6
+暮色回响	mù sè huí xiǎng	0
+目移	mù yí	1
+姆总	mǔ zǒng	85
+哪几款	nǎ jǐ kuǎn	32
+那莫	nà mò	0
+拿捏我	ná niē wǒ	0
+那维莱特	nà wéi lái tè	0
+娜维娅	nà wéi yà	0
+纳西妲	nà xī dá	21
+拿一趟	ná yí tàng	1
+那英第一	nā yīng dì yī	0
+那英天后回归	nā yīng tiān hòu huí guī	0
+那远山	nà yuǎn shān	0
+奈宝	nài bǎo	0
+耐摔王	nài shuāi wáng	0
+奶油杯	nǎi yóu bēi	1
+耐造	nài zào	142
+南蚌	nán bàng	1
+难蚌	nán bàng	10
+难崩	nán bēng	5
+南次卧	nán cì wò	2
+男德	nán dé	67
+楠火锅	nán huǒ guō	0
+难评	nán píng	3
+男摄	nán shè	11
+内耗自己	nèi hào zì jǐ	0
+能报的	néng bào de	0
+能接受不	néng jiē shòu bù	0
+你比星光美丽	nǐ bǐ xīng guāng měi lì	0
+你的宝	nǐ de bǎo	0
+妮芙	nī fú	5
+你个人机	nǐ gè rén jī	0
+你还挑上了	nǐ hái tiāo shàng le	0
+你好香	nǐ hǎo xiāng	2
+你好星期六	nǐ hǎo xīng qī liù	6
+妮姬	nī jī	5
+尼科	ní kē	66
+尼菈	ní lā	0
+你摸鱼	nǐ mō yú	0
+你切记	nǐ qiè jì	0
+你善	nǐ shàn	0
+你是我的英雄	nǐ shì wǒ de yīng xióng	3
+你听哥说	nǐ tīng gē shuō	0
+你我皆是黑马	nǐ wǒ jiē shì hēi mǎ	27
+你无敌了	nǐ wú dí le	1
+你小汁	nǐ xiǎo zhī	0
+逆行人生	nì xíng rén shēng	5
+年包	nián bāo	0
+年番	nián fān	3
+念西	niàn xī	0
+捏脸码	niē liǎn mǎ	0
+宁芙	níng fú	20
+宁芙奖	níng fú jiǎng	0
+宁红夜	níng hóng yè	0
+柠季	níng jì	1
+柠柠	níng níng	0
+牛的嘞	niú de lē	0
+牛魔的	niú mó de	0
+牛脾肽	niú pí tài	0
+纽强	niǔ qiáng	1
+牛哇	niú wa	17
+糯香	nuò xiāng	35
+糯香柠檬茶	nuò xiāng níng méng chá	0
+女仆长	nǚ pú cháng	15
+女骑	nǚ qí	1
+哦莫哦莫	ó mò ó mò	1
+欧尔班	ōu ěr bān	3
+欧狗	ōu gǒu	1
+帕美	pà měi	28
+帕恰狗	pà qià gǒu	0
+趴睡	pā shuì	13
+排发	pái fā	0
+攀果地	pān guǒ dì	0
+潘宏	pān hóng	0
+盘前	pán qián	178
+滂臭	pāng chòu	2
+胖哥俩	pàng gē liǎ	5
+庞庞	páng páng	5
+抛瓦	pāo wǎ	15
+佩拉	pèi lā	67
+胚膜	pēi mó	2
+陪拍	péi pāi	0
+裴文宣	péi wén xuān	0
+裴相	péi xiāng	0
+配享太庙	pèi xiǎng tài miào	15
+陪一根	péi yì gēn	0
+喷色	pēn sè	1
+朋友费	péng you fèi	0
+披哥	pī gē	19
+匹诺康尼	pǐ nuò kāng ní	0
+痞欠	pǐ qiàn	0
+片姐	piàn jiě	1
+漂移模拟器	piāo yí mó nǐ qì	0
+拼好饭	pīn hǎo fàn	0
+平仓线	píng cāng xiàn	58
+平打	píng dǎ	5
+苹果香	píng guǒ xiāng	16
+破抵	pò dǐ	0
+破防的	pò fáng de	0
+破防流	pò fáng liú	1
+破价	pò jià	0
+破韧	pò rèn	0
+普安特	pǔ ān tè	39
+普农	pǔ nóng	0
+起不来一点	qǐ bù lái yī diǎn	0
+期待住了	qī dài zhù le	2
+起发	qǐ fā	1
+奇迹行者	qí jì xíng zhě	0
+旗舰端	qí jiàn duān	0
+旗舰新品	qí jiàn xīn pǐn	5
+奇拉比	qí lā bǐ	113
+起来的早	qǐ lái de zǎo	2
+奇兰	qí lán	7
+七老板	qī lǎo bǎn	0
+绮良良	qǐ liáng liáng	0
+奇萌	qí méng	1
+其妙的	qí miào de	9
+弃赛	qì sài	43
+漆扇	qī shàn	0
+七升八	qī shēng bā	0
+七圣召唤	qī shèng zhào huàn	8
+棋手战鹰	qí shǒu zhàn yīng	0
+祁厅长	qí tīng zhǎng	20
+奇物	qí wù	34
+齐夏	qí xià	0
+七夜雪预约	qī yè xuě yù yuē	0
+祁煜	qí yù	0
+七月啦	qī yuè la	0
+恰巴塔	qià bā tǎ	1
+前刺	qián cì	13
+前导线	qián dǎo xiàn	6
+千粉	qiān fěn	31
+千机点	qiān jī diǎn	0
+千泷	qiān lóng	18
+千切	qiān qiē	3
+前任哥	qián rèn gē	0
+钱塘区	qián táng qū	5
+千织	qiān zhī	0
+强实名	qiáng shí míng	0
+强爽	qiáng shuǎng	3
+谯国夫人	qiáo guó fū rén	1
+巧克力和酥油花	qiǎo kè lì hé sū yóu huā	0
+乔殊	qiáo shū	0
+且初	qiě chū	5
+茄皇	qié huáng	5
+切煤	qiè méi	0
+秦彻	qín chè	0
+琴诺	qín nuò	0
+亲亲卡	qīn qīn kǎ	0
+勤天	qín tiān	0
+青草蛋糕	qīng cǎo dàn gāo	0
+清出去	qīng chū qù	18
+青春没有售价	qīng chūn méi yǒu shòu jià	0
+轻抖	qīng dǒu	5
+青甘	qīng gān	13
+情感本	qíng gǎn běn	0
+青柑普洱	qīng gān pǔ ěr	12
+清汉女	qīng hàn nǚ	0
+青年大学习	qīng nián dà xué xí	21
+青年邓颖超	qīng nián dèng yǐng chāo	0
+情热	qíng rè	34
+轻乳茶	qīng rǔ chá	1
+清瘟	qīng wēn	95
+请问呢	qǐng wèn ne	0
+情绪价值	qíng xù jià zhí	0
+情绪上头	qíng xù shàng tóu	38
+情绪稳定的人	qíng xù wěn dìng de rén	15
+丘大叔	qiū dà shū	0
+求溺爱	qiú nì ài	0
+邱宇辰	qiū yǔ chén	0
+佢哋	qú dì	2
+祛魅	qū mèi	122
+曲娘	qǔ niáng	0
+蛐蛐你	qū qu nǐ	0
+趣影	qù yǐng	0
+拳补	quán bǔ	0
+全款拿下	quán kuǎn ná xià	6
+拳刃	quán rèn	9
+圈刹	quān shā	1
+全随机	quán suí jī	9
+全歪	quán wāi	1
+雀食	què shí	16
+燃热	rán rè	14
+饶子	ráo zǐ	1
+热的很	rè de hěn	2
+热的我	rè de wǒ	0
+热点宝	rè diǎn bǎo	0
+热鼠	rè shǔ	0
+人教人	rén jiāo rén	8
+人鱼已杀青	rén yú yǐ shā qīng	0
+任志达	rèn zhì dá	1
+日谷	rì gǔ	2
+日咖	rì kā	0
+日落之城	rì luò zhī chéng	0
+日奈	rì nài	6
+容貌焦虑	róng mào jiāo lǜ	63
+荣耀笔记本	róng yào bǐ jì běn	2
+荣耀发布会	róng yào fā bù huì	3
+柔光板	róu guāng bǎn	17
+如果我	rú guǒ wǒ	0
+入侵日	rù qīn rì	0
+如是心	rú shì xīn	1
+如屿得水	rú yǔ dé shuǐ	0
+阮梅	ruǎn méi	103
+芮娜	ruì nà	0
+锐评	ruì píng	74
+弱网	ruò wǎng	48
+若月亮	ruò yuè liàng	0
+撒娇八连	sā jiāo bā lián	0
+萨勒芬妮	sà lè fēn nī	2
+赛年	sài nián	0
+赛索斯	sài suǒ sī	0
+散宝	sàn bǎo	0
+三幻	sān huàn	0
+三块冰	sān kuài bīng	4
+三梦奇缘	sān mèng qí yuán	0
+三命	sān mìng	28
+三谋	sān móu	1
+伞少女	sǎn shào nǚ	0
+三月七	sān yuè qī	0
+三月兽	sān yuè shòu	0
+三砖移步挑战	sān zhuān yí bù tiǎo zhàn	0
+桑耳	sāng ěr	0
+桑启	sāng qǐ	2
+桑文	sāng wén	8
+桑延	sāng yán	0
+扫个号	sǎo gè hào	0
+扫这个码	sǎo zhè ge mǎ	4
+森贝儿	sēn bèi ér	0
+沙湖道中遇雨	shā hú dào zhōng yù yǔ	9
+莎弥拉	shā mí lā	1
+沙男	shā nán	1
+啥实力	shá shí lì	0
+沙特杯	shā tè bēi	0
+刹停	shā tíng	129
+莎头	shā tóu	0
+鲨鱼妹	shā yú mèi	1
+鲨鱼娘	shā yú niáng	0
+杀猪粉	shā zhū fěn	3
+山本裤	shān běn kù	0
+闪光的夏天	shǎn guāng de xià tiān	0
+闪魂	shǎn hún	0
+山野栀子	shān yě zhī zi	0
+善宰	shàn zǎi	0
+上春山	shàng chūn shān	0
+上黑	shàng hēi	0
+上拉如	shàng lā rú	0
+上斜	shàng xié	0
+上压力	shàng yā lì	0
+少考	shǎo kǎo	31
+少萝	shǎo luó	0
+少少冰	shǎo shǎo bīng	5
+少熙	shǎo xī	0
+蛇兜	shé dōu	2
+社恐了	shè kǒng le	0
+摄殓	shè liàn	2
+社牛	shè niú	98
+奢石	shē shí	3
+神碑	shén bēi	0
+申鹤	shēn hè	19
+深痕	shēn hén	7
+神会员	shén huì yuán	0
+什金	shén jīn	202
+沈金	shěn jīn	8
+神金	shén jīn	0
+神秘窥视	shén mì kuī shì	0
+沈泉锐	shěn quán ruì	0
+神树坪	shén shù píng	1
+神偷奶爸前传	shén tōu nǎi bà qián zhuàn	0
+沈玉容	shěn yù róng	0
+神运	shén yùn	6
+神中神	shén zhōng shén	17
+深中通道	shēn zhōng tōng dào	86
+升级枪	shēng jí qiāng	0
+绳匠	shéng jiàng	2
+生咖	shēng kā	0
+省力版爬泰山	shěng lì bǎn pá tài shān	0
+生日场	shēng rì chǎng	10
+生态缸	shēng tài gāng	16
+升糖	shēng táng	289
+省心租	shěng xīn zū	0
+生腌	shēng yān	86
+生椰	shēng yē	8
+生椰拿铁	shēng yē ná tiě	33
+十八籽	shí bā zǐ	0
+石膏娃娃	shí gāo wá wa	0
+十个勤天	shí gè qín tiān	0
+时光代理人	shí guāng dài lǐ rén	13
+时光徽章	shí guāng huī zhāng	1
+十剪纸	shí jiǎn zhǐ	0
+世界计划	shì jiè jì huà	0
+世界之外	shì jiè zhī wài	0
+时空之影	shí kōng zhī yǐng	0
+时空中的绘旅人	shí kōng zhōng de huì lǚ rén	4
+石粒	shí lì	2
+实力了	shí lì le	0
+十美	shí měi	3
+诗情画奕	shī qíng huà yì	0
+蚀日者	shí rì zhě	0
+十日终焉	shí rì zhōng yān	0
+试纱	shì shā	1
+试师	shì shī	0
+柿柿如意	shì shì rú yì	1
+时团	shí tuán	30
+失温	shī wēn	293
+市五所	shì wǔ suǒ	0
+视线不良	shì xiàn bù liáng	0
+石油杯	shí yóu bēi	0
+蚀月	shí yuè	1
+狮子王国	shī zi wáng guó	0
+受不了一点	shòu bù liǎo yī diǎn	0
+收藏卡	shōu cáng kǎ	18
+收官快乐	shōu guān kuài lè	0
+手机爹	shǒu jī diē	0
+首考	shǒu kǎo	192
+首口	shǒu kǒu	0
+收纳师	shōu nà shī	24
+首评	shǒu píng	5
+首师附	shǒu shī fù	2
+数藏	shù cáng	23
+蜀道山	shǔ dào shān	0
+树恩	shù ēn	0
+数据坞	shù jù wù	0
+树熟	shù shú	2
+薯薯	shǔ shǔ	0
+暑托	shǔ tuō	0
+戍卫	shù wèi	19
+树夏	shù xià	0
+束状纹理	shù zhuàng wén lǐ	0
+刷小红书	shuā xiǎo hóng shū	20
+帅的嘞	shuài de lē	0
+双减	shuāng jiǎn	435
+爽局	shuǎng jú	3
+双四	shuāng sì	14
+水兵月	shuǐ bīng yuè	35
+水陈	shuǐ chén	29
+谁发明的	shuí fā míng de	19
+水果桶	shuǐ guǒ tǒng	3
+谁家好人	shuí jiā hǎo rén	3
+水溜鸟	shuǐ liù niǎo	0
+水龙王	shuǐ lóng wáng	1
+睡懵了	shuì měng le	4
+水捏捏	shuǐ niē niē	0
+朔尔茨	shuò ěr cí	51
+四个朋友	sì gè péng you	0
+司空震	sī kōng zhèn	19
+司美格鲁肽	sī měi gé lǔ tài	6
+四命	sì mìng	11
+死鸟	sǐ niǎo	23
+斯普拉遁	sī pǔ lā dùn	4
+死侍与金刚狼	sǐ shì yǔ jīn gāng láng	1
+斯泰拉	sī tài lā	10
+司藤	sī téng	121
+四巡	sì xún	10
+肆意天气	sì yì tiān qì	0
+四斋	sì zhāi	5
+私斋	sī zhāi	0
+松弛感	sōng chí gǎn	36
+松雀	sōng què	0
+搜剧	sōu jù	0
+速比特	sù bǐ tè	0
+肃国公	sù guó gōng	0
+溯洄	sù huí	12
+苏暮雨	sū mù yǔ	0
+宿傩	sù nuó	3
+苏容卿	sū róng qīng	0
+塑水宗	sù shuǐ zōng	0
+塑心	sù xīn	0
+酸奶罐罐	suān nǎi guàn guàn	0
+酸奶碗	suān nǎi wǎn	1
+蒜台	suàn tái	2
+酸嘢	suān yě	15
+碎冰蓝	suì bīng lán	0
+随申办	suí shēn bàn	14
+随心推	suí xīn tuī	30
+岁主	suì zhǔ	0
+索伯	suǒ bó	42
+索博	suǒ bó	7
+梭鱼湾	suō yú wān	0
+塔菲	tǎ fēi	30
+他们队	tā men duì	0
+它真的	tā zhēn de	0
+太崩溃了	tài bēng kuì le	11
+抬杆	tái gān	13
+太过完美	tài guò wán měi	37
+泰国丸美	tài guó wán měi	0
+太荒谬	tài huāng miù	19
+泰裤辣	tài kù là	0
+泰酷辣	tài kù là	0
+太拉了	tài lā le	26
+太逆天了	tài nì tiān le	31
+太疲惫了	tài pí bèi le	18
+太素了	tài sù le	11
+太有实力	tài yǒu shí lì	1
+太有实力啦	tài yǒu shí lì la	0
+太有实力了	tài yǒu shí lì le	1
+太炸裂	tài zhà liè	5
+澹台烬	tán tái jìn	0
+探寻外太空生命	tàn xún wài tài kōng shēng mìng	0
+谭竹	tán zhú	0
+躺不平	tǎng bù píng	24
+烫门	tàng mén	3
+唐山宴	táng shān yàn	0
+唐尚珺	táng shàng jùn	136
+桃博	táo bó	0
+淘工厂	táo gōng chǎng	16
+桃喇嘛	táo lǎ ma	0
+桃式	táo shì	7
+桃式显现	táo shì xiǎn xiàn	0
+淘汰分	táo tài fēn	0
+淘天	táo tiān	1
+特训岛	tè xùn dǎo	4
+提丰	tí fēng	49
+提高代谢	tí gāo dài xiè	52
+提供情绪价值	tí gōng qíng xù jià zhí	48
+提离职	tí lí zhí	195
+提确	tí què	0
+提现卡	tí xiàn kǎ	2
+体验分	tǐ yàn fēn	0
+天崩开局	tiān bēng kāi jú	6
+天府红	tiān fǔ hóng	0
+天府机场	tiān fǔ jī chǎng	13
+天府行	tiān fǔ xíng	0
+添可	tiān kě	25
+甜妹儿	tián mèi er	0
+天命石	tiān mìng shí	4
+天闪	tiān shǎn	3
+天山翠	tiān shān cuì	0
+天赏石	tiān shǎng shí	0
+天使城	tiān shǐ chéng	12
+天水麻辣烫	tiān shuǐ má là tàng	0
+天天神券	tiān tiān shén quàn	6
+甜王	tián wáng	1
+填线	tián xiàn	23
+甜药	tián yào	0
+天造	tiān zào	25
+跳跳豚	tiào tiào tún	0
+挑战做神仙鱼	tiǎo zhàn zuò shén xiān yú	0
+铁腚	tiě dìng	1
+贴脸开大	tiē liǎn kāi dà	3
+铁子	tiě zi	110
+听安	tīng ān	2
+听潮阁	tīng cháo gé	0
+停催	tíng cuī	2
+挺离谱的	tǐng lí pǔ de	72
+同担	tóng dān	29
+童话镇慢动作	tóng huà zhèn màn dòng zuò	0
+通天代	tōng tiān dài	4
+同协	tóng xié	1
+同谐主	tóng xié zhǔ	0
+偷感好重	tōu gǎn hǎo zhòng	0
+头脑特工队	tóu nǎo tè gōng duì	104
+投一个	tóu yí gè	0
+图包	tú bāo	15
+兔男	tù nán	0
+涂山璟	tú shān jǐng	0
+土松	tǔ sōng	3
+土土的	tǔ tǔ de	56
+团播	tuán bō	4
+团洲	tuán zhōu	0
+推荐官	tuī jiàn guān	13
+推卡	tuī kǎ	2
+推理吧	tuī lǐ ba	0
+推理本	tuī lǐ běn	96
+褪色者	tuì shǎi zhě	115
+退一万步讲	tuì yí wàn bù jiǎng	356
+托莉娜	tuō lì nà	0
+哇啊啊啊	wa a a a	9
+哇达西	wa dá xī	7
+哇噢	wa ō	10
+外卖柜	wài mài guì	3
+晚安安安	wǎn ān ān ān	0
+晚安宝	wǎn ān bǎo	0
+晚安大小姐	wǎn ān dà xiǎo jiě	0
+完播	wán bō	31
+玩不了一点	wán bù liǎo yī diǎn	0
+玩蛋仔	wán dàn zǎi	0
+晚到了	wǎn dào le	19
+玩的开心	wán de kāi xīn	225
+万粉	wàn fěn	172
+宛禾	wǎn hé	0
+完结文	wán jié wén	14
+万里木兰	wàn lǐ mù lán	0
+碗盆批	wǎn pén pī	1
+万事可期	wàn shì kě qī	1
+万相之王	wàn xiàng zhī wáng	0
+完颜慧德	wán yán huì dé	0
+网暴死	wǎng bào sǐ	0
+网感	wǎng gǎn	86
+网格通	wǎng gé tōng	0
+王赫野	wáng hè yě	1
+王弘毅	wáng hóng yì	0
+网剧错位	wǎng jù cuò wèi	0
+网恋翻唱	wǎng liàn fān chàng	0
+王橹杰	wáng lǔ jié	0
+王牌竞速	wáng pái jìng sù	20
+汪苏泷唱氧气	wāng sū lóng chàng yǎng qì	0
+望仙谷	wàng xiān gǔ	0
+王一珩	wáng yī héng	0
+王莺莺	wáng yīng yīng	1
+微博秒杀	wēi bó miǎo shā	0
+维尔茨	wéi ěr cí	8
+维尔汀	wéi ěr tīng	0
+微分碎盖	wēi fēn suì gài	0
+维和防暴队	wéi hé fáng bào duì	0
+蔚蓝档案	wèi lán dàng àn	0
+卫鲤	wèi lǐ	0
+维里奈	wéi lǐ nài	0
+魏轻	wèi qīng	1
+伪人	wěi rén	1
+威飒	wēi sà	3
+维神	wéi shén	4
+维什戴尔	wéi shén dài ěr	0
+为什么不虐泉	wèi shén me bù nüè quán	0
+韦驮门	wéi tuó mén	0
+温格高	wēn gé gāo	0
+问界	wèn jiè	83
+文具多	wén jù duō	3
+稳啦	wěn la	3
+玟小六	wén xiǎo liù	0
+纹玉	wén yù	6
+翁瓦克	wēng wǎ kè	0
+我不李姐	wǒ bù lǐ jiě	17
+卧草	wò cǎo	31
+我的阿勒泰	wǒ de ā lè tài	6
+我服了爸爸	wǒ fú le bà ba	0
+我嫉妒了	wǒ jí dù le	2
+我困得要死	wǒ kùn de yào sǐ	3
+我嘞豆	wǒ lē dòu	0
+我勒个豆	wǒ lè gè dòu	0
+我嘞个豆	wǒ lē gè dòu	0
+我嘞个雷	wǒ lē gè léi	0
+我们一起摇太阳	wǒ men yì qǐ yáo tài yáng	0
+窝囊费	wō nang fèi	3
+我跑路了	wǒ pǎo lù le	0
+我请问呢	wǒ qǐng wèn ne	1
+我趣	wǒ qù	1
+我善	wǒ shàn	0
+我上早八	wǒ shàng zǎo bā	0
+我生下来就是	wǒ shēng xià lái jiù shì	3
+我同门	wǒ tóng mén	0
+我推的孩子	wǒ tuī de hái zi	0
+我也社恐	wǒ yě shè kǒng	0
+我也刷到过	wǒ yě shuā dào guò	1
+我已知晓	wǒ yǐ zhī xiǎo	3
+我罩的	wǒ zhào de	6
+我真笑死	wǒ zhēn xiào sǐ	0
+我真笑死了	wǒ zhēn xiào sǐ le	0
+五费	wǔ fèi	40
+五哈	wǔ hā	1
+武汉东	wǔ hàn dōng	0
+物华弥新	wù huá mí xīn	0
+武魂真身	wǔ hún zhēn shēn	0
+乌克兰契约	wū kè lán qì yuē	0
+武磊两射两传	wǔ lěi liǎng shè liǎng chuán	0
+无料	wú liào	30
+五灵王	wǔ líng wáng	0
+乌梅汤	wū méi tāng	4
+舞萌	wǔ méng	17
+无名的人	wú míng de rén	5
+无名毛利率	wú míng máo lì lǜ	0
+唔姆	wú mǔ	11
+婺女洲	wù nǚ zhōu	1
+屋企	wū qǐ	9
+无人直播	wú rén zhí bō	7
+乌萨奇	wū sà qí	0
+五上	wǔ shàng	2
+雾神尼	wù shén ní	0
+武士裤	wǔ shì kù	0
+无双了	wú shuāng le	0
+五体人	wǔ tǐ rén	0
+无妄者	wú wàng zhě	0
+呜呜伯	wū wū bó	0
+五夏	wǔ xià	0
+无形之力	wú xíng zhī lì	1
+武学助手	wǔ xué zhù shǒu	0
+吴艳妮	wú yàn nī	0
+舞阳城	wǔ yáng chéng	5
+乌野	wū yě	72
+无语住了	wú yǔ zhù le	12
+无语子	wú yǔ zǐ	86
+无职	wú zhí	66
+物种多样性	wù zhǒng duō yàng xìng	81
+袭榜	xí bǎng	0
+希格雯	xī gé wén	0
+西谷夕	xī gǔ xī	3
+惜花芷	xī huā zhǐ	0
+细糠	xì kāng	23
+西楼儿女	xī lóu ér nǚ	0
+西梅干	xī méi gān	7
+溪木源	xī mù yuán	1
+锡人	xī rén	2
+喜人奇妙夜	xǐ rén qí miào yè	0
+细软塌	xì ruǎn tā	18
+习思想	xí sī xiǎng	0
+稀物集	xī wù jí	0
+希音	xī yīn	27
+下的大吗	xià de dà ma	0
+下的太大了	xià de tài dà le	3
+下地库	xià dì kù	11
+下拉如	xià lā rú	0
+夏日整活日记	xià rì zhěng huó rì jì	0
+吓鼠	xià shǔ	0
+吓鼠了	xià shǔ le	0
+夏思凝	xià sī níng	0
+虾淘	xiā táo	0
+夏沃蕾	xià wò lěi	0
+下午喝	xià wǔ hē	8
+夏萧因	xià xiāo yīn	0
+下小雨了	xià xiǎo yǔ le	0
+夏以昼	xià yǐ zhòu	0
+夏油杰	xià yóu jié	0
+夏予扬	xià yǔ yáng	0
+先爱己	xiān ài jǐ	5
+鲜葱	xiān cōng	0
+先干饭	xiān gàn fàn	1
+县公司	xiàn gōng sī	0
+先活着	xiān huó zhe	0
+鲜朗	xiān lǎng	0
+现切	xiàn qiē	30
+先秦淑女步	xiān qín shū nǚ bù	0
+咸甜	xián tián	128
+线条小狗	xiàn tiáo xiǎo gǒu	0
+线型灯	xiàn xíng dēng	6
+显眼包	xiǎn yǎn bāo	0
+现眼包	xiàn yǎn bāo	1
+现炸	xiàn zhá	40
+香宝宝	xiāng bǎo bao	0
+香菜面	xiāng cài miàn	0
+向涵之	xiàng hán zhī	0
+向僵尸开炮	xiàng jiāng shī kāi pào	0
+香蕉型	xiāng jiāo xíng	17
+享界	xiǎng jiè	0
+相卡	xiāng kǎ	0
+相里要	xiàng lǐ yào	0
+响铃卷	xiǎng líng juǎn	1
+相柳黑衣银发	xiāng liǔ hēi yī yín fà	0
+香柠	xiāng níng	4
+相思共赴	xiāng sī gòng fù	0
+香缇莫	xiāng tí mò	0
+香缇莫唱错词	xiāng tí mò chàng cuò cí	0
+相信波音	xiāng xìn bō yīn	0
+向云端	xiàng yún duān	3
+小宝小宝	xiǎo bǎo xiǎo bǎo	0
+小宝子	xiǎo bǎo zǐ	0
+笑不活	xiào bù huó	4
+笑不活了	xiào bù huó le	25
+笑发财	xiào fā cái	0
+消费券	xiāo fèi quàn	361
+宵宫	xiāo gōng	45
+小孩哥	xiǎo hái gē	0
+小孩姐	xiǎo hái jiě	0
+萧蘅	xiāo héng	0
+笑麻了	xiào má le	1
+小芒	xiǎo máng	2
+小米汽车	xiǎo mǐ qì chē	19
+小米珠	xiǎo mǐ zhū	0
+枭起青壤	xiāo qǐ qīng rǎng	0
+小时达	xiǎo shí dá	0
+小手柄	xiǎo shǒu bǐng	0
+小收收	xiǎo shōu shōu	0
+笑鼠	xiào shǔ	1
+笑鼠了	xiào shǔ le	0
+笑鼠我了	xiào shǔ wǒ le	0
+笑亖	xiào sì	0
+小提	xiǎo tí	98
+小甜水	xiǎo tián shuǐ	68
+小象超市	xiǎo xiàng chāo shì	0
+小夭	xiǎo yāo	211
+小鱼海棠	xiǎo yú hǎi táng	0
+小月卡	xiǎo yuè kǎ	18
+小折叠	xiǎo zhé dié	0
+邪恶摇粒绒	xié è yáo lì róng	0
+邪光斩	xié guāng zhǎn	0
+谢回	xiè huí	0
+写小作文	xiě xiǎo zuò wén	154
+信不了	xìn bù liǎo	0
+心超	xīn chāo	43
+芯核	xīn hé	1
+心患	xīn huàn	1
+辛吉飞	xīn jí fēi	4
+辛纳	xīn nà	32
+新男主	xīn nán zhǔ	0
+新内核	xīn nèi hé	8
+信念感	xìn niàn gǎn	105
+新肉鸽	xīn ròu gē	0
+新赛年	xīn sài nián	0
+新深渊	xīn shēn yuān	0
+新手保护期	xīn shǒu bǎo hù qī	8
+新胎	xīn tāi	72
+新亚强	xīn yà qiáng	0
+新质生产力	xīn zhì shēng chǎn lì	0
+新主线	xīn zhǔ xiàn	11
+薪资结构	xīn zī jié gòu	0
+行的嘞	xíng de lē	0
+幸福上了	xìng fú shàng le	0
+型格	xíng gé	27
+星光卡	xīng guāng kǎ	0
+星核	xīng hé	82
+星核猎手	xīng hé liè shǒu	1
+星绘	xīng huì	0
+星见雅	xīng jiàn yǎ	0
+星琼	xīng qióng	0
+星闪	xīng shǎn	2
+星声	xīng shēng	3
+星锑	xīng tī	0
+星野爱	xīng yě ài	0
+星之破晓	xīng zhī pò xiǎo	0
+杏子灰	xìng zi huī	1
+休二	xiū èr	22
+修勾	xiū gōu	12
+修狗	xiū gǒu	6
+许府牛	xǔ fǔ niú	0
+虚构叙事	xū gòu xù shì	1
+许钧	xǔ jūn	36
+虚恋	xū liàn	0
+徐欧	xú ōu	0
+徐神	xú shén	1
+蓄意战败	xù yì zhàn bài	0
+炫饭	xuàn fàn	4
+玄喵	xuán miāo	0
+炫完	xuàn wán	8
+炫我嘴里	xuàn wǒ zuǐ lǐ	1
+薛芳菲	xuē fāng fēi	0
+雪憨憨	xuě hān hān	0
+削韧	xuē rèn	79
+雪王	xuě wáng	65
+寻道大千	xún dào dà qiān	0
+训练篇	xùn liàn piān	0
+巡猎	xún liè	2
+鸦哥	yā gē	1
+亚海悬城	yà hǎi xuán chéng	0
+亚刻	yà kè	0
+鸭嘴钳	yā zuǐ qián	2
+厌蠢症	yàn chǔn zhèng	2
+烟绯	yān fēi	10
+验货宝	yàn huò bǎo	6
+烟卡	yān kǎ	0
+眼泪女王	yǎn lèi nǚ wáng	0
+彦卿	yàn qīng	4
+验券	yàn quàn	3
+衍天	yǎn tiān	1
+颜心记	yán xīn jì	0
+彦子	yàn zǐ	1
+央国企	yāng guó qǐ	20
+杨涵博	yáng hán bó	0
+央媒	yāng méi	75
+秧秧	yāng yāng	1
+要帮忙吗	yào bāng máng ma	3
+妖护使	yāo hù shǐ	0
+夭璟	yāo jǐng	0
+夭柳	yāo liǔ	0
+摇奶茶	yáo nǎi chá	4
+摇奶器	yáo nǎi qì	0
+邀评	yāo píng	3
+摇骰子	yáo tóu zi	44
+要下大雨了	yào xià dà yǔ le	5
+瑶一瑶	yáo yī yáo	0
+药宗	yào zōng	3
+液断	yè duàn	0
+夜兰	yè lán	97
+也流口水	yě liú kǒu shuǐ	0
+椰乳	yē rǔ	12
+叶十七	yè shí qī	0
+叶瑄	yè xuān	16
+椰椰	yē yē	6
+耶咦	yé yí	1
+伊安珊	yī ān shān	0
+一城水墨丹青	yì chéng shuǐ mò dān qīng	0
+已吃	yǐ chī	0
+已打印	yǐ dǎ yìn	0
+一但	yī dàn	0
+一耽	yī dān	0
+一单一组	yì dān yì zǔ	0
+异德	yì dé	6
+一点萤光堪比月	yī diǎn yíng guāng kān bǐ yuè	0
+已调	yǐ diào	5
+一顿输出	yí dùn shū chū	44
+以燔燎铸名	yǐ fán liáo zhù míng	0
+一份一段	yí fèn yí duàn	0
+一扶	yì fú	10
+异格	yì gé	8
+乙骨	yǐ gǔ	0
+乙骨忧太	yǐ gǔ yōu tài	0
+已过万重山	yǐ guò wàn chóng shān	3
+遗憾离场	yí hàn lí chǎng	13
+一号链接	yī hào liàn jiē	0
+已核销	yǐ hé xiāo	2
+异画师	yì huà shī	0
+一季苏州烟雨	yí jì sū zhōu yān yǔ	0
+一键毕业	yí jiàn bì yè	0
+一键连招	yí jiàn lián zhāo	5
+一键卖鱼	yí jiàn mài yú	0
+已接到	yǐ jiē dào	14
+壹决	yī jué	2
+已老实	yǐ lǎo shi	0
+已老实求放过	yǐ lǎo shi qiú fàng guò	0
+一力辽	yí lì liáo	6
+意满离	yì mǎn lí	0
+一摸一样的	yì mō yí yàng de	122
+奕派	yì pài	0
+已拍加急	yǐ pāi jiā jí	0
+已配	yǐ pèi	2
+遗器	yí qì	0
+异人之下	yì rén zhī xià	0
+以闪	yǐ shǎn	1
+一身反骨	yì shēn fǎn gǔ	8
+以身入局	yǐ shēn rù jú	0
+异世相遇	yì shì xiāng yù	5
+异兽迷城	yì shòu mí chéng	0
+伊索尔德	yī suǒ ěr dé	73
+已退房	yǐ tuì fáng	0
+依托答辩	yī tuō dá biàn	49
+异网	yì wǎng	2
+已畏惧	yǐ wèi jù	0
+疑问型	yí wèn xíng	1
+一卸	yī xiè	12
+移形	yí xíng	12
+一绪	yí xù	6
+已验	yǐ yàn	2
+易遇	yì yù	0
+一元一串	yì yuán yí chuàn	1
+一志	yī zhì	23
+尹净汉	yǐn jìng hàn	2
+音驹	yīn jū	9
+吟霖	yín lín	0
+银门	yín mén	5
+音擎	yīn qíng	0
+隐世修所	yǐn shì xiū suǒ	0
+因为他善	yīn wèi tā shàn	1
+阴阳你	yīn yáng nǐ	0
+饮月	yǐn yuè	1
+银枝	yín zhī	0
+音综	yīn zōng	206
+应该没啥问题	yīng gāi méi shá wèn tí	74
+萤火突击	yíng huǒ tū jī	0
+硬控我	yìng kòng wǒ	0
+影日	yǐng rì	2
+樱桃琥珀	yīng tao hǔ pò	0
+应援扇	yìng yuán shàn	0
+永不消逝的电波	yǒng bù xiāo shì de diàn bō	9
+勇敢牛牛	yǒng gǎn niú niú	17
+勇敢一次	yǒng gǎn yí cì	14
+永控	yǒng kòng	1
+泳者之心	yǒng zhě zhī xīn	0
+幽暗岛	yōu àn dǎo	0
+尤贝尔	yóu bèi ěr	4
+优萃	yōu cuì	2
+有大病	yǒu dà bìng	0
+油电混	yóu diàn hùn	8
+有个小卖部	yǒu gè xiǎo mài bù	6
+祐禾	yòu hé	0
+油混	yóu hùn	34
+优师	yōu shī	47
+幼态脸	yòu tài liǎn	4
+游戏搭子	yóu xì dā zi	1
+游戏明星计划	yóu xì míng xīng jì huà	0
+有效粉	yǒu xiào fěn	0
+又幸福了	yòu xìng fú le	0
+又淹了	yòu yān le	0
+有医保	yǒu yī bǎo	0
+优营	yōu yíng	32
+幽影城	yōu yǐng chéng	0
+幽影树	yōu yǐng shù	0
+有逾期	yǒu yú qī	0
+柚子汁	yòu zi zhī	3
+语擦	yǔ cā	3
+预充	yù chōng	16
+预定单	yù dìng dān	9
+与凤行	yǔ fèng xíng	0
+玉骨遥	yù gǔ yáo	0
+玉华染	yù huá rǎn	0
+育辉	yù huī	1
+与辉同行	yǔ huī tóng háng	0
+宇将军	yǔ jiāng jūn	11
+雨具先去	yǔ jù xiān qù	14
+预瞄	yù miáo	249
+予你	yǔ nǐ	51
+于适	yú shì	0
+欲言难止	yù yán nán zhǐ	0
+语音厅	yǔ yīn tīng	0
+语音转文字	yǔ yīn zhuǎn wén zì	95
+芋圆葡萄	yù yuán pú tao	0
+预制菜	yù zhì cài	136
+豫州行	yù zhōu xíng	0
+预组	yù zǔ	19
+远单	yuǎn dān	5
+源工重镇	yuán gōng zhòng zhèn	0
+袁基	yuán jī	0
+元流之子	yuán liú zhī zǐ	0
+源麦甜	yuán mài tián	0
+元梦	yuán mèng	0
+元梦之星	yuán mèng zhī xīng	0
+原木风	yuán mù fēng	39
+院人	yuàn rén	0
+猿神	yuán shén	3
+原神的	yuán shén de	0
+原神二创	yuán shén èr chuàng	3
+原神火神首曝	yuán shén huǒ shén shǒu bào	0
+原神肯德基	yuán shén kěn dé jī	1
+原神纳塔全员	yuán shén nà tǎ quán yuán	0
+原生家庭图鉴	yuán shēng jiā tíng tú jiàn	0
+渊武	yuān wǔ	0
+原箱	yuán xiāng	12
+鸳鸯戏	yuān yāng xì	0
+愿与愁	yuàn yǔ chóu	0
+园宅币	yuán zhái bì	0
+阅档	yuè dàng	7
+约尔	yuē ěr	105
+粤居码	yuè jū mǎ	0
+月壤	yuè rǎng	471
+悦鲜活	yuè xiān huó	0
+悦也	yuè yě	11
+粤政易	yuè zhèng yì	0
+约妆	yuē zhuāng	0
+云边的	yún biān de	0
+云边有个	yún biān yǒu gè	0
+云合	yún hé	8
+云堇	yún jǐn	28
+云璃	yún lí	54
+云玩	yún wán	46
+云缨	yún yīng	1
+杂交版	zá jiāo bǎn	0
+咋解决的	zǎ jiě jué de	3
+在高铁上	zài gāo tiě shàng	0
+再会长江	zài huì cháng jiāng	0
+在院	zài yuàn	6
+早六	zǎo liù	2
+早七	zǎo qī	21
+早上坏	zǎo shàng huài	0
+早十	zǎo shí	9
+泽禹	zé yǔ	10
+啫啫煲	ze ze bāo	12
+贼离谱	zéi lí pǔ	3
+扎完了	zhā wán le	3
+斋宫宗	zhāi gōng zōng	0
+蘸豆	zhàn dòu	0
+战斗爽	zhàn dòu shuǎng	0
+战国袍	zhàn guó páo	0
+战灰	zhàn huī	46
+战至巅峰	zhàn zhì diān fēng	1
+张百乔	zhāng bǎi qiáo	0
+涨分	zhǎng fēn	80
+张桂源	zhāng guì yuán	0
+章昊	zhāng hào	1
+张闿	zhāng kǎi	2
+张凌赫赵今麦	zhāng líng hè zhào jīn mài	0
+账清	zhàng qīng	1
+涨球	zhǎng qiú	111
+张天赋	zhāng tiān fù	0
+掌瓦	zhǎng wǎ	0
+张万森	zhāng wàn sēn	0
+张晚意	zhāng wǎn yì	9
+张星特	zhāng xīng tè	1
+张奕然	zhāng yì rán	0
+找宝箱	zhǎo bǎo xiāng	14
+找搭子	zhǎo dā zi	2
+找领养	zhǎo lǐng yǎng	7
+招吗	zhāo ma	0
+赵小童	zhào xiǎo tóng	0
+朝阳站	zhāo yáng zhàn	2
+这才是真实拍	zhè cái shì zhēn shí pāi	0
+折分	zhé fēn	5
+这个赛道	zhè ge sài dào	0
+这很难评	zhè hěn nán píng	2
+这么抽象	zhè me chōu xiàng	0
+这么卷	zhè me juǎn	0
+这么有实力	zhè me yǒu shí lì	3
+浙政钉	zhè zhèng dīng	0
+折纸小鸟	zhé zhǐ xiǎo niǎo	0
+真抽象	zhēn chōu xiàng	2
+振刀	zhèn dāo	18
+真的会写	zhēn de huì xiě	2
+真嘟假嘟	zhēn dū jiǎ dū	0
+真卷	zhēn juǎn	14
+真理之下	zhēn lǐ zhī xià	0
+真逆天	zhēn nì tiān	1
+真无敌了	zhēn wú dí le	0
+真有实力	zhēn yǒu shí lì	16
+赈灾粮	zhèn zāi liáng	26
+整板	zhěng bǎn	67
+整顿职场	zhěng dùn zhí chǎng	19
+正肩	zhèng jiān	6
+整懵了	zhěng měng le	61
+整破防	zhěng pò fáng	3
+征神	zhēng shén	4
+睁眼看世界	zhēng yǎn kàn shì jiè	67
+制暴	zhì bào	3
+直播时	zhí bō shí	0
+职场探索	zhí chǎng tàn suǒ	0
+知到	zhī dào	50
+至冬	zhì dōng	27
+智恩涵	zhì ēn hán	0
+支付宝碰一下	zhī fù bǎo pèng yí xià	0
+智己	zhì jǐ	51
+智驾	zhì jià	66
+职教高考	zhí jiào gāo kǎo	0
+智界	zhì jiè	0
+之了	zhī le	0
+直面屏	zhí miàn píng	17
+知妙	zhī miào	0
+芝小官	zhī xiǎo guān	0
+指性	zhǐ xìng	3
+职业间歇假	zhí yè jiàn xiē jiǎ	0
+挚缘	zhì yuán	0
+制造焦虑	zhì zào jiāo lǜ	122
+中餐厅杀青	zhōng cān tīng shā qīng	0
+中古店	zhōng gǔ diàn	26
+中华娘	zhōng huá niáng	2
+种门	zhǒng mén	6
+中视频	zhōng shì pín	0
+中虾	zhōng xiā	0
+终于放下了	zhōng yú fàng xià le	64
+周处除三害	zhōu chǔ chú sān hài	8
+咒回	zhòu huí	9
+周深起名天才	zhōu shēn qǐ míng tiān cái	0
+周深新歌缝合	zhōu shēn xīn gē féng hé	0
+周深演唱会	zhōu shēn yǎn chàng huì	4
+周生如故	zhōu shēng rú gù	13
+周校	zhōu xiào	4
+主包	zhǔ bāo	30
+助播	zhù bō	9
+主打陪伴	zhǔ dǎ péi bàn	3
+朱富贵	zhū fù guì	2
+朱光玉	zhū guāng yù	0
+铸牢	zhù láo	12
+主纱	zhǔ shā	4
+主套	zhǔ tào	1
+逐夏	zhú xià	1
+朱鸢	zhū yuān	1
+抓大鹅	zhuā dà é	0
+抓灵兽	zhuā líng shòu	0
+抓娃娃点映	zhuā wá wa diǎn yìng	0
+专精装	zhuān jīng zhuāng	1
+专卡	zhuān kǎ	5
+专培	zhuān péi	39
+转融券	zhuǎn róng quàn	14
+转融通	zhuǎn róng tōng	30
+专项附加扣除	zhuān xiàng fù jiā kòu chú	788
+装到了	zhuāng dào le	0
+庄国栋	zhuāng guó dòng	0
+妆教	zhuāng jiào	3
+妆造	zhuāng zào	105
+壮壮妈	zhuàng zhuàng mā	2
+追击队	zhuī jī duì	0
+卓傲	zhuó ào	0
+卓耀	zhuó yào	0
+紫盖	zǐ gài	7
+紫狗	zǐ gǒu	0
+自己调	zì jǐ tiáo	0
+自摸哥	zì mō gē	0
+自染	zì rǎn	1
+自然的仙境	zì rán de xiān jìng	0
+自然流	zì rán liú	0
+梓行点	zǐ xíng diǎn	0
+自选卡	zì xuǎn kǎ	0
+自印	zì yìn	8
+紫原	zǐ yuán	0
+自愿赠与	zì yuàn zèng yǔ	4
+自榨油	zì zhà yóu	9
+总力战	zǒng lì zhàn	1
+走格子	zǒu gé zi	41
+揍哭	zòu kū	9
+罪宝	zuì bǎo	0
+最抽象	zuì chōu xiàng	0
+最离谱的	zuì lí pǔ de	351
+最强博主	zuì qiáng bó zhǔ	0
+尊嘟	zūn dū	0
+尊嘟假嘟	zūn dū jiǎ dū	0
+尊嘟吗	zūn dū ma	0
+座垫	zuò diàn	248
+左奇函	zuǒ qí hán	0
+坐滩	zuò tān	0
+
+# 2026-12-08 新增：ACG 网络热词（1 词）
+阿黑颜	ā hēi yán	0

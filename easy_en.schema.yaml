@@ -46,7 +46,6 @@ engine:
     - punct_translator
   filters:
     - uniquifier
-    - lua_filter@*easy_en*enhance_filter
 
 speller:
   alphabet: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA

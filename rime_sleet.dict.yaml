@@ -5,28 +5,55 @@
 name: rime_sleet
 version: "rolling"
 import_tables:
-  - cn_dicts/8105          # 字表
-  - cn_dicts/41448         # 擴充字表
-  - cn_dicts/base          # 基礎詞庫
-  - cn_dicts/ext           # 擴展詞庫
-  - cn_dicts/corrections   # 錯音詞庫
-  - cn_dicts/custom        # 自定義詞庫
-  - cn_dicts/tencent       # 騰訊詞向量詞庫
-  - cn_dicts/touhou        # 東方詞庫 (未完工)
-# - cn_dicts/paradox       # Paradox 詞庫 (未動工)
-  - cn_dicts/zhwiki        # 維基百科詞庫
-# - cn_dicts/zhwikisource  # 維基文庫詞庫
-  - cn_dicts/zhwiktionary  # 維基詞典詞庫
-  - cn_dicts/moe           # 萌娘百科詞庫
-  - cn_dicts/minecraft     # Minecraft 詞庫
-  - cn_dicts/shici         # 詩詞詞庫
-  - cn_dicts/diming        # 地名詞庫
-#  - cn_dicts/economics    # 經濟學詞庫 (未動工)
-#  - cn_dicts/mathematics  # 數學詞庫 (未動工)
-  - cn_dicts/others        # 雜項詞庫
+  - dicts/8105          # 字表
+  - dicts/41448         # 擴充字表
+  - dicts/GB18030-2022  # 擴充字表
+  - dicts/base          # 基礎詞庫
+  - dicts/ext           # 擴展詞庫
+  - dicts/cuoyin        # 錯音詞庫
+  - dicts/duoyin        # 多音詞庫
+  - dicts/custom        # 自定義詞庫
+  - dicts/tencent       # 騰訊詞向量詞庫
+  - dicts/touhou        # 東方詞庫 (未完工)
+  - dicts/zhwiki        # 維基百科詞庫
+# - dicts/zhwikisource  # 維基文庫詞庫
+  - dicts/zhwiktionary  # 維基詞典詞庫
+  - dicts/moe           # 萌娘百科詞庫
+  - dicts/minecraft     # Minecraft 詞庫
+  - dicts/pokemon       # Pokémon 詞庫
+  - dicts/shici         # 詩詞詞庫
+#  - dicts/economics    # 經濟學詞庫 (未動工)
+#  - dicts/mathematics  # 數學詞庫 (未動工)
+
+  # 細胞詞庫（同步自 gaboolic/rime-frost cn_dicts_cell，已自動標註聲調）
+  - dicts/cell/medication
+  - dicts/cell/industry_product
+  - dicts/cell/exthot
+  - dicts/cell/chess
+  - dicts/cell/chess2
+  - dicts/cell/animal
+  - dicts/cell/game
+  - dicts/cell/idiom
+  - dicts/cell/sport
+  - dicts/cell/media
+  - dicts/cell/shulihua
+  - dicts/cell/food
+  - dicts/cell/inputmethod
+  - dicts/cell/history
+  - dicts/cell/place
+  - dicts/cell/geography
+  - dicts/cell/name2
+  - dicts/cell/literature
+  - dicts/cell/music
+  - dicts/cell/computer
+  - dicts/cell/composite
+  - dicts/cell/luna
+  - dicts/cell/name
+
+  - dicts/others        # 雜項詞庫
 
   # 建议把扩展词库放到下面，有重复词条时，最上面的权重生效
-  # - cn_dicts/mydict
+  # - dicts/mydict
 ...
 
 # 按需启用：

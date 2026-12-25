@@ -627,7 +627,7 @@ control	control ⌃
 Opt	Opt Option ⌥
 option	option ⌥
 shift	shift ⇧
-tab	tab ⇥ 	
+tab	tab ⇥
 Caps	Caps CapsLock ⇪
 CapsLock	CapsLock ⇪
 return	return ⏎
@@ -997,7 +997,6 @@ eject	eject ⏏
 氯酸钾	氯酸钾 KClO₃
 明矾	明矾 KAl(SO₄)₂·12H₂O
 硝酸铵	硝酸铵 NH₄NO₃
-食盐	食盐 NaCl
 氧化铁	氧化铁 Fe₂O₃
 铜绿	铜绿 Cu₂(OH)₂CO₃
 硫酸铜	硫酸铜 CuSO₄
@@ -1338,15 +1337,12 @@ omega	omega ω Ω
 大于等于号	大于等于号 ≥
 不小于	不小于 ≮
 不大于	不大于 ≯
-乘	乘 ×
 向量积	向量积 ×
 纯量积	纯量积 ·
-除	除 ÷
 绝对值	绝对值 |　|
 阶乘	阶乘 !
 满足分布	满足分布 ~
 相似于	相似于 ~
-推出	推出 ⇒ → ⊃
 实质蕴涵	实质蕴涵 ⇒ → ⊃
 当且仅当	当且仅当 ⇔ ↔
 实质等价	实质等价 ⇔ ↔

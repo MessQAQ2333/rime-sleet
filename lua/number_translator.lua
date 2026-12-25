@@ -1,4 +1,4 @@
-﻿-- 来源 https://github.com/yanhuacuo/98wubi-tables > http://98wb.ysepan.com/
+-- 来源 https://github.com/yanhuacuo/98wubi-tables > http://98wb.ysepan.com/
 -- 数字、金额大写
 -- 触发前缀默认为 recognizer/patterns/number 的第 2 个字符，即 R
 
@@ -73,6 +73,12 @@ local function number2cnChar(num, flag, digitUnit, wordFigure) --flag=0中文小
         wordFigure = wordFigure or { [1] = "零", [2] = "壹", [3] = "拾", [4] = "元" }
     end
     local lens = string.len(num)
+    if lens == 0 or lens >= 13 then
+        return "数值超限！"
+    end
+    if tonumber(num) == 0 then
+        return wordFigure[1] .. wordFigure[4]
+    end
     if lens < 5 then
         result = formatNum(num, flag)
     elseif lens < 9 then
@@ -81,8 +87,6 @@ local function number2cnChar(num, flag, digitUnit, wordFigure) --flag=0中文小
         result = formatNum(string.sub(num, 1, -9), flag) ..
             digitUnit[2] ..
             formatNum(string.sub(num, -8, -5), flag) .. digitUnit[1] .. formatNum(string.sub(num, -4, -1), flag)
-    else
-        result = ""
     end
 
     result = result:gsub("^" .. wordFigure[1], "")
@@ -106,7 +110,7 @@ local function number2zh(num, t)
     end
     if tostring(num) == nil then return "" end
     for pos = 1, string.len(num) do
-        result = result .. wordFigure[tonumber(string.sub(num, pos, pos) + 1)]
+        result = result .. wordFigure[tonumber(string.sub(num, pos, pos)) + 1]
     end
     result = result:gsub(wordFigure[1] .. wordFigure[1], wordFigure[1])
     return result:gsub(wordFigure[1] .. wordFigure[1], wordFigure[1])
@@ -120,7 +124,7 @@ local function number_translatorFunc(num)
             { number2cnChar(numberPart.int, 0, { "万", "亿" }, { "〇", "一", "十", "点" }) .. number2zh(numberPart.dec, 0),
                 "〔数字小写〕" })
         table.insert(result,
-            { number2cnChar(numberPart.int, 1, { "萬", "億" }, { "〇", "一", "十", "点" }) .. number2zh(numberPart.dec, 1),
+            { number2cnChar(numberPart.int, 1, { "萬", "億" }, { "零", "壹", "拾", "点" }) .. number2zh(numberPart.dec, 1),
                 "〔数字大写〕" })
     else
         table.insert(result, { number2cnChar(numberPart.int, 0, { "万", "亿" }, { "〇", "一", "十", "" }), "〔数字小写〕" })
@@ -145,9 +149,11 @@ end
 
 local function number_translator(input, seg, env)
     -- 获取 recognizer/patterns/number 的第 2 个字符作为触发前缀
-    env.number_keyword = env.number_keyword or
-        env.engine.schema.config:get_string('recognizer/patterns/number'):sub(2, 2)
-    local str, num, numberPart
+    if env.number_keyword == nil then
+        local pattern = env.engine.schema.config:get_string('recognizer/patterns/number')
+        env.number_keyword = (pattern and #pattern >= 2) and pattern:sub(2, 2) or ''
+    end
+    local str, numberPart
     if env.number_keyword ~= '' and input:sub(1, 1) == env.number_keyword then
         str = string.gsub(input, "^(%a+)", "")
         numberPart = number_translatorFunc(str)

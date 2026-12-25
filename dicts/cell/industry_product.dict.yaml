@@ -1,0 +1,2993 @@
+# Rime dictionary
+# encoding: utf-8
+# Upstream: https://github.com/gaboolic/rime-frost/blob/master/cn_dicts_cell/industry_product.dict.yaml (sha: c3b6d9a72a82)
+# Tone-annotated: Unicode diacritics via scripts/update_rime.py
+#
+# 行业产品
+
+---
+name: industry_product
+version: "1.0"
+sort: by_weight
+use_preset_vocabulary: false
+...
+版材	bǎn cái	4
+包装薄膜	bāo zhuāng báo mó	2
+包装防伪	bāo zhuāng fáng wěi	0
+包装印刷加工	bāo zhuāng yìn shuā jiā gōng	0
+标识防伪	biāo zhì fáng wěi	0
+玻璃类印刷	bō li lèi yìn shuā	0
+玻璃油墨	bō li yóu mò	0
+不干胶印刷	bù gān jiāo yìn shuā	0
+产品防伪	chǎn pǐn fáng wěi	1
+打样机	dǎ yàng jī	0
+电晕笔	diàn yūn bǐ	0
+镀锡板卷马口铁	dù xī bǎn juǎn mǎ kǒu tiě	0
+二手印刷设备	èr shǒu yìn shuā shè bèi	0
+防伪技术产品	fáng wěi jì shù chǎn pǐn	0
+纺织及皮革类印刷	fǎng zhī jí pí gé lèi yìn shuā	0
+分离薄膜	fēn lí báo mó	0
+复合类印刷	fù hé lèi yìn shuā	0
+覆膜机	fù mó jī	0
+功能薄膜	gōng néng báo mó	1
+挂历印刷	guà lì yìn shuā	0
+刮墨刀	guā mò dāo	0
+瓜米石	guā mǐ shí	0
+海报印刷	hǎi bào yìn shuā	6
+降解薄膜	jiàng jiě báo mó	0
+胶辊	jiāo gǔn	1
+搅墨棒	jiǎo mò bàng	0
+胶印机	jiāo yìn jī	1
+金属类印刷	jīn shǔ lèi yìn shuā	0
+开槽机	kāi cáo jī	0
+名片印刷	míng piàn yìn shuā	0
+模切机	mú qiè jī	0
+农用薄膜	nóng yòng báo mó	1
+票据印刷	piào jù yìn shuā	0
+其他包装印刷加工	qí tā bāo zhuāng yìn shuā jiā gōng	0
+其他防伪技术产品	qí tā fáng wěi jì shù chǎn pǐn	0
+其他商业印刷加工	qí tā shāng yè yìn shuā jiā gōng	0
+其他塑料薄膜	qí tā sù liào báo mó	0
+其他文化	qí tā wén huà	0
+其他印后加工设备	qí tā yìn hòu jiā gōng shè bèi	0
+其他印前处理设备	qí tā yìn qián chǔ lǐ shè bèi	0
+其他印刷机	qí tā yìn shuā jī	0
+其他印刷机械专用配件	qí tā yìn shuā jī xiè zhuān yòng pèi jiàn	0
+其他油墨	qí tā yóu mò	0
+柔印机	róu yìn jī	0
+晒版机	shài bǎn jī	0
+商标防伪	shāng biāo fáng wěi	0
+上光机	shàng guāng jī	0
+商业印刷加工	shāng yè yìn shuā jiā gōng	0
+书刊印刷加工	shū kān yìn shuā jiā gōng	0
+书刊纸	shū kān zhǐ	0
+数码印刷机	shù mǎ yìn shuā jī	1
+水辊	shuǐ gǔn	0
+水印纸	shuǐ yìn zhǐ	3
+丝印机	sī yìn jī	1
+塑料类印刷	sù liào lèi yìn shuā	0
+塑料油墨	sù liào yóu mò	0
+台历印刷	tái lì yìn shuā	0
+烫金机	tàng jīn jī	0
+陶瓷类印刷	táo cí lèi yìn shuā	0
+陶瓷油墨	táo cí yóu mò	0
+文件防伪	wén jiàn fáng wěi	0
+橡皮布	xiàng pí bù	0
+信封印刷	xìn fēng yìn shuā	0
+信息用化学品	xìn xī yòng huà xué pǐn	0
+压痕机	yā hén jī	0
+压纹机	yā wén jī	0
+压纸轮	yā zhǐ lún	0
+艺术纸	yì shù zhǐ	17
+移印机	yí yìn jī	0
+印布油墨	yìn bù yóu mò	0
+印后加工设备	yìn hòu jiā gōng shè bèi	0
+印前处理设备	yìn qián chǔ lǐ shè bèi	0
+印刷材料	yìn shuā cái liào	25
+印刷服务	yìn shuā fú wù	3
+印刷耗材代理	yìn shuā hào cái dài lǐ	0
+印刷机械专用配件	yìn shuā jī xiè zhuān yòng pèi jiàn	0
+印刷检测仪器	yìn shuā jiǎn cè yí qì	0
+印刷配套设备	yìn shuā pèi tào shè bèi	0
+印刷项目合作	yìn shuā xiàng mù hé zuò	0
+印刷用纸	yìn shuā yòng zhǐ	8
+印铁油墨	yìn tiě yóu mò	0
+印章防伪	yìn zhāng fáng wěi	0
+印纸油墨	yìn zhǐ yóu mò	0
+有价证券防伪	yǒu jià zhèng quàn fáng wěi	0
+邮票纸	yóu piào zhǐ	1
+折页机	zhé yè jī	0
+制版机	zhì bǎn jī	0
+纸类印刷	zhǐ lèi yìn shuā	2
+竹木类印刷	zhú mù lèi yìn shuā	0
+字典纸	zì diǎn zhǐ	1
+薄膜拉丝机	báo mó lā sī jī	0
+标胶	biāo jiāo	3
+吹膜机	chuī mó jī	0
+吹塑加工	chuī sù jiā gōng	0
+发泡设备	fā pào shè bèi	0
+工程机械轮胎	gōng chéng jī xiè lún tāi	0
+工农业用塑料制品	gōng nóng yè yòng sù liào zhì pǐn	0
+工业用橡胶制品	gōng yè yòng xiàng jiāo zhì pǐn	1
+光稳定剂	guāng wěn dìng jì	0
+合成材料抗氧化剂	hé chéng cái liào kàng yǎng huà jì	0
+合成材料助剂	hé chéng cái liào zhù jì	0
+合成材料阻燃剂	hé chéng cái liào zǔ rán jì	0
+混炼机	hùn liàn jī	0
+挤塑加工	jǐ sù jiā gōng	0
+加料再生破碎机	jiā liào zài shēng pò suì jī	0
+家用塑料制品	jiā yòng sù liào zhì pǐn	0
+聚氨酯橡胶	jù ān zhǐ xiàng jiāo	1
+抗冲击剂	kàng chōng jī jì	0
+硫化罐	liú huà guàn	0
+硫化机	liú huà jī	1
+摩托车轮胎	mó tuō chē lún tāi	3
+农业用橡胶制品	nóng yè yòng xiàng jiāo zhì pǐn	0
+农用车轮胎	nóng yòng chē lún tāi	0
+普通塑料工艺品	pǔ tōng sù liào gōng yì pǐn	0
+其他工程塑料	qí tā gōng chéng sù liào	1
+其他合成材料助剂	qí tā hé chéng cái liào zhù jì	0
+其他合成橡胶	qí tā hé chéng xiàng jiāo	0
+其他轮胎	qí tā lún tāi	0
+其他热塑性弹性体	qí tā rè sù xìng tán xìng tǐ	0
+其他塑料包装制品	qí tā sù liào bāo zhuāng zhì pǐn	0
+其他塑料工艺品	qí tā sù liào gōng yì pǐn	0
+其他塑料管	qí tā sù liào guǎn	0
+其他塑料机械	qí tā sù liào jī xiè	0
+其他塑料加工	qí tā sù liào jiā gōng	0
+其他塑料制品	qí tā sù liào zhì pǐn	0
+其他天然橡胶	qí tā tiān rán xiàng jiāo	0
+其他通用塑料	qí tā tōng yòng sù liào	0
+其他橡胶机械	qí tā xiàng jiāo jī xiè	0
+其他橡胶加工	qí tā xiàng jiāo jiā gōng	0
+其他橡胶制品	qí tā xiàng jiāo zhì pǐn	0
+其他再生塑料	qí tā zài shēng sù liào	0
+切胶机	qiè jiāo jī	0
+热稳定剂	rè wěn dìng jì	7
+生活日用橡胶制品	shēng huó rì yòng xiàng jiāo zhì pǐn	0
+塑机辅机	sù jī fǔ jī	0
+塑胶工艺品	sù jiāo gōng yì pǐn	0
+塑料棒	sù liào bàng	7
+塑料包装制品	sù liào bāo zhuāng zhì pǐn	1
+塑料表面处理	sù liào biǎo miàn chǔ lǐ	0
+塑料成型机	sù liào chéng xíng jī	0
+塑料工艺品	sù liào gōng yì pǐn	0
+塑料挤出机	sù liào jǐ chū jī	0
+塑料桶罐	sù liào tǒng guàn	0
+塑料压延机	sù liào yā yán jī	0
+塑料造粒机	sù liào zào lì jī	0
+特种塑料	tè zhǒng sù liào	1
+通用塑料	tōng yòng sù liào	5
+脱硫机	tuō liú jī	0
+脱模剂	tuō mó jì	1
+文教用橡胶制品	wén jiào yòng xiàng jiāo zhì pǐn	0
+吸塑加工	xī sù jiā gōng	0
+橡胶裁断机	xiàng jiāo cái duàn jī	0
+橡胶成型机	xiàng jiāo chéng xíng jī	0
+橡胶成型加工	xiàng jiāo chéng xíng jiā gōng	0
+橡胶定型机	xiàng jiāo dìng xíng jī	0
+橡胶后处理加工	xiàng jiāo hòu chǔ lǐ jiā gōng	0
+橡胶挤出机	xiàng jiāo jǐ chū jī	0
+橡胶机械	xiàng jiāo jī xiè	0
+橡胶加工	xiàng jiāo jiā gōng	0
+橡胶接头机	xiàng jiāo jiē tóu jī	0
+橡胶贴合机	xiàng jiāo tiē hé jī	0
+橡胶压延机	xiàng jiāo yā yán jī	0
+橡胶压延加工	xiàng jiāo yā yán jiā gōng	0
+橡胶原料	xiàng jiāo yuán liào	2
+橡胶造粒机	xiàng jiāo zào lì jī	0
+压克力工艺品	yā kè lì gōng yì pǐn	0
+压塑加工	yā sù jiā gōng	0
+烟胶	yān jiāo	1
+乙丙橡胶	yǐ bǐng xiàng jiāo	0
+医用橡胶制品	yī yòng xiàng jiāo zhì pǐn	0
+再生料	zài shēng liào	7
+制袋机	zhì dài jī	0
+中空吹塑机	zhōng kōng chuī sù jī	0
+铸塑加工	zhù sù jiā gōng	0
+半金属	bàn jīn shǔ	52
+半金属矿产	bàn jīn shǔ kuàng chǎn	0
+板卷材	bǎn juǎn cái	0
+板坯	bǎn pī	6
+爆破设备	bào pò shè bèi	1
+不锈钢板卷	bú xiù gāng bǎn juǎn	0
+不锈钢棒材	bú xiù gāng bàng cái	0
+不锈钢坯	bú xiù gāng pī	1
+不锈钢线材不锈钢圆钢	bú xiù gāng xiàn cái bú xiù gāng yuán gāng	0
+彩涂板卷	cǎi tú bǎn juǎn	0
+长石	cháng shí	66
+齿轮钢	chǐ lún gāng	0
+磁选设备	cí xuǎn shè bèi	0
+碲锭	dì dìng	1
+低合金管	dī hé jīn guǎn	0
+地矿勘测设备	dì kuàng kān cè shè bèi	0
+低中压锅炉管	dī zhōng yā guō lú guǎn	0
+镀铬板卷	dù gè bǎn juǎn	0
+镀铝锌	dù lǚ xīn	0
+镀锌板卷	dù xīn bǎn juǎn	0
+二手矿业设备	èr shǒu kuàng yè shè bèi	0
+二手冶炼设备	èr shǒu yě liàn shè bèi	0
+防火材料	fáng huǒ cái liào	11
+方矩管	fāng jǔ guǎn	0
+方坯	fāng pī	2
+非金属粉末	fēi jīn shǔ fěn mò	0
+非金属矿产	fēi jīn shǔ kuàng chǎn	4
+非金属矿物制品	fēi jīn shǔ kuàng wù zhì pǐn	0
+废铝	fèi lǚ	7
+废镁	fèi měi	0
+废镍	fèi niè	0
+废锡	fèi xī	0
+废锌	fèi xīn	0
+分级设备	fēn jí shè bèi	0
+浮选设备	fú xuǎn shè bèi	0
+高压锅炉管	gāo yā guō lú guǎn	0
+高压合金管	gāo yā hé jīn guǎn	0
+工业炉	gōng yè lú	0
+钴及钴锭	gǔ jí gǔ dìng	0
+管坯	guǎn pī	0
+贵金属合金	guì jīn shǔ hé jīn	7
+贵金属矿产	guì jīn shǔ kuàng chǎn	0
+锅炉板	guō lú bǎn	0
+合结钢	hé jié gāng	0
+合金板	hé jīn bǎn	5
+合金粉末	hé jīn fěn mò	3
+合金钢管	hé jīn gāng guǎn	1
+黑色金属矿产	hēi sè jīn shǔ kuàng chǎn	0
+花纹板卷	huā wén bǎn juǎn	0
+焦化设备	jiāo huà shè bèi	0
+结构钢管	jié gòu gāng guǎn	0
+金属板网	jīn shǔ bǎn wǎng	0
+金属材料代理	jīn shǔ cái liào dài lǐ	0
+金属成型设备	jīn shǔ chéng xíng shè bèi	0
+金属丝绳	jīn shǔ sī shéng	0
+库存及废料	kù cún jí fèi liào	0
+库存金属材料	kù cún jīn shǔ cái liào	0
+矿山施工设备	kuàng shān shī gōng shè bèi	0
+矿物代理	kuàng wù dài lǐ	0
+矿业测量仪器	kuàng yè cè liáng yí qì	0
+矿业输送设备	kuàng yè shū sòng shè bèi	0
+矿业物探仪器	kuàng yè wù tàn yí qì	0
+矿业项目合作	kuàng yè xiàng mù hé zuò	0
+矿业装卸设备	kuàng yè zhuāng xiè shè bèi	0
+矿用提升设备	kuàng yòng tí shēng shè bèi	0
+蓝晶石	lán jīng shí	5
+冷拔钢	lěng bá gāng	0
+冷墩钢	lěng dūn gāng	0
+冷拉钢	lěng lā gāng	0
+冷弯型钢	lěng wān xíng gāng	1
+冷轧板卷	lěng zhá bǎn juǎn	0
+炼钢设备	liàn gāng shè bèi	4
+炼铁设备	liàn tiě shè bèi	0
+硫矿	liú kuàng	0
+流体管	liú tǐ guǎn	0
+铝及铝锭	lǚ jí lǚ dìng	0
+铝丝网	lǚ sī wǎng	0
+镁及镁锭	měi jí měi dìng	0
+耐腐蚀钢	nài fǔ shí gāng	0
+耐侯钢	nài hóu gāng	0
+耐热钢	nài rè gāng	0
+镍及镍锭	niè jí niè dìng	0
+破碎设备	pò suì shè bèi	9
+普通圆钢	pǔ tōng yuán gāng	0
+普中板	pǔ zhōng bǎn	0
+其他半金属	qí tā bàn jīn shǔ	0
+其他板卷材	qí tā bǎn juǎn cái	0
+其他不锈钢材	qí tā bú xiù gāng cái	0
+其他磁性材料	qí tā cí xìng cái liào	0
+其他地矿勘测设备	qí tā dì kuàng kān cè shè bèi	0
+其他废金属	qí tā fèi jīn shǔ	0
+其他非金属矿产	qí tā fēi jīn shǔ kuàng chǎn	0
+其他非金属矿物制品	qí tā fēi jīn shǔ kuàng wù zhì pǐn	0
+其他粉末冶金	qí tā fěn mò yě jīn	0
+其他钢坯	qí tā gāng pī	0
+其他管材	qí tā guǎn cái	1
+其他黑色金属矿产	qí tā hēi sè jīn shǔ kuàng chǎn	0
+其他建筑钢材	qí tā jiàn zhù gāng cái	0
+其他金属丝	qí tā jīn shǔ sī	0
+其他金属网	qí tā jīn shǔ wǎng	0
+其他矿山施工设备	qí tā kuàng shān shī gōng shè bèi	0
+其他炉料	qí tā lú liào	0
+其他轻有色金属	qí tā qīng yǒu sè jīn shǔ	0
+其他涂镀产品	qí tā tú dù chǎn pǐn	0
+其他型材	qí tā xíng cái	0
+其他选矿设备	qí tā xuǎn kuàng shè bèi	0
+其他冶炼设备	qí tā yě liàn shè bèi	0
+其他有色金属合金	qí tā yǒu sè jīn shǔ hé jīn	0
+其他有色金属加工材	qí tā yǒu sè jīn shǔ jiā gōng cái	0
+其他有色金属矿产	qí tā yǒu sè jīn shǔ kuàng chǎn	0
+其他优特钢	qí tā yōu tè gāng	0
+其他重有色金属	qí tā zhòng yǒu sè jīn shǔ	0
+其他铸造及热处理设备	qí tā zhù zào jí rè chǔ lǐ shè bèi	0
+铅及铅锭	qiān jí qiān dìng	0
+切断设备	qiē duàn shè bèi	0
+轻有色金属	qīng yǒu sè jīn shǔ	0
+轻有色金属矿产	qīng yǒu sè jīn shǔ kuàng chǎn	0
+燃气管道	rán qì guǎn dào	30
+热轧板卷	rè yà bǎn juǎn	0
+容器板	róng qì bǎn	0
+筛分设备	shāi fēn shè bèi	0
+石墨及碳素产品	shí mò jí tàn sù chǎn pǐn	0
+水力选矿设备	shuǐ lì xuǎn kuàng shè bèi	0
+酸洗板卷	suān xǐ bǎn juǎn	0
+碳结钢	tàn jié gāng	0
+铜及铜锭	tóng jí tóng dìng	0
+铜丝网	tóng sī wǎng	0
+涂镀产品	tú dù chǎn pǐn	0
+无缝管	wú fèng guǎn	1
+锡及锡锭	xī jí xī dìng	0
+稀有金属合金	xī yǒu jīn shǔ hé jīn	0
+稀有金属矿产	xī yǒu jīn shǔ kuàng chǎn	0
+稀有色金属	xī yǒu sè jīn shǔ	0
+相关服务	xiāng guān fú wù	0
+锌及锌锭	xīn jí xīn dìng	0
+冶金设备	yě jīn shè bèi	6
+冶金项目合作	yě jīn xiàng mù hé zuò	0
+冶炼成套设备	yě liàn chéng tào shè bèi	0
+冶炼加工	yě liàn jiā gōng	4
+异型钢	yì xíng gāng	0
+永奇昱祥	yǒng qí yù xiáng	0
+有色金属板材	yǒu sè jīn shǔ bǎn cái	0
+有色金属棒材	yǒu sè jīn shǔ bàng cái	0
+有色金属带材	yǒu sè jīn shǔ dài cái	0
+有色金属管材	yǒu sè jīn shǔ guǎn cái	0
+有色金属合金	yǒu sè jīn shǔ hé jīn	0
+有色金属及加工材	yǒu sè jīn shǔ jí jiā gōng cái	0
+有色金属加工材	yǒu sè jīn shǔ jiā gōng cái	0
+有色金属矿产	yǒu sè jīn shǔ kuàng chǎn	1
+有色金属线材	yǒu sè jīn shǔ xiàn cái	0
+优特钢	yōu tè gāng	0
+优质线材	yōu zhì xiàn cái	0
+造船板	zào chuán bǎn	0
+凿岩机械	záo yán jī xiè	0
+轧钢设备	zhá gāng shè bèi	0
+蛭石	zhì shí	180
+中频电源	zhōng pín diàn yuán	0
+重有色金属	zhòng yǒu sè jīn shǔ	0
+重有色金属矿产	zhòng yǒu sè jīn shǔ kuàng chǎn	0
+铸造及热处理设备	zhù zào jí rè chǔ lǐ shè bèi	0
+铸造设备	zhù zào shè bèi	1
+钻采设备	zuān cǎi shè bèi	0
+白灵菇	bái líng gū	1
+鳖类	biē lèi	4
+饼干糕点	bǐng gān gāo diǎn	2
+炒货类	chǎo huò lèi	0
+冲饮品	chōng yǐn pǐn	1
+炊事设备	chuī shì shè bèi	0
+粗加工水产品	cū jiā gōng shuǐ chǎn pǐn	0
+豆荚类	dòu jiá lèi	4
+二手食品机械	èr shǒu shí pǐn jī xiè	0
+改善记忆	gǎi shàn jì yì	0
+改善视力	gǎi shàn shì lì	35
+改善胃肠	gǎi shàn wèi cháng	3
+干果类	gān guǒ lèi	20
+柑桔	gān jú	34
+干制水产品	gàn zhì shuǐ chǎn pǐn	0
+瓜果类	guā guǒ lèi	8
+罐头食品加工设备	guàn tou shí pǐn jiā gōng shè bèi	0
+果冻类	guǒ dòng lèi	1
+果露酒	guǒ lù jiǔ	1
+果蔬加工设备	guǒ shū jiā gōng shè bèi	0
+护色剂	hù sè jì	2
+花菜类	huā cài lèi	4
+灰树花	huī shù huā	1
+即冲汤料	jí chōng tāng liào	0
+简加工类	jiǎn jiā gōng lèi	0
+酒及饮料生产设备	jiǔ jí yǐn liào shēng chǎn shè bèi	0
+库存食品	kù cún shí pǐn	1
+块茎类	kuài jīng lèi	14
+冷冻粗加工水产品	lěng dòng cū jiā gōng shuǐ chǎn pǐn	0
+冷冻食品加工设备	lěng dòng shí pǐn jiā gōng shè bèi	0
+冷冻蔬菜	lěng dòng shū cài	12
+麦类	mài lèi	25
+蜜饯类	mì jiàn lèi	6
+米面类	mǐ miàn lèi	8
+蜜制品	mì zhì pǐn	0
+免疫抗疲劳	miǎn yì kàng pí láo	0
+农牧渔类	nóng mù yú lèi	0
+其他保健食品	qí tā bǎo jiàn shí pǐn	0
+其他茶叶	qí tā chá yè	0
+其他冲饮品	qí tā chōng yǐn pǐn	0
+其他粗加工水产品	qí tā cū jiā gōng shuǐ chǎn pǐn	0
+其他方便食品	qí tā fāng biàn shí pǐn	0
+其他罐头食品	qí tā guàn tou shí pǐn	1
+其他酒类	qí tā jiǔ lèi	24
+其他粮食	qí tā liáng shí	0
+其他米面类	qí tā mǐ miàn lèi	0
+其他禽类	qí tā qín lèi	0
+其他肉类	qí tā ròu lèi	0
+其他肉制品	qí tā ròu zhì pǐn	0
+其他软饮料	qí tā ruǎn yǐn liào	1
+其他生鲜水果	qí tā shēng xiān shuǐ guǒ	0
+其他食品添加剂	qí tā shí pǐn tiān jiā jì	1
+其他食用菌	qí tā shí yòng jūn	0
+其他食用油	qí tā shí yòng yóu	5
+其他蔬菜制品	qí tā shū cài zhì pǐn	0
+其他糖类	qí tā táng lèi	3
+其他鲜活水产品	qí tā xiān huó shuǐ chǎn pǐn	0
+其他新鲜蔬菜	qí tā xīn xiān shū cài	1
+其他休闲食品	qí tā xiū xián shí pǐn	0
+肉干肉脯	ròu gān ròu fǔ	0
+肉制品加工设备	ròu zhì pǐn jiā gōng shè bèi	0
+乳制品加工设备	rǔ zhì pǐn jiā gōng shè bèi	1
+深加工类	shēn jiā gōng lèi	0
+生鲜水果	shēng xiān shuǐ guǒ	23
+食品储运设备	shí pǐn chǔ yùn shè bèi	0
+食品烘焙设备	shí pǐn hōng bèi shè bèi	0
+食品饮料代理	shí pǐn yǐn liào dài lǐ	0
+食品饮料加工	shí pǐn yǐn liào jiā gōng	1
+食品饮料项目合作	shí pǐn yǐn liào xiàng mù hé zuò	0
+食用菌罐头	shí yòng jūn guàn tou	0
+蔬菜罐头	shū cài guàn tou	4
+水产罐头	shuǐ chǎn guàn tou	0
+水生菜类	shuǐ shēng cài lèi	0
+速冻面点	sù dòng miàn diǎn	0
+速溶茶	sù róng chá	3
+碳酸饮料	tàn suān yǐn liào	439
+调味品加工设备	tiáo wèi pǐn jiā gōng shè bèi	0
+鲜活水产品	xiān huó shuǐ chǎn pǐn	0
+蟹类	xiè lèi	14
+休闲食品	xiū xián shí pǐn	102
+休闲食品加工设备	xiū xián shí pǐn jiā gōng shè bèi	0
+腌制水产品	yān zhì shuǐ chǎn pǐn	0
+养肾	yǎng shèn	71
+野生菜类	yě shēng cài lèi	0
+饮料加工设备	yǐn liào jiā gōng shè bèi	0
+营养饮品	yíng yǎng yǐn pǐn	2
+鱼干鱼丝	yú gān yú sī	0
+竹笋类	zhú sǔn lèi	1
+安全仪器	ān quán yí qì	0
+百分表	bǎi fēn biǎo	1
+包装件试验机	bāo zhuāng jiàn shì yàn jī	0
+玻璃温度计	bō li wēn dù jì	0
+测厚仪	cè hòu yí	4
+测力仪表	cè lì yí biǎo	0
+车用仪表	chē yòng yí biǎo	0
+冲击试验机	chōng jī shì yàn jī	0
+船用仪器仪表	chuán yòng yí qì yí biǎo	0
+地上衡	dì shàng héng	0
+地震仪器	dì zhèn yí qì	2
+电磁学计量标准器具	diàn cí xué jì liàng biāo zhǔn qì jù	0
+电导仪器	diàn dǎo yí qì	0
+电动单元组合仪表	diàn dòng dān yuán zǔ hé yí biǎo	0
+电工仪器仪表	diàn gōng yí qì yí biǎo	2
+电离辐射计量标准器具	diàn lí fú shè jì liàng biāo zhǔn qì jù	0
+电流测量仪表	diàn liú cè liáng yí biǎo	0
+电能仪表	diàn néng yí biǎo	0
+电位差计	diàn wèi chà jì	0
+电压测量仪表	diàn yā cè liáng yí biǎo	0
+电阻测量仪表	diàn zǔ cè liáng yí biǎo	0
+吊秤	diào chèng	0
+定量秤	dìng liàng chèng	0
+定硫仪	dìng liú yí	0
+二手仪器仪表	èr shǒu yí qì yí biǎo	0
+纺织用仪器	fǎng zhī yòng yí qì	0
+非接触式温度计	fēi jiē chù shì wēn dù jì	0
+非金属材料试验机	fēi jīn shǔ cái liào shì yàn jī	0
+腐蚀试验箱	fǔ shí shì yàn xiāng	0
+功率测量仪表	gōng lǜ cè liáng yí biǎo	0
+工业计时器	gōng yè jì shí qì	0
+工艺试验机	gōng yì shì yàn jī	0
+光学计量标准器具	guāng xué jì liàng biāo zhǔn qì jù	0
+轨道衡	guǐ dào héng	1
+恒温试验设备	héng wēn shì yàn shè bèi	0
+化工仪表	huà gōng yí biǎo	1
+化学计量标准器具	huà xué jì liàng biāo zhǔn qì jù	0
+基地式仪表	jī dì shì yí biǎo	0
+激光器件	jī guāng qì jiàn	3
+计价秤	jì jià chèng	0
+计量标准器具	jì liàng biāo zhǔn qì jù	0
+机械量仪表	jī xiè liàng yí biǎo	0
+集中控制装置	jí zhōng kòng zhì zhuāng zhì	0
+控制调节仪表	kòng zhì tiáo jié yí biǎo	0
+拉力试验机	lā lì shì yàn jī	0
+沥青试验仪器	lì qīng shì yàn yí qì	0
+力学计量标准器具	lì xué jì liàng biāo zhǔn qì jù	0
+力与变形检测仪	lì yǔ biàn xíng jiǎn cè yí	0
+量热仪	liàng rè yí	1
+量仪	liàng yí	0
+流量变送器	liú liàng biàn sòng qì	0
+流量仪表	liú liàng yí biǎo	1
+粘度计	nián dù jì	0
+扭转试验机	niǔ zhuǎn shì yàn jī	0
+配料秤	pèi liào chèng	0
+皮带秤	pí dài chèng	0
+疲劳试验机	pí láo shì yàn jī	8
+频率测量仪表	pín lǜ cè liáng yí biǎo	0
+汽车试验设备	qì chē shì yàn shè bèi	0
+气动单元组合仪表	qì dòng dān yuán zǔ hé yí biǎo	0
+气动量仪	qì dòng liàng yí	0
+其他电工仪器仪表	qí tā diàn gōng yí qì yí biǎo	0
+其他分析仪器	qí tā fēn xī yí qì	0
+其他光学仪器	qí tā guāng xué yí qì	1
+其他计量标准器具	qí tā jì liàng biāo zhǔn qì jù	0
+其他机械量仪表	qí tā jī xiè liàng yí biǎo	0
+其他量具	qí tā liáng jù	0
+其他量仪	qí tā liàng yí	0
+其他流量仪表	qí tā liú liàng yí biǎo	0
+其他试验机	qí tā shì yàn jī	0
+其他实验仪器装置	qí tā shí yàn yí qì zhuāng zhì	0
+其他未分类	qí tā wèi fēn lèi	0
+其他压力仪表	qí tā yā lì yí biǎo	0
+其他仪器仪表配附件	qí tā yí qì yí biǎo pèi fù jiàn	0
+其他专用仪器仪表	qí tā zhuān yòng yí qì yí biǎo	0
+气象仪器	qì xiàng yí qì	1
+千分表	qiān fēn biǎo	1
+钳型表	qián xíng biǎo	0
+强度试验机	qiáng dù shì yàn jī	0
+热量计	rè liàng jì	1
+热学计量标准器具	rè xué jì liàng biāo zhǔn qì jù	0
+三坐标测量机	sān zuò biāo cè liáng jī	3
+色差计	sè chā jì	1
+时间频率计量标准器具	shí jiān pín lǜ jì liàng biāo zhǔn qì jù	0
+实验仪器装置	shí yàn yí qì zhuāng zhì	0
+双金属温度计	shuāng jīn shǔ wēn dù jì	0
+水分计	shuǐ fèn jì	0
+水文仪器	shuǐ wén yí qì	0
+水质分析仪	shuǐ zhì fēn xī yí	0
+速度测量仪表	sù dù cè liáng yí biǎo	0
+天平仪器	tiān píng yí qì	0
+通讯检测仪器	tōng xùn jiǎn cè yí qì	0
+万能试验机	wàn néng shì yàn jī	0
+弯曲试验机	wān qū shì yàn jī	0
+温度变送器	wēn dù biàn sòng qì	0
+温度校验仪表	wēn dù jiào yàn yí biǎo	0
+温度控制调节器	wēn dù kòng zhì tiáo jié qì	0
+温度仪表	wēn dù yí biǎo	1
+无损检测仪器	wú sǔn jiǎn cè yí qì	1
+物位仪表	wù wèi yí biǎo	1
+显示仪表	xiǎn shì yí biǎo	3
+压力校验仪表	yā lì jiào yàn yí biǎo	0
+压力式温度计	yā lì shì wēn dù jì	0
+压力试验机	yā lì shì yàn jī	0
+压力仪表	yā lì yí biǎo	0
+仪表盒	yí biǎo hé	0
+仪表壳体	yí biǎo qiào tǐ	0
+仪器仪表配附件	yí qì yí biǎo pèi fù jiàn	0
+仪用电源	yí yòng diàn yuán	0
+圆度仪	yuán dù yí	0
+造纸检测仪器	zào zhǐ jiǎn cè yí qì	0
+折射仪	zhé shè yí	1
+真空测量仪器	zhēn kōng cè liáng yí qì	0
+专用仪器仪表	zhuān yòng yí qì yí biǎo	0
+浊度计	zhuó dù jì	0
+自动化成套控制系统	zì dòng huà chéng tào kòng zhì xì tǒng	0
+保龄球用品	bǎo líng qiú yòng pǐn	0
+蹦极用品	bèng jí yòng pǐn	0
+宾馆服务	bīn guǎn fú wù	0
+宾馆酒店用品	bīn guǎn jiǔ diàn yòng pǐn	0
+裁判教练用具	cái pàn jiào liàn yòng jù	0
+餐饮设备	cān yǐn shè bèi	1
+场地铺设器材	chǎng dì pū shè qì cái	0
+充气沙发	chōng qì shā fā	13
+宠物服装	chǒng wù fú zhuāng	2
+宠物链圈	chǒng wù liàn quān	0
+宠物清洁用品	chǒng wù qīng jié yòng pǐn	0
+宠物食具	chǒng wù shí jù	0
+宠物玩具	chǒng wù wán jù	13
+宠物窝	chǒng wù wō	3
+垂钓用品	chuí diào yòng pǐn	0
+吹奏类乐器	chuī zòu lèi yuè qì	9
+打击类乐器	dǎ jī lèi yuè qì	2
+大型游艺机	dà xíng yóu yì jī	0
+电动滑板车	diàn dòng huá bǎn chē	15
+钓鱼帽	diào yú mào	0
+多功能鞋	duō gōng néng xié	0
+二手体育休闲设施	èr shǒu tǐ yù xiū xián shè shī	0
+二手通用零部件	èr shǒu tōng yòng líng bù jiàn	0
+飞行鞋	fēi xíng xié	1
+橄榄球帽	gǎn lǎn qiú mào	0
+橄榄球用品	gǎn lǎn qiú yòng pǐn	0
+高尔夫练习器具	gāo ěr fū liàn xí qì jù	0
+高尔夫球车	gāo ěr fū qiú chē	5
+高尔夫球袋	gāo ěr fū qiú dài	0
+高尔夫球钉	gāo ěr fū qiú dīng	0
+高尔夫球杆	gāo ěr fū qiú gān	140
+高尔夫球帽	gāo ěr fū qiú mào	0
+高尔夫鞋	gāo ěr fū xié	0
+高尔夫用品	gāo ěr fū yòng pǐn	13
+高尔夫组合球具	gāo ěr fū zǔ hé qiú jù	0
+护踝	hù huái	50
+护头	hù tóu	57
+户外运动服装	hù wài yùn dòng fú zhuāng	3
+滑板车配件	huá bǎn chē pèi jiàn	0
+滑雪固定器	huá xuě gù dìng qì	0
+滑雪靴	huá xuě xuē	4
+滑雪用品	huá xuě yòng pǐn	4
+计时记分用具	jì shí jì fēn yòng jù	0
+极限运动用品	jí xiàn yùn dòng yòng pǐn	0
+健腹器	jiàn fù qì	0
+键盘类乐器	jiàn pán lèi yuè qì	30
+健身路径	jiàn shēn lù jìng	1
+脚踏滑板车	jiǎo tà huá bǎn chē	0
+酒店茶几	jiǔ diàn chá jī	0
+酒店成套家具	jiǔ diàn chéng tào jiā jù	0
+酒店床头柜	jiǔ diàn chuáng tóu guì	0
+酒店大堂用品	jiǔ diàn dà táng yòng pǐn	0
+酒店电视柜	jiǔ diàn diàn shì guì	0
+酒店客房床	jiǔ diàn kè fáng chuáng	0
+酒店客房用品	jiǔ diàn kè fáng yòng pǐn	1
+酒店沙发	jiǔ diàn shā fā	0
+酒店梳妆台	jiǔ diàn shū zhuāng tái	0
+酒店行李柜	jiǔ diàn xíng li guì	0
+酒店椅	jiǔ diàn yǐ	0
+酒店桌	jiǔ diàn zhuō	0
+举重用品	jǔ zhòng yòng pǐn	0
+空中运动用品	kōng zhōng yùn dòng yòng pǐn	0
+库存体育运动产品	kù cún tǐ yù yùn dòng chǎn pǐn	0
+库存娱乐休闲产品	kù cún yú lè xiū xián chǎn pǐn	0
+拉弦类乐器	lā xián lèi yuè qì	3
+篮球用品	lán qiú yòng pǐn	0
+垒球用品	lěi qiú yòng pǐn	0
+练功鞋	liàn gōng xié	0
+马术用具	mǎ shù yòng jù	0
+排球用品	pái qiú yòng pǐn	0
+攀岩用品	pān yán yòng pǐn	0
+漂流用品	piāo liú yòng pǐn	0
+票务服务	piào wù fú wù	2
+乒乓球用品	pīng pāng qiú yòng pǐn	0
+汽动滑板车	qì dòng huá bǎn chē	0
+棋牌桌	qí pái zhuō	5
+其他宠物用品	qí tā chǒng wù yòng pǐn	1
+其他高尔夫用品	qí tā gāo ěr fū yòng pǐn	0
+其他户外用品	qí tā hù wài yòng pǐn	0
+其他滑板车	qí tā huá bǎn chē	0
+其他极限运动用品	qí tā jí xiàn yùn dòng yòng pǐn	0
+其他健身器材	qí tā jiàn shēn qì cái	19
+其他酒店家具	qí tā jiǔ diàn jiā jù	0
+其他溜冰	qí tā liū bīng	0
+其他棋牌	qí tā qí pái	0
+其他烧烤用具	qí tā shāo kǎo yòng jù	0
+其他体育运动配套产品	qí tā tǐ yù yùn dòng pèi tào chǎn pǐn	0
+其他休闲家具	qí tā xiū xián jiā jù	0
+其他游艺设施	qí tā yóu yì shè shī	0
+其他运动服装	qí tā yùn dòng fú zhuāng	0
+其他运动护具	qí tā yùn dòng hù jù	0
+其他运动帽	qí tā yùn dòng mào	0
+其他运动鞋	qí tā yùn dòng xié	0
+潜水用品	qián shuǐ yòng pǐn	0
+球裤	qiú kù	27
+球类打气筒	qiú lèi dǎ qì tǒng	0
+拳击器械	quán jī qì xiè	0
+赛车帽	sài chē mào	0
+沙狐球用品	shā hú qiú yòng pǐn	0
+沙滩席	shā tān xí	0
+烧烤叉	shāo kǎo chā	1
+烧烤网	shāo kǎo wǎng	1
+烧烤用具	shāo kǎo yòng jù	1
+射箭用品	shè jiàn yòng pǐn	2
+室内健身服装	shì nèi jiàn shēn fú zhuāng	0
+手球用品	shǒu qiú yòng pǐn	0
+水上游艺设施	shuǐ shàng yóu yì shè shī	0
+水上运动用品	shuǐ shàng yùn dòng yòng pǐn	0
+水族器材	shuǐ zú qì cái	0
+台球用品	tái qiú yòng pǐn	0
+弹拨类乐器	tán bō lèi yuè qì	8
+体操用品	tǐ cāo yòng pǐn	0
+体育运动产品代理	tǐ yù yùn dòng chǎn pǐn dài lǐ	0
+体育运动产品加工	tǐ yù yùn dòng chǎn pǐn jiā gōng	0
+体育运动配套产品	tǐ yù yùn dòng pèi tào chǎn pǐn	0
+体育运动项目合作	tǐ yù yùn dòng xiàng mù hé zuò	0
+田径用品	tián jìng yòng pǐn	0
+跳床	tiào chuáng	3
+网球用品	wǎng qiú yòng pǐn	2
+网羽运动鞋	wǎng yǔ yùn dòng xié	0
+武术用品	wǔ shù yòng pǐn	0
+戏剧用品	xì jù yòng pǐn	0
+休闲家具	xiū xián jiā jù	3
+野营灯	yě yíng dēng	0
+游戏棋	yóu xì qí	4
+游艺设施	yóu yì shè shī	5
+娱乐休闲产品代理	yú lè xiū xián chǎn pǐn dài lǐ	0
+娱乐休闲产品加工	yú lè xiū xián chǎn pǐn jiā gōng	0
+娱乐休闲项目合作	yú lè xiū xián xiàng mù hé zuò	0
+娱乐休闲用品	yú lè xiū xián yòng pǐn	0
+羽毛球用品	yǔ máo qiú yòng pǐn	2
+乐器配件	yuè qì pèi jiàn	0
+运动测试仪器	yùn dòng cè shì yí qì	0
+运动垫子	yùn dòng diàn zi	0
+运动服饰	yùn dòng fú shì	27
+运动护具	yùn dòng hù jù	12
+折叠床行军床	zhé dié chuáng xíng jūn chuáng	0
+中式武术服装	zhōng shì wǔ shù fú zhuāng	0
+自行车帽	zì xíng chē mào	0
+组合滑梯	zǔ hé huá tī	0
+组合健身器械	zǔ hé jiàn shēn qì xiè	0
+组合烤具	zǔ hé kǎo jù	0
+组合运动护具	zǔ hé yùn dòng hù jù	0
+足球用品	zú qiú yòng pǐn	1
+足浴设备	zú yù shè bèi	0
+补偿装置	bǔ cháng zhuāng zhì	1
+柴油发电机组	chái yóu fā diàn jī zǔ	5
+车用润滑油	chē yòng rùn huá yóu	1
+灯用煤油	dēng yòng méi yóu	1
+电池组配件	diàn chí zǔ pèi jiàn	0
+电源变压器	diàn yuán biàn yā qì	3
+电源柜	diàn yuán guì	2
+发电机组零部件	fā diàn jī zǔ líng bù jiàn	0
+风力发电机组	fēng lì fā diàn jī zǔ	5
+风能设备	fēng néng shè bèi	2
+工业润滑油	gōng yè rùn huá yóu	2
+恒压变压器	héng yā biàn yā qì	0
+节电设备	jié diàn shè bèi	0
+节水设备	jié shuǐ shè bèi	0
+节油设备	jié yóu shè bèi	0
+炼化设备	liàn huà shè bèi	2
+脉冲变压器	mài chōng biàn yā qì	0
+煤制品	méi zhì pǐn	0
+能源产品代理	néng yuán chǎn pǐn dài lǐ	0
+能源产品加工	néng yuán chǎn pǐn jiā gōng	0
+能源项目合作	néng yuán xiàng mù hé zuò	0
+耦合变压器	ǒu hé biàn yā qì	0
+配电屏	pèi diàn píng	1
+配电器	pèi diàn qì	0
+配电输电设备	pèi diàn shū diàn shè bèi	0
+其他变压器	qí tā biàn yā qì	0
+其他电池	qí tā diàn chí	0
+其他发电机	qí tā fā diàn jī	0
+其他节能设备	qí tā jié néng shè bèi	0
+其他煤制品	qí tā méi zhì pǐn	0
+其他配电输电设备	qí tā pèi diàn shū diàn shè bèi	0
+其他润滑油脂	qí tā rùn huá yóu zhī	0
+其他石油加工设备	qí tā shí yóu jiā gōng shè bèi	0
+其他石油燃料	qí tā shí yóu rán liào	0
+其他太阳能设备	qí tā tài yáng néng shè bèi	0
+其他添加剂	qí tā tiān jiā jì	21
+其他原煤	qí tā yuán méi	0
+汽油发电机组	qì yóu fā diàn jī zǔ	0
+燃料油添加剂	rán liào yóu tiān jiā jì	0
+燃煤发电机组	rán méi fā diàn jī zǔ	2
+燃气发电机组	rán qì fā diàn jī zǔ	2
+燃气设备	rán qì shè bèi	0
+润滑油添加剂	rùn huá yóu tiān jiā jì	1
+石油产品添加剂	shí yóu chǎn pǐn tiān jiā jì	0
+石油和天然气	shí yóu hé tiān rán qì	82
+石油加工设备	shí yóu jiā gōng shè bèi	0
+石油蜡	shí yóu là	0
+石油燃料	shí yóu rán liào	2
+水力发电机组	shuǐ lì fā diàn jī zǔ	0
+太阳能发电机组	tài yáng néng fā diàn jī zǔ	1
+太阳能设备	tài yáng néng shè bèi	9
+网络变压器	wǎng luò biàn yā qì	1
+异步发电机	yì bù fā diàn jī	0
+音频变压器	yīn pín biàn yā qì	0
+沼气设备	zhǎo qì shè bèi	0
+自耦变压器	zì ǒu biàn yā qì	1
+曝气设备	bào qì shè bèi	1
+滗水器	bì shuǐ qì	0
+超声波清洗设备	chāo shēng bō qīng xǐ shè bèi	0
+除氧设备	chú yǎng shè bèi	0
+道路清扫车	dào lù qīng sǎo chē	1
+电渗析设备	diàn shèn xī shè bèi	0
+二手环保设备	èr shǒu huán bǎo shè bèi	0
+反渗透设备	fǎn shèn tòu shè bèi	1
+芳香除臭化学品	fāng xiāng chú chòu huà xué pǐn	0
+纺织废料	fǎng zhī fèi liào	0
+废布	fèi bù	5
+废催化剂	fèi cuī huà jì	1
+废电子电器	fèi diàn zǐ diàn qì	0
+废海绵	fèi hǎi mián	0
+废化纤	fèi huà xiān	0
+废料回收	fèi liào huí shōu	15
+废麻	fèi má	0
+废毛绒	fèi máo róng	0
+废尼龙	fèi ní lóng	0
+废气处理成套设备	fèi qì chǔ lǐ chéng tào shè bèi	0
+废气吸附装置	fèi qì xī fù zhuāng zhì	0
+风幕机	fēng mù jī	0
+风叶	fēng yè	71
+高纯水制取设备	gāo chún shuǐ zhì qǔ shè bèi	0
+高压水流清洗机	gāo yā shuǐ liú qīng xǐ jī	0
+公共环卫设施	gōng gòng huán wèi shè shī	0
+供水设备	gōng shuǐ shè bèi	7
+工业风扇	gōng yè fēng shàn	16
+工业吸尘设备	gōng yè xī chén shè bèi	0
+工业噪声控制设备	gōng yè zào shēng kòng zhì shè bèi	0
+贵金属盐废料	guì jīn shǔ yán fèi liào	0
+过滤材料	guò lǜ cái liào	8
+海水淡化设备	hǎi shuǐ dàn huà shè bèi	5
+化工废料	huà gōng fèi liào	3
+环保厕所	huán bǎo cè suǒ	0
+环保设备代理	huán bǎo shè bèi dài lǐ	0
+环保设备加工	huán bǎo shè bèi jiā gōng	0
+环保项目合作	huán bǎo xiàng mù hé zuò	0
+环保用品	huán bǎo yòng pǐn	1
+环卫垃圾桶	huán wèi lā jī tǒng	0
+家用净水器	jiā yòng jìng shuǐ qì	8
+净水絮凝剂	jìng shuǐ xù níng jì	0
+空气处理化学品	kōng qì chǔ lǐ huà xué pǐn	0
+空气净化装置	kōng qì jìng huà zhuāng zhì	13
+垃圾处理机	lā jī chǔ lǐ jī	7
+离子风机	lí zǐ fēng jī	0
+离子交换设备	lí zǐ jiāo huàn shè bèi	1
+滤板	lǜ bǎn	2
+滤片	lǜ piàn	10
+滤油机	lǜ yóu jī	0
+美废	měi fèi	2
+欧废	ōu fèi	0
+排风设备	pái fēng shè bèi	1
+排风设备配件	pái fēng shè bèi pèi jiàn	0
+抛丸清理机	pāo wán qīng lǐ jī	0
+喷洒车	pēn sǎ chē	1
+皮革废料	pí gé fèi liào	0
+汽车滤清器	qì chē lǜ qīng qì	0
+汽车消声器	qì chē xiāo shēng qì	0
+气浮设备	qì fú shè bèi	0
+其他纺织废料	qí tā fǎng zhī fèi liào	0
+其他废纸	qí tā fèi zhǐ	0
+其他风机	qí tā fēng jī	0
+其他公共环卫设施	qí tā gōng gòng huán wèi shè shī	0
+其他过滤材料	qí tā guò lǜ cái liào	0
+其他过滤设备	qí tā guò lǜ shè bèi	0
+其他化工废料	qí tā huà gōng fèi liào	0
+其他空气处理化学品	qí tā kōng qì chǔ lǐ huà xué pǐn	0
+其他空气净化装置	qí tā kōng qì jìng huà zhuāng zhì	0
+其他皮革废料	qí tā pí gé fèi liào	0
+其他清洗	qí tā qīng xǐ	0
+其他水处理化学品	qí tā shuǐ chǔ lǐ huà xué pǐn	0
+其他污水处理设备	qí tā wū shuǐ chǔ lǐ shè bèi	0
+其他消音降噪设备	qí tā xiāo yīn jiàng zào shè bèi	0
+其他原水处理设备	qí tā yuán shuǐ chǔ lǐ shè bèi	0
+清理设备	qīng lǐ shè bèi	2
+人造皮革废料	rén zào pí gé fèi liào	0
+日废	rì fèi	0
+软化水设备	ruǎn huà shuǐ shè bèi	0
+杀菌灭藻剂	shā jūn miè zǎo jì	0
+生活饮用水处理设备	shēng huó yǐn yòng shuǐ chǔ lǐ shè bèi	0
+水处理化学品	shuǐ chǔ lǐ huà xué pǐn	0
+水杀菌消毒设备	shuǐ shā jūn xiāo dú shè bèi	0
+酸雾净化器	suān wù jìng huà qì	0
+脱硫除尘设备	tuō liú chú chén shè bèi	0
+尾气处理装置	wěi qì chǔ lǐ zhuāng zhì	7
+污泥处理设备	wū ní chǔ lǐ shè bèi	0
+污水处理成套设备	wū shuǐ chǔ lǐ chéng tào shè bèi	0
+污水处理设备	wū shuǐ chǔ lǐ shè bèi	12
+消音降噪设备	xiāo yīn jiàng zào shè bèi	0
+压滤设备	yā lǜ shè bèi	0
+泳池水处理设备	yǒng chí shuǐ chǔ lǐ shè bèi	0
+油水分离设备	yóu shuǐ fēn lí shè bèi	0
+油烟净化设备	yóu yān jìng huà shè bèi	0
+原水处理设备	yuán shuǐ chǔ lǐ shè bèi	0
+杂质泵	zá zhì bèng	0
+真皮废料	zhēn pí fèi liào	0
+蒸汽清洗机	zhēng qì qīng xǐ jī	1
+装修污染清除剂	zhuāng xiū wū rǎn qīng chú jì	0
+安全绳	ān quán shéng	127
+办公锁	bàn gōng suǒ	0
+板岩	bǎn yán	23
+报警器材及系统	bào jǐng qì cái jí xì tǒng	0
+杯架	bēi jià	50
+铲土运输机械	chǎn tǔ yùn shū jī xiè	0
+超市购物车	chāo shì gòu wù chē	2
+厨卫设施	chú wèi shè shī	3
+窗轨	chuāng guǐ	0
+窗锁	chuāng suǒ	1
+炊具挂盘	chuī jù guà pán	0
+磁卡锁	cí kǎ suǒ	0
+瓷砖胶	cí zhuān jiāo	35
+地板料	dì bǎn liào	0
+电梯及配件	diàn tī jí pèi jiàn	0
+二手建材加工设备	èr shǒu jiàn cái jiā gōng shè bèi	0
+法兰盘	fǎ lán pán	5
+阀片	fá piàn	11
+阀芯	fá xīn	19
+防潮材料	fáng cháo cái liào	2
+防护耳塞耳罩	fáng hù ěr sāi ěr zhào	0
+防护面罩面具	fáng hù miàn zhào miàn jù	0
+防护鞋	fáng hù xié	0
+防护眼镜眼罩	fáng hù yǎn jìng yǎn zhào	0
+肥皂架	féi zào jià	3
+复合窗	fù hé chuāng	0
+钢筋和预应力机械	gāng jīn hé yù yìng lì jī xiè	0
+隔断与吊顶	gé duàn yǔ diào dǐng	0
+格栅灯	gé shān dēng	1
+工程机械配件	gōng chéng jī xiè pèi jiàn	1
+工程与建筑机械	gōng chéng yǔ jiàn zhù jī xiè	0
+工地施工材料	gōng dì shī gōng cái liào	0
+挂镜线	guà jìng xiàn	2
+管道辅助材料	guǎn dào fǔ zhù cái liào	0
+管件管材	guǎn jiàn guǎn cái	1
+焊接钢管	hàn jiē gāng guǎn	2
+花洒及配件	huā sǎ jí pèi jiàn	0
+花洒软管	huā sǎ ruǎn guǎn	2
+混凝土搅拌机械	hùn níng tǔ jiǎo bàn jī xiè	0
+混水阀	hún shuǐ fá	14
+机械门锁	jī xiè mén suǒ	1
+家具锁	jiā jù suǒ	0
+建材机械及用具	jiàn cái jī xiè jí yòng jù	0
+建材加工	jiàn cái jiā gōng	0
+建材类管材	jiàn cái lèi guǎn cái	0
+建材类管件	jiàn cái lèi guǎn jiàn	0
+建材生产加工机械	jiàn cái shēng chǎn jiā gōng jī xiè	0
+监控器材及系统	jiān kòng qì cái jí xì tǒng	0
+建筑玻璃	jiàn zhù bō li	4
+建筑门窗及五金	jiàn zhù mén chuāng jí wǔ jīn	0
+建筑配套设施及其他	jiàn zhù pèi tào shè shī jí qí tā	0
+建筑图纸	jiàn zhù tú zhǐ	20
+建筑项目合作	jiàn zhù xiàng mù hé zuò	0
+建筑用粘合剂	jiàn zhù yòng nián hé jì	1
+建筑装潢工程承包	jiàn zhù zhuāng huáng gōng chéng chéng bāo	0
+匠作工具	jiàng zuò gōng jù	0
+金属窗	jīn shǔ chuāng	0
+金属建材	jīn shǔ jiàn cái	0
+金属胶	jīn shǔ jiāo	0
+绝缘板	jué yuán bǎn	0
+绝缘带	jué yuán dài	0
+绝缘垫片	jué yuán diàn piàn	0
+绝缘隔离柱	jué yuán gé lí zhù	0
+绝缘套管	jué yuán tào guǎn	0
+开门器	kāi mén qì	1
+库存及相关服务	kù cún jí xiāng guān fú wù	0
+库存建材	kù cún jiàn cái	0
+快开	kuài kāi	46
+冷热水系统	lěng rè shuǐ xì tǒng	0
+楼梯及配件	lóu tī jí pèi jiàn	0
+楼宇对讲设备	lóu yǔ duì jiǎng shè bèi	0
+楼宇设施	lóu yǔ shè shī	0
+路面机械	lù miàn jī xiè	0
+毛巾杆	máo jīn gān	19
+门窗挂钩	mén chuāng guà gōu	0
+门夹	mén jiā	20
+门禁考勤器材及系统	mén jìn kǎo qín qì cái jí xì tǒng	0
+门碰	mén pèng	0
+门吸	mén xī	27
+面盆及配件	miàn pén jí pèi jiàn	0
+抹泥板	mǒ ní bǎn	0
+摩托车锁	mó tuō chē suǒ	0
+木工胶	mù gōng jiāo	14
+木工铣刀	mù gōng xǐ dāo	0
+木工油漆	mù gōng yóu qī	0
+幕墙胶	mù qiáng jiāo	0
+木质材料	mù zhì cái liào	41
+木质片材	mù zhì piàn cái	0
+木质线材	mù zhì xiàn cái	0
+木质型材	mù zhì xíng cái	0
+耐磨砖	nài mó zhuān	3
+其他不动产	qí tā bú dòng chǎn	8
+其他厨房设施	qí tā chú fáng shè shī	0
+其他窗	qí tā chuāng	0
+其他地板	qí tā dì bǎn	0
+其他工程承包	qí tā gōng chéng chéng bāo	0
+其他工程与建筑机械	qí tā gōng chéng yǔ jiàn zhù jī xiè	0
+其他管道系统	qí tā guǎn dào xì tǒng	0
+其他管件	qí tā guǎn jiàn	0
+其他建筑	qí tā jiàn zhù	0
+其他建筑玻璃	qí tā jiàn zhù bō li	0
+其他建筑陶瓷	qí tā jiàn zhù táo cí	0
+其他建筑涂料	qí tā jiàn zhù tú liào	0
+其他建筑用粘合剂	qí tā jiàn zhù yòng nián hé jì	0
+其他匠作工具	qí tā jiàng zuò gōng jù	0
+其他绝缘材料	qí tā jué yuán cái liào	0
+其他楼宇设施	qí tā lóu yǔ shè shī	0
+其他门	qí tā mén	0
+其他门窗五金	qí tā mén chuāng wǔ jīn	0
+其他木质材料	qí tā mù zhì cái liào	0
+其他石材石料	qí tā shí cái shí liào	0
+其他室内照明灯具	qí tā shì nèi zhào míng dēng jù	0
+其他水暖五金	qí tā shuǐ nuǎn wǔ jīn	0
+其他锁具	qí tā suǒ jù	0
+其他卫浴用五金件	qí tā wèi yù yòng wǔ jīn jiàn	0
+其他装饰线板	qí tā zhuāng shì xiàn bǎn	0
+其他作业保护	qí tā zuò yè bǎo hù	0
+墙纸胶	qiáng zhǐ jiāo	4
+燃气系统	rán qì xì tǒng	1
+三角阀	sān jiǎo fá	5
+上水系统	shàng shuǐ xì tǒng	0
+深加工玻璃	shēn jiā gōng bō li	0
+石材干挂胶	shí cái gàn guà jiāo	0
+石材加工	shí cái jiā gōng	3
+石材石料	shí cái shí liào	0
+石材养护	shí cái yǎng hù	0
+室内涂料	shì nèi tú liào	0
+室内照明灯具	shì nèi zhào míng dēng jù	0
+室外涂料	shì wài tú liào	0
+市政和环境卫生机械	shì zhèng hé huán jìng wèi shēng jī xiè	0
+手工刨	shǒu gōng bào	1
+手纸架	shǒu zhǐ jià	1
+水暖五金	shuǐ nuǎn wǔ jīn	0
+水嘴	shuǐ zuǐ	0
+锁具配件	suǒ jù pèi jiàn	0
+陶瓷生产加工机械	táo cí shēng chǎn jiā gōng jī xiè	0
+特种建材	tè zhǒng jiàn cái	1
+筒灯	tǒng dēng	156
+卫浴用五金件	wèi yù yòng wǔ jīn jiàn	0
+污物桶	wū wù tǒng	2
+箱包锁	xiāng bāo suǒ	0
+信报箱	xìn bào xiāng	0
+压实机械	yā shí jī xiè	2
+檐口线脚	yán kǒu xiàn jiǎo	0
+羊眼	yáng yǎn	5
+营业房	yíng yè fáng	4
+油灰刀	yóu huī dāo	2
+浴缸及配件	yù gāng jí pèi jiàn	0
+园林和高空作业机械	yuán lín hé gāo kōng zuò yè jī xiè	0
+原片玻璃	yuán piàn bō li	6
+砖瓦及砌块	zhuān wǎ jí qì kuài	0
+桩工机械	zhuāng gōng jī xiè	1
+装饰建材代理	zhuāng shì jiàn cái dài lǐ	0
+装饰线板	zhuāng shì xiàn bǎn	0
+装修机械	zhuāng xiū jī xiè	0
+装载机械	zhuāng zài jī xiè	1
+座厕及配件	zuò cè jí pèi jiàn	0
+作业保护	zuò yè bǎo hù	0
+保健品代理	bǎo jiàn pǐn dài lǐ	0
+保健项目合作	bǎo jiàn xiàng mù hé zuò	0
+保健用品加工	bǎo jiàn yòng pǐn jiā gōng	0
+畜用药	chù yòng yào	0
+电子脉冲治疗仪	diàn zǐ mài chōng zhì liáo yí	2
+动物原药材	dòng wù yuán yào cái	0
+儿科用药	ér kē yòng yào	1
+二手医疗设备	èr shǒu yī liáo shè bèi	0
+二手制药设备	èr shǒu zhì yào shè bèi	0
+妇科用药	fù kē yòng yào	0
+骨及关节康复用品	gǔ jí guān jié kāng fù yòng pǐn	0
+骨伤科用药	gǔ shāng kē yòng yào	0
+护创材料	hù chuàng cái liào	0
+家用血糖仪	jiā yòng xuè táng yí	8
+家用血压计	jiā yòng xuè yā jì	1
+减肥用品	jiǎn féi yòng pǐn	0
+监护设备	jiān hù shè bèi	6
+检验分析设备	jiǎn yàn fēn xī shè bèi	0
+矫正设备	jiǎo zhèng shè bèi	2
+介入性材料	jiè rù xìng cái liào	0
+康复理疗设备	kāng fù lǐ liáo shè bèi	0
+库存医药用品	kù cún yī yào yòng pǐn	0
+矿物原药材	kuàng wù yuán yào cái	0
+酶酵素制剂	méi jiào sù zhì jì	0
+内科用药	nèi kē yòng yào	3
+其他保健用品	qí tā bǎo jiàn yòng pǐn	0
+其他生物制品	qí tā shēng wù zhì pǐn	0
+其它未分类	qí tā wèi fēn lèi	0
+其他医疗器具	qí tā yī liáo qì jù	0
+其他医用材料	qí tā yī yòng cái liào	0
+其他制药设备	qí tā zhì yào shè bèi	0
+其他中成药	qí tā zhōng chéng yào	1
+气血循环机	qì xuè xún huán jī	0
+人造器官及植入体	rén zào qì guān jí zhí rù tǐ	0
+生物诊断试剂	shēng wù zhěn duàn shì jì	0
+视力保健用品	shì lì bǎo jiàn yòng pǐn	0
+手术卫生用品	shǒu shù wèi shēng yòng pǐn	0
+手术专用设备	shǒu shù zhuān yòng shè bèi	0
+睡眠保健用品	shuì mián bǎo jiàn yòng pǐn	0
+通用医疗器具	tōng yòng yī liáo qì jù	0
+外科用药	wài kē yòng yào	0
+五官科用药	wǔ guān kē yòng yào	0
+消毒防腐药剂	xiāo dú fáng fǔ yào jì	0
+消毒灭菌设备	xiāo dú miè jūn shè bèi	1
+血压调节用品	xuè yā tiáo jié yòng pǐn	0
+药品包装机械	yào pǐn bāo zhuāng jī xiè	0
+药品加工	yào pǐn jiā gōng	0
+药用包装材料	yào yòng bāo zhuāng cái liào	0
+药用粉碎机械	yào yòng fěn suì jī xiè	0
+一次性医用耗材	yí cì xìng yī yòng hào cái	0
+医护辅助设备	yī hù fǔ zhù shè bèi	0
+医疗保健服务	yī liáo bǎo jiàn fú wù	19
+医疗器具	yī liáo qì jù	7
+医疗器械代理	yī liáo qì xiè dài lǐ	0
+医疗器械加工	yī liáo qì xiè jiā gōng	0
+医疗器械制造设备	yī liáo qì xiè zhì zào shè bèi	0
+医药项目合作	yī yào xiàng mù hé zuò	0
+医用材料	yī yòng cái liào	22
+医用车	yī yòng chē	0
+医用器皿	yī yòng qì mǐn	1
+饮片机械	yǐn piàn jī xiè	0
+原料药设备及机械	yuán liào yào shè bèi jí jī xiè	0
+诊察设备	zhěn chá shè bèi	0
+制剂机械	zhì jì jī xiè	0
+治疗设备	zhì liáo shè bèi	0
+植物提取物	zhí wù tí qǔ wù	81
+植物原药材	zhí wù yuán yào cái	0
+制药辅料	zhì yào fǔ liào	0
+制药设备	zhì yào shè bèi	6
+中医器械	zhōng yī qì xiè	0
+注射穿刺器械	zhù shè chuān cì qì xiè	0
+办公设备维修及安装	bàn gōng shè bèi wéi xiū jí ān zhuāng	0
+保险服务	bǎo xiǎn fú wù	0
+财务咨询	cái wù zī xún	58
+餐饮娱乐加盟	cān yǐn yú lè jiā méng	0
+仓储与配送	cāng chǔ yǔ pèi sòng	3
+产权债权转让	chǎn quán zhài quán zhuǎn ràng	0
+超市加盟	chāo shì jiā méng	0
+出版展	chū bǎn zhǎn	0
+电器维修及安装	diàn qì wéi xiū jí ān zhuāng	0
+公关服务	gōng guān fú wù	4
+公司注册服务	gōng sī zhù cè fú wù	2
+工艺品展	gōng yì pǐn zhǎn	0
+管理人员招聘	guǎn lǐ rén yuán zhāo pìn	0
+广告发布	guǎng gào fā bù	0
+国际陆运	guó jì lù yùn	0
+国内空运	guó nèi kōng yùn	0
+国内陆运	guó nèi lù yùn	0
+国内水运	guó nèi shuǐ yùn	0
+环保展	huán bǎo zhǎn	1
+会务及活动策划	huì wù jí huó dòng cè huà	0
+技术人员招聘	jì shù rén yuán zhāo pìn	1
+建筑及模型设计	jiàn zhù jí mó xíng shè jì	0
+建筑展	jiàn zhù zhǎn	10
+教育培训加盟	jiào yù péi xùn jiā méng	3
+进出口代理	jìn chū kǒu dài lǐ	1
+会计服务	kuài jì fú wù	0
+美容健身加盟	měi róng jiàn shēn jiā méng	0
+农业展	nóng yè zhǎn	2
+配件展	pèi jiàn zhǎn	0
+皮革展	pí gé zhǎn	0
+其他创意设计	qí tā chuàng yì shè jì	1
+其他公关服务	qí tā gōng guān fú wù	0
+其他广告服务	qí tā guǎng gào fú wù	0
+其他行业展会	qí tā háng yè zhǎn huì	0
+其他教育培训	qí tā jiào yù péi xùn	0
+其他商务服务	qí tā shāng wù fú wù	1
+其他特许经营	qí tā tè xǔ jīng yíng	0
+其他维修及安装	qí tā wéi xiū jí ān zhuāng	0
+其他招聘	qí tā zhāo pìn	0
+其他知识产权服务	qí tā zhī shi chǎn quán fú wù	0
+其他中介服务	qí tā zhōng jiè fú wù	0
+其他咨询	qí tā zī xún	0
+其他租赁	qí tā zū lìn	1
+企业日常服务	qǐ yè rì cháng fú wù	0
+迁厂搬家	qiān chǎng bān jiā	0
+清洗及保洁服务	qīng xǐ jí bǎo jié fú wù	0
+认证服务	rèn zhèng fú wù	0
+商标注册申请	shāng biāo zhù cè shēn qǐng	70
+商旅服务	shāng lǚ fú wù	0
+设备展	shè bèi zhǎn	2
+摄影摄像服务	shè yǐng shè xiàng fú wù	0
+生产设备维修及安装	shēng chǎn shè bèi wéi xiū jí ān zhuāng	0
+特种物流	tè zhǒng wù liú	0
+玩具展	wán jù zhǎn	16
+维修及安装服务	wéi xiū jí ān zhuāng fú wù	0
+销售人员招聘	xiāo shòu rén yuán zhāo pìn	0
+信息展	xìn xī zhǎn	1
+行政人员招聘	xíng zhèng rén yuán zhāo pìn	0
+演出服务	yǎn chū fú wù	0
+影视节目制作	yǐng shì jié mù zhì zuò	4
+语言培训	yǔ yán péi xùn	0
+展会服务	zhǎn huì fú wù	3
+展览设计制作	zhǎn lǎn shè jì zhì zuò	0
+知识产权服务	zhī shi chǎn quán fú wù	49
+纸业展	zhǐ yè zhǎn	0
+中介服务加盟	zhōng jiè fú wù jiā méng	0
+专利版权申请	zhuān lì bǎn quán shēn qǐng	0
+专利版权转让	zhuān lì bǎn quán zhuǎn ràng	0
+资格考试培训	zī gé kǎo shì péi xùn	2
+综合类展会	zōng hé lèi zhǎn huì	0
+租赁服务	zū lìn fú wù	53
+邦定加工	bāng dìng jiā gōng	0
+杯灯	bēi dēng	1
+彩色灯泡	cǎi sè dēng pào	2
+草坪灯	cǎo píng dēng	0
+插件加工	chā jiàn jiā gōng	0
+充电手电筒	chōng diàn shǒu diàn tǒng	0
+触片	chù piàn	2
+道路照明灯	dào lù zhào míng dēng	1
+灯具配附件	dēng jù pèi fù jiàn	0
+灯柱灯杆	dēng zhù dēng gān	0
+电光源材料	diàn guāng yuán cái liào	1
+电子粉	diàn zǐ fěn	0
+电子加工	diàn zǐ jiā gōng	0
+电子组装加工	diàn zǐ zǔ zhuāng jiā gōng	0
+二手照明器材	èr shǒu zhào míng qì cái	0
+防爆灯具	fáng bào dēng jù	0
+高杆灯	gāo gān dēng	0
+工矿灯具	gōng kuàng dēng jù	0
+工艺装饰灯具	gōng yì zhuāng shì dēng jù	0
+广告灯具	guǎng gào dēng jù	0
+光源器	guāng yuán qì	0
+焊接加工	hàn jiē jiā gōng	3
+航空障碍灯	háng kōng zhàng ài dēng	0
+红外线灯泡	hóng wài xiàn dēng pào	2
+环型荧光灯管	huán xíng yíng guāng dēng guǎn	0
+机床灯具	jī chuáng dēng jù	0
+检修灯	jiǎn xiū dēng	0
+角灯	jiǎo dēng	12
+交通警示灯	jiāo tōng jǐng shì dēng	1
+金卤灯	jīn lǔ dēng	2
+聚光灯泡	jù guāng dēng pào	0
+库存照明器材	kù cún zhào míng qì cái	0
+冷光片	lěng guāng piàn	0
+冷阴极荧光灯	lěng yīn jí yíng guāng dēng	1
+两极电源插头	liǎng jí diàn yuán chā tóu	0
+两极电源插座	liǎng jí diàn yuán chā zuò	0
+卤钨灯泡	lǔ wū dēng pào	2
+螺旋型荧光灯管	luó xuán xíng yíng guāng dēng guǎn	0
+埋地灯	mái dì dēng	0
+霓虹灯管	ní hóng dēng guǎn	2
+泡壳	pào ké	1
+普通手电筒	pǔ tōng shǒu diàn tǒng	1
+普通照明白炽灯	pǔ tōng zhào míng bái chì dēng	1
+其他白炽灯	qí tā bái chì dēng	0
+其他插头	qí tā chā tóu	0
+其他插座	qí tā chā zuò	0
+其他车灯	qí tā chē dēng	0
+其他灯具配附件	qí tā dēng jù pèi fù jiàn	0
+其他电光源材料	qí tā diàn guāng yuán cái liào	0
+其他电子加工	qí tā diàn zǐ jiā gōng	0
+其他冷光源	qí tā lěng guāng yuán	0
+其他气体放电灯	qí tā qì tǐ fàng diàn dēng	0
+其他室外照明灯具	qí tā shì wài zhào míng dēng jù	0
+其他手电筒	qí tā shǒu diàn tǒng	0
+其他指示灯具	qí tā zhǐ shì dēng jù	0
+其他专门用途灯具	qí tā zhuān mén yòng tú dēng jù	0
+气体放电灯	qì tǐ fàng diàn dēng	5
+桥梁灯具	qiáo liáng dēng jù	0
+三极电源插头	sān jí diàn yuán chā tóu	0
+三极电源插座	sān jí diàn yuán chā zuò	0
+设备指示灯	shè bèi zhǐ shì dēng	0
+摄影灯具	shè yǐng dēng jù	0
+摄影灯泡	shè yǐng dēng pào	0
+视频插头	shì pín chā tóu	0
+视频插座	shì pín chā zuò	0
+室外照明灯具	shì wài zhào míng dēng jù	0
+水下灯具	shuǐ xià dēng jù	0
+水下灯泡	shuǐ xià dēng pào	0
+隧道灯具	suì dào dēng jù	0
+太阳能手电筒	tài yáng néng shǒu diàn tǒng	0
+贴片加工	tiē piàn jiā gōng	1
+微型灯泡	wēi xíng dēng pào	0
+无电源手电筒	wú diàn yuán shǒu diàn tǒng	0
+舞台灯具	wǔ tái dēng jù	0
+芯柱	xīn zhù	2
+型荧光灯管	xíng yíng guāng dēng guǎn	0
+医疗灯具	yī liáo dēng jù	0
+应急指示灯具	yìng jí zhǐ shì dēng jù	0
+运动场馆灯具	yùn dòng chǎng guǎn dēng jù	0
+照明配附件	zhào míng pèi fù jiàn	0
+照明器材代理	zhào míng qì cái dài lǐ	0
+照明器材项目合作	zhào míng qì cái xiàng mù hé zuò	0
+指示灯具	zhǐ shì dēng jù	0
+指示灯泡	zhǐ shì dēng pào	0
+直型荧光灯管	zhí xíng yíng guāng dēng guǎn	0
+转换插座	zhuǎn huàn chā zuò	3
+专门用途灯具	zhuān mén yòng tú dēng jù	0
+装饰灯串	zhuāng shì dēng chuàn	0
+按摩鞋	àn mó xié	2
+棒球运动手套	bàng qiú yùn dòng shǒu tào	0
+保安帽	bǎo ān mào	1
+保暖鞋	bǎo nuǎn xié	2
+布拖鞋	bù tuō xié	0
+布制工作手套	bù zhì gōng zuò shǒu tào	0
+裁断机	cái duàn jī	0
+长统袜	cháng tǒng wà	7
+成品鞋	chéng pǐn xié	0
+成品鞋代理	chéng pǐn xié dài lǐ	0
+成品鞋加工	chéng pǐn xié jiā gōng	0
+厨师帽	chú shī mào	9
+穿刺饰	chuān cì shì	0
+打钉机	dǎ dīng jī	0
+袋鼠皮革	dài shǔ pí gé	0
+涤丝提花领带	dí sī tí huā lǐng dài	0
+涤丝印花领带	dí sī yìn huā lǐng dài	0
+电工作鞋	diàn gōng zuò xié	0
+钉跟机	dīng gēn jī	0
+多功能擦地拖鞋	duō gōng néng cā dì tuō xié	0
+二手制鞋设备	èr shǒu zhì xié shè bèi	0
+儿童短袜	ér tóng duǎn wà	0
+儿童连裤袜	ér tóng lián kù wà	0
+儿童腰带	ér tóng yāo dài	0
+防尘帽	fáng chén mào	1
+防静电工作鞋	fáng jìng diàn gōng zuò xié	0
+仿皮带	fǎng pí dài	0
+仿丝长巾	fǎng sī cháng jīn	0
+仿丝大方巾	fǎng sī dà fang jīn	0
+仿丝小方巾	fǎng sī xiǎo fāng jīn	0
+仿羊绒围巾	fǎng yáng róng wéi jīn	0
+服饰代理	fú shì dài lǐ	0
+服饰加工	fú shì jiā gōng	0
+服饰手套	fú shì shǒu tào	0
+服饰项目合作	fú shì xiàng mù hé zuò	0
+钢包头工作鞋	gāng bāo tóu gōng zuò xié	0
+高尔夫运动手套	gāo ěr fū yùn dòng shǒu tào	0
+工艺鞋	gōng yì xié	0
+工作手套	gōng zuò shǒu tào	0
+鼓乐队帽	gǔ yuè duì mào	0
+合成胶粘剂	hé chéng jiāo zhān jì	1
+后帮机	hòu bāng jī	0
+护士帽	hù shì mào	5
+滑雪运动手套	huá xuě yùn dòng shǒu tào	0
+混纺围巾	hùn fǎng wéi jīn	0
+挤水机	jǐ shuǐ jī	0
+加脂剂	jiā zhī jì	0
+减肥鞋	jiǎn féi xié	0
+脚饰	jiǎo shì	0
+结帮机	jié bāng jī	0
+浸灰剂	jìn huī jì	0
+金属腰带	jīn shǔ yāo dài	4
+浸水助剂	jìn shuǐ zhù jì	0
+浸酸剂	jìn suān jì	0
+刻楦机	kè xuàn jī	0
+扣饰	kòu shì	2
+库存服饰	kù cún fú shì	1
+库存领带	kù cún lǐng dài	0
+库存帽子	kù cún mào zi	0
+库存手套	kù cún shǒu tào	0
+库存袜子	kù cún wà zi	0
+库存围巾	kù cún wéi jīn	0
+库存鞋材	kù cún xié cái	0
+库存腰带	kù cún yāo dài	0
+烂花绒围巾	làn huā róng wéi jīn	0
+礼仪手套	lǐ yí shǒu tào	0
+量革机	liàng gé jī	0
+驴皮革	lǘ pí gé	0
+马皮革	mǎ pí gé	0
+毛呢帽	máo ní mào	0
+毛绒拖鞋	máo róng tuō xié	6
+帽子手套二件套	mào zi shǒu tào èr jiàn tào	0
+帽子围巾二件套	mào zi wéi jīn èr jiàn tào	0
+帽子围巾手套三件套	mào zi wéi jīn shǒu tào sān jiàn tào	0
+门童帽	mén tóng mào	0
+民族帽	mín zú mào	0
+木拖鞋	mù tuō xié	0
+耐酸碱鞋	nài suān jiǎn xié	0
+男包系列	nán bāo xì liè	0
+男棉袜	nán mián wà	0
+男式凉拖鞋	nán shì liáng tuō xié	0
+男式凉鞋	nán shì liáng xié	0
+男式休闲布鞋	nán shì xiū xián bù xié	0
+男式休闲仿皮鞋	nán shì xiū xián fǎng pí xié	0
+男式休闲皮鞋	nán shì xiū xián pí xié	0
+男式正装仿皮鞋	nán shì zhèng zhuāng fǎng pí xié	0
+男式正装皮鞋	nán shì zhèng zhuāng pí xié	0
+男丝袜	nán sī wà	0
+男靴	nán xuē	3
+尼龙手套	ní lóng shǒu tào	1
+牛皮革	niú pí gé	17
+女包系列	nǚ bāo xì liè	0
+女短丝袜	nǚ duǎn sī wà	0
+女棉袜	nǚ mián wà	0
+女式低靴	nǚ shì dī xuē	0
+女式高靴	nǚ shì gāo xuē	0
+女式凉拖鞋	nǚ shì liáng tuō xié	0
+女式凉鞋	nǚ shì liáng xié	1
+女式休闲布鞋	nǚ shì xiū xián bù xié	0
+女式休闲仿皮鞋	nǚ shì xiū xián fǎng pí xié	0
+女式休闲皮鞋	nǚ shì xiū xián pí xié	0
+女式正装仿皮鞋	nǚ shì zhèng zhuāng fǎng pí xié	0
+女式正装皮鞋	nǚ shì zhèng zhuāng pí xié	0
+女式中靴	nǚ shì zhōng xuē	0
+皮包头工作鞋	pí bāo tóu gōng zuò xié	0
+皮革服饰手套	pí gé fú shì shǒu tào	0
+皮革化学品	pí gé huà xué pǐn	0
+皮革加工设备	pí gé jiā gōng shè bèi	0
+皮拖鞋	pí tuō xié	0
+皮制工作手套	pí zhì gōng zuò shǒu tào	0
+片皮机	piàn pí jī	0
+剖层机	pōu céng jī	0
+普通针织手套	pǔ tōng zhēn zhī shǒu tào	0
+其他服饰手套	qí tā fú shì shǒu tào	0
+其他功能鞋	qí tā gōng néng xié	0
+其他工作手套	qí tā gōng zuò shǒu tào	0
+其他工作鞋	qí tā gōng zuò xié	0
+其他库存服饰	qí tā kù cún fú shì	0
+其他类型功能鞋	qí tā lèi xíng gōng néng xié	0
+其他凉鞋	qí tā liáng xié	0
+其他领带	qí tā lǐng dài	0
+其他皮革	qí tā pí gé	0
+其他皮革化学品	qí tā pí gé huà xué pǐn	0
+其他皮革加工设备	qí tā pí gé jiā gōng shè bèi	0
+其他生活帽	qí tā shēng huó mào	0
+其他时尚配饰	qí tā shí shàng pèi shì	0
+其他时装帽	qí tā shí zhuāng mào	0
+其他丝巾	qí tā sī jīn	0
+其他童鞋	qí tā tóng xié	0
+其他拖鞋	qí tā tuō xié	0
+其他袜子	qí tā wà zi	2
+其他围巾	qí tā wéi jīn	1
+其他围巾帽子手套套件	qí tā wéi jīn mào zi shǒu tào tào jiàn	0
+其他鞋材化工	qí tā xié cái huà gōng	0
+其他鞋底	qí tā xié dǐ	0
+其他鞋辅件	qí tā xié fǔ jiàn	0
+其他休闲鞋	qí tā xiū xián xié	0
+其他靴子	qí tā xuē zi	0
+其他腰带	qí tā yāo dài	0
+其他运动手套	qí tā yùn dòng shǒu tào	0
+其他正装鞋	qí tā zhèng zhuāng xié	0
+其他制鞋机械	qí tā zhì xié jī xiè	0
+其他职业帽	qí tā zhí yè mào	0
+前帮机	qián bāng jī	0
+乾祥	qián xiáng	1
+乾祥服饰	qián xiáng fú shì	0
+乾祥服饰旗舰店	qián xiáng fú shì qí jiàn diàn	0
+乔丹篮球鞋	qiáo dān lán qiú xié	2
+晴纶围巾	qíng lún wéi jīn	0
+情侣手套	qíng lǚ shǒu tào	0
+裘皮围巾	qiú pí wéi jīn	0
+全棉围巾	quán mián wéi jīn	0
+人棉围巾	rén mián wéi jīn	0
+绒帽	róng mào	8
+乳胶工作手套	rǔ jiāo gōng zuò shǒu tào	0
+赛车手套	sài chē shǒu tào	4
+三角丝巾	sān jiǎo sī jīn	0
+裳尚芊	shang shàng qiān	0
+生活帽	shēng huó mào	0
+时尚配饰	shí shàng pèi shì	11
+时装帽	shí zhuāng mào	0
+手饰	shǒu shì	8
+首饰包装	shǒu shì bāo zhuāng	0
+丝绒手套	sī róng shǒu tào	0
+丝绒围巾	sī róng wéi jīn	0
+丝袜裤	sī wà kù	0
+塑料拖鞋	sù liào tuō xié	18
+塑料腰带	sù liào yāo dài	0
+特种工作手套	tè zhǒng gōng zuò shǒu tào	0
+童凉鞋	tóng liáng xié	0
+童帽	tóng mào	0
+童皮鞋	tóng pí xié	1
+童拖鞋	tóng tuō xié	0
+童靴	tóng xuē	51
+童运动鞋	tóng yùn dòng xié	0
+涂层工作手套	tú céng gōng zuò shǒu tào	0
+涂饰剂	tú shì jì	0
+脱灰剂	tuō huī jì	0
+围巾帽子手套套件	wéi jīn mào zi shǒu tào tào jiàn	0
+围巾手套二件套	wéi jīn shǒu tào èr jiàn tào	0
+橡胶鞋底	xiàng jiāo xié dǐ	14
+鞋材化工	xié cái huà gōng	0
+鞋材鞋件	xié cái xié jiàn	0
+鞋撑	xié chēng	7
+鞋成型机	xié chéng xíng jī	0
+鞋辅件	xié fǔ jiàn	0
+鞋花	xié huā	0
+鞋机配件	xié jī pèi jiàn	0
+鞋件	xié jiàn	0
+鞋件代理	xié jiàn dài lǐ	0
+鞋件加工	xié jiàn jiā gōng	0
+鞋蜡	xié là	2
+鞋乳	xié rǔ	0
+鞋眼机	xié yǎn jī	0
+修鞋设备	xiū xié shè bèi	0
+雪纺围巾	xuě fǎng wéi jīn	0
+压底机	yā dǐ jī	0
+压合机	yā hé jī	0
+炎焱妖	yán yàn yāo	0
+炎焱妖服饰	yán yàn yāo fú shì	0
+羊毛围巾	yáng máo wéi jīn	10
+羊皮革	yáng pí gé	0
+羊绒手套	yáng róng shǒu tào	0
+羊绒围巾	yáng róng wéi jīn	9
+腰带配件	yāo dài pèi jiàn	0
+摇立绒手套	yáo lì róng shǒu tào	0
+鱼皮革	yú pí gé	1
+运动手套	yùn dòng shǒu tào	4
+真皮带	zhēn pí dài	2
+真皮女靴	zhēn pí nǚ xuē	0
+真丝长巾	zhēn sī cháng jīn	0
+真丝大方巾	zhēn sī dà fang jīn	0
+真丝提花领带	zhēn sī tí huā lǐng dài	0
+真丝小方巾	zhēn sī xiǎo fāng jīn	0
+真丝印花领带	zhēn sī yìn huā lǐng dài	0
+针织工作手套	zhēn zhī gōng zuò shǒu tào	0
+针织线帽	zhēn zhī xiàn mào	0
+织布腰带	zhī bù yāo dài	0
+制鞋机械	zhì xié jī xiè	0
+制鞋设备	zhì xié shè bèi	0
+职业帽	zhí yè mào	0
+中统袜	zhōng tǒng wà	0
+自行车手套	zì xíng chē shǒu tào	0
+场上作业机械	chǎng shàng zuò yè jī xiè	0
+除草剂混剂	chú cǎo jì hùn jì	0
+动物毛鬃	dòng wù máo zōng	0
+动物提取物	dòng wù tí qǔ wù	0
+动物种苗	dòng wù zhǒng miáo	0
+二手农业机械	èr shǒu nóng yè jī xiè	0
+肥料加工设备	féi liào jiā gōng shè bèi	0
+工业用动植物油	gōng yè yòng dòng zhí wù yóu	0
+灌溉工具	guàn gài gōng jù	0
+含油子仁	hán yóu zi rén	0
+花草盆景	huā cǎo pén jǐng	0
+花盆容器	huā pén róng qì	0
+库存农产品	kù cún nóng chǎn pǐn	0
+粮食加工设备	liáng shí jiā gōng shè bèi	0
+林业机械	lín yè jī xiè	0
+绿化苗木	lǜ huà miáo mù	0
+棉麻毛初加工设备	mián má máo chū jiā gōng shè bèi	0
+农产品代理	nóng chǎn pǐn dài lǐ	0
+农副产品加工	nóng fù chǎn pǐn jiā gōng	2
+农机配件	nóng jī pèi jiàn	0
+农林牧渔项目合作	nóng lín mù yú xiàng mù hé zuò	0
+农药制剂	nóng yào zhì jì	2
+农业实验设备	nóng yè shí yàn shè bèi	0
+农业用具	nóng yè yòng jù	2
+农用工具	nóng yòng gōng jù	4
+农作物种子	nóng zuò wù zhǒng zi	7
+排灌机械	pái guàn jī xiè	1
+攀援植物	pān yuán zhí wù	3
+其他含油子仁	qí tā hán yóu zi rén	0
+其他化肥	qí tā huà féi	0
+其他花卉	qí tā huā huì	6
+其他坚果	qí tā jiān guǒ	7
+其他绿化苗木	qí tā lǜ huà miáo mù	0
+其他农药原药	qí tā nóng yào yuán yào	0
+其他农药制剂	qí tā nóng yào zhì jì	0
+其他农业机械	qí tā nóng yè jī xiè	0
+其他农业用具	qí tā nóng yè yòng jù	0
+其他牲畜	qí tā shēng chù	3
+其他生皮	qí tā shēng pí	0
+其他饲料	qí tā sì liào	0
+其他饲料添加剂	qí tā sì liào tiān jiā jì	0
+其他辛辣蔬菜	qí tā xīn là shū cài	0
+其他园艺用具	qí tā yuán yì yòng jù	0
+其他种子	qí tā zhǒng zi	0
+球类植物	qiú lèi zhí wù	0
+杀菌剂混剂	shā jūn jì hùn jì	0
+杀螨混剂	shā mǎn hùn jì	0
+生白果	shēng bái guǒ	0
+生板栗	shēng bǎn lì	10
+生瓜子	shēng guā zǐ	1
+生核桃	shēng hé tao	2
+生开心果	shēng kāi xīn guǒ	0
+生榛子	shēng zhēn zi	1
+施肥机械	shī féi jī xiè	0
+室内观果植物	shì nèi guān guǒ zhí wù	0
+室内观花植物	shì nèi guān huā zhí wù	0
+室内观叶植物	shì nèi guān yè zhí wù	3
+食用菌菌种	shí yòng jūn jūn zhǒng	0
+食用油加工设备	shí yòng yóu jiā gōng shè bèi	0
+收获机械	shōu huò jī xiè	0
+树木盆景	shù mù pén jǐng	0
+饲料保藏剂	sì liào bǎo cáng jì	0
+饲料加工设备	sì liào jiā gōng shè bèi	0
+特种养殖动物	tè zhǒng yǎng zhí dòng wù	0
+藤苇	téng wěi	0
+土壤耕整机械	tǔ rǎng gēng zhěng jī xiè	0
+屠宰及肉类初加工设备	tú zǎi jí ròu lèi chū jiā gōng shè bèi	0
+辛辣蔬菜	xīn là shū cài	0
+养殖业机械	yǎng zhí yè jī xiè	0
+药物性添加剂	yào wù xìng tiān jiā jì	0
+一二年生草花	yī èr nián shēng cǎo huā	0
+营养性添加剂	yíng yǎng xìng tiān jiā jì	0
+渔业机械	yú yè jī xiè	1
+渔业用具	yú yè yòng jù	0
+园林石工艺品	yuán lín shí gōng yì pǐn	0
+园艺护栏	yuán yì hù lán	0
+园艺剪	yuán yì jiǎn	3
+园艺用具	yuán yì yòng jù	1
+栽培基质	zāi péi jī zhì	8
+植保机械	zhí bǎo jī xiè	0
+植物性饲料	zhí wù xìng sì liào	2
+种植机械	zhòng zhí jī xiè	0
+竹类植物	zhú lèi zhí wù	2
+棕榈类植物	zōng lǘ lèi zhí wù	0
+安检探测器	ān jiǎn tàn cè qì	0
+安全防护产品项目合作	ān quán fáng hù chǎn pǐn xiàng mù hé zuò	0
+安全检查设备	ān quán jiǎn chá shè bèi	0
+安全凸面镜	ān quán tū miàn jìng	0
+报警设备	bào jǐng shè bèi	3
+窗磁	chuāng cí	1
+道路减速设备	dào lù jiǎn sù shè bèi	0
+电话报警设备	diàn huà bào jǐng shè bèi	0
+二手安防设备	èr shǒu ān fáng shè bèi	0
+反窃听器材	fǎn qiè tīng qì cái	0
+反偷拍	fǎn tōu pāi	4
+防暴器材	fáng bào qì cái	0
+防护用品代理	fáng hù yòng pǐn dài lǐ	0
+防护用品加工	fáng hù yòng pǐn jiā gōng	0
+防静电产品	fáng jìng diàn chǎn pǐn	0
+防静电工具	fáng jìng diàn gōng jù	0
+防静电用品	fáng jìng diàn yòng pǐn	0
+防雷避雷产品	fáng léi bì léi chǎn pǐn	0
+防身用具	fáng shēn yòng jù	0
+防撞设施	fáng zhuàng shè shī	0
+非可视对讲	fēi kě shì duì jiǎng	0
+隔离栅	gé lí shān	0
+个人报警器	gè rén bào jǐng qì	0
+公共广播系统	gōng gòng guǎng bō xì tǒng	0
+画面处理器	huà miàn chǔ lǐ qì	0
+火警探测	huǒ jǐng tàn cè	0
+集成防盗报警系统	jí chéng fáng dào bào jǐng xì tǒng	0
+集成监控系统	jí chéng jiān kòng xì tǒng	0
+记录设备	jì lù shè bèi	0
+监控器支架	jiān kòng qì zhī jià	0
+监控摄像机	jiān kòng shè xiàng jī	9
+监控主机	jiān kòng zhǔ jī	10
+交通安全标志	jiāo tōng ān quán biāo zhì	0
+交通安全服装	jiāo tōng ān quán fú zhuāng	0
+交通安全设备	jiāo tōng ān quán shè bèi	0
+交通指挥设备	jiāo tōng zhǐ huī shè bèi	0
+救生器材	jiù shēng qì cái	0
+军需用品	jūn xū yòng pǐn	9
+库存安全防护产品	kù cún ān quán fáng hù chǎn pǐn	0
+离子风棒	lí zǐ fēng bàng	0
+离子风枪	lí zǐ fēng qiāng	0
+门禁读卡器	mén jìn dú kǎ qì	1
+门禁考勤系统	mén jìn kǎo qín xì tǒng	0
+门禁控制器	mén jìn kòng zhì qì	1
+灭火器材	miè huǒ qì cái	2
+其他安全检查设备	qí tā ān quán jiǎn chá shè bèi	0
+其他防盗	qí tā fáng dào	0
+其他防静电产品	qí tā fáng jìng diàn chǎn pǐn	0
+其他监控器材及系统	qí tā jiān kòng qì cái jí xì tǒng	0
+其他交通安全设备	qí tā jiāo tōng ān quán shè bèi	0
+其他楼宇对讲设备	qí tā lóu yǔ duì jiǎng shè bèi	0
+其他门禁考勤器材及系统	qí tā mén jìn kǎo qín qì cái jí xì tǒng	0
+其他消防设备	qí tā xiāo fáng shè bèi	0
+其他智能卡	qí tā zhì néng kǎ	0
+球罩	qiú zhào	1
+条码卡	tiáo mǎ kǎ	0
+消防警示标志	xiāo fáng jǐng shì biāo zhì	0
+一卡通管理系统	yī kǎ tōng guǎn lǐ xì tǒng	0
+指纹采集仪	zhǐ wén cǎi jí yí	0
+自然灾害防护产品	zì rán zāi hài fáng hù chǎn pǐn	0
+豹纹面料	bào wén miàn liào	0
+编结工艺品	biān jié gōng yì pǐn	0
+变色布	biàn sè bù	0
+冰袋布	bīng dài bù	0
+朝阳格	cháo yáng gé	0
+车用面料	chē yòng miàn liào	0
+绸类	chóu lèi	0
+厨房用纺织品	chú fáng yòng fǎng zhī pǐn	0
+春秋丁	chūn qiū dīng	0
+春亚纺	chūn yà fǎng	0
+刺绣面料	cì xiù miàn liào	0
+大豆纤维	dà dòu xiān wéi	21
+大麻系列面料	dà má xì liè miàn liào	0
+地巾	dì jīn	5
+涤美丽	dí měi lì	0
+涤丝纺	dí sī fǎng	0
+滴塑布	dī sù bù	0
+涤塔夫	dí tǎ fū	1
+地毯面料	dì tǎn miàn liào	0
+电热水袋布	diàn rè shuǐ dài bù	0
+点塑布	diǎn sù bù	0
+缎类	duàn lèi	0
+多款供选	duō kuǎn gōng xuǎn	0
+二手纺织加工设备	èr shǒu fǎng zhī jiā gōng shè bèi	0
+二手皮革加工设备	èr shǒu pí gé jiā gōng shè bèi	0
+仿动物毛皮	fǎng dòng wù máo pí	0
+防辐射面料	fáng fú shè miàn liào	0
+防静电面料	fáng jìng diàn miàn liào	0
+纺类	fǎng lèi	0
+仿皮面料	fǎng pí miàn liào	0
+纺纱加工	fǎng shā jiā gōng	0
+防酸面料	fáng suān miàn liào	0
+纺织辅料	fǎng zhī fǔ liào	0
+纺织加工	fǎng zhī jiā gōng	1
+纺织皮革相关项目合作	fǎng zhī pí gé xiāng guān xiàng mù hé zuò	0
+纺织品加工	fǎng zhī pǐn jiā gōng	5
+纺织染整助剂	fǎng zhī rǎn zhěng zhù jì	0
+纺织设备和器材	fǎng zhī shè bèi hé qì cái	0
+防紫外线面料	fáng zǐ wài xiàn miàn liào	0
+废料与库存	fèi liào yǔ kù cún	0
+非织造及工业用布	fēi zhī zào jí gōng yè yòng bù	0
+高丝宝	gāo sī bǎo	0
+功能纤维	gōng néng xiān wéi	1
+功能性面料	gōng néng xìng miàn liào	5
+工艺布料	gōng yì bù liào	0
+工装面料	gōng zhuāng miàn liào	0
+工作服面料	gōng zuò fú miàn liào	0
+绗缝加工	háng fèng jiā gōng	0
+绗缝面料	háng fèng miàn liào	0
+虎纹面料	hǔ wén miàn liào	0
+花色布	huā sè bù	0
+花色纱线	huā sè shā xiàn	0
+化纤类混纺	huà xiān lèi hùn fǎng	0
+化纤坯布	huà xiān pī bù	0
+化纤系列纱线	huà xiān xì liè shā xiàn	0
+花瑶	huā yáo	2
+环保布	huán bǎo bù	0
+黄麻系列面料	huáng má xì liè miàn liào	0
+混纺坯布	hùn fǎng pī bù	0
+混纺系列纱线	hùn fǎng xì liè shā xiàn	0
+婚纱面料	hūn shā miàn liào	0
+麂皮绒	jǐ pí róng	9
+佳绩布	jiā jì bù	0
+甲壳素纤维	jiǎ ké sù xiān wéi	1
+剪花布	jiǎn huā bù	0
+剑麻系列面料	jiàn má xì liè miàn liào	0
+胶点布	jiāo diǎn bù	0
+交织类	jiāo zhī lèi	0
+交织类面料	jiāo zhī lèi miàn liào	0
+锦涤纺	jǐn dí fǎng	0
+锦类	jǐn lèi	1
+锦棉绸	jǐn mián chóu	0
+绢类	juàn lèi	0
+卡丹绒	kǎ dān róng	0
+库存纺织品	kù cún fǎng zhī pǐn	0
+库存皮革及制品	kù cún pí gé jí zhì pǐn	0
+烂花布	làn huā bù	0
+劳保面料	láo bǎo miàn liào	0
+粒点布	lì diǎn bù	0
+丽新布	lì xīn bù	1
+凉液垫布	liáng yè diàn bù	0
+领带面料	lǐng dài miàn liào	0
+绫类	líng lèi	0
+麻纺系列纱线	má fǎng xì liè shā xiàn	0
+麻类系列面料	má lèi xì liè miàn liào	0
+毛纺系列面料	máo fǎng xì liè miàn liào	0
+毛纺系列纱线	máo fǎng xì liè shā xiàn	0
+美佳布	měi jiā bù	0
+美丽绸	měi lì chóu	0
+米通面料	mǐ tōng miàn liào	0
+棉类系列面料	mián lèi xì liè miàn liào	0
+棉麻混纺	mián má hùn fǎng	12
+棉毛混纺	mián máo hùn fǎng	0
+棉坯布	mián pī bù	1
+莫代尔纤维	mò dài ěr xiān wéi	2
+磨毛布	mó máo bù	0
+纳米面料	nà mǐ miàn liào	0
+呢类系列	ne lèi xì liè	0
+尼丝纺	ní sī fǎng	0
+牛奶纤维	niú nǎi xiān wéi	0
+皮革加工	pí gé jiā gōng	1
+皮革制品代理	pí gé zhì pǐn dài lǐ	0
+漂白布	piǎo bái bù	0
+平纹呢	píng wén ne	0
+其他纺织辅料	qí tā fǎng zhī fǔ liào	0
+其他纺织加工	qí tā fǎng zhī jiā gōng	0
+其他非织造及工业用布	qí tā fēi zhī zào jí gōng yè yòng bù	0
+其他服装辅料	qí tā fú zhuāng fǔ liào	0
+其他合成革	qí tā hé chéng gé	0
+其他化学纤维	qí tā huà xué xiān wéi	0
+其他混纺	qí tā hùn fǎng	0
+其他麻类系列面料	qí tā má lèi xì liè miàn liào	0
+其他毛纺系列面料	qí tā máo fǎng xì liè miàn liào	0
+其他毛巾	qí tā máo jīn	1
+其他面料	qí tā miàn liào	0
+其他坯布	qí tā pī bù	0
+其他人造革	qí tā rén zào gé	0
+其他纱线	qí tā shā xiàn	0
+其他丝绸系列面料	qí tā sī chóu xì liè miàn liào	0
+其他毯子	qí tā tǎn zi	0
+其他天然纺织原料	qí tā tiān rán fǎng zhī yuán liào	0
+其他纬编	qí tā wěi biān	0
+青年布	qīng nián bù	2
+染整加工	rǎn zhěng jiā gōng	0
+色丁	sè dīng	2
+沙滩巾	shā tān jīn	0
+时装面料	shí zhuāng miàn liào	0
+手工编织加工	shǒu gōng biān zhī jiā gōng	0
+手绘面料	shǒu huì miàn liào	0
+手套布	shǒu tào bù	0
+双色布	shuāng sè bù	0
+水刺无纺布	shuǐ cì wú fǎng bù	1
+水松胶	shuǐ sōng jiāo	0
+水洗绒	shuǐ xǐ róng	0
+睡衣面料	shuì yī miàn liào	3
+丝绸系列面料	sī chóu xì liè miàn liào	0
+梭织布	suō zhī bù	6
+塔丝隆	tǎ sī lóng	0
+特斯林面料	tè sī lín miàn liào	0
+天然纺织原料	tiān rán fǎng zhī yuán liào	0
+天丝	tiān sī	40
+天丝面料	tiān sī miàn liào	7
+条花布	tiáo huā bù	0
+涂层布	tú céng bù	0
+五枚缎	wǔ méi duàn	0
+洗涤标	xǐ dí biāo	0
+吸湿排汗面料	xī shī pái hàn miàn liào	1
+箱包布	xiāng bāo bù	0
+箱包面料	xiāng bāo miàn liào	0
+校服面料	xiào fú miàn liào	0
+消光春亚纺	xiāo guāng chūn yà fǎng	0
+消光涤塔夫	xiāo guāng dí tǎ fū	0
+消光锦棉绸	xiāo guāng jǐn mián chóu	0
+消光面料	xiāo guāng miàn liào	0
+消光尼丝纺	xiāo guāng ní sī fǎng	0
+消光塔丝隆	xiāo guāng tǎ sī lóng	0
+新型功能性面料	xīn xíng gōng néng xìng miàn liào	0
+新型纤维	xīn xíng xiān wéi	1
+绣花加工	xiù huā jiā gōng	0
+绣花面料	xiù huā miàn liào	0
+休闲面料	xiū xián miàn liào	0
+亚麻系列面料	yà má xì liè miàn liào	0
+应墩布	yìng dūn bù	0
+泳装面料	yǒng zhuāng miàn liào	0
+玉米纤维	yù mǐ xiān wéi	0
+雨衣布	yǔ yī bù	1
+扎染布	zhā rǎn bù	1
+针刺无纺布	zhēn cì wú fǎng bù	1
+真丝系列纱线	zhēn sī xì liè shā xiàn	0
+珍珠纱	zhēn zhū shā	0
+制服面料	zhì fú miàn liào	0
+止滑布	zhǐ huá bù	0
+植绒面料	zhí róng miàn liào	2
+织造加工	zhī zào jiā gōng	0
+皱布	zhòu bù	0
+绉类	zhòu lèi	0
+皱纹布	zhòu wén bù	0
+苎麻系列面料	zhù má xì liè miàn liào	0
+装饰用纺织品	zhuāng shì yòng fǎng zhī pǐn	0
+阻燃面料	zǔ rán miàn liào	6
+坐垫面料	zuò diàn miàn liào	1
+摆挂件饰品	bǎi guà jiàn shì pǐn	0
+办公挂摆饰	bàn gōng guà bǎi shì	0
+宝石首饰	bǎo shí shǒu shì	1
+宝石玉石工艺品	bǎo shí yù shí gōng yì pǐn	0
+编纺工艺品	biān fǎng gōng yì pǐn	0
+编织工艺品	biān zhī gōng yì pǐn	0
+殡葬用品	bìn zàng yòng pǐn	4
+铂金首饰	bó jīn shǒu shì	29
+玻璃摆饰	bō li bǎi shì	0
+玻璃工艺品	bō li gōng yì pǐn	5
+博缘轩貔貅	bó yuán xuān pí xiū	0
+彩瓷工艺品	cǎi cí gōng yì pǐn	0
+彩陶工艺品	cǎi táo gōng yì pǐn	0
+草编工艺品	cǎo biān gōng yì pǐn	0
+春节用品	chūn jié yòng pǐn	0
+纯银首饰	chún yín shǒu shì	4
+刺绣工艺品	cì xiù gōng yì pǐn	0
+大理石工艺品	dà lǐ shí gōng yì pǐn	0
+雕刻工艺品	diāo kè gōng yì pǐn	3
+多功能匙扣	duō gōng néng chí kòu	0
+仿古工艺品	fǎng gǔ gōng yì pǐn	0
+仿生仿真工艺品	fǎng shēng fǎng zhēn gōng yì pǐn	0
+复活节用品	fù huó jié yòng pǐn	0
+钢艺品	gāng yì pǐn	0
+工艺画	gōng yì huà	0
+工艺蜡烛	gōng yì là zhú	0
+工艺礼品代理	gōng yì lǐ pǐn dài lǐ	0
+工艺礼品加工	gōng yì lǐ pǐn jiā gōng	0
+工艺礼品加工设备	gōng yì lǐ pǐn jiā gōng shè bèi	0
+工艺礼品项目合作	gōng yì lǐ pǐn xiàng mù hé zuò	0
+工艺伞	gōng yì sǎn	0
+工艺原料	gōng yì yuán liào	4
+工艺钟	gōng yì zhōng	0
+广告促销礼品	guǎng gào cù xiāo lǐ pǐn	0
+鬼节用品	guǐ jié yòng pǐn	0
+航海模型	háng hǎi mó xíng	0
+合金艺品	hé jīn yì pǐn	0
+黑陶工艺品	hēi táo gōng yì pǐn	0
+红陶工艺品	hóng táo gōng yì pǐn	0
+葫芦工艺品	hú lu gōng yì pǐn	0
+花岗岩工艺品	huā gāng yán gōng yì pǐn	0
+节庆用品	jié qìng yòng pǐn	0
+金属匙扣	jīn shǔ chí kòu	0
+金属工艺品	jīn shǔ gōng yì pǐn	0
+金银珠宝首饰	jīn yín zhū bǎo shǒu shì	0
+景泰蓝工艺品	jǐng tài lán gōng yì pǐn	0
+卡通表	kǎ tōng biǎo	1
+库存工艺礼品	kù cún gōng yì lǐ pǐn	0
+框饰配件	kuàng shì pèi jiàn	0
+蜡烛及烛台	là zhú jí zhú tái	0
+蜡烛器皿及配件	là zhú qì mǐn jí pèi jiàn	0
+柳编工艺品	liǔ biān gōng yì pǐn	0
+琉璃水晶玻璃工艺品	liú lí shuǐ jīng bō li gōng yì pǐn	0
+流苏工艺品	liú sū gōng yì pǐn	0
+铝艺品	lǚ yì pǐn	0
+民间工艺品	mín jiān gōng yì pǐn	1
+木鱼石工艺品	mù yú shí gōng yì pǐn	0
+泥塑工艺品	ní sù gōng yì pǐn	0
+皮质匙扣	pí zhì chí kòu	0
+汽车挂摆饰	qì chē guà bǎi shì	0
+漆器工艺品	qī qì gōng yì pǐn	0
+其他摆挂件饰品	qí tā bǎi guà jiàn shì pǐn	0
+其他编纺工艺品	qí tā biān fǎng gōng yì pǐn	0
+其他雕刻工艺品	qí tā diāo kè gōng yì pǐn	0
+其他节庆用品	qí tā jié qìng yòng pǐn	0
+其他金属工艺品	qí tā jīn shǔ gōng yì pǐn	0
+其他金银珠宝首饰	qí tā jīn yín zhū bǎo shǒu shì	0
+其他蜡烛及烛台	qí tā là zhú jí zhú tái	0
+其他民间工艺品	qí tā mín jiān gōng yì pǐn	0
+其他模型玩具	qí tā mó xíng wán jù	0
+其他盆景	qí tā pén jǐng	0
+其他石料工艺品	qí tā shí liào gōng yì pǐn	0
+其他手机饰品	qí tā shǒu jī shì pǐn	0
+其他水晶工艺品	qí tā shuǐ jīng gōng yì pǐn	0
+其他陶瓷工艺品	qí tā táo cí gōng yì pǐn	0
+其他相框	qí tā xiàng kuàng	0
+其他钥匙扣	qí tā yào shi kòu	0
+其他钟表	qí tā zhōng biǎo	0
+其他字画	qí tā zì huà	0
+青瓷工艺品	qīng cí gōng yì pǐn	0
+日用挂摆饰	rì yòng guà bǎi shì	0
+日用蜡烛	rì yòng là zhú	0
+软陶工艺品	ruǎn táo gōng yì pǐn	0
+砂岩工艺品	shā yán gōng yì pǐn	0
+闪光用品	shǎn guāng yòng pǐn	0
+山水盆景	shān shuǐ pén jǐng	5
+绳带扣	shéng dài kòu	0
+石料工艺品	shí liào gōng yì pǐn	0
+饰品加工	shì pǐn jiā gōng	0
+手机保护膜	shǒu jī bǎo hù mó	0
+手机挂件	shǒu jī guà jiàn	10
+手机来电闪	shǒu jī lái diàn shǎn	0
+手机饰品	shǒu jī shì pǐn	0
+手机贴纸	shǒu jī tiē zhǐ	2
+手机座	shǒu jī zuò	3
+树脂工艺品	shù zhī gōng yì pǐn	0
+水晶摆饰	shuǐ jīng bǎi shì	0
+水晶匙扣	shuǐ jīng chí kòu	0
+水晶工艺品	shuǐ jīng gōng yì pǐn	0
+水晶内雕画	shuǐ jīng nèi diāo huà	0
+水晶器皿	shuǐ jīng qì mǐn	2
+水晶首饰	shuǐ jīng shǒu shì	1
+塑料匙扣	sù liào chí kòu	0
+陶瓷工艺品	táo cí gōng yì pǐn	2
+藤编工艺品	téng biān gōng yì pǐn	0
+天然工艺品	tiān rán gōng yì pǐn	0
+铁艺品	tiě yì pǐn	0
+铜雕	tóng diāo	9
+铜艺品	tóng yì pǐn	0
+微型盆景	wēi xíng pén jǐng	0
+锡艺品	xī yì pǐn	0
+熏香及熏香炉	xūn xiāng jí xūn xiāng lú	0
+烟花鞭炮	yān huā biān pào	5
+玉石首饰	yù shí shǒu shì	0
+扎染工艺品	zā rǎn gōng yì pǐn	0
+针钩工艺品	zhēn gōu gōng yì pǐn	0
+纸制工艺品	zhǐ zhì gōng yì pǐn	0
+钟表配件	zhōng biǎo pèi jiàn	0
+竹编工艺品	zhú biān gōng yì pǐn	0
+竹木雕	zhú mù diāo	0
+竹木工艺品	zhú mù gōng yì pǐn	0
+装饰盒	zhuāng shì hé	2
+紫砂工艺品	zǐ shā gōng yì pǐn	0
+宗教工艺品	zōng jiào gōng yì pǐn	0
+钻石首饰	zuān shí shǒu shì	11
+拨号器	bō hào qì	0
+布线产品	bù xiàn chǎn pǐn	0
+插卡电话机	chā kǎ diàn huà jī	0
+触摸屏电话机	chù mō píng diàn huà jī	0
+电话管理器	diàn huà guǎn lǐ qì	0
+电话计费器	diàn huà jì fèi qì	0
+电话机配附件	diàn huà jī pèi fù jiàn	0
+电缆接线盒	diàn lǎn jiē xiàn hé	0
+电脑接口线	diàn nǎo jiē kǒu xiàn	0
+多功能电话机	duō gōng néng diàn huà jī	0
+二手通信器材	èr shǒu tōng xìn qì cái	0
+二手通讯产品	èr shǒu tōng xùn chǎn pǐn	0
+复用设备	fù yòng shè bèi	0
+光发射机	guāng fā shè jī	0
+光接收机	guāng jiē shōu jī	0
+光缆接头盒	guāng lǎn jiē tóu hé	0
+光衰减器	guāng shuāi jiǎn qì	2
+光纤波分复用器	guāng xiān bō fēn fù yòng qì	0
+光纤放大器	guāng xiān fàng dà qì	9
+光纤连接器	guāng xiān lián jiē qì	0
+光纤跳线	guāng xiān tiào xiàn	7
+红外线适配器	hóng wài xiàn shì pèi qì	0
+集团电话	jí tuán diàn huà	0
+接入设备	jiē rù shè bèi	34
+接续设备	jiē xù shè bèi	0
+卡备份器	kǎ bèi fèn qì	1
+可视电话机	kě shì diàn huà jī	0
+库存通信器材	kù cún tōng xìn qì cái	0
+库存通讯产品	kù cún tōng xùn chǎn pǐn	0
+来电显示电话机	lái diàn xiǎn shì diàn huà jī	0
+来电显示器	lái diàn xiǎn shì qì	0
+理线架	lǐ xiàn jià	2
+录音电话机	lù yīn diàn huà jī	0
+迷你造型电话	mí nǐ zào xíng diàn huà	0
+普通电话机	pǔ tōng diàn huà jī	1
+汽车天线	qì chē tiān xiàn	0
+其他布线产品	qí tā bù xiàn chǎn pǐn	0
+其他传输	qí tā chuán shū	0
+其他电话机配附件	qí tā diàn huà jī pèi fù jiàn	0
+其他电话卡	qí tā diàn huà kǎ	0
+其他固定电话	qí tā gù dìng diàn huà	0
+其他接续设备	qí tā jiē xù shè bèi	0
+其他频率元件	qí tā pín lǜ yuán jiàn	0
+其他天线	qí tā tiān xiàn	0
+其他通信线缆	qí tā tōng xìn xiàn lǎn	0
+其他移动电话	qí tā yí dòng diàn huà	0
+其他移动电话配附件	qí tā yí dòng diàn huà pèi fù jiàn	0
+声讯系统	shēng xùn xì tǒng	0
+手机按键	shǒu jī àn jiàn	8
+手机充电器	shǒu jī chōng diàn qì	60
+手机读卡器	shǒu jī dú kǎ qì	5
+手机耳机	shǒu jī ěr jī	0
+手机连接器	shǒu jī lián jiē qì	1
+手机免提设备	shǒu jī miǎn tí shè bèi	0
+手机模型	shǒu jī mó xíng	0
+手机双卡通	shǒu jī shuāng kǎ tōng	0
+手机天线	shǒu jī tiān xiàn	13
+手机外壳	shǒu jī wài ké	20
+手机显示屏	shǒu jī xiǎn shì píng	9
+手机转接头	shǒu jī zhuǎn jiē tóu	0
+收音机天线	shōu yīn jī tiān xiàn	3
+跳线架	tiào xiàn jià	0
+通信器材代理	tōng xìn qì cái dài lǐ	0
+通信天线	tōng xìn tiān xiàn	20
+通信线缆	tōng xìn xiàn lǎn	2
+通讯产品代理	tōng xùn chǎn pǐn dài lǐ	0
+通讯产品加工	tōng xùn chǎn pǐn jiā gōng	0
+通讯电缆	tōng xùn diàn lǎn	3
+通讯终端	tōng xùn zhōng duān	7
+投币电话机	tóu bì diàn huà jī	1
+网络测试设备	wǎng luò cè shì shè bèi	0
+网络电话机	wǎng luò diàn huà jī	0
+网络机柜	wǎng luò jī guì	5
+卫星移动电话	wèi xīng yí dòng diàn huà	0
+无线固话	wú xiàn gù huà	0
+无线网络设备	wú xiàn wǎng luò shè bèi	3
+线扣	xiàn kòu	1
+信息面板	xìn xī miàn bǎn	16
+移动电话配附件	yí dòng diàn huà pèi fù jiàn	0
+语音传真网关	yǔ yīn chuán zhēn wǎng guān	0
+中框	zhōng kuàng	132
+半挂牵引车	bàn guà qiān yǐn chē	5
+保温车	bǎo wēn chē	0
+边三轮摩托车	biān sān lún mó tuō chē	2
+仓储货架	cāng chǔ huò jià	1
+仓储笼	cāng chǔ lóng	0
+船舶专用配件	chuán bó zhuān yòng pèi jiàn	0
+船用发动机配件	chuán yòng fā dòng jī pèi jiàn	0
+船用五金配件	chuán yòng wǔ jīn pèi jiàn	0
+登车桥	dēng chē qiáo	0
+电动车电机	diàn dòng chē diàn jī	8
+电动车控制器	diàn dòng chē kòng zhì qì	5
+堆高车	duī gāo chē	0
+二手船舶	èr shǒu chuán bó	0
+二手交通工具	èr shǒu jiāo tōng gōng jù	0
+二手摩托车	èr shǒu mó tuō chē	6
+二手物流设备	èr shǒu wù liú shè bèi	0
+非机动车配件	fēi jī dòng chē pèi jiàn	0
+飞机及配件	fēi jī jí pèi jiàn	0
+粉粒物料运输车	fěn lì wù liào yùn shū chē	0
+轨道交通设备器材	guǐ dào jiāo tōng shè bèi qì cái	0
+航道设施	háng dào shè shī	0
+护角	hù jiǎo	4
+混凝土搅拌车	hùn níng tǔ jiǎo bàn chē	5
+集装袋	jí zhuāng dài	0
+集装桶	jí zhuāng tǒng	0
+集装整理设备	jí zhuāng zhěng lǐ shè bèi	0
+加油站设备	jiā yóu zhàn shè bèi	0
+交通工具代理	jiāo tōng gōng jù dài lǐ	0
+交通工具项目合作	jiāo tōng gōng jù xiàng mù hé zuò	0
+交通配套设施	jiāo tōng pèi tào shè shī	0
+交通运输产品加工	jiāo tōng yùn shū chǎn pǐn jiā gōng	0
+交通运输工具	jiāo tōng yùn shū gōng jù	14
+库存交通工具	kù cún jiāo tōng gōng jù	0
+两轮摩托车	liǎng lún mó tuō chē	2
+旅居车	lǚ jū chē	11
+锚绳	máo shéng	2
+其他仓储设备	qí tā cāng chǔ shè bèi	0
+其他船舶专用配件	qí tā chuán bó zhuān yòng pèi jiàn	0
+其他二手交通工具	qí tā èr shǒu jiāo tōng gōng jù	0
+其他非机动车	qí tā fēi jī dòng chē	0
+其他非机动车配件	qí tā fēi jī dòng chē pèi jiàn	0
+其他集装整理设备	qí tā jí zhuāng zhěng lǐ shè bèi	0
+其他类型专用汽车	qí tā lèi xíng zhuān yòng qì chē	0
+其他摩托车	qí tā mó tuō chē	0
+其他起重装卸设备	qí tā qǐ zhòng zhuāng xiè shè bèi	0
+其他商用车	qí tā shāng yòng chē	0
+其他通用输送设备	qí tā tōng yòng shū sòng shè bèi	0
+其他物流辅助器材	qí tā wù liú fǔ zhù qì cái	0
+其他运输搬运设备	qí tā yùn shū bān yùn shè bèi	0
+其他专用汽车	qí tā zhuān yòng qì chē	0
+起重装卸设备	qǐ zhòng zhuāng xiè shè bèi	0
+轻便摩托车	qīng biàn mó tuō chē	9
+调速转把	tiáo sù zhuǎn bǎ	0
+停车场设备	tíng chē chǎng shè bèi	2
+通用输送设备	tōng yòng shū sòng shè bèi	0
+物流辅助器材	wù liú fǔ zhù qì cái	0
+物流管理软件	wù liú guǎn lǐ ruǎn jiàn	2
+物流手推车	wù liú shǒu tuī chē	0
+物流台车	wù liú tái chē	0
+液罐车	yè guàn chē	0
+液化气运输车	yè huà qì yùn shū chē	0
+运输搬运设备	yùn shū bān yùn shè bèi	0
+闸把	zhá bǎ	1
+正三轮摩托车	zhèng sān lún mó tuō chē	0
+办公用纸	bàn gōng yòng zhǐ	3
+板纸	bǎn zhǐ	3
+包装用纸	bāo zhuāng yòng zhǐ	1
+杯纸	bēi zhǐ	1
+草浆	cǎo jiāng	16
+抄纸助剂	chāo zhǐ zhù jì	0
+电容器纸	diàn róng qì zhǐ	0
+二手造纸设备	èr shǒu zào zhǐ shè bèi	0
+二手纸加工设备	èr shǒu zhǐ jiā gōng shè bèi	0
+防锈纸	fáng xiù zhǐ	0
+废纸浆	fèi zhǐ jiāng	2
+分纸机	fēn zhǐ jī	0
+工业用纸	gōng yè yòng zhǐ	0
+硅油纸	guī yóu zhǐ	21
+鸡皮纸	jī pí zhǐ	0
+卷烟用纸	juǎn yān yòng zhǐ	0
+绝缘纸	jué yuán zhǐ	3
+淋膜纸	lín mó zhǐ	0
+其他办公用纸	qí tā bàn gōng yòng zhǐ	0
+其他包装用纸	qí tā bāo zhuāng yòng zhǐ	0
+其他工业用纸	qí tā gōng yè yòng zhǐ	0
+其他生活用纸	qí tā shēng huó yòng zhǐ	0
+其他用途纸	qí tā yòng tú zhǐ	0
+其他造纸化学品	qí tā zào zhǐ huà xué pǐn	0
+其他纸加工机械	qí tā zhǐ jiā gōng jī xiè	0
+其他纸浆	qí tā zhǐ jiāng	0
+生活用纸	shēng huó yòng zhǐ	25
+收银纸	shōu yín zhǐ	0
+碳素纸	tàn sù zhǐ	0
+涂布剂	tú bù jì	0
+涂布助剂	tú bù zhù jì	0
+瓦楞原纸	wǎ léng yuán zhǐ	0
+造纸化学品	zào zhǐ huà xué pǐn	1
+造纸设备及配件	zào zhǐ shè bèi jí pèi jiàn	0
+造纸原料及助剂	zào zhǐ yuán liào jí zhù jì	0
+纸成型机械	zhǐ chéng xíng jī xiè	0
+纸袋纸	zhǐ dài zhǐ	3
+纸及纸品代理	zhǐ jí zhǐ pǐn dài lǐ	0
+纸及纸品项目合作	zhǐ jí zhǐ pǐn xiàng mù hé zuò	0
+纸加工	zhǐ jiā gōng	0
+纸加工机械	zhǐ jiā gōng jī xiè	0
+制浆助剂	zhì jiāng zhù jì	0
+纸类设备及服务	zhǐ lèi shè bèi jí fú wù	0
+纸品加工	zhǐ pǐn jiā gōng	1
+板弹簧	bǎn tán huáng	0
+抱箍	bào gū	0
+扁嘴钳	biǎn zuǐ qián	0
+剥线钳	bō xiàn qián	5
+布轮	bù lún	1
+裁缝剪	cái féng jiǎn	0
+插齿刀	chā chǐ dāo	0
+成型模	chéng xíng mó	0
+齿轮刀具	chǐ lún dāo jù	2
+齿轮加工	chǐ lún jiā gōng	2
+冲压模	chòng yā mó	1
+厨用刀	chú yòng dāo	2
+伺服阀	cì fú fá	1
+打孔钳	dǎ kǒng qián	0
+大力钳	dà lì qián	0
+单头呆扳手	dān tóu dāi bān shǒu	0
+刀带	dāo dài	0
+刀杆	dāo gān	11
+导套	dǎo tào	0
+电池钳	diàn chí qián	0
+电动扳手	diàn dòng bān shǒu	2
+电动雕刻机	diàn dòng diāo kè jī	0
+电动坡口机	diàn dòng pō kǒu jī	0
+电动砂轮机	diàn dòng shā lún jī	0
+电动套丝机	diàn dòng tào sī jī	0
+电工刀	diàn gōng dāo	1
+电工钳	diàn gōng qián	2
+电焊钳	diàn hàn qián	0
+电剪刀	diàn jiǎn dāo	0
+电缆钳	diàn lǎn qián	0
+电子五金件	diàn zǐ wǔ jīn jiàn	0
+碟形弹簧	dié xíng tán huáng	0
+斗齿	dòu chǐ	1
+断线钳	duàn xiàn qián	0
+锻造模	duàn zào mó	0
+多功能刀钳	duō gōng néng dāo qián	0
+多用扳手	duō yòng bān shǒu	0
+多用螺丝刀	duō yòng luó sī dāo	0
+二手电动工具	èr shǒu diàn dòng gōng jù	0
+防爆工具	fáng bào gōng jù	0
+非标零件加工	fēi biāo líng jiàn jiā gōng	0
+分度盘	fēn dù pán	0
+分度头	fēn dù tóu	0
+粉末冶金模	fěn mò yě jīn mó	0
+钢锉	gāng cuò	9
+钢镐	gāng gǎo	0
+钢号码	gāng hào mǎ	0
+钢锯架	gāng jù jià	0
+钢丝轮	gāng sī lún	1
+割炬	gē jù	0
+工装夹具	gōng zhuāng jiā jù	5
+钩形扳手	gōu xíng bān shǒu	0
+管类加工	guǎn lèi jiā gōng	0
+管螺纹丝锥	guǎn luó wén sī zhuī	0
+观赏刀具	guān shǎng dāo jù	0
+管子扳手	guǎn zi bān shǒu	0
+管子割刀	guǎn zi gē dāo	0
+光饰机	guāng shì jī	0
+滚筒刷	gǔn tǒng shuā	7
+海绵轮	hǎi mián lún	0
+海绵刷	hǎi mián shuā	4
+焊接材料与附件	hàn jiē cái liào yǔ fù jiàn	0
+焊炬	hàn jù	2
+胡桃钳	hú táo qián	0
+划线器	huà xiàn qì	1
+回火防止器	huí huǒ fáng zhǐ qì	0
+机床刀架	jī chuáng dāo jià	0
+机床垫铁	jī chuáng diàn tiě	0
+机床附件	jī chuáng fù jiàn	1
+机床护罩	jī chuáng hù zhào	0
+机床减震装置	jī chuáng jiǎn zhèn zhuāng zhì	0
+机床接杆	jī chuáng jiē gān	0
+机床丝杆	jī chuáng sī gān	0
+机床用虎钳	jī chuáng yòng hǔ qián	0
+机床主轴	jī chuáng zhǔ zhóu	1
+机械零部件加工	jī xiè líng bù jiàn jiā gōng	0
+机械密封件	jī xiè mì fēng jiàn	0
+机械五金件	jī xiè wǔ jīn jiàn	0
+机用刀片	jī yòng dāo piàn	0
+机用锯片	jī yòng jù piàn	0
+机用锯条	jī yòng jù tiáo	0
+家用剪	jiā yòng jiǎn	0
+剪切类气动工具	jiǎn qiē lèi qì dòng gōng jù	0
+建筑装饰五金	jiàn zhù zhuāng shì wǔ jīn	0
+铰板	jiǎo bǎn	0
+角磨机	jiǎo mó jī	21
+紧线钳	jǐn xiàn qián	0
+锯锉	jù cuò	3
+卡簧钳	kǎ huáng qián	0
+卡圈	kǎ quān	17
+孔加工	kǒng jiā gōng	2
+库存五金	kù cún wǔ jīn	0
+快速经济模具	kuài sù jīng jì mú jù	0
+拉刀	lā dāo	4
+拉铆枪	lā mǎo qiāng	0
+拉丝模	lā sī mó	0
+烙铁咀	lào tiě jǔ	0
+冷压接钳	lěng yā jiē qián	0
+冷轧线钳	lěng zhá xiàn qián	0
+理发剪	lǐ fà jiǎn	4
+鲤鱼钳	lǐ yú qián	0
+螺纹刀具	luó wén dāo jù	0
+密封垫圈	mì fēng diàn juàn	6
+密封垫片	mì fēng diàn piàn	4
+磨块	mó kuài	3
+磨抛光电动工具	mó pāo guāng diàn dòng gōng jù	0
+磨片	mó piàn	11
+木工锉	mù gōng cuò	1
+木工雕刻机	mù gōng diāo kè jī	0
+木工锯	mù gōng jù	1
+木工修边机	mù gōng xiū biān jī	0
+模具标准件	mú jù biāo zhǔn jiàn	0
+模具设备	mú jù shè bèi	0
+内四方扳手	nèi sì fāng bān shǒu	0
+扭力扳手	niǔ lì bān shǒu	9
+扭转弹簧	niǔ zhuǎn tán huáng	0
+抛光刷	pāo guāng shuā	1
+喷涂工具	pēn tú gōng jù	2
+片弹簧	piàn tán huáng	0
+瓶阀	píng fá	1
+普通螺纹丝锥	pǔ tōng luó wén sī zhuī	0
+气动铲	qì dòng chǎn	0
+气动接头	qì dòng jiē tóu	0
+气割器材	qì gē qì cái	0
+其他扳手	qí tā bān shǒu	0
+其他锉	qí tā cuò	0
+其他刀	qí tā dāo	0
+其他刀具	qí tā dāo jù	0
+其他电子五金件	qí tā diàn zǐ wǔ jīn jiàn	0
+其他焊接材料与附件	qí tā hàn jiē cái liào yǔ fù jiàn	0
+其他机床附件	qí tā jī chuáng fù jiàn	0
+其他机械零部件加工	qí tā jī xiè líng bù jiàn jiā gōng	0
+其他剪	qí tā jiǎn	0
+其他紧固件	qí tā jǐn gù jiàn	0
+其他锯	qí tā jù	0
+其他类型钳工工具	qí tā lèi xíng qián gōng gōng jù	0
+其他螺丝刀	qí tā luó sī dāo	0
+其他密封件	qí tā mì fēng jiàn	0
+其他磨具	qí tā mó jù	0
+其他磨料	qí tā mó liào	1
+其他磨抛光电动工具	qí tā mó pāo guāng diàn dòng gōng jù	0
+其他农用工具	qí tā nóng yòng gōng jù	0
+其他气动工具	qí tā qì dòng gōng jù	0
+其他气动元件	qí tā qì dòng yuán jiàn	0
+其他气焊	qí tā qì hàn	0
+其他钳工工具	qí tā qián gōng gōng jù	0
+其他钳子	qí tā qián zi	0
+其他切削电动工具	qí tā qiē xiāo diàn dòng gōng jù	0
+其他刷	qí tā shuā	0
+其他丝锥	qí tā sī zhuī	0
+其他弹簧	qí tā tán huáng	0
+其他通用五金配件	qí tā tōng yòng wǔ jīn pèi jiàn	0
+其他液压元件	qí tā yè yā yuán jiàn	0
+其他轴承	qí tā zhóu chéng	0
+其他装配电动工具	qí tā zhuāng pèi diàn dòng gōng jù	0
+气源处理器	qì yuán chǔ lǐ qì	0
+铅封钳	qiān fēng qián	0
+壳体加工	qiào tǐ jiā gōng	0
+切刀	qiē dāo	192
+切割片	qiē gē piàn	0
+切削电动工具	qiē xiāo diàn dòng gōng jù	0
+曲线锯条	qū xiàn jù tiáo	0
+人造磨料	rén zào mó liào	0
+砂带	shā dài	6
+砂带机	shā dài jī	4
+石材切割机	shí cái qiē gē jī	0
+十字扳手	shí zì bān shǒu	0
+十字螺丝刀	shí zì luó sī dāo	15
+手动工具	shǒu dòng gōng jù	10
+手用锯条	shǒu yòng jù tiáo	0
+数控刀具	shù kòng dāo jù	2
+双头呆扳手	shuāng tóu dāi bān shǒu	0
+水泵钳	shuǐ bèng qián	0
+丝锥扳手	sī zhuī bān shǒu	0
+丝锥板牙套装	sī zhuī bǎn yá tào zhuāng	0
+台钻	tái zuān	5
+镗刀	tāng dāo	0
+套筒扳手	tào tǒng bān shǒu	3
+套装电动工具	tào zhuāng diàn dòng gōng jù	0
+剃齿刀	tì chǐ dāo	0
+天然磨料	tiān rán mó liào	0
+铁皮剪	tiě pí jiǎn	0
+通用五金配件	tōng yòng wǔ jīn pèi jiàn	0
+推力滚子轴承	tuī lì gǔn zi zhóu chéng	0
+推力球轴承	tuī lì qiú zhóu chéng	0
+托辊	tuō gǔn	0
+拖链	tuō liàn	1
+弯管器	wān guǎn qì	1
+弯嘴钳	wān zuǐ qián	0
+涡卷弹簧	wō juǎn tán huáng	0
+五金工具代理	wǔ jīn gōng jù dài lǐ	0
+五金工具加工	wǔ jīn gōng jù jiā gōng	0
+五金工具项目合作	wǔ jīn gōng jù xiàng mù hé zuò	0
+五金配附件	wǔ jīn pèi fù jiàn	0
+橡胶模	xiàng jiāo mó	0
+向心滚子轴承	xiàng xīn gǔn zi zhóu chéng	0
+向心球轴承	xiàng xīn qiú zhóu chéng	0
+斜嘴钳	xié zuǐ qián	0
+型扳手	xíng bān shǒu	1
+型材切割机	xíng cái qiē gē jī	0
+鸭嘴钳	yā zuǐ qián	2
+页轮	yè lún	0
+页片	yè piàn	13
+液压管件	yè yā guǎn jiàn	0
+液压接头	yè yā jiē tóu	0
+野营刀具	yě yíng dāo jù	0
+乙炔发生器	yǐ quē fā shēng qì	1
+异形锉	yì xíng cuò	0
+一字螺丝刀	yí zì luó sī dāo	8
+圆盘刷	yuán pán shuā	0
+圆嘴钳	yuán zuǐ qián	0
+直线运动轴承	zhí xiàn yùn dòng zhóu chéng	0
+轴承附属件	zhóu chéng fù shǔ jiàn	0
+轴承加工	zhóu chéng jiā gōng	0
+轴类加工	zhóu lèi jiā gōng	0
+铸造模	zhù zào mú	0
+抓钩	zhuā gōu	76
+装配电动工具	zhuāng pèi diàn dòng gōng jù	0
+装配类气动工具	zhuāng pèi lèi qì dòng gōng jù	0
+组合扳手	zǔ hé bān shǒu	0
+组合工具	zǔ hé gōng jù	0
+组合螺丝刀	zǔ hé luó sī dāo	0
+钻套	zuān tào	17
+座钻	zuò zuàn	0
+伴热设备	bàn rè shè bèi	0
+波段开关	bō duàn kāi guān	0
+触控产品	chù kòng chǎn pǐn	0
+船型开关	chuán xíng kāi guān	0
+伺服定位系统	cì fú dìng wèi xì tǒng	0
+倒顺开关	dào shùn kāi guān	1
+低压接触器	dī yā jiē chù qì	0
+低压开关柜	dī yā kāi guān guì	23
+低压控制器	dī yā kòng zhì qì	0
+低压熔断器	dī yā róng duàn qì	0
+电池充电器	diàn chí chōng diàn qì	8
+电动车充电器	diàn dòng chē chōng diàn qì	23
+电动车用电动机	diàn dòng chē yòng diàn dòng jī	0
+电动工具开关	diàn dòng gōng jù kāi guān	0
+电动工具用电动机	diàn dòng gōng jù yòng diàn dòng jī	0
+电动机保护器	diàn dòng jī bǎo hù qì	1
+电工电气产品代理	diàn gōng diàn qì chǎn pǐn dài lǐ	0
+电工电气产品加工	diàn gōng diàn qì chǎn pǐn jiā gōng	0
+电工电气项目合作	diàn gōng diàn qì xiàng mù hé zuò	0
+电工设备	diàn gōng shè bèi	0
+电缆连接器	diàn lǎn lián jiē qì	0
+电脑连接器	diàn nǎo lián jiē qì	0
+电气设备用电缆	diàn qì shè bèi yòng diàn lǎn	0
+电热带	diàn rè dài	0
+电热盘	diàn rè pán	8
+电热片	diàn rè piàn	0
+电热圈	diàn rè quān	0
+电热设备	diàn rè shè bèi	0
+电热线	diàn rè xiàn	1
+电源连接器	diàn yuán lián jiē qì	0
+电子工业用助剂	diàn zǐ gōng yè yòng zhù jì	0
+端子台	duān zǐ tái	0
+二手电工电气产品	èr shǒu diàn gōng diàn qì chǎn pǐn	0
+发热盘	fā rè pán	35
+发热芯	fā rè xīn	0
+浮球开关	fú qiú kāi guān	0
+高压成套电器	gāo yā chéng tào diàn qì	0
+高压断路器	gāo yā duàn lù qì	6
+高压接触器	gāo yā jiē chù qì	0
+高压开关柜	gāo yā kāi guān guì	3
+高压熔断器	gāo yā róng duàn qì	0
+工控系统及装备	gōng kòng xì tǒng jí zhuāng bèi	0
+工业电气	gōng yè diàn qì	1
+工业烤箱	gōng yè kǎo xiāng	0
+光电开关	guāng diàn kāi guān	0
+硅碳棒	guī tàn bàng	0
+机械设备用电动机	jī xiè shè bèi yòng diàn dòng jī	0
+家电用电动机	jiā diàn yòng diàn dòng jī	0
+接线座	jiē xiàn zuò	0
+矩形连接器	jǔ xíng lián jiē qì	0
+绝缘导线	jué yuán dǎo xiàn	11
+库存电工电气产品	kù cún diàn gōng diàn qì chǎn pǐn	0
+流量开关	liú liàng kāi guān	1
+裸电线	luǒ diàn xiàn	0
+钮子开关	niǔ zǐ kāi guān	0
+排母	pái mǔ	0
+排针	pái zhēn	7
+汽车连接器	qì chē lián jiē qì	0
+起动器	qǐ dòng qì	2
+其他充电器	qí tā chōng diàn qì	0
+其他低压电器	qí tā dī yā diàn qì	0
+其他电动机	qí tā diàn dòng jī	0
+其他电热设备	qí tā diàn rè shè bèi	0
+其他电线	qí tā diàn xiàn	7
+其他高压电器	qí tā gāo yā diàn qì	0
+其他工控系统及装备	qí tā gōng kòng xì tǒng jí zhuāng bèi	0
+其他开关	qí tā kāi guān	0
+其他连接器	qí tā lián jiē qì	0
+墙壁开关	qiáng bì kāi guān	34
+熔锡炉	róng xī lú	0
+射频同轴连接器	shè pín tóng zhóu lián jiē qì	0
+视频连接器	shì pín lián jiē qì	0
+实验电炉	shí yàn diàn lú	0
+特殊电机	tè shū diàn jī	0
+调速开关	tiáo sù kāi guān	0
+条形连接器	tiáo xíng lián jiē qì	0
+微型电动机	wēi xíng diàn dòng jī	0
+压力开关	yā lì kāi guān	3
+印刷板连接器	yìn shuā bǎn lián jiē qì	0
+应急充电器	yìng jí chōng diàn qì	1
+圆形连接器	yuán xíng lián jiē qì	0
+振动盘	zhèn dòng pán	1
+主令电器	zhǔ lìng diàn qì	0
+按摩用品	àn mó yòng pǐn	1
+办公沙发	bàn gōng shā fā	2
+办公台	bàn gōng tái	1
+抱带	bào dài	0
+保温壶	bǎo wēn hú	52
+保温容器	bǎo wēn róng qì	1
+彩妆化学品	cǎi zhuāng huà xué pǐn	0
+餐具附件	cān jù fù jiàn	0
+餐厅家具	cān tīng jiā jù	6
+厕所刷	cè suǒ shuā	1
+厨房清洁剂	chú fáng qīng jié jì	2
+除毛	chú máo	26
+炊具配件	chuī jù pèi jiàn	0
+打火机及烟具	dǎ huǒ jī jí yān jù	0
+打火机配件	dǎ huǒ jī pèi jiàn	0
+地柜	dì guì	185
+电灶具	diàn zào jù	0
+定型水	dìng xíng shuǐ	1
+儿童护肤品	ér tóng hù fū pǐn	0
+儿童家具	ér tóng jiā jù	98
+防蛀用品	fáng zhù yòng pǐn	0
+缝纫编织	féng rèn biān zhī	0
+丰胸化学品	fēng xiōng huà xué pǐn	0
+个人护理用具	gè rén hù lǐ yòng jù	0
+公共场所家具	gōng gòng chǎng suǒ jiā jù	0
+锅刷	guō shuā	14
+护肤膏霜	hù fū gāo shuāng	0
+护肤乳液	hù fū rǔ yè	3
+会客椅	huì kè yǐ	0
+家具配件附件	jiā jù pèi jiàn fù jiàn	0
+家居清洗用品	jiā jū qīng xǐ yòng pǐn	0
+家居用品代理	jiā jū yòng pǐn dài lǐ	0
+家居用品加工	jiā jū yòng pǐn jiā gōng	0
+家居用品项目合作	jiā jū yòng pǐn xiàng mù hé zuò	0
+家用玻璃制品	jiā yòng bō li zhì pǐn	0
+家用衡器	jiā yòng héng qì	0
+家用金属制品	jiā yòng jīn shǔ zhì pǐn	0
+家用陶瓷	jiā yòng táo cí	0
+家用竹	jiā yòng zhú	0
+金属打火机	jīn shǔ dǎ huǒ jī	0
+揩布	kāi bù	0
+客厅茶几	kè tīng chá jī	20
+口腔清爽剂	kǒu qiāng qīng shuǎng jì	0
+口腔用化学品	kǒu qiāng yòng huà xué pǐn	0
+口腔用具	kǒu qiāng yòng jù	0
+库存家居用品	kù cún jiā jū yòng pǐn	0
+毛发用化学品	máo fā yòng huà xué pǐn	0
+美容材料及用具	měi róng cái liào jí yòng jù	0
+美容仪器	měi róng yí qì	35
+门厅家具	mén tīng jiā jù	1
+内嵌式燃气灶具	nèi qiàn shì rán qì zào jù	0
+尿垫	niào diàn	16
+皮肤用化学品	pí fū yòng huà xué pǐn	0
+瓶刷	píng shuā	0
+平台式燃气灶具	píng tái shì rán qì zào jù	0
+其他办公家具	qí tā bàn gōng jiā jù	1
+其他保温容器	qí tā bǎo wēn róng qì	0
+其他彩妆化学品	qí tā cǎi zhuāng huà xué pǐn	0
+其他餐具	qí tā cān jù	1
+其他餐厅家具	qí tā cān tīng jiā jù	0
+其他厨房用纺织品	qí tā chú fáng yòng fǎng zhī pǐn	0
+其他厨具	qí tā chú jù	7
+其他床上用品	qí tā chuáng shàng yòng pǐn	0
+其他炊具	qí tā chuī jù	0
+其他打火机及烟具	qí tā dǎ huǒ jī jí yān jù	0
+其他儿童家具	qí tā ér tóng jiā jù	0
+其他芳香除臭化学品	qí tā fāng xiāng chú chòu huà xué pǐn	0
+其他个人护理用具	qí tā gè rén hù lǐ yòng jù	0
+其他家居清洗用品	qí tā jiā jū qīng xǐ yòng pǐn	0
+其他客厅家具	qí tā kè tīng jiā jù	0
+其他口腔用化学品	qí tā kǒu qiāng yòng huà xué pǐn	0
+其他毛发用化学品	qí tā máo fā yòng huà xué pǐn	0
+其他门厅家具	qí tā mén tīng jiā jù	0
+其他皮肤用化学品	qí tā pí fū yòng huà xué pǐn	0
+其他清洁用具	qí tā qīng jié yòng jù	0
+其他驱虫灭害化学品	qí tā qū chóng miè hài huà xué pǐn	0
+其他卧室家具	qí tā wò shì jiā jù	1
+其他箱包	qí tā xiāng bāo	0
+其他学校家具	qí tā xué xiào jiā jù	0
+其他婴儿用品	qí tā yīng ér yòng pǐn	0
+其他雨具	qí tā yǔ jù	0
+其他灶具	qí tā zào jù	0
+其他装饰用纺织品	qí tā zhuāng shì yòng fǎng zhī pǐn	0
+驱虫灭害化学品	qū chóng miè hài huà xué pǐn	0
+祛臭液	qū chòu yè	0
+驱蚊用品	qū wén yòng pǐn	4
+驱蝇用品	qū yíng yòng pǐn	0
+日化用品	rì huà yòng pǐn	43
+乳房护理	rǔ fáng hù lǐ	0
+伞附属品	sǎn fù shǔ pǐn	0
+杀鼠用品	shā shǔ yòng pǐn	0
+杀蟑用品	shā zhāng yòng pǐn	0
+食堂餐桌椅	shí táng cān zhuō yǐ	0
+视听柜	shì tīng guì	1
+瘦身化学品	shòu shēn huà xué pǐn	0
+书房家具	shū fáng jiā jù	4
+塑料打火机	sù liào dǎ huǒ jī	5
+烫发剂	tàng fà jì	8
+剃须膏	tì xū gāo	89
+童椅	tóng yǐ	3
+童桌	tóng zhuō	0
+头发护理	tóu fa hù lǐ	35
+围兜	wéi dōu	17
+卫生间清洁剂	wèi shēng jiān qīng jié jì	0
+卫浴用具	wèi yù yòng jù	4
+西餐刀叉	xī cān dāo chā	4
+洗衣刷	xǐ yī shuā	0
+箱包配件	xiāng bāo pèi jiàn	0
+鞋套机	xié tào jī	3
+学生床	xué shēng chuáng	0
+学校家具	xué xiào jiā jù	0
+烟灰缸袋	yān huī gāng dài	0
+衣帽刷	yī mào shuā	0
+衣物柔顺剂	yī wù róu shùn jì	4
+婴儿睡袋	yīng ér shuì dài	14
+浴缸刷	yù gāng shuā	0
+阅览室桌椅	yuè lǎn shì zhuō yǐ	0
+灶具配件	zào jù pèi jiàn	0
+指甲修护	zhǐ jia xiū hù	0
+职员椅	zhí yuán yǐ	2
+组合产品	zǔ hé chǎn pǐn	0
+坐具套	zuò jù tào	0
+安全相关软件	ān quán xiāng guān ruǎn jiàn	1
+编程开发软件	biān chéng kāi fā ruǎn jiàn	2
+便携式碟机	biàn xié shì dié jī	0
+财务管理软件	cái wù guǎn lǐ ruǎn jiàn	8
+插卡类	chā kǎ lèi	0
+打印机耗材	dǎ yìn jī hào cái	7
+打印机配件	dǎ yìn jī pèi jiàn	0
+等离子显示器	děng lí zǐ xiǎn shì qì	1
+电脑产品代理	diàn nǎo chǎn pǐn dài lǐ	0
+电脑产品加工	diàn nǎo chǎn pǐn jiā gōng	0
+电脑产品制造设备	diàn nǎo chǎn pǐn zhì zào shè bèi	0
+电脑读卡器	diàn nǎo dú kǎ qì	0
+电脑加密锁	diàn nǎo jiā mì suǒ	0
+电脑相关用品	diàn nǎo xiāng guān yòng pǐn	0
+电脑项目合作	diàn nǎo xiàng mù hé zuò	0
+电脑用品及外设	diàn nǎo yòng pǐn jí wài shè	0
+电脑游戏周边产品	diàn nǎo yóu xì zhōu biān chǎn pǐn	0
+二手电脑及配件	èr shǒu diàn nǎo jí pèi jiàn	0
+二手电子加工设备	èr shǒu diàn zǐ jiā gōng shè bèi	0
+防辐用品	fáng fú yòng pǐn	0
+工控电脑产品	gōng kòng diàn nǎo chǎn pǐn	0
+光纤设备	guāng xiān shè bèi	1
+轨迹球鼠标	guǐ jì qiú shǔ biāo	4
+行业专用软件	háng yè zhuān yòng ruǎn jiàn	0
+绘图机	huì tú jī	0
+机械鼠标	jī xiè shǔ biāo	5
+教育教学软件	jiào yù jiào xué ruǎn jiàn	0
+客户管理软件	kè hù guǎn lǐ ruǎn jiàn	7
+刻字机	kè zì jī	0
+库存电脑产品	kù cún diàn nǎo chǎn pǐn	0
+墨盒水	mò hé shuǐ	0
+其他插卡类	qí tā chā kǎ lèi	0
+其他打印机	qí tā dǎ yìn jī	0
+其他打印机耗材	qí tā dǎ yìn jī hào cái	0
+其他电脑相关用品	qí tā diàn nǎo xiāng guān yòng pǐn	0
+其他工具软件	qí tā gōng jù ruǎn jiàn	0
+其他管理软件	qí tā guǎn lǐ ruǎn jiàn	1
+其他光盘	qí tā guāng pán	0
+其他驱动器	qí tā qū dòng qì	0
+其他鼠标	qí tā shǔ biāo	0
+其他网络设备	qí tā wǎng luò shè bèi	1
+其他显示器	qí tā xiǎn shì qì	0
+其他移动存储	qí tā yí dòng cún chǔ	0
+企业管理软件	qǐ yè guǎn lǐ ruǎn jiàn	36
+热转印机	rè zhuǎn yìn jī	0
+软件代理	ruǎn jiàn dài lǐ	0
+视保屏	shì bǎo píng	0
+视讯会议系统	shì xùn huì yì xì tǒng	0
+数码录音笔	shù mǎ lù yīn bǐ	2
+数码配件	shù mǎ pèi jiàn	21
+数码摄像头	shù mǎ shè xiàng tóu	1
+条码设备	tiáo mǎ shè bèi	0
+图文处理软件	tú wén chǔ lǐ ruǎn jiàn	0
+网络工具软件	wǎng luò gōng jù ruǎn jiàn	0
+文件管理软件	wén jiàn guǎn lǐ ruǎn jiàn	11
+信息技术项目合作	xìn xī jì shù xiàng mù hé zuò	0
+游戏娱乐软件	yóu xì yú lè ruǎn jiàn	0
+编辑控制器	biān ji kòng zhì qì	0
+编辑制作设备	biān jí zhì zuò shè bèi	0
+充气模型	chōng qì mó xíng	1
+冲印彩扩设备	chōng yìn cǎi kuò shè bèi	0
+出版项目合作	chū bǎn xiàng mù hé zuò	0
+促销台	cù xiāo tái	0
+灯箱布	dēng xiāng bù	6
+电影放映设备	diàn yǐng fàng yìng shè bèi	1
+二手广电设备	èr shǒu guǎng diàn shè bèi	0
+放音设备	fàng yīn shè bèi	3
+非线性编辑系统	fēi xiàn xìng biān jí xì tǒng	3
+分配系统放大器	fēn pèi xì tǒng fàng dà qì	0
+分支器	fēn zhī qì	1
+广播发射机	guǎng bō fā shè jī	0
+广电信号分配器	guǎng diàn xìn hào fēn pèi qì	0
+广电信号混合器	guǎng diàn xìn hào hùn hé qì	0
+广电信号解调器	guǎng diàn xìn hào jiě tiáo qì	0
+广电信号滤波器	guǎng diàn xìn hào lǜ bō qì	0
+广电信号调制器	guǎng diàn xìn hào tiáo zhì qì	0
+广告旗杆	guǎng gào qí gān	0
+光学摄像机	guāng xué shè xiàng jī	1
+光学相机	guāng xué xiàng jī	8
+科学技术类	kē xué jì shù lèi	3
+空白录像带	kòng bái lù xiàng dài	2
+空白录音带	kòng bái lù yīn dài	0
+库存图书	kù cún tú shū	1
+库存音像制品	kù cún yīn xiàng zhì pǐn	0
+录音设备	lù yīn shè bèi	185
+频道转换器	pín dào zhuǎn huàn qì	0
+其他编辑制作设备	qí tā biān jí zhì zuò shè bèi	0
+其他播出	qí tā bō chū	1
+其他广告	qí tā guǎng gào	0
+其他摄像器材	qí tā shè xiàng qì cái	0
+其他摄影器材	qí tā shè yǐng qì cái	0
+其他书籍	qí tā shū jí	0
+其他舞台设备	qí tā wǔ tái shè bèi	0
+其他无线微波设备	qí tā wú xiàn wēi bō shè bèi	0
+其他无线卫星设备	qí tā wú xiàn wèi xīng shè bèi	0
+其他音像制品	qí tā yīn xiàng zhì pǐn	0
+其他有线光缆设备	qí tā yǒu xiàn guāng lǎn shè bèi	0
+其他有线线缆设备	qí tā yǒu xiàn xiàn lǎn shè bèi	0
+其他专业录音	qí tā zhuān yè lù yīn	0
+前端设备	qián duān shè bèi	18
+社会科学类	shè huì kē xué lèi	37
+摄录一体机	shè lù yì tǐ jī	19
+摄像器材	shè xiàng qì cái	6
+摄影背景	shè yǐng bèi jǐng	0
+生活时尚类	shēng huó shí shàng lèi	0
+实时压缩系统	shí shí yā suō xì tǒng	0
+数字卫星接收机	shù zì wèi xīng jiē shōu jī	1
+特技机	tè jì jī	1
+特技切换台	tè jì qiē huàn tái	0
+贴纸相机	tiē zhǐ xiàng jī	3
+图书代理	tú shū dài lǐ	0
+卫星接收天线	wèi xīng jiē shōu tiān xiàn	1
+文学艺术类	wén xué yì shù lèi	15
+舞台机械	wǔ tái jī xiè	1
+舞台幕布	wǔ tái mù bù	5
+舞台设备	wǔ tái shè bèi	10
+无线微波设备	wú xiàn wēi bō shè bèi	0
+无线卫星设备	wú xiàn wèi xīng shè bèi	0
+学习教育类	xué xí jiào yù lèi	1
+音像制品代理	yīn xiàng zhì pǐn dài lǐ	0
+音像制品加工	yīn xiàng zhì pǐn jiā gōng	0
+影视节目合作	yǐng shì jié mù hé zuò	0
+有线光缆设备	yǒu xiàn guāng lǎn shè bèi	0
+有线线缆设备	yǒu xiàn xiàn lǎn shè bèi	0
+展览器材	zhǎn lǎn qì cái	0
+展览帐篷	zhǎn lǎn zhàng péng	0
+专业话筒	zhuān yè huà tǒng	1
+专业录音	zhuān yè lù yīn	0
+包装产品代理	bāo zhuāng chǎn pǐn dài lǐ	0
+包装产品加工	bāo zhuāng chǎn pǐn jiā gōng	0
+包装成型机械	bāo zhuāng chéng xíng jī xiè	0
+包装服务	bāo zhuāng fú wù	0
+包装检测设备	bāo zhuāng jiǎn cè shè bèi	0
+包装胶带	bāo zhuāng jiāo dài	1
+包装生产线	bāo zhuāng shēng chǎn xiàn	2
+包装相关设备	bāo zhuāng xiāng guān shè bèi	0
+包装项目合作	bāo zhuāng xiàng mù hé zuò	0
+包装制品	bāo zhuāng zhì pǐn	0
+包装制品配附件	bāo zhuāng zhì pǐn pèi fù jiàn	0
+玻璃包装材料	bō li bāo zhuāng cái liào	0
+玻璃包装制品	bō li bāo zhuāng zhì pǐn	0
+不干胶标签	bù gān jiāo biāo qiān	0
+布类包装材料	bù lèi bāo zhuāng cái liào	0
+布料包装制品	bù liào bāo zhuāng zhì pǐn	0
+充填机械	chōng tián jī xiè	0
+多功能包装机	duō gōng néng bāo zhuāng jī	0
+二手包装机械	èr shǒu bāo zhuāng jī xiè	0
+封口机械	fēng kǒu jī xiè	0
+复合包装材料	fù hé bāo zhuāng cái liào	0
+复合材料包装制品	fù hé cái liào bāo zhuāng zhì pǐn	0
+辅助包装材料	fǔ zhù bāo zhuāng cái liào	0
+辅助包装设备	fǔ zhù bāo zhuāng shè bèi	0
+工业胶带	gōng yè jiāo dài	0
+灌装机械	guàn zhuāng jī xiè	0
+裹包机械	guǒ bāo jī xiè	0
+集装机械	jí zhuāng jī xiè	0
+金属包装材料	jīn shǔ bāo zhuāng cái liào	0
+金属包装机械	jīn shǔ bāo zhuāng jī xiè	0
+金属包装制品	jīn shǔ bāo zhuāng zhì pǐn	0
+金属盖	jīn shǔ gài	6
+金属盒	jīn shǔ hé	20
+金属桶	jīn shǔ tǒng	13
+金属托盘	jīn shǔ tuō pán	1
+警示胶带	jǐng shì jiāo dài	0
+捆扎机械	kǔn zā jī xiè	0
+其他包装材料	qí tā bāo zhuāng cái liào	0
+其他包装成型机械	qí tā bāo zhuāng chéng xíng jī xiè	0
+其他包装相关设备	qí tā bāo zhuāng xiāng guān shè bèi	0
+其他标签	qí tā biāo qiān	0
+其他玻璃包装制品	qí tā bō li bāo zhuāng zhì pǐn	0
+其他胶带	qí tā jiāo dài	0
+其他金属包装制品	qí tā jīn shǔ bāo zhuāng zhì pǐn	0
+其他托盘	qí tā tuō pán	0
+其他纸类包装制品	qí tā zhǐ lèi bāo zhuāng zhì pǐn	0
+其他竹木包装制品	qí tā zhú mù bāo zhuāng zhì pǐn	0
+清洗机械	qīng xǐ jī xiè	0
+塑胶标签	sù jiāo biāo qiān	0
+塑料包装材料	sù liào bāo zhuāng cái liào	5
+塑料包装机械	sù liào bāo zhuāng jī xiè	0
+贴标机械	tiē biāo jī xiè	0
+文具胶带	wén jù jiāo dài	0
+扎带	zhā dài	48
+纸包装机械	zhǐ bāo zhuāng jī xiè	0
+纸浆模塑	zhǐ jiāng mó sù	1
+纸类包装制品	zhǐ lèi bāo zhuāng zhì pǐn	0
+纸类标签	zhǐ lèi biāo qiān	0
+纸桶罐	zhǐ tǒng guàn	0
+纸筒管	zhǐ tǒng guǎn	0
+竹木包装制品	zhú mù bāo zhuāng zhì pǐn	0
+氨基树脂	ān jī shù zhī	0
+板式塔	bǎn shì tǎ	0
+钡氧化物	bèi yǎng huà wù	0
+苯醌	běn kūn	19
+玻璃机械	bō li jī xiè	0
+玻璃加工	bō li jiā gōng	0
+不饱和聚酯树脂	bù bǎo hé jù zhǐ shù zhī	0
+槽式反应器	cáo shì fǎn yìng qì	0
+除沫器	chú mò qì	0
+储运容器	chǔ yùn róng qì	0
+储运设备	chǔ yùn shè bèi	0
+传热设备	chuán rè shè bèi	0
+传质设备	chuán zhì shè bèi	0
+萃取设备	cuì qǔ shè bèi	1
+带式干燥设备	dài shì gān zào shè bèi	0
+底阀	dǐ fá	3
+蝶阀	dié fá	0
+二手化工设备	èr shǒu huà gōng shè bèi	0
+发酵提取设备	fā jiào tí qǔ shè bèi	0
+反应设备	fǎn yìng shè bèi	0
+放料阀	fàng liào fá	0
+沸腾干燥机	fèi téng gān zào jī	0
+酚类	fēn lèi	65
+分离设备	fēn lí shè bèi	2
+分凝器	fēn níng qì	0
+分散机	fēn sàn jī	0
+粉碎设备	fěn suì shè bèi	5
+分析试剂	fēn xī shì jì	4
+砜类	fēng lèi	3
+呋喃树脂	fū nán shù zhī	0
+钙氧化物	gài yǎng huà wù	0
+隔膜阀	gé mó fá	0
+铬氧化物	gè yǎng huà wù	0
+工业淀粉	gōng yè diàn fěn	0
+钴氧化物	gǔ yǎng huà wù	1
+管式反应器	guǎn shì fǎn yìng qì	0
+硅氧化物	guī yǎng huà wù	1
+滚筒刮板干燥机	gǔn tǒng guā bǎn gān zào jī	0
+化工产品加工	huà gōng chǎn pǐn jiā gōng	0
+化工成套设备	huà gōng chéng tào shè bèi	0
+化工成型设备	huà gōng chéng xíng shè bèi	0
+化工管道及配件	huà gōng guǎn dào jí pèi jiàn	0
+化工设备	huà gōng shè bèi	14
+化工设备代理	huà gōng shè bèi dài lǐ	0
+化工设备配件	huà gōng shè bèi pèi jiàn	0
+化工实验设备	huà gōng shí yàn shè bèi	0
+化工项目合作	huà gōng xiàng mù hé zuò	0
+化工原料代理	huà gōng yuán liào dài lǐ	0
+磺酸衍生物	huáng suān yǎn shēng wù	0
+混流泵	hùn liú bèng	0
+火工产品	huǒ gōng chǎn pǐn	1
+加料机	jiā liào jī	0
+角阀	jiǎo fá	47
+脚踏阀	jiǎo tà fá	0
+结晶设备	jié jīng shè bèi	0
+金属单质	jīn shǔ dān zhì	59
+腈类	jīng lèi	2
+聚氨酯树脂	jù ān zhǐ shù zhī	2
+聚酰胺树脂	jù xiān àn shù zhī	0
+均质设备	jūn zhì shè bèi	0
+氪气	kè qì	14
+空心桨叶干燥机	kōng xīn jiǎng yè gān zào jī	0
+库存化工设备	kù cún huà gōng shè bèi	0
+库存化工原料	kù cún huà gōng yuán liào	0
+醌类	kūn lèi	16
+淋水装置	lín shuǐ zhuāng zhì	0
+磷氧化物	lín yǎng huà wù	0
+流程泵	liú chéng bèng	0
+流化床干燥设备	liú huà chuáng gān zào shè bèi	0
+硫磺	liú huáng	471
+流量控制阀	liú liàng kòng zhì fá	1
+卤酸盐	lǔ suān yán	0
+铝氧化物	lǚ yǎng huà wù	1
+镁氧化物	měi yǎng huà wù	0
+锰氧化物	měng yǎng huà wù	2
+醚类	mí lèi	18
+耐腐蚀泵	nài fǔ shí bèng	0
+萘醌	nài kūn	0
+氖气	nǎi qì	29
+捏合机	niē hé jī	0
+偶氮化合物	ǒu dàn huà hé wù	0
+盘式干燥机	pán shì gān zào jī	0
+喷雾干燥机	pēn wù gān zào jī	0
+屏蔽泵	píng bì bèng	0
+瓶体	píng tǐ	27
+普通玻璃	pǔ tōng bō li	0
+气流干燥设备	qì liú gān zào shè bèi	0
+其他泵	qí tā bèng	0
+其他玻璃	qí tā bō li	0
+其他储运设备	qí tā chǔ yùn shè bèi	0
+其他传热设备	qí tā chuán rè shè bèi	0
+其他传质设备	qí tā chuán zhì shè bèi	0
+其他醇类	qí tā chún lèi	0
+其他单质	qí tā dān zhì	0
+其他阀门	qí tā fá mén	0
+其他反应设备	qí tā fǎn yìng shè bèi	0
+其他分离设备	qí tā fēn lí shè bèi	0
+其他粉碎设备	qí tā fěn suì shè bèi	0
+其他干燥设备	qí tā gān zào shè bèi	0
+其他合成树脂	qí tā hé chéng shù zhī	0
+其他化学试剂	qí tā huà xué shì jì	0
+其他混合设备	qí tā hùn hé shè bèi	0
+其他聚合物	qí tā jù hé wù	0
+其他醌类	qí tā kūn lèi	0
+其他气体	qí tā qì tǐ	0
+其他实验室用品	qí tā shí yàn shì yòng pǐn	0
+其他输送设备	qí tā shū sòng shè bèi	0
+其他羧酸衍生物	qí tā suō suān yǎn shēng wù	0
+其他碳水化合物	qí tā tàn shuǐ huà hé wù	4
+其他烃类	qí tā tīng lèi	0
+其他无机碱	qí tā wú jī jiǎn	0
+其他无机酸	qí tā wú jī suān	0
+其他无机盐	qí tā wú jī yán	0
+其他氧化物	qí tā yǎng huà wù	3
+其他杂环化合物	qí tā zá huán huà hé wù	0
+其他制冷设备	qí tā zhì lěng shè bèi	0
+铅氧化物	qiān yǎng huà wù	0
+醛类	quán lèi	97
+燃气阀	rán qì fá	3
+三元醇	sān yuán chún	0
+砂磨机	shā mó jī	0
+生化试剂	shēng huà shì jì	5
+实验室用品	shí yàn shì yòng pǐn	1
+手动阀	shǒu dòng fá	0
+疏水阀	shū shuǐ fá	0
+羧酸盐	suō suān yán	3
+羧酸衍生物	suō suān yǎn shēng wù	5
+塔式反应器	tǎ shì fǎn yìng qì	0
+钛氧化物	tài yǎng huà wù	0
+陶瓷加工	táo cí jiā gōng	0
+锑氧化物	tī yǎng huà wù	0
+填料塔	tián liào tǎ	0
+铁氧化物	tiě yǎng huà wù	16
+铜氧化物	tóng yǎng huà wù	44
+通用无机试剂	tōng yòng wú jī shì jì	0
+通用有机试剂	tōng yòng yǒu jī shì jì	0
+往复泵	wǎng fù bèng	0
+微波干燥设备	wēi bō gān zào shè bèi	0
+涡流泵	wō liú bèng	0
+无机化工原料	wú jī huà gōng yuán liào	0
+无机碱	wú jī jiǎn	0
+钨酸	wū suān	4
+硒氧化物	xī yǎng huà wù	0
+酰卤	xiān lǔ	3
+箱式干燥设备	xiāng shì gān zào shè bèi	0
+硝基化合物	xiāo jī huà hé wù	10
+锌氧化物	xīn yǎng huà wù	0
+旋塞阀	xuán sāi fá	0
+漩涡泵	xuán wō bèng	0
+仪表阀	yí biǎo fá	0
+有机硅树脂	yǒu jī guī shù zhī	2
+有机化工原料	yǒu jī huà gōng yuán liào	1
+再沸器	zài fèi qì	0
+针阀	zhēn fá	0
+真空干燥机	zhēn kōng gān zào jī	0
+蒸馏设备	zhēng liú shè bèi	10
+脂环烃	zhī huán tīng	0
+制粒干燥设备	zhì lì gān zào shè bèi	0
+重氮化合物	zhòng dàn huà hé wù	0
+柱塞阀	zhù sāi fá	0
+转子泵	zhuàn zǐ bèng	0
+自吸泵	zì xī bèng	0
+邦定机	bāng dìng jī	0
+泵配件	bèng pèi jiàn	1
+标价机	biāo jià jī	0
+剥线机	bō xiàn jī	0
+插床	chā chuáng	0
+齿轮加工机床	chǐ lún jiā gōng jī chuáng	0
+充磁机	chōng cí jī	1
+储能机	chǔ néng jī	0
+出入口机	chū rù kǒu jī	0
+打胶机	dǎ jiāo jī	0
+导线剥皮机	dǎo xiàn bō pí jī	0
+等离子焊机	děng lí zǐ hàn jī	0
+等离子切割机	děng lí zǐ qiē gē jī	4
+电镀加工	diàn dù jiā gōng	1
+电镀设备	diàn dù shè bèi	2
+点胶设备	diǎn jiāo shè bèi	2
+电容剪脚机	diàn róng jiǎn jiǎo jī	0
+电子产品制造设备	diàn zǐ chǎn pǐn zhì zào shè bèi	0
+电子电器生产线	diàn zǐ diàn qì shēng chǎn xiàn	0
+电子元件成型机	diàn zǐ yuán jiàn chéng xíng jī	0
+电阻焊机	diàn zǔ hàn jī	0
+端子机	duān zǐ jī	0
+二手工程机械	èr shǒu gōng chéng jī xiè	0
+二手锅炉	èr shǒu guō lú	0
+二手机床	èr shǒu jī chuáng	0
+阀门配件	fá mén pèi jiàn	2
+纺纱设备纺机	fǎng shā shè bèi fǎng jī	0
+纺织配件	fǎng zhī pèi jiàn	0
+非织造布机械	fēi zhī zào bù jī xiè	0
+服装加工设备	fú zhuāng jiā gōng shè bèi	0
+工业锅炉及配件	gōng yè guō lú jí pèi jiàn	0
+工业制品代理	gōng yè zhì pǐn dài lǐ	0
+柜员机设备	guì yuán jī shè bèi	0
+滚焊机	gǔn hàn jī	0
+国外机床	guó wài jī chuáng	0
+焊管机	hàn guǎn jī	0
+焊接和粘接	hàn jiē hé zhān jiē	0
+焊台	hàn tái	7
+焊锡机	hàn xī jī	0
+焊线机	hàn xiàn jī	0
+行业专业设备	háng yè zhuān yè shè bèi	0
+行业专用设备加工	háng yè zhuān yòng shè bèi jiā gōng	0
+回单管理系统	huí dān guǎn lǐ xì tǒng	0
+回流焊接机	huí liú hàn jiē jī	0
+活动围栏	huó dòng wéi lán	0
+激光焊机	jī guāng hàn jī	0
+激光切割机	jī guāng qiē gē jī	12
+机械项目合作	jī xiè xiàng mù hé zuò	0
+家电制造设备	jiā diàn zhì zào shè bèi	0
+家具制造机械	jiā jù zhì zào jī xiè	0
+绞线机	jiǎo xiàn jī	0
+金融专用设备	jīn róng zhuān yòng shè bèi	0
+卷板机床	juǎn bǎn jī chuáng	0
+库存设备及工业用品	kù cún shè bèi jí gōng yè yòng pǐn	0
+捆钞机	kǔn chāo jī	0
+螺纹加工机床	luó wén jiā gōng jī chuáng	0
+铆接设备	mǎo jiē shè bèi	0
+密码键盘	mì mǎ jiàn pán	17
+摩擦焊机	mó cā hàn jī	0
+木工机床	mù gōng jī chuáng	1
+排焊机	pái hàn jī	0
+碰焊机	pèng hàn jī	0
+其他传动件	qí tā chuán dòng jiàn	0
+其他电焊	qí tā diàn hàn	0
+其他电子产品制造设备	qí tā diàn zǐ chǎn pǐn zhì zào shè bèi	0
+其他纺织设备和器材	qí tā fǎng zhī shè bèi hé qì cái	0
+其他行业专用设备	qí tā háng yè zhuān yòng shè bèi	0
+其他机床	qí tā jī chuáng	0
+其他金融专用设备	qí tā jīn róng zhuān yòng shè bèi	0
+其他金属加工	qí tā jīn shǔ jiā gōng	2
+其他商业专用设备	qí tā shāng yè zhuān yòng shè bèi	0
+切割设备	qiē gē shè bèi	2
+商超货架	shāng chāo huò jià	0
+商业专用设备	shāng yè zhuān yòng shè bèi	0
+塑焊机	sù hàn jī	0
+梭织设备	suō zhī shè bèi	0
+跳线机	tiào xiàn jī	0
+涂装设备	tú zhuāng shè bèi	2
+玩具加工设备	wán jù jiā gōng shè bèi	0
+线切割加工	xiàn qiē gē jiā gōng	0
+橡塑设备	xiàng sù shè bèi	0
+鞋帽设备	xié mào shè bèi	0
+压焊机	yā hàn jī	1
+压接机	yā jiē jī	0
+压力加工	yā lì jiā gōng	1
+液压机械及部件	yè yā jī xiè jí bù jiàn	0
+仪器仪表加工	yí qì yí biǎo jiā gōng	0
+印染整机械与设备	yìn rǎn zhěng jī xiè yǔ shè bèi	0
+硬币清分机	yìng bì qīng fēn jī	3
+扎把机	zhā bǎ jī	0
+扎口机	zhā kǒu jī	0
+针织机械	zhēn zhī jī xiè	0
+整熨洗涤设备	zhěng yùn xǐ dí shè bèi	0
+制冷空调设备	zhì lěng kōng tiáo shè bèi	0
+纸业设备	zhǐ yè shè bèi	0
+铸造机床	zhù zào jī chuáng	0
+专用机床	zhuān yòng jī chuáng	1
+组合机床	zǔ hé jī chuáng	0
+倍捻机	bèi niǎn jī	1
+荧光颜料	yíng guāng yán liào	1
+蒸馏塔	zhēng liú tǎ	2
+厌氧胶	yàn yǎng jiāo	1
+吹塑机	chuī sù jī	1
+打标机	dǎ biāo jī	1
+拉力机	lā lì jī	1
+检针机	jiǎn zhēn jī	1
+洗瓶机	xǐ píng jī	2
+粉粹机	fěn cuì jī	2
+起锚机	qǐ máo jī	0
+绞柱	jiǎo zhù	0

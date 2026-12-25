@@ -1,0 +1,134 @@
+# Rime dictionary
+# encoding: utf-8
+# Upstream: https://github.com/gaboolic/rime-frost/blob/master/cn_dicts_cell/inputmethod.dict.yaml (sha: 27d033e39cbc)
+# Tone-annotated: Unicode diacritics via scripts/update_rime.py
+# 输入法相关
+#
+---
+name: inputmethod
+version: "2024-07-13"
+sort: by_weight
+...
+打词	dǎ cí	0
+朙月拼音	míng yuè pīn yīn	2
+墨奇音形	mò qí yīn xíng	0
+伽布里克	gā bù lǐ kè	0
+墨奇音形的作者是伽布里克	mò qí yīn xíng de zuò zhě shì gā bù lǐ kè	0
+墨奇输入法	mò qí shū rù fǎ	0
+爱次漏的小栏还	ài cì lòu de xiǎo lán hái	0
+白霜词库	bái shuāng cí kù	0
+白霜拼音	bái shuāng pīn yīn	0
+白霜拼音的作者是伽布里克	bái shuāng pīn yīn de zuò zhě shì gā bù lǐ kè	0
+雾凇词库	wù sōng cí kù	0
+雾凇拼音	wù sōng pīn yīn	0
+大竹	dà zhú	37
+聆竹听风	líng zhú tīng fēng	0
+魔然	mó rán	0
+雾凇鹤	wù sōng hè	0
+小鹤音形	xiǎo hè yīn xíng	0
+小鹤音形作者是何海峰	xiǎo hè yīn xíng zuò zhě shì hé hǎi fēng	0
+哲豆音形	zhé dòu yīn xíng	0
+鹤形	hè xíng	10
+雾凇自然	wù sōng zì rán	0
+墨奇	mò qí	0
+墨奇码	mò qí mǎ	0
+汉心码	hàn xīn mǎ	0
+汉心码作者晡时之光	hàn xīn mǎ zuò zhě bū shí zhī guāng	0
+天码	tiān mǎ	1
+天码输入法的作者是宋天	tiān mǎ shū rù fǎ de zuò zhě shì sòng tiān	0
+易学码	yì xué mǎ	0
+墨奇辅助码	mò qí fǔ zhù mǎ	0
+矧码	shěn mǎ	0
+空明码	kōng míng mǎ	0
+并击	bìng jī	10
+星空键道	xīng kōng jiàn dào	0
+星猫键道	xīng māo jiàn dào	0
+天行键	tiān xíng jiàn	0
+灵形速影	líng xíng sù yǐng	0
+飞码	fēi mǎ	1
+字源	zì yuán	87
+虎鹤	hǔ hè	18
+鹤虎	hè hǔ	0
+龙码	lóng mǎ	0
+猫码	māo mǎ	0
+声笔	shēng bǐ	0
+声笔输入法	shēng bǐ shū rù fǎ	0
+声笔输入法作者戴石麟	shēng bǐ shū rù fǎ zuò zhě dài shí lín	0
+戴石麟	dài shí lín	0
+声笔飞码	shēng bǐ fēi mǎ	0
+跟打器	gēn dǎ qì	0
+极速跟打器	jí sù gēn dǎ qì	0
+木易跟打器	mù yì gēn dǎ qì	0
+出简让全	chū jiǎn ràng quán	0
+出简无全	chū jiǎn wú quán	0
+无简无全	wú jiǎn wú quán	0
+以词定字	yǐ cí dìng zì	0
+容错码	róng cuò mǎ	0
+无理码	wú lǐ mǎ	1
+有理码	yǒu lǐ mǎ	0
+随心码	suí xīn mǎ	0
+标顶	biāo dǐng	0
+顶功	dǐng gōng	0
+前两码	qián liǎng mǎ	2
+后两码	hòu liǎng mǎ	0
+首形	shǒu xíng	0
+末形	mò xíng	0
+顶屏	dǐng píng	0
+飞键	fēi jiàn	0
+主翻译器	zhǔ fān yì qì	0
+五笔输入法作者是王永民	wǔ bǐ shū rù fǎ zuò zhě shì wáng yǒng mín	0
+王旁青头戋五一	wáng páng qīng tóu jiān wǔ yī	0
+土士二干十寸雨	tǔ shì èr gàn shí cùn yǔ	1
+一二还有革字底	yī èr hái yǒu gé zì dǐ	0
+大犬三羊古石厂	dà quǎn sān yáng gǔ shí chǎng	2
+木丁西	mù dīng xī	1
+工戈草头右框七	gōng gē cǎo tóu yòu kuàng qī	1
+王旁青头戋五一土士二干十寸雨	wáng páng qīng tóu jiān wǔ yī tǔ shì èr gàn shí cùn yǔ	0
+王旁青头戋五一土士二干十寸雨一二还有革字底大犬三羊古石厂木丁西工戈草头右框七	wáng páng qīng tóu jiān wǔ yī tǔ shì èr gàn shí cùn yǔ yī èr hái yǒu gé zì dǐ dà quǎn sān yáng gǔ shí chǎng mù dīng xī gōng gē cǎo tóu yòu kuàng qī	0
+宇浩输入法	yǔ hào shū rù fǎ	1
+宇浩输入法作者是朱宇浩	yǔ hào shū rù fǎ zuò zhě shì zhū yǔ hào	0
+光華	guāng huá	1
+星陳	xīng chén	0
+卿云	qīng yún	16
+识别码	shí bié mǎ	139
+音托	yīn tuō	0
+回头码	huí tóu mǎ	0
+音形码	yīn xíng mǎ	2
+冰雪拼音	bīng xuě pīn yīn	0
+冰雪拼音作者蓝落萧	bīng xuě pīn yīn zuò zhě lán luò xiāo	0
+亾师	wáng shī	0
+蔃师	qiáng shī	0
+蒻师	ruò shī	0
+爱师	ài shī	0
+晡时之光	bū shí zhī guāng	0
+鲸师	jīng shī	0
+清凉鹤	qīng liáng hè	0
+九重魔鹤	jiǔ zhòng mó hè	0
+鲸凉鹤	jīng liáng hè	0
+看打	kàn dǎ	0
+跟打	gēn dǎ	39
+想打	xiǎng dǎ	565
+自在飞扬	zì zài fēi yáng	0
+苗师	miáo shī	1
+墨奇码拆	mò qí mǎ chāi	0
+墨奇码拆字规则	mò qí mǎ chāi zì guī zé	0
+仓输入法	cāng shū rù fǎ	0
+混输模式	hùn shū mó shì	0
+小字集	xiǎo zì jí	0
+大字集	dà zì jí	0
+整句模式	zhěng jù mó shì	0
+字词模式	zì cí mó shì	0
+置顶短语	zhì dǐng duǎn yǔ	0
+方案集	fāng àn jí	0
+成对符号	chéng duì fú hào	0
+五选	wǔ xuǎn	0
+预编辑	yù biān jí	1
+行内编辑	háng nèi biān ji	0
+行内预编辑	háng nèi yù biān jí	0
+分号键	fēn hào jiàn	1
+词元	cí yuán	0
+频控	pín kòng	9
+词云	cí yún	133
+词图	cí tú	14
+消歧	xiāo qí	9
+介介	jiè jiè	1

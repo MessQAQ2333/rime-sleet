@@ -1,0 +1,10 @@
+build/
+sync/
+*.userdb/
+user.custom.dict.txt
+user.yaml
+installation.yaml
+scripts/.cache/
+scripts/.update_state.json
+__pycache__/
+

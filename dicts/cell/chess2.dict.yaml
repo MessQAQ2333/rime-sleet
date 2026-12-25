@@ -1,0 +1,3235 @@
+# Rime dictionary
+# encoding: utf-8
+# Upstream: https://github.com/gaboolic/rime-frost/blob/master/cn_dicts_cell/chess2.dict.yaml (sha: af2c05f6a927)
+# Tone-annotated: Unicode diacritics via scripts/update_rime.py
+#
+# 象棋棋谱等
+
+---
+name: chess2
+version: "1.0"
+sort: by_weight
+use_preset_vocabulary: false
+...
+兵八进一	bīng bā jìn yī	0
+兵八平九	bīng bā píng jiǔ	0
+兵八平七	bīng bā píng qī	0
+兵二进一	bīng èr jìn yī	0
+兵二平三	bīng èr píng sān	0
+兵二平一	bīng èr píng yī	0
+兵九进一	bīng jiǔ jìn yī	7
+兵九平八	bīng jiǔ píng bā	0
+兵六进一	bīng liù jìn yī	1
+兵六平七	bīng liù píng qī	0
+兵六平五	bīng liù píng wǔ	0
+兵七进一	bīng qī jìn yī	7
+兵七平八	bīng qī píng bā	0
+兵七平六	bīng qī píng liù	0
+兵三进一	bīng sān jìn yī	6
+兵三平二	bīng sān píng èr	0
+兵三平四	bīng sān píng sì	0
+兵四进一	bīng sì jìn yī	0
+兵四平三	bīng sì píng sān	0
+兵四平五	bīng sì píng wǔ	0
+兵五进一	bīng wǔ jìn yī	4
+兵五平六	bīng wǔ píng liù	1
+兵五平四	bīng wǔ píng sì	0
+兵一进一	bīng yí jìn yī	0
+兵一平二	bīng yī píng èr	0
+车八进八	chē bā jìn bā	0
+车八进二	chē bā jìn èr	0
+车八进九	chē bā jìn jiǔ	0
+车八进六	chē bā jìn liù	0
+车八进七	chē bā jìn qī	0
+车八进三	chē bā jìn sān	0
+车八进四	chē bā jìn sì	0
+车八进五	chē bā jìn wǔ	0
+车八进一	chē bā jìn yī	0
+车八平二	chē bā píng èr	0
+车八平九	chē bā píng jiǔ	0
+车八平六	chē bā píng liù	0
+车八平七	chē bā píng qī	0
+车八平三	chē bā píng sān	0
+车八平四	chē bā píng sì	0
+车八平五	chē bā píng wǔ	0
+车八平一	chē bā píng yī	0
+车八退八	chē bā tuì bā	0
+车八退二	chē bā tuì èr	0
+车八退九	chē bā tuì jiǔ	0
+车八退六	chē bā tuì liù	0
+车八退七	chē bā tuì qī	0
+车八退三	chē bā tuì sān	0
+车八退四	chē bā tuì sì	0
+车八退五	chē bā tuì wǔ	0
+车八退一	chē bā tuì yī	0
+车二进八	chē èr jìn bā	0
+车二进二	chē èr jìn èr	0
+车二进九	chē èr jìn jiǔ	0
+车二进六	chē èr jìn liù	6
+车二进七	chē èr jìn qī	0
+车二进三	chē èr jìn sān	0
+车二进四	chē èr jìn sì	0
+车二进五	chē èr jìn wǔ	0
+车二进一	chē èr jìn yī	0
+车二平八	chē èr píng bā	0
+车二平九	chē èr píng jiǔ	0
+车二平六	chē èr píng liù	0
+车二平七	chē èr píng qī	1
+车二平三	chē èr píng sān	2
+车二平四	chē èr píng sì	0
+车二平五	chē èr píng wǔ	0
+车二平一	chē èr píng yī	0
+车二退八	chē èr tuì bā	0
+车二退二	chē èr tuì èr	0
+车二退九	chē èr tuì jiǔ	0
+车二退六	chē èr tuì liù	0
+车二退七	chē èr tuì qī	0
+车二退三	chē èr tuì sān	0
+车二退四	chē èr tuì sì	0
+车二退五	chē èr tuì wǔ	0
+车二退一	chē èr tuì yī	0
+车进	chē jìn	11
+车九进八	chē jiǔ jìn bā	0
+车九进二	chē jiǔ jìn èr	1
+车九进九	chē jiǔ jìn jiǔ	0
+车九进六	chē jiǔ jìn liù	0
+车九进七	chē jiǔ jìn qī	0
+车九进三	chē jiǔ jìn sān	0
+车九进四	chē jiǔ jìn sì	0
+车九进五	chē jiǔ jìn wǔ	0
+车九进一	chē jiǔ jìn yī	4
+车九平八	chē jiǔ píng bā	1
+车九平二	chē jiǔ píng èr	1
+车九平六	chē jiǔ píng liù	6
+车九平七	chē jiǔ píng qī	0
+车九平三	chē jiǔ píng sān	0
+车九平四	chē jiǔ píng sì	0
+车九平五	chē jiǔ píng wǔ	0
+车九平一	chē jiǔ píng yī	0
+车九退八	chē jiǔ tuì bā	0
+车九退二	chē jiǔ tuì èr	0
+车九退九	chē jiǔ tuì jiǔ	0
+车九退六	chē jiǔ tuì liù	0
+车九退七	chē jiǔ tuì qī	0
+车九退三	chē jiǔ tuì sān	0
+车九退四	chē jiǔ tuì sì	0
+车九退五	chē jiǔ tuì wǔ	0
+车九退一	chē jiǔ tuì yī	0
+车六进八	chē liù jìn bā	1
+车六进二	chē liù jìn èr	1
+车六进九	chē liù jìn jiǔ	0
+车六进六	chē liù jìn liù	1
+车六进七	chē liù jìn qī	6
+车六进三	chē liù jìn sān	0
+车六进四	chē liù jìn sì	3
+车六进五	chē liù jìn wǔ	0
+车六进一	chē liù jìn yī	0
+车六平八	chē liù píng bā	0
+车六平二	chē liù píng èr	0
+车六平九	chē liù píng jiǔ	0
+车六平七	chē liù píng qī	1
+车六平三	chē liù píng sān	1
+车六平四	chē liù píng sì	5
+车六平五	chē liù píng wǔ	1
+车六平一	chē liù píng yī	1
+车六退八	chē liù tuì bā	0
+车六退二	chē liù tuì èr	0
+车六退九	chē liù tuì jiǔ	0
+车六退六	chē liù tuì liù	0
+车六退七	chē liù tuì qī	0
+车六退三	chē liù tuì sān	0
+车六退四	chē liù tuì sì	0
+车六退五	chē liù tuì wǔ	0
+车六退一	chē liù tuì yī	0
+车平	chē píng	0
+车七进八	chē qī jìn bā	0
+车七进二	chē qī jìn èr	0
+车七进九	chē qī jìn jiǔ	0
+车七进六	chē qī jìn liù	0
+车七进七	chē qī jìn qī	0
+车七进三	chē qī jìn sān	1
+车七进四	chē qī jìn sì	0
+车七进五	chē qī jìn wǔ	0
+车七进一	chē qī jìn yī	0
+车七平八	chē qī píng bā	0
+车七平二	chē qī píng èr	0
+车七平九	chē qī píng jiǔ	0
+车七平六	chē qī píng liù	0
+车七平三	chē qī píng sān	0
+车七平四	chē qī píng sì	0
+车七平五	chē qī píng wǔ	0
+车七平一	chē qī píng yī	0
+车七退八	chē qī tuì bā	0
+车七退二	chē qī tuì èr	0
+车七退九	chē qī tuì jiǔ	0
+车七退六	chē qī tuì liù	0
+车七退七	chē qī tuì qī	0
+车七退三	chē qī tuì sān	0
+车七退四	chē qī tuì sì	0
+车七退五	chē qī tuì wǔ	0
+车七退一	chē qī tuì yī	1
+车三进八	chē sān jìn bā	0
+车三进二	chē sān jìn èr	0
+车三进九	chē sān jìn jiǔ	0
+车三进六	chē sān jìn liù	0
+车三进七	chē sān jìn qī	0
+车三进三	chē sān jìn sān	0
+车三进四	chē sān jìn sì	0
+车三进五	chē sān jìn wǔ	0
+车三进一	chē sān jìn yī	0
+车三平八	chē sān píng bā	0
+车三平二	chē sān píng èr	0
+车三平九	chē sān píng jiǔ	0
+车三平六	chē sān píng liù	1
+车三平七	chē sān píng qī	0
+车三平四	chē sān píng sì	0
+车三平五	chē sān píng wǔ	0
+车三平一	chē sān píng yī	0
+车三退八	chē sān tuì bā	0
+车三退二	chē sān tuì èr	1
+车三退九	chē sān tuì jiǔ	0
+车三退六	chē sān tuì liù	0
+车三退七	chē sān tuì qī	0
+车三退三	chē sān tuì sān	0
+车三退四	chē sān tuì sì	0
+车三退五	chē sān tuì wǔ	0
+车三退一	chē sān tuì yī	0
+车四进八	chē sì jìn bā	0
+车四进二	chē sì jìn èr	0
+车四进九	chē sì jìn jiǔ	0
+车四进六	chē sì jìn liù	5
+车四进七	chē sì jìn qī	0
+车四进三	chē sì jìn sān	0
+车四进四	chē sì jìn sì	0
+车四进五	chē sì jìn wǔ	0
+车四进一	chē sì jìn yī	1
+车四平八	chē sì píng bā	0
+车四平二	chē sì píng èr	0
+车四平九	chē sì píng jiǔ	0
+车四平六	chē sì píng liù	0
+车四平七	chē sì píng qī	0
+车四平三	chē sì píng sān	0
+车四平五	chē sì píng wǔ	0
+车四平一	chē sì píng yī	0
+车四退八	chē sì tuì bā	0
+车四退二	chē sì tuì èr	1
+车四退九	chē sì tuì jiǔ	0
+车四退六	chē sì tuì liù	0
+车四退七	chē sì tuì qī	0
+车四退三	chē sì tuì sān	0
+车四退四	chē sì tuì sì	0
+车四退五	chē sì tuì wǔ	0
+车四退一	chē sì tuì yī	0
+车退	chē tuì	1
+车五进八	chē wǔ jìn bā	0
+车五进二	chē wǔ jìn èr	0
+车五进九	chē wǔ jìn jiǔ	0
+车五进六	chē wǔ jìn liù	0
+车五进七	chē wǔ jìn qī	1
+车五进三	chē wǔ jìn sān	0
+车五进四	chē wǔ jìn sì	0
+车五进五	chē wǔ jìn wǔ	0
+车五进一	chē wǔ jìn yī	0
+车五平八	chē wǔ píng bā	0
+车五平二	chē wǔ píng èr	0
+车五平九	chē wǔ píng jiǔ	0
+车五平六	chē wǔ píng liù	0
+车五平七	chē wǔ píng qī	0
+车五平三	chē wǔ píng sān	0
+车五平四	chē wǔ píng sì	1
+车五平一	chē wǔ píng yī	0
+车五退八	chē wǔ tuì bā	0
+车五退二	chē wǔ tuì èr	0
+车五退九	chē wǔ tuì jiǔ	0
+车五退六	chē wǔ tuì liù	0
+车五退七	chē wǔ tuì qī	0
+车五退三	chē wǔ tuì sān	0
+车五退四	chē wǔ tuì sì	0
+车五退五	chē wǔ tuì wǔ	0
+车五退一	chē wǔ tuì yī	0
+车一进八	chē yí jìn bā	0
+车一进二	chē yí jìn èr	4
+车一进九	chē yí jìn jiǔ	0
+车一进六	chē yí jìn liù	0
+车一进七	chē yí jìn qī	0
+车一进三	chē yí jìn sān	2
+车一进四	chē yí jìn sì	0
+车一进五	chē yí jìn wǔ	0
+车一进一	chē yí jìn yī	9
+车一平八	chē yī píng bā	0
+车一平二	chē yī píng èr	3
+车一平九	chē yī píng jiǔ	0
+车一平六	chē yī píng liù	7
+车一平七	chē yī píng qī	0
+车一平三	chē yī píng sān	1
+车一平四	chē yī píng sì	0
+车一平五	chē yī píng wǔ	0
+车一退八	chē yí tuì bā	0
+车一退二	chē yí tuì èr	0
+车一退九	chē yí tuì jiǔ	0
+车一退六	chē yí tuì liù	0
+车一退七	chē yí tuì qī	0
+车一退三	chē yí tuì sān	0
+车一退四	chē yí tuì sì	0
+车一退五	chē yí tuì wǔ	0
+车一退一	chē yí tuì yī	0
+二兵进一	èr bīng jìn yī	0
+二兵平八	èr bīng píng bā	0
+二兵平二	èr bīng píng èr	0
+二兵平九	èr bīng píng jiǔ	0
+二兵平六	èr bīng píng liù	0
+二兵平七	èr bīng píng qī	0
+二兵平三	èr bīng píng sān	0
+二兵平四	èr bīng píng sì	0
+二兵平五	èr bīng píng wǔ	0
+二兵平一	èr bīng píng yī	0
+二卒进	èr zú jìn	0
+二卒平	èr zú píng	0
+后包进	hòu bāo jìn	1
+后包进八	hòu bāo jìn bā	0
+后包进二	hòu bāo jìn èr	0
+后包进九	hòu bāo jìn jiǔ	0
+后包进六	hòu bāo jìn liù	0
+后包进七	hòu bāo jìn qī	0
+后包进三	hòu bāo jìn sān	0
+后包进四	hòu bāo jìn sì	0
+后包进五	hòu bāo jìn wǔ	0
+后包进一	hòu bāo jìn yī	0
+后包平	hòu bāo píng	0
+后包平八	hòu bāo píng bā	0
+后包平二	hòu bāo píng èr	0
+后包平九	hòu bāo píng jiǔ	0
+后包平六	hòu bāo píng liù	0
+后包平七	hòu bāo píng qī	0
+后包平三	hòu bāo píng sān	0
+后包平四	hòu bāo píng sì	0
+后包平五	hòu bāo píng wǔ	0
+后包平一	hòu bāo píng yī	0
+后包退	hòu bāo tuì	0
+后包退八	hòu bāo tuì bā	0
+后包退二	hòu bāo tuì èr	0
+后包退六	hòu bāo tuì liù	0
+后包退七	hòu bāo tuì qī	0
+后包退三	hòu bāo tuì sān	0
+后包退四	hòu bāo tuì sì	0
+后包退五	hòu bāo tuì wǔ	0
+后包退一	hòu bāo tuì yī	0
+后兵八进一	hòu bīng bā jìn yī	0
+后兵八平七	hòu bīng bā píng qī	0
+后兵二进一	hòu bīng èr jìn yī	0
+后兵二平三	hòu bīng èr píng sān	0
+后兵进一	hòu bīng jìn yī	0
+后兵九进一	hòu bīng jiǔ jìn yī	0
+后兵九平八	hòu bīng jiǔ píng bā	0
+后兵六进一	hòu bīng liù jìn yī	0
+后兵六平七	hòu bīng liù píng qī	0
+后兵六平五	hòu bīng liù píng wǔ	0
+后兵平八	hòu bīng píng bā	0
+后兵平二	hòu bīng píng èr	0
+后兵平九	hòu bīng píng jiǔ	0
+后兵平六	hòu bīng píng liù	0
+后兵平七	hòu bīng píng qī	0
+后兵平三	hòu bīng píng sān	0
+后兵平四	hòu bīng píng sì	0
+后兵平五	hòu bīng píng wǔ	0
+后兵平一	hòu bīng píng yī	0
+后兵七进一	hòu bīng qī jìn yī	0
+后兵七平八	hòu bīng qī píng bā	0
+后兵七平六	hòu bīng qī píng liù	0
+后兵三进一	hòu bīng sān jìn yī	0
+后兵三平二	hòu bīng sān píng èr	0
+后兵三平四	hòu bīng sān píng sì	0
+后兵四进一	hòu bīng sì jìn yī	0
+后兵四平三	hòu bīng sì píng sān	0
+后兵四平五	hòu bīng sì píng wǔ	0
+后兵五进一	hòu bīng wǔ jìn yī	0
+后兵五平六	hòu bīng wǔ píng liù	0
+后兵五平四	hòu bīng wǔ píng sì	0
+后兵一进一	hòu bīng yí jìn yī	0
+后兵一平二	hòu bīng yī píng èr	0
+后车进	hòu chē jìn	0
+后车进八	hòu chē jìn bā	0
+后车进二	hòu chē jìn èr	0
+后车进六	hòu chē jìn liù	0
+后车进七	hòu chē jìn qī	0
+后车进三	hòu chē jìn sān	0
+后车进四	hòu chē jìn sì	0
+后车进五	hòu chē jìn wǔ	0
+后车进一	hòu chē jìn yī	0
+后车平	hòu chē píng	0
+后车平八	hòu chē píng bā	0
+后车平二	hòu chē píng èr	0
+后车平九	hòu chē píng jiǔ	0
+后车平六	hòu chē píng liù	1
+后车平七	hòu chē píng qī	0
+后车平三	hòu chē píng sān	0
+后车平四	hòu chē píng sì	1
+后车平五	hòu chē píng wǔ	0
+后车平一	hòu chē píng yī	0
+后车退	hòu chē tuì	0
+后车退八	hòu chē tuì bā	0
+后车退二	hòu chē tuì èr	0
+后车退六	hòu chē tuì liù	0
+后车退七	hòu chē tuì qī	0
+后车退三	hòu chē tuì sān	0
+后车退四	hòu chē tuì sì	0
+后车退五	hòu chē tuì wǔ	0
+后车退一	hòu chē tuì yī	0
+后車进	hòu jū jìn	0
+后俥进八	hòu jū jìn bā	0
+后車进八	hòu jū jìn bā	0
+后俥进二	hòu jū jìn èr	0
+后車进二	hòu jū jìn èr	0
+后俥进六	hòu jū jìn liù	0
+后車进六	hòu jū jìn liù	0
+后俥进七	hòu jū jìn qī	0
+后車进七	hòu jū jìn qī	0
+后俥进三	hòu jū jìn sān	0
+后車进三	hòu jū jìn sān	0
+后俥进四	hòu jū jìn sì	0
+后車进四	hòu jū jìn sì	0
+后俥进五	hòu jū jìn wǔ	0
+后車进五	hòu jū jìn wǔ	0
+后俥进一	hòu jū jìn yī	0
+后車进一	hòu jū jìn yī	0
+后車平	hòu jū píng	0
+后俥平八	hòu jū píng bā	0
+后車平八	hòu jū píng bā	0
+后俥平二	hòu jū píng èr	0
+后車平二	hòu jū píng èr	0
+后俥平九	hòu jū píng jiǔ	0
+后車平九	hòu jū píng jiǔ	0
+后俥平六	hòu jū píng liù	0
+后車平六	hòu jū píng liù	0
+后俥平七	hòu jū píng qī	0
+后車平七	hòu jū píng qī	0
+后俥平三	hòu jū píng sān	0
+后車平三	hòu jū píng sān	0
+后俥平四	hòu jū píng sì	0
+后車平四	hòu jū píng sì	0
+后俥平五	hòu jū píng wǔ	0
+后車平五	hòu jū píng wǔ	0
+后俥平一	hòu jū píng yī	0
+后車平一	hòu jū píng yī	0
+后車退	hòu jū tuì	0
+后俥退八	hòu jū tuì bā	0
+后車退八	hòu jū tuì bā	0
+后俥退二	hòu jū tuì èr	0
+后車退二	hòu jū tuì èr	0
+后俥退六	hòu jū tuì liù	0
+后車退六	hòu jū tuì liù	0
+后俥退七	hòu jū tuì qī	0
+后車退七	hòu jū tuì qī	0
+后俥退三	hòu jū tuì sān	0
+后車退三	hòu jū tuì sān	0
+后俥退四	hòu jū tuì sì	0
+后車退四	hòu jū tuì sì	0
+后俥退五	hòu jū tuì wǔ	0
+后車退五	hòu jū tuì wǔ	0
+后俥退一	hòu jū tuì yī	0
+后車退一	hòu jū tuì yī	0
+后馬进	hòu mǎ jìn	0
+后马进	hòu mǎ jìn	0
+后傌进八	hòu mà jìn bā	0
+后馬进八	hòu mǎ jìn bā	0
+后马进八	hòu mǎ jìn bā	0
+后傌进二	hòu mà jìn èr	0
+后馬进二	hòu mǎ jìn èr	0
+后马进二	hòu mǎ jìn èr	0
+后傌进九	hòu mà jìn jiǔ	0
+后馬进九	hòu mǎ jìn jiǔ	0
+后马进九	hòu mǎ jìn jiǔ	0
+后傌进六	hòu mà jìn liù	0
+后馬进六	hòu mǎ jìn liù	0
+后马进六	hòu mǎ jìn liù	0
+后傌进七	hòu mà jìn qī	0
+后馬进七	hòu mǎ jìn qī	0
+后马进七	hòu mǎ jìn qī	0
+后傌进三	hòu mà jìn sān	0
+后馬进三	hòu mǎ jìn sān	0
+后马进三	hòu mǎ jìn sān	0
+后傌进四	hòu mà jìn sì	0
+后馬进四	hòu mǎ jìn sì	0
+后马进四	hòu mǎ jìn sì	0
+后傌进五	hòu mà jìn wǔ	0
+后馬进五	hòu mǎ jìn wǔ	0
+后马进五	hòu mǎ jìn wǔ	0
+后傌进一	hòu mà jìn yī	0
+后馬进一	hòu mǎ jìn yī	0
+后马进一	hòu mǎ jìn yī	0
+后馬退	hòu mǎ tuì	0
+后马退	hòu mǎ tuì	0
+后傌退八	hòu mà tuì bā	0
+后馬退八	hòu mǎ tuì bā	0
+后马退八	hòu mǎ tuì bā	0
+后傌退二	hòu mà tuì èr	0
+后馬退二	hòu mǎ tuì èr	0
+后马退二	hòu mǎ tuì èr	0
+后傌退九	hòu mà tuì jiǔ	0
+后馬退九	hòu mǎ tuì jiǔ	0
+后马退九	hòu mǎ tuì jiǔ	0
+后傌退六	hòu mà tuì liù	0
+后馬退六	hòu mǎ tuì liù	0
+后马退六	hòu mǎ tuì liù	0
+后傌退七	hòu mà tuì qī	0
+后馬退七	hòu mǎ tuì qī	0
+后马退七	hòu mǎ tuì qī	0
+后傌退三	hòu mà tuì sān	0
+后馬退三	hòu mǎ tuì sān	0
+后马退三	hòu mǎ tuì sān	0
+后傌退四	hòu mà tuì sì	0
+后馬退四	hòu mǎ tuì sì	0
+后马退四	hòu mǎ tuì sì	0
+后傌退五	hòu mà tuì wǔ	0
+后馬退五	hòu mǎ tuì wǔ	0
+后马退五	hòu mǎ tuì wǔ	0
+后傌退一	hòu mà tuì yī	0
+后馬退一	hòu mǎ tuì yī	0
+后马退一	hòu mǎ tuì yī	0
+后炮进	hòu pào jìn	0
+后砲进	hòu pào jìn	0
+后炮进八	hòu pào jìn bā	0
+后砲进八	hòu pào jìn bā	0
+后炮进二	hòu pào jìn èr	0
+后砲进二	hòu pào jìn èr	0
+后炮进九	hòu pào jìn jiǔ	0
+后砲进九	hòu pào jìn jiǔ	0
+后炮进六	hòu pào jìn liù	0
+后砲进六	hòu pào jìn liù	0
+后炮进七	hòu pào jìn qī	0
+后砲进七	hòu pào jìn qī	0
+后炮进三	hòu pào jìn sān	0
+后砲进三	hòu pào jìn sān	0
+后炮进四	hòu pào jìn sì	0
+后砲进四	hòu pào jìn sì	0
+后炮进五	hòu pào jìn wǔ	0
+后砲进五	hòu pào jìn wǔ	0
+后炮进一	hòu pào jìn yī	0
+后砲进一	hòu pào jìn yī	0
+后炮平	hòu pào píng	0
+后砲平	hòu pào píng	0
+后炮平八	hòu pào píng bā	0
+后砲平八	hòu pào píng bā	0
+后炮平二	hòu pào píng èr	0
+后砲平二	hòu pào píng èr	0
+后炮平九	hòu pào píng jiǔ	0
+后砲平九	hòu pào píng jiǔ	0
+后炮平六	hòu pào píng liù	0
+后砲平六	hòu pào píng liù	0
+后炮平七	hòu pào píng qī	0
+后砲平七	hòu pào píng qī	0
+后炮平三	hòu pào píng sān	0
+后砲平三	hòu pào píng sān	0
+后炮平四	hòu pào píng sì	0
+后砲平四	hòu pào píng sì	0
+后炮平五	hòu pào píng wǔ	0
+后砲平五	hòu pào píng wǔ	0
+后炮平一	hòu pào píng yī	0
+后砲平一	hòu pào píng yī	0
+后炮退	hòu pào tuì	0
+后砲退	hòu pào tuì	0
+后炮退八	hòu pào tuì bā	0
+后砲退八	hòu pào tuì bā	0
+后炮退二	hòu pào tuì èr	0
+后砲退二	hòu pào tuì èr	0
+后炮退六	hòu pào tuì liù	0
+后砲退六	hòu pào tuì liù	0
+后炮退七	hòu pào tuì qī	0
+后砲退七	hòu pào tuì qī	0
+后炮退三	hòu pào tuì sān	0
+后砲退三	hòu pào tuì sān	0
+后炮退四	hòu pào tuì sì	0
+后砲退四	hòu pào tuì sì	0
+后炮退五	hòu pào tuì wǔ	0
+后砲退五	hòu pào tuì wǔ	0
+后炮退一	hòu pào tuì yī	0
+后砲退一	hòu pào tuì yī	0
+后卒进	hòu zú jìn	0
+后卒平	hòu zú píng	0
+将进	jiāng jìn	0
+將进	jiāng jìn	0
+将平	jiāng píng	1
+將平	jiāng píng	2
+将退	jiāng tuì	0
+將退	jiāng tuì	1
+俥八进八	jū bā jìn bā	0
+車八进八	jū bā jìn bā	0
+俥八进二	jū bā jìn èr	0
+車八进二	jū bā jìn èr	0
+俥八进九	jū bā jìn jiǔ	0
+車八进九	jū bā jìn jiǔ	0
+俥八进六	jū bā jìn liù	0
+車八进六	jū bā jìn liù	0
+俥八进七	jū bā jìn qī	0
+車八进七	jū bā jìn qī	0
+俥八进三	jū bā jìn sān	0
+車八进三	jū bā jìn sān	0
+俥八进四	jū bā jìn sì	0
+車八进四	jū bā jìn sì	0
+俥八进五	jū bā jìn wǔ	0
+車八进五	jū bā jìn wǔ	0
+俥八进一	jū bā jìn yī	0
+車八进一	jū bā jìn yī	0
+俥八平二	jū bā píng èr	0
+車八平二	jū bā píng èr	0
+俥八平九	jū bā píng jiǔ	0
+車八平九	jū bā píng jiǔ	0
+俥八平六	jū bā píng liù	0
+車八平六	jū bā píng liù	0
+俥八平七	jū bā píng qī	0
+車八平七	jū bā píng qī	0
+俥八平三	jū bā píng sān	0
+車八平三	jū bā píng sān	0
+俥八平四	jū bā píng sì	0
+車八平四	jū bā píng sì	0
+俥八平五	jū bā píng wǔ	0
+車八平五	jū bā píng wǔ	0
+俥八平一	jū bā píng yī	0
+車八平一	jū bā píng yī	0
+俥八退八	jū bā tuì bā	0
+車八退八	jū bā tuì bā	0
+俥八退二	jū bā tuì èr	0
+車八退二	jū bā tuì èr	0
+俥八退九	jū bā tuì jiǔ	0
+車八退九	jū bā tuì jiǔ	0
+俥八退六	jū bā tuì liù	0
+車八退六	jū bā tuì liù	0
+俥八退七	jū bā tuì qī	0
+車八退七	jū bā tuì qī	0
+俥八退三	jū bā tuì sān	0
+車八退三	jū bā tuì sān	0
+俥八退四	jū bā tuì sì	0
+車八退四	jū bā tuì sì	0
+俥八退五	jū bā tuì wǔ	0
+車八退五	jū bā tuì wǔ	0
+俥八退一	jū bā tuì yī	0
+車八退一	jū bā tuì yī	0
+俥二进八	jū èr jìn bā	0
+車二进八	jū èr jìn bā	0
+俥二进二	jū èr jìn èr	0
+車二进二	jū èr jìn èr	0
+俥二进九	jū èr jìn jiǔ	0
+車二进九	jū èr jìn jiǔ	0
+俥二进六	jū èr jìn liù	0
+車二进六	jū èr jìn liù	0
+俥二进七	jū èr jìn qī	0
+車二进七	jū èr jìn qī	0
+俥二进三	jū èr jìn sān	0
+車二进三	jū èr jìn sān	0
+俥二进四	jū èr jìn sì	0
+車二进四	jū èr jìn sì	0
+俥二进五	jū èr jìn wǔ	0
+車二进五	jū èr jìn wǔ	0
+俥二进一	jū èr jìn yī	0
+車二进一	jū èr jìn yī	0
+俥二平八	jū èr píng bā	0
+車二平八	jū èr píng bā	0
+俥二平九	jū èr píng jiǔ	0
+車二平九	jū èr píng jiǔ	0
+俥二平六	jū èr píng liù	0
+車二平六	jū èr píng liù	0
+俥二平七	jū èr píng qī	0
+車二平七	jū èr píng qī	0
+俥二平三	jū èr píng sān	0
+車二平三	jū èr píng sān	0
+俥二平四	jū èr píng sì	0
+車二平四	jū èr píng sì	0
+俥二平五	jū èr píng wǔ	0
+車二平五	jū èr píng wǔ	0
+俥二平一	jū èr píng yī	0
+車二平一	jū èr píng yī	0
+俥二退八	jū èr tuì bā	0
+車二退八	jū èr tuì bā	0
+俥二退二	jū èr tuì èr	0
+車二退二	jū èr tuì èr	0
+俥二退九	jū èr tuì jiǔ	0
+車二退九	jū èr tuì jiǔ	0
+俥二退六	jū èr tuì liù	0
+車二退六	jū èr tuì liù	0
+俥二退七	jū èr tuì qī	0
+車二退七	jū èr tuì qī	0
+俥二退三	jū èr tuì sān	0
+車二退三	jū èr tuì sān	0
+俥二退四	jū èr tuì sì	0
+車二退四	jū èr tuì sì	0
+俥二退五	jū èr tuì wǔ	0
+車二退五	jū èr tuì wǔ	0
+俥二退一	jū èr tuì yī	0
+車二退一	jū èr tuì yī	0
+車进	jū jìn	0
+俥九进八	jū jiǔ jìn bā	0
+車九进八	jū jiǔ jìn bā	0
+俥九进二	jū jiǔ jìn èr	0
+車九进二	jū jiǔ jìn èr	1
+俥九进九	jū jiǔ jìn jiǔ	0
+車九进九	jū jiǔ jìn jiǔ	0
+俥九进六	jū jiǔ jìn liù	0
+車九进六	jū jiǔ jìn liù	0
+俥九进七	jū jiǔ jìn qī	0
+車九进七	jū jiǔ jìn qī	0
+俥九进三	jū jiǔ jìn sān	0
+車九进三	jū jiǔ jìn sān	1
+俥九进四	jū jiǔ jìn sì	0
+車九进四	jū jiǔ jìn sì	0
+俥九进五	jū jiǔ jìn wǔ	0
+車九进五	jū jiǔ jìn wǔ	0
+俥九进一	jū jiǔ jìn yī	0
+車九进一	jū jiǔ jìn yī	1
+俥九平八	jū jiǔ píng bā	0
+車九平八	jū jiǔ píng bā	0
+俥九平二	jū jiǔ píng èr	0
+車九平二	jū jiǔ píng èr	0
+俥九平六	jū jiǔ píng liù	0
+車九平六	jū jiǔ píng liù	0
+俥九平七	jū jiǔ píng qī	0
+車九平七	jū jiǔ píng qī	0
+俥九平三	jū jiǔ píng sān	0
+車九平三	jū jiǔ píng sān	0
+俥九平四	jū jiǔ píng sì	0
+車九平四	jū jiǔ píng sì	0
+俥九平五	jū jiǔ píng wǔ	0
+車九平五	jū jiǔ píng wǔ	1
+俥九平一	jū jiǔ píng yī	0
+車九平一	jū jiǔ píng yī	0
+俥九退八	jū jiǔ tuì bā	0
+車九退八	jū jiǔ tuì bā	0
+俥九退二	jū jiǔ tuì èr	0
+車九退二	jū jiǔ tuì èr	0
+俥九退九	jū jiǔ tuì jiǔ	0
+車九退九	jū jiǔ tuì jiǔ	0
+俥九退六	jū jiǔ tuì liù	0
+車九退六	jū jiǔ tuì liù	0
+俥九退七	jū jiǔ tuì qī	0
+車九退七	jū jiǔ tuì qī	0
+俥九退三	jū jiǔ tuì sān	0
+車九退三	jū jiǔ tuì sān	0
+俥九退四	jū jiǔ tuì sì	0
+車九退四	jū jiǔ tuì sì	0
+俥九退五	jū jiǔ tuì wǔ	0
+車九退五	jū jiǔ tuì wǔ	0
+俥九退一	jū jiǔ tuì yī	0
+車九退一	jū jiǔ tuì yī	1
+俥六进八	jū liù jìn bā	0
+車六进八	jū liù jìn bā	0
+俥六进二	jū liù jìn èr	0
+車六进二	jū liù jìn èr	0
+俥六进九	jū liù jìn jiǔ	0
+車六进九	jū liù jìn jiǔ	0
+俥六进六	jū liù jìn liù	0
+車六进六	jū liù jìn liù	0
+俥六进七	jū liù jìn qī	0
+車六进七	jū liù jìn qī	0
+俥六进三	jū liù jìn sān	0
+車六进三	jū liù jìn sān	0
+俥六进四	jū liù jìn sì	0
+車六进四	jū liù jìn sì	0
+俥六进五	jū liù jìn wǔ	0
+車六进五	jū liù jìn wǔ	0
+俥六进一	jū liù jìn yī	0
+車六进一	jū liù jìn yī	0
+俥六平八	jū liù píng bā	0
+車六平八	jū liù píng bā	0
+俥六平二	jū liù píng èr	0
+車六平二	jū liù píng èr	0
+俥六平九	jū liù píng jiǔ	0
+車六平九	jū liù píng jiǔ	0
+俥六平七	jū liù píng qī	0
+車六平七	jū liù píng qī	0
+俥六平三	jū liù píng sān	0
+車六平三	jū liù píng sān	0
+俥六平四	jū liù píng sì	0
+車六平四	jū liù píng sì	0
+俥六平五	jū liù píng wǔ	0
+車六平五	jū liù píng wǔ	0
+俥六平一	jū liù píng yī	0
+車六平一	jū liù píng yī	0
+俥六退八	jū liù tuì bā	0
+車六退八	jū liù tuì bā	0
+俥六退二	jū liù tuì èr	0
+車六退二	jū liù tuì èr	0
+俥六退九	jū liù tuì jiǔ	0
+車六退九	jū liù tuì jiǔ	0
+俥六退六	jū liù tuì liù	0
+車六退六	jū liù tuì liù	0
+俥六退七	jū liù tuì qī	0
+車六退七	jū liù tuì qī	0
+俥六退三	jū liù tuì sān	0
+車六退三	jū liù tuì sān	0
+俥六退四	jū liù tuì sì	0
+車六退四	jū liù tuì sì	0
+俥六退五	jū liù tuì wǔ	0
+車六退五	jū liù tuì wǔ	0
+俥六退一	jū liù tuì yī	0
+車六退一	jū liù tuì yī	0
+車平	jū píng	0
+俥七进八	jū qī jìn bā	0
+車七进八	jū qī jìn bā	0
+俥七进二	jū qī jìn èr	0
+車七进二	jū qī jìn èr	0
+俥七进九	jū qī jìn jiǔ	0
+車七进九	jū qī jìn jiǔ	0
+俥七进六	jū qī jìn liù	0
+車七进六	jū qī jìn liù	0
+俥七进七	jū qī jìn qī	0
+車七进七	jū qī jìn qī	0
+俥七进三	jū qī jìn sān	0
+車七进三	jū qī jìn sān	0
+俥七进四	jū qī jìn sì	0
+車七进四	jū qī jìn sì	0
+俥七进五	jū qī jìn wǔ	0
+車七进五	jū qī jìn wǔ	0
+俥七进一	jū qī jìn yī	0
+車七进一	jū qī jìn yī	0
+俥七平八	jū qī píng bā	0
+車七平八	jū qī píng bā	0
+俥七平二	jū qī píng èr	0
+車七平二	jū qī píng èr	0
+俥七平九	jū qī píng jiǔ	0
+車七平九	jū qī píng jiǔ	0
+俥七平六	jū qī píng liù	0
+車七平六	jū qī píng liù	0
+俥七平三	jū qī píng sān	0
+車七平三	jū qī píng sān	0
+俥七平四	jū qī píng sì	0
+車七平四	jū qī píng sì	0
+俥七平五	jū qī píng wǔ	0
+車七平五	jū qī píng wǔ	0
+俥七平一	jū qī píng yī	0
+車七平一	jū qī píng yī	0
+俥七退八	jū qī tuì bā	0
+車七退八	jū qī tuì bā	0
+俥七退二	jū qī tuì èr	0
+車七退二	jū qī tuì èr	0
+俥七退九	jū qī tuì jiǔ	0
+車七退九	jū qī tuì jiǔ	0
+俥七退六	jū qī tuì liù	0
+車七退六	jū qī tuì liù	0
+俥七退七	jū qī tuì qī	0
+車七退七	jū qī tuì qī	0
+俥七退三	jū qī tuì sān	0
+車七退三	jū qī tuì sān	0
+俥七退四	jū qī tuì sì	0
+車七退四	jū qī tuì sì	0
+俥七退五	jū qī tuì wǔ	0
+車七退五	jū qī tuì wǔ	0
+俥七退一	jū qī tuì yī	0
+車七退一	jū qī tuì yī	0
+俥三进八	jū sān jìn bā	0
+車三进八	jū sān jìn bā	0
+俥三进二	jū sān jìn èr	0
+車三进二	jū sān jìn èr	0
+俥三进九	jū sān jìn jiǔ	0
+車三进九	jū sān jìn jiǔ	0
+俥三进六	jū sān jìn liù	0
+車三进六	jū sān jìn liù	0
+俥三进七	jū sān jìn qī	0
+車三进七	jū sān jìn qī	0
+俥三进三	jū sān jìn sān	0
+車三进三	jū sān jìn sān	0
+俥三进四	jū sān jìn sì	0
+車三进四	jū sān jìn sì	0
+俥三进五	jū sān jìn wǔ	0
+車三进五	jū sān jìn wǔ	0
+俥三进一	jū sān jìn yī	0
+車三进一	jū sān jìn yī	0
+俥三平八	jū sān píng bā	0
+車三平八	jū sān píng bā	0
+俥三平二	jū sān píng èr	0
+車三平二	jū sān píng èr	0
+俥三平九	jū sān píng jiǔ	0
+車三平九	jū sān píng jiǔ	0
+俥三平六	jū sān píng liù	0
+車三平六	jū sān píng liù	0
+俥三平七	jū sān píng qī	0
+車三平七	jū sān píng qī	0
+俥三平四	jū sān píng sì	0
+車三平四	jū sān píng sì	0
+俥三平五	jū sān píng wǔ	0
+車三平五	jū sān píng wǔ	0
+俥三平一	jū sān píng yī	0
+車三平一	jū sān píng yī	0
+俥三退八	jū sān tuì bā	0
+車三退八	jū sān tuì bā	0
+俥三退二	jū sān tuì èr	0
+車三退二	jū sān tuì èr	0
+俥三退九	jū sān tuì jiǔ	0
+車三退九	jū sān tuì jiǔ	0
+俥三退六	jū sān tuì liù	0
+車三退六	jū sān tuì liù	0
+俥三退七	jū sān tuì qī	0
+車三退七	jū sān tuì qī	0
+俥三退三	jū sān tuì sān	0
+車三退三	jū sān tuì sān	0
+俥三退四	jū sān tuì sì	0
+車三退四	jū sān tuì sì	0
+俥三退五	jū sān tuì wǔ	0
+車三退五	jū sān tuì wǔ	0
+俥三退一	jū sān tuì yī	0
+車三退一	jū sān tuì yī	0
+俥四进八	jū sì jìn bā	0
+車四进八	jū sì jìn bā	0
+俥四进二	jū sì jìn èr	0
+車四进二	jū sì jìn èr	0
+俥四进九	jū sì jìn jiǔ	0
+車四进九	jū sì jìn jiǔ	0
+俥四进六	jū sì jìn liù	0
+車四进六	jū sì jìn liù	0
+俥四进七	jū sì jìn qī	0
+車四进七	jū sì jìn qī	0
+俥四进三	jū sì jìn sān	0
+車四进三	jū sì jìn sān	0
+俥四进四	jū sì jìn sì	0
+車四进四	jū sì jìn sì	0
+俥四进五	jū sì jìn wǔ	0
+車四进五	jū sì jìn wǔ	0
+俥四进一	jū sì jìn yī	0
+車四进一	jū sì jìn yī	0
+俥四平八	jū sì píng bā	0
+車四平八	jū sì píng bā	0
+俥四平二	jū sì píng èr	0
+車四平二	jū sì píng èr	0
+俥四平九	jū sì píng jiǔ	0
+車四平九	jū sì píng jiǔ	0
+俥四平六	jū sì píng liù	0
+車四平六	jū sì píng liù	0
+俥四平七	jū sì píng qī	0
+車四平七	jū sì píng qī	0
+俥四平三	jū sì píng sān	0
+車四平三	jū sì píng sān	0
+俥四平五	jū sì píng wǔ	0
+車四平五	jū sì píng wǔ	0
+俥四平一	jū sì píng yī	0
+車四平一	jū sì píng yī	0
+俥四退八	jū sì tuì bā	0
+車四退八	jū sì tuì bā	0
+俥四退二	jū sì tuì èr	0
+車四退二	jū sì tuì èr	0
+俥四退九	jū sì tuì jiǔ	0
+車四退九	jū sì tuì jiǔ	0
+俥四退六	jū sì tuì liù	0
+車四退六	jū sì tuì liù	0
+俥四退七	jū sì tuì qī	0
+車四退七	jū sì tuì qī	0
+俥四退三	jū sì tuì sān	0
+車四退三	jū sì tuì sān	0
+俥四退四	jū sì tuì sì	0
+車四退四	jū sì tuì sì	0
+俥四退五	jū sì tuì wǔ	0
+車四退五	jū sì tuì wǔ	0
+俥四退一	jū sì tuì yī	0
+車四退一	jū sì tuì yī	0
+車退	jū tuì	0
+俥五进八	jū wǔ jìn bā	0
+車五进八	jū wǔ jìn bā	0
+俥五进二	jū wǔ jìn èr	0
+車五进二	jū wǔ jìn èr	0
+俥五进九	jū wǔ jìn jiǔ	0
+車五进九	jū wǔ jìn jiǔ	0
+俥五进六	jū wǔ jìn liù	0
+車五进六	jū wǔ jìn liù	0
+俥五进七	jū wǔ jìn qī	0
+車五进七	jū wǔ jìn qī	0
+俥五进三	jū wǔ jìn sān	0
+車五进三	jū wǔ jìn sān	0
+俥五进四	jū wǔ jìn sì	0
+車五进四	jū wǔ jìn sì	0
+俥五进五	jū wǔ jìn wǔ	0
+車五进五	jū wǔ jìn wǔ	0
+俥五进一	jū wǔ jìn yī	0
+車五进一	jū wǔ jìn yī	0
+俥五平八	jū wǔ píng bā	0
+車五平八	jū wǔ píng bā	0
+俥五平二	jū wǔ píng èr	0
+車五平二	jū wǔ píng èr	0
+俥五平九	jū wǔ píng jiǔ	0
+車五平九	jū wǔ píng jiǔ	0
+俥五平六	jū wǔ píng liù	0
+車五平六	jū wǔ píng liù	0
+俥五平七	jū wǔ píng qī	0
+車五平七	jū wǔ píng qī	0
+俥五平三	jū wǔ píng sān	0
+車五平三	jū wǔ píng sān	0
+俥五平四	jū wǔ píng sì	0
+車五平四	jū wǔ píng sì	0
+俥五平一	jū wǔ píng yī	0
+車五平一	jū wǔ píng yī	0
+俥五退八	jū wǔ tuì bā	0
+車五退八	jū wǔ tuì bā	0
+俥五退二	jū wǔ tuì èr	0
+車五退二	jū wǔ tuì èr	0
+俥五退九	jū wǔ tuì jiǔ	0
+車五退九	jū wǔ tuì jiǔ	0
+俥五退六	jū wǔ tuì liù	0
+車五退六	jū wǔ tuì liù	0
+俥五退七	jū wǔ tuì qī	0
+車五退七	jū wǔ tuì qī	0
+俥五退三	jū wǔ tuì sān	0
+車五退三	jū wǔ tuì sān	0
+俥五退四	jū wǔ tuì sì	0
+車五退四	jū wǔ tuì sì	0
+俥五退五	jū wǔ tuì wǔ	0
+車五退五	jū wǔ tuì wǔ	0
+俥五退一	jū wǔ tuì yī	0
+車五退一	jū wǔ tuì yī	0
+俥一进八	jū yí jìn bā	0
+車一进八	jū yī jìn bā	0
+俥一进二	jū yí jìn èr	0
+車一进二	jū yī jìn èr	0
+俥一进九	jū yí jìn jiǔ	0
+車一进九	jū yī jìn jiǔ	0
+俥一进六	jū yí jìn liù	0
+車一进六	jū yī jìn liù	0
+俥一进七	jū yí jìn qī	0
+車一进七	jū yī jìn qī	0
+俥一进三	jū yí jìn sān	0
+車一进三	jū yī jìn sān	0
+俥一进四	jū yí jìn sì	0
+車一进四	jū yī jìn sì	0
+俥一进五	jū yí jìn wǔ	0
+車一进五	jū yī jìn wǔ	0
+俥一进一	jū yí jìn yī	0
+車一进一	jū yī jìn yī	0
+俥一平八	jū yī píng bā	0
+車一平八	jū yī píng bā	0
+俥一平二	jū yī píng èr	0
+車一平二	jū yī píng èr	0
+俥一平九	jū yī píng jiǔ	0
+車一平九	jū yī píng jiǔ	0
+俥一平六	jū yī píng liù	0
+車一平六	jū yī píng liù	0
+俥一平七	jū yī píng qī	0
+車一平七	jū yī píng qī	0
+俥一平三	jū yī píng sān	0
+車一平三	jū yī píng sān	0
+俥一平四	jū yī píng sì	0
+車一平四	jū yī píng sì	0
+俥一平五	jū yī píng wǔ	0
+車一平五	jū yī píng wǔ	0
+俥一退八	jū yí tuì bā	0
+車一退八	jū yí tuì bā	0
+俥一退二	jū yí tuì èr	0
+車一退二	jū yī tuì èr	0
+俥一退九	jū yí tuì jiǔ	0
+車一退九	jū yí tuì jiǔ	0
+俥一退六	jū yí tuì liù	0
+車一退六	jū yī tuì liù	0
+俥一退七	jū yí tuì qī	0
+車一退七	jū yí tuì qī	0
+俥一退三	jū yí tuì sān	0
+車一退三	jū yí tuì sān	0
+俥一退四	jū yí tuì sì	0
+車一退四	jū yí tuì sì	0
+俥一退五	jū yí tuì wǔ	0
+車一退五	jū yí tuì wǔ	0
+俥一退一	jū yí tuì yī	0
+車一退一	jū yī tuì yī	0
+傌八进九	mà bā jìn jiǔ	0
+馬八进九	mǎ bā jìn jiǔ	0
+马八进九	mǎ bā jìn jiǔ	3
+傌八进六	mà bā jìn liù	0
+馬八进六	mǎ bā jìn liù	0
+马八进六	mǎ bā jìn liù	0
+傌八进七	mà bā jìn qī	0
+馬八进七	mǎ bā jìn qī	0
+马八进七	mǎ bā jìn qī	6
+傌八退九	mà bā tuì jiǔ	0
+馬八退九	mǎ bā tuì jiǔ	0
+马八退九	mǎ bā tuì jiǔ	0
+傌八退六	mà bā tuì liù	0
+馬八退六	mǎ bā tuì liù	0
+马八退六	mǎ bā tuì liù	0
+傌八退七	mà bā tuì qī	0
+馬八退七	mǎ bā tuì qī	0
+马八退七	mǎ bā tuì qī	0
+傌二进三	mà èr jìn sān	0
+馬二进三	mǎ èr jìn sān	0
+马二进三	mǎ èr jìn sān	12
+傌二进四	mà èr jìn sì	0
+馬二进四	mǎ èr jìn sì	0
+马二进四	mǎ èr jìn sì	0
+傌二进一	mà èr jìn yī	0
+馬二进一	mǎ èr jìn yī	0
+马二进一	mǎ èr jìn yī	5
+傌二退三	mà èr tuì sān	0
+馬二退三	mǎ èr tuì sān	0
+马二退三	mǎ èr tuì sān	2
+傌二退四	mà èr tuì sì	0
+馬二退四	mǎ èr tuì sì	0
+马二退四	mǎ èr tuì sì	1
+傌二退一	mà èr tuì yī	0
+馬二退一	mǎ èr tuì yī	0
+马二退一	mǎ èr tuì yī	1
+馬进	mǎ jìn	0
+马进	mǎ jìn	9
+傌九进八	mà jiǔ jìn bā	0
+馬九进八	mǎ jiǔ jìn bā	0
+马九进八	mǎ jiǔ jìn bā	0
+傌九进七	mà jiǔ jìn qī	0
+馬九进七	mǎ jiǔ jìn qī	0
+马九进七	mǎ jiǔ jìn qī	0
+傌九退八	mà jiǔ tuì bā	0
+馬九退八	mǎ jiǔ tuì bā	0
+马九退八	mǎ jiǔ tuì bā	0
+傌九退七	mà jiǔ tuì qī	0
+馬九退七	mǎ jiǔ tuì qī	0
+马九退七	mǎ jiǔ tuì qī	0
+傌六进八	mà liù jìn bā	0
+馬六进八	mǎ liù jìn bā	0
+马六进八	mǎ liù jìn bā	0
+傌六进七	mà liù jìn qī	0
+馬六进七	mǎ liù jìn qī	0
+马六进七	mǎ liù jìn qī	0
+傌六进四	mà liù jìn sì	0
+馬六进四	mǎ liù jìn sì	0
+马六进四	mǎ liù jìn sì	0
+傌六进五	mà liù jìn wǔ	0
+馬六进五	mǎ liù jìn wǔ	0
+马六进五	mǎ liù jìn wǔ	0
+傌六退八	mà liù tuì bā	0
+馬六退八	mǎ liù tuì bā	0
+马六退八	mǎ liù tuì bā	0
+傌六退七	mà liù tuì qī	0
+馬六退七	mǎ liù tuì qī	0
+马六退七	mǎ liù tuì qī	0
+傌六退四	mà liù tuì sì	0
+馬六退四	mǎ liù tuì sì	0
+马六退四	mǎ liù tuì sì	0
+傌六退五	mà liù tuì wǔ	0
+馬六退五	mǎ liù tuì wǔ	0
+马六退五	mǎ liù tuì wǔ	1
+傌七进八	mà qī jìn bā	0
+馬七进八	mǎ qī jìn bā	0
+马七进八	mǎ qī jìn bā	0
+傌七进九	mà qī jìn jiǔ	0
+馬七进九	mǎ qī jìn jiǔ	0
+马七进九	mǎ qī jìn jiǔ	0
+傌七进六	mà qī jìn liù	0
+馬七进六	mǎ qī jìn liù	0
+马七进六	mǎ qī jìn liù	0
+傌七进五	mà qī jìn wǔ	0
+馬七进五	mǎ qī jìn wǔ	0
+马七进五	mǎ qī jìn wǔ	5
+傌七退八	mà qī tuì bā	0
+馬七退八	mǎ qī tuì bā	0
+马七退八	mǎ qī tuì bā	0
+傌七退九	mà qī tuì jiǔ	0
+馬七退九	mǎ qī tuì jiǔ	0
+马七退九	mǎ qī tuì jiǔ	0
+傌七退六	mà qī tuì liù	0
+馬七退六	mǎ qī tuì liù	0
+马七退六	mǎ qī tuì liù	0
+傌七退五	mà qī tuì wǔ	0
+馬七退五	mǎ qī tuì wǔ	0
+马七退五	mǎ qī tuì wǔ	0
+傌三进二	mà sān jìn èr	0
+馬三进二	mǎ sān jìn èr	0
+马三进二	mǎ sān jìn èr	2
+傌三进四	mà sān jìn sì	0
+馬三进四	mǎ sān jìn sì	0
+马三进四	mǎ sān jìn sì	3
+傌三进五	mà sān jìn wǔ	0
+馬三进五	mǎ sān jìn wǔ	0
+马三进五	mǎ sān jìn wǔ	0
+傌三进一	mà sān jìn yī	0
+馬三进一	mǎ sān jìn yī	0
+马三进一	mǎ sān jìn yī	3
+傌三退二	mà sān tuì èr	0
+馬三退二	mǎ sān tuì èr	0
+马三退二	mǎ sān tuì èr	0
+傌三退四	mà sān tuì sì	0
+馬三退四	mǎ sān tuì sì	0
+马三退四	mǎ sān tuì sì	0
+傌三退五	mà sān tuì wǔ	0
+馬三退五	mǎ sān tuì wǔ	0
+马三退五	mǎ sān tuì wǔ	0
+傌三退一	mà sān tuì yī	0
+馬三退一	mǎ sān tuì yī	0
+马三退一	mǎ sān tuì yī	0
+傌四进二	mà sì jìn èr	0
+馬四进二	mǎ sì jìn èr	0
+马四进二	mǎ sì jìn èr	1
+傌四进六	mà sì jìn liù	0
+馬四进六	mǎ sì jìn liù	0
+马四进六	mǎ sì jìn liù	0
+傌四进三	mà sì jìn sān	0
+馬四进三	mǎ sì jìn sān	0
+马四进三	mǎ sì jìn sān	0
+傌四进五	mà sì jìn wǔ	0
+馬四进五	mǎ sì jìn wǔ	0
+马四进五	mǎ sì jìn wǔ	0
+傌四退二	mà sì tuì èr	0
+馬四退二	mǎ sì tuì èr	0
+马四退二	mǎ sì tuì èr	1
+傌四退六	mà sì tuì liù	0
+馬四退六	mǎ sì tuì liù	0
+马四退六	mǎ sì tuì liù	1
+傌四退三	mà sì tuì sān	0
+馬四退三	mǎ sì tuì sān	0
+马四退三	mǎ sì tuì sān	1
+傌四退五	mà sì tuì wǔ	0
+馬四退五	mǎ sì tuì wǔ	0
+马四退五	mǎ sì tuì wǔ	0
+馬退	mǎ tuì	0
+马退	mǎ tuì	0
+傌五进六	mà wǔ jìn liù	0
+馬五进六	mǎ wǔ jìn liù	0
+马五进六	mǎ wǔ jìn liù	0
+傌五进七	mà wǔ jìn qī	0
+馬五进七	mǎ wǔ jìn qī	0
+马五进七	mǎ wǔ jìn qī	0
+傌五进三	mà wǔ jìn sān	0
+馬五进三	mǎ wǔ jìn sān	0
+马五进三	mǎ wǔ jìn sān	0
+傌五进四	mà wǔ jìn sì	0
+馬五进四	mǎ wǔ jìn sì	0
+马五进四	mǎ wǔ jìn sì	0
+傌五退六	mà wǔ tuì liù	0
+馬五退六	mǎ wǔ tuì liù	0
+马五退六	mǎ wǔ tuì liù	0
+傌五退七	mà wǔ tuì qī	0
+馬五退七	mǎ wǔ tuì qī	0
+马五退七	mǎ wǔ tuì qī	0
+傌五退三	mà wǔ tuì sān	0
+馬五退三	mǎ wǔ tuì sān	0
+马五退三	mǎ wǔ tuì sān	0
+傌五退四	mà wǔ tuì sì	0
+馬五退四	mǎ wǔ tuì sì	0
+马五退四	mǎ wǔ tuì sì	0
+傌一进二	mà yí jìn èr	0
+馬一进二	mǎ yí jìn èr	0
+马一进二	mǎ yí jìn èr	0
+傌一进三	mà yí jìn sān	0
+馬一进三	mǎ yí jìn sān	0
+马一进三	mǎ yí jìn sān	2
+傌一退二	mà yí tuì èr	0
+馬一退二	mǎ yí tuì èr	0
+马一退二	mǎ yí tuì èr	0
+傌一退三	mà yí tuì sān	0
+馬一退三	mǎ yí tuì sān	0
+马一退三	mǎ yí tuì sān	1
+炮八进八	pào bā jìn bā	0
+砲八进八	pào bā jìn bā	0
+炮八进二	pào bā jìn èr	1
+砲八进二	pào bā jìn èr	0
+炮八进九	pào bā jìn jiǔ	0
+砲八进九	pào bā jìn jiǔ	0
+炮八进六	pào bā jìn liù	0
+砲八进六	pào bā jìn liù	0
+炮八进七	pào bā jìn qī	0
+砲八进七	pào bā jìn qī	0
+炮八进三	pào bā jìn sān	1
+砲八进三	pào bā jìn sān	0
+炮八进四	pào bā jìn sì	0
+砲八进四	pào bā jìn sì	0
+炮八进五	pào bā jìn wǔ	6
+砲八进五	pào bā jìn wǔ	0
+炮八进一	pào bā jìn yī	1
+砲八进一	pào bā jìn yī	0
+炮八平二	pào bā píng èr	1
+砲八平二	pào bā píng èr	0
+炮八平九	pào bā píng jiǔ	0
+砲八平九	pào bā píng jiǔ	0
+炮八平六	pào bā píng liù	2
+砲八平六	pào bā píng liù	0
+炮八平七	pào bā píng qī	0
+砲八平七	pào bā píng qī	0
+炮八平三	pào bā píng sān	2
+砲八平三	pào bā píng sān	0
+炮八平四	pào bā píng sì	2
+砲八平四	pào bā píng sì	0
+炮八平五	pào bā píng wǔ	12
+砲八平五	pào bā píng wǔ	0
+炮八平一	pào bā píng yī	0
+砲八平一	pào bā píng yī	0
+炮八退八	pào bā tuì bā	0
+砲八退八	pào bā tuì bā	0
+炮八退二	pào bā tuì èr	0
+砲八退二	pào bā tuì èr	0
+炮八退九	pào bā tuì jiǔ	0
+砲八退九	pào bā tuì jiǔ	0
+炮八退六	pào bā tuì liù	0
+砲八退六	pào bā tuì liù	0
+炮八退七	pào bā tuì qī	0
+砲八退七	pào bā tuì qī	0
+炮八退三	pào bā tuì sān	0
+砲八退三	pào bā tuì sān	0
+炮八退四	pào bā tuì sì	0
+砲八退四	pào bā tuì sì	0
+炮八退五	pào bā tuì wǔ	0
+砲八退五	pào bā tuì wǔ	0
+炮八退一	pào bā tuì yī	3
+砲八退一	pào bā tuì yī	0
+炮二进八	pào èr jìn bā	0
+砲二进八	pào èr jìn bā	0
+炮二进二	pào èr jìn èr	2
+砲二进二	pào èr jìn èr	0
+炮二进九	pào èr jìn jiǔ	0
+砲二进九	pào èr jìn jiǔ	0
+炮二进六	pào èr jìn liù	1
+砲二进六	pào èr jìn liù	0
+炮二进七	pào èr jìn qī	4
+砲二进七	pào èr jìn qī	0
+炮二进三	pào èr jìn sān	3
+砲二进三	pào èr jìn sān	0
+炮二进四	pào èr jìn sì	2
+砲二进四	pào èr jìn sì	0
+炮二进五	pào èr jìn wǔ	2
+砲二进五	pào èr jìn wǔ	0
+炮二进一	pào èr jìn yī	2
+砲二进一	pào èr jìn yī	0
+炮二平八	pào èr píng bā	0
+砲二平八	pào èr píng bā	0
+炮二平九	pào èr píng jiǔ	0
+砲二平九	pào èr píng jiǔ	0
+炮二平六	pào èr píng liù	3
+砲二平六	pào èr píng liù	0
+炮二平七	pào èr píng qī	2
+砲二平七	pào èr píng qī	0
+炮二平三	pào èr píng sān	3
+砲二平三	pào èr píng sān	0
+炮二平四	pào èr píng sì	4
+砲二平四	pào èr píng sì	0
+炮二平五	pào èr píng wǔ	18
+砲二平五	pào èr píng wǔ	0
+炮二平一	pào èr píng yī	4
+砲二平一	pào èr píng yī	0
+炮二退八	pào èr tuì bā	0
+砲二退八	pào èr tuì bā	0
+炮二退二	pào èr tuì èr	0
+砲二退二	pào èr tuì èr	0
+炮二退九	pào èr tuì jiǔ	0
+砲二退九	pào èr tuì jiǔ	0
+炮二退六	pào èr tuì liù	0
+砲二退六	pào èr tuì liù	0
+炮二退七	pào èr tuì qī	0
+砲二退七	pào èr tuì qī	0
+炮二退三	pào èr tuì sān	0
+砲二退三	pào èr tuì sān	0
+炮二退四	pào èr tuì sì	0
+砲二退四	pào èr tuì sì	0
+炮二退五	pào èr tuì wǔ	0
+砲二退五	pào èr tuì wǔ	0
+炮二退一	pào èr tuì yī	0
+砲二退一	pào èr tuì yī	0
+炮进	pào jìn	3
+砲进	pào jìn	0
+炮九进八	pào jiǔ jìn bā	0
+砲九进八	pào jiǔ jìn bā	0
+炮九进二	pào jiǔ jìn èr	0
+砲九进二	pào jiǔ jìn èr	0
+炮九进九	pào jiǔ jìn jiǔ	0
+砲九进九	pào jiǔ jìn jiǔ	0
+炮九进六	pào jiǔ jìn liù	0
+砲九进六	pào jiǔ jìn liù	0
+炮九进七	pào jiǔ jìn qī	0
+砲九进七	pào jiǔ jìn qī	0
+炮九进三	pào jiǔ jìn sān	0
+砲九进三	pào jiǔ jìn sān	0
+炮九进四	pào jiǔ jìn sì	0
+砲九进四	pào jiǔ jìn sì	0
+炮九进五	pào jiǔ jìn wǔ	0
+砲九进五	pào jiǔ jìn wǔ	0
+炮九进一	pào jiǔ jìn yī	0
+砲九进一	pào jiǔ jìn yī	0
+炮九平八	pào jiǔ píng bā	0
+砲九平八	pào jiǔ píng bā	0
+炮九平二	pào jiǔ píng èr	0
+砲九平二	pào jiǔ píng èr	0
+炮九平六	pào jiǔ píng liù	0
+砲九平六	pào jiǔ píng liù	0
+炮九平七	pào jiǔ píng qī	0
+砲九平七	pào jiǔ píng qī	0
+炮九平三	pào jiǔ píng sān	1
+砲九平三	pào jiǔ píng sān	0
+炮九平四	pào jiǔ píng sì	0
+砲九平四	pào jiǔ píng sì	0
+炮九平五	pào jiǔ píng wǔ	0
+砲九平五	pào jiǔ píng wǔ	0
+炮九平一	pào jiǔ píng yī	0
+砲九平一	pào jiǔ píng yī	0
+炮九退八	pào jiǔ tuì bā	0
+砲九退八	pào jiǔ tuì bā	0
+炮九退二	pào jiǔ tuì èr	0
+砲九退二	pào jiǔ tuì èr	0
+炮九退九	pào jiǔ tuì jiǔ	0
+砲九退九	pào jiǔ tuì jiǔ	0
+炮九退六	pào jiǔ tuì liù	0
+砲九退六	pào jiǔ tuì liù	0
+炮九退七	pào jiǔ tuì qī	0
+砲九退七	pào jiǔ tuì qī	0
+炮九退三	pào jiǔ tuì sān	0
+砲九退三	pào jiǔ tuì sān	0
+炮九退四	pào jiǔ tuì sì	0
+砲九退四	pào jiǔ tuì sì	0
+炮九退五	pào jiǔ tuì wǔ	0
+砲九退五	pào jiǔ tuì wǔ	0
+炮九退一	pào jiǔ tuì yī	0
+砲九退一	pào jiǔ tuì yī	0
+炮六进八	pào liù jìn bā	0
+砲六进八	pào liù jìn bā	0
+炮六进二	pào liù jìn èr	0
+砲六进二	pào liù jìn èr	0
+炮六进九	pào liù jìn jiǔ	0
+砲六进九	pào liù jìn jiǔ	0
+炮六进六	pào liù jìn liù	0
+砲六进六	pào liù jìn liù	0
+炮六进七	pào liù jìn qī	0
+砲六进七	pào liù jìn qī	0
+炮六进三	pào liù jìn sān	0
+砲六进三	pào liù jìn sān	0
+炮六进四	pào liù jìn sì	0
+砲六进四	pào liù jìn sì	0
+炮六进五	pào liù jìn wǔ	0
+砲六进五	pào liù jìn wǔ	0
+炮六进一	pào liù jìn yī	0
+砲六进一	pào liù jìn yī	0
+炮六平八	pào liù píng bā	0
+砲六平八	pào liù píng bā	0
+炮六平二	pào liù píng èr	0
+砲六平二	pào liù píng èr	0
+炮六平九	pào liù píng jiǔ	0
+砲六平九	pào liù píng jiǔ	0
+炮六平七	pào liù píng qī	0
+砲六平七	pào liù píng qī	0
+炮六平三	pào liù píng sān	0
+砲六平三	pào liù píng sān	0
+炮六平四	pào liù píng sì	0
+砲六平四	pào liù píng sì	0
+炮六平五	pào liù píng wǔ	0
+砲六平五	pào liù píng wǔ	0
+炮六平一	pào liù píng yī	0
+砲六平一	pào liù píng yī	0
+炮六退八	pào liù tuì bā	0
+砲六退八	pào liù tuì bā	0
+炮六退二	pào liù tuì èr	0
+砲六退二	pào liù tuì èr	0
+炮六退九	pào liù tuì jiǔ	0
+砲六退九	pào liù tuì jiǔ	0
+炮六退六	pào liù tuì liù	0
+砲六退六	pào liù tuì liù	0
+炮六退七	pào liù tuì qī	0
+砲六退七	pào liù tuì qī	0
+炮六退三	pào liù tuì sān	0
+砲六退三	pào liù tuì sān	0
+炮六退四	pào liù tuì sì	0
+砲六退四	pào liù tuì sì	0
+炮六退五	pào liù tuì wǔ	0
+砲六退五	pào liù tuì wǔ	0
+炮六退一	pào liù tuì yī	0
+砲六退一	pào liù tuì yī	0
+炮平	pào píng	3
+砲平	pào píng	0
+炮七进八	pào qī jìn bā	0
+砲七进八	pào qī jìn bā	0
+炮七进二	pào qī jìn èr	0
+砲七进二	pào qī jìn èr	0
+炮七进九	pào qī jìn jiǔ	0
+砲七进九	pào qī jìn jiǔ	0
+炮七进六	pào qī jìn liù	0
+砲七进六	pào qī jìn liù	0
+炮七进七	pào qī jìn qī	0
+砲七进七	pào qī jìn qī	0
+炮七进三	pào qī jìn sān	0
+砲七进三	pào qī jìn sān	0
+炮七进四	pào qī jìn sì	0
+砲七进四	pào qī jìn sì	0
+炮七进五	pào qī jìn wǔ	0
+砲七进五	pào qī jìn wǔ	0
+炮七进一	pào qī jìn yī	0
+砲七进一	pào qī jìn yī	0
+炮七平八	pào qī píng bā	0
+砲七平八	pào qī píng bā	0
+炮七平二	pào qī píng èr	0
+砲七平二	pào qī píng èr	0
+炮七平九	pào qī píng jiǔ	0
+砲七平九	pào qī píng jiǔ	0
+炮七平六	pào qī píng liù	0
+砲七平六	pào qī píng liù	0
+炮七平三	pào qī píng sān	0
+砲七平三	pào qī píng sān	0
+炮七平四	pào qī píng sì	0
+砲七平四	pào qī píng sì	0
+炮七平五	pào qī píng wǔ	1
+砲七平五	pào qī píng wǔ	0
+炮七平一	pào qī píng yī	0
+砲七平一	pào qī píng yī	0
+炮七退八	pào qī tuì bā	0
+砲七退八	pào qī tuì bā	0
+炮七退二	pào qī tuì èr	0
+砲七退二	pào qī tuì èr	0
+炮七退九	pào qī tuì jiǔ	0
+砲七退九	pào qī tuì jiǔ	0
+炮七退六	pào qī tuì liù	0
+砲七退六	pào qī tuì liù	0
+炮七退七	pào qī tuì qī	0
+砲七退七	pào qī tuì qī	0
+炮七退三	pào qī tuì sān	0
+砲七退三	pào qī tuì sān	0
+炮七退四	pào qī tuì sì	0
+砲七退四	pào qī tuì sì	0
+炮七退五	pào qī tuì wǔ	0
+砲七退五	pào qī tuì wǔ	0
+炮七退一	pào qī tuì yī	1
+砲七退一	pào qī tuì yī	0
+炮三进八	pào sān jìn bā	0
+砲三进八	pào sān jìn bā	0
+炮三进二	pào sān jìn èr	0
+砲三进二	pào sān jìn èr	0
+炮三进九	pào sān jìn jiǔ	0
+砲三进九	pào sān jìn jiǔ	0
+炮三进六	pào sān jìn liù	0
+砲三进六	pào sān jìn liù	0
+炮三进七	pào sān jìn qī	0
+砲三进七	pào sān jìn qī	0
+炮三进三	pào sān jìn sān	0
+砲三进三	pào sān jìn sān	0
+炮三进四	pào sān jìn sì	0
+砲三进四	pào sān jìn sì	0
+炮三进五	pào sān jìn wǔ	0
+砲三进五	pào sān jìn wǔ	0
+炮三进一	pào sān jìn yī	0
+砲三进一	pào sān jìn yī	0
+炮三平八	pào sān píng bā	0
+砲三平八	pào sān píng bā	0
+炮三平二	pào sān píng èr	0
+砲三平二	pào sān píng èr	0
+炮三平九	pào sān píng jiǔ	1
+砲三平九	pào sān píng jiǔ	0
+炮三平六	pào sān píng liù	0
+砲三平六	pào sān píng liù	0
+炮三平七	pào sān píng qī	0
+砲三平七	pào sān píng qī	0
+炮三平四	pào sān píng sì	0
+砲三平四	pào sān píng sì	0
+炮三平五	pào sān píng wǔ	2
+砲三平五	pào sān píng wǔ	0
+炮三平一	pào sān píng yī	3
+砲三平一	pào sān píng yī	0
+炮三退八	pào sān tuì bā	0
+砲三退八	pào sān tuì bā	0
+炮三退二	pào sān tuì èr	0
+砲三退二	pào sān tuì èr	0
+炮三退九	pào sān tuì jiǔ	0
+砲三退九	pào sān tuì jiǔ	0
+炮三退六	pào sān tuì liù	0
+砲三退六	pào sān tuì liù	0
+炮三退七	pào sān tuì qī	0
+砲三退七	pào sān tuì qī	0
+炮三退三	pào sān tuì sān	0
+砲三退三	pào sān tuì sān	0
+炮三退四	pào sān tuì sì	0
+砲三退四	pào sān tuì sì	0
+炮三退五	pào sān tuì wǔ	0
+砲三退五	pào sān tuì wǔ	0
+炮三退一	pào sān tuì yī	2
+砲三退一	pào sān tuì yī	0
+炮四进八	pào sì jìn bā	0
+砲四进八	pào sì jìn bā	0
+炮四进二	pào sì jìn èr	0
+砲四进二	pào sì jìn èr	0
+炮四进九	pào sì jìn jiǔ	0
+砲四进九	pào sì jìn jiǔ	0
+炮四进六	pào sì jìn liù	0
+砲四进六	pào sì jìn liù	0
+炮四进七	pào sì jìn qī	0
+砲四进七	pào sì jìn qī	0
+炮四进三	pào sì jìn sān	0
+砲四进三	pào sì jìn sān	0
+炮四进四	pào sì jìn sì	0
+砲四进四	pào sì jìn sì	0
+炮四进五	pào sì jìn wǔ	0
+砲四进五	pào sì jìn wǔ	0
+炮四进一	pào sì jìn yī	0
+砲四进一	pào sì jìn yī	0
+炮四平八	pào sì píng bā	0
+砲四平八	pào sì píng bā	0
+炮四平二	pào sì píng èr	0
+砲四平二	pào sì píng èr	0
+炮四平九	pào sì píng jiǔ	0
+砲四平九	pào sì píng jiǔ	0
+炮四平六	pào sì píng liù	0
+砲四平六	pào sì píng liù	0
+炮四平七	pào sì píng qī	0
+砲四平七	pào sì píng qī	0
+炮四平三	pào sì píng sān	1
+砲四平三	pào sì píng sān	0
+炮四平五	pào sì píng wǔ	0
+砲四平五	pào sì píng wǔ	0
+炮四平一	pào sì píng yī	0
+砲四平一	pào sì píng yī	0
+炮四退八	pào sì tuì bā	0
+砲四退八	pào sì tuì bā	0
+炮四退二	pào sì tuì èr	0
+砲四退二	pào sì tuì èr	0
+炮四退九	pào sì tuì jiǔ	0
+砲四退九	pào sì tuì jiǔ	0
+炮四退六	pào sì tuì liù	0
+砲四退六	pào sì tuì liù	0
+炮四退七	pào sì tuì qī	0
+砲四退七	pào sì tuì qī	0
+炮四退三	pào sì tuì sān	0
+砲四退三	pào sì tuì sān	0
+炮四退四	pào sì tuì sì	0
+砲四退四	pào sì tuì sì	0
+炮四退五	pào sì tuì wǔ	0
+砲四退五	pào sì tuì wǔ	0
+炮四退一	pào sì tuì yī	0
+砲四退一	pào sì tuì yī	0
+炮退	pào tuì	0
+砲退	pào tuì	0
+炮五进八	pào wǔ jìn bā	0
+砲五进八	pào wǔ jìn bā	0
+炮五进二	pào wǔ jìn èr	0
+砲五进二	pào wǔ jìn èr	0
+炮五进九	pào wǔ jìn jiǔ	0
+砲五进九	pào wǔ jìn jiǔ	0
+炮五进六	pào wǔ jìn liù	0
+砲五进六	pào wǔ jìn liù	0
+炮五进七	pào wǔ jìn qī	1
+砲五进七	pào wǔ jìn qī	0
+炮五进三	pào wǔ jìn sān	0
+砲五进三	pào wǔ jìn sān	0
+炮五进四	pào wǔ jìn sì	11
+砲五进四	pào wǔ jìn sì	0
+炮五进五	pào wǔ jìn wǔ	0
+砲五进五	pào wǔ jìn wǔ	0
+炮五进一	pào wǔ jìn yī	0
+砲五进一	pào wǔ jìn yī	0
+炮五平八	pào wǔ píng bā	0
+砲五平八	pào wǔ píng bā	0
+炮五平二	pào wǔ píng èr	0
+砲五平二	pào wǔ píng èr	0
+炮五平九	pào wǔ píng jiǔ	0
+砲五平九	pào wǔ píng jiǔ	0
+炮五平六	pào wǔ píng liù	0
+砲五平六	pào wǔ píng liù	0
+炮五平七	pào wǔ píng qī	0
+砲五平七	pào wǔ píng qī	0
+炮五平三	pào wǔ píng sān	0
+砲五平三	pào wǔ píng sān	0
+炮五平四	pào wǔ píng sì	1
+砲五平四	pào wǔ píng sì	0
+炮五平一	pào wǔ píng yī	0
+砲五平一	pào wǔ píng yī	0
+炮五退八	pào wǔ tuì bā	0
+砲五退八	pào wǔ tuì bā	0
+炮五退二	pào wǔ tuì èr	1
+砲五退二	pào wǔ tuì èr	0
+炮五退九	pào wǔ tuì jiǔ	0
+砲五退九	pào wǔ tuì jiǔ	0
+炮五退六	pào wǔ tuì liù	0
+砲五退六	pào wǔ tuì liù	0
+炮五退七	pào wǔ tuì qī	0
+砲五退七	pào wǔ tuì qī	0
+炮五退三	pào wǔ tuì sān	0
+砲五退三	pào wǔ tuì sān	0
+炮五退四	pào wǔ tuì sì	0
+砲五退四	pào wǔ tuì sì	0
+炮五退五	pào wǔ tuì wǔ	0
+砲五退五	pào wǔ tuì wǔ	0
+炮五退一	pào wǔ tuì yī	1
+砲五退一	pào wǔ tuì yī	0
+炮一进八	pào yí jìn bā	0
+砲一进八	pào yí jìn bā	0
+炮一进二	pào yí jìn èr	0
+砲一进二	pào yí jìn èr	0
+炮一进九	pào yí jìn jiǔ	0
+砲一进九	pào yí jìn jiǔ	0
+炮一进六	pào yí jìn liù	1
+砲一进六	pào yí jìn liù	0
+炮一进七	pào yí jìn qī	0
+砲一进七	pào yí jìn qī	0
+炮一进三	pào yí jìn sān	0
+砲一进三	pào yí jìn sān	0
+炮一进四	pào yí jìn sì	0
+砲一进四	pào yí jìn sì	0
+炮一进五	pào yí jìn wǔ	0
+砲一进五	pào yí jìn wǔ	0
+炮一进一	pào yí jìn yī	0
+砲一进一	pào yí jìn yī	0
+炮一平八	pào yī píng bā	0
+砲一平八	pào yī píng bā	0
+炮一平二	pào yī píng èr	0
+砲一平二	pào yī píng èr	0
+炮一平九	pào yī píng jiǔ	0
+砲一平九	pào yī píng jiǔ	0
+炮一平六	pào yī píng liù	1
+砲一平六	pào yī píng liù	0
+炮一平七	pào yī píng qī	0
+砲一平七	pào yī píng qī	0
+炮一平三	pào yī píng sān	0
+砲一平三	pào yī píng sān	0
+炮一平四	pào yī píng sì	0
+砲一平四	pào yī píng sì	0
+炮一平五	pào yī píng wǔ	0
+砲一平五	pào yī píng wǔ	0
+炮一退八	pào yí tuì bā	0
+砲一退八	pào yí tuì bā	0
+炮一退二	pào yí tuì èr	0
+砲一退二	pào yí tuì èr	0
+炮一退九	pào yí tuì jiǔ	0
+砲一退九	pào yí tuì jiǔ	0
+炮一退六	pào yí tuì liù	0
+砲一退六	pào yí tuì liù	0
+炮一退七	pào yí tuì qī	0
+砲一退七	pào yí tuì qī	0
+炮一退三	pào yí tuì sān	0
+砲一退三	pào yí tuì sān	0
+炮一退四	pào yí tuì sì	0
+砲一退四	pào yí tuì sì	0
+炮一退五	pào yí tuì wǔ	0
+砲一退五	pào yí tuì wǔ	0
+炮一退一	pào yí tuì yī	0
+砲一退一	pào yí tuì yī	0
+前包进	qián bāo jìn	0
+前包进八	qián bāo jìn bā	0
+前包进二	qián bāo jìn èr	0
+前包进六	qián bāo jìn liù	0
+前包进七	qián bāo jìn qī	0
+前包进三	qián bāo jìn sān	0
+前包进四	qián bāo jìn sì	0
+前包进五	qián bāo jìn wǔ	0
+前包进一	qián bāo jìn yī	0
+前包平	qián bāo píng	0
+前包平八	qián bāo píng bā	0
+前包平二	qián bāo píng èr	0
+前包平九	qián bāo píng jiǔ	0
+前包平六	qián bāo píng liù	0
+前包平七	qián bāo píng qī	0
+前包平三	qián bāo píng sān	0
+前包平四	qián bāo píng sì	0
+前包平五	qián bāo píng wǔ	0
+前包平一	qián bāo píng yī	0
+前包退	qián bāo tuì	0
+前包退八	qián bāo tuì bā	0
+前包退二	qián bāo tuì èr	0
+前包退九	qián bāo tuì jiǔ	0
+前包退六	qián bāo tuì liù	0
+前包退七	qián bāo tuì qī	0
+前包退三	qián bāo tuì sān	0
+前包退四	qián bāo tuì sì	0
+前包退五	qián bāo tuì wǔ	0
+前包退一	qián bāo tuì yī	0
+前兵八进一	qián bīng bā jìn yī	0
+前兵八平七	qián bīng bā píng qī	0
+前兵二进一	qián bīng èr jìn yī	0
+前兵二平三	qián bīng èr píng sān	0
+前兵进一	qián bīng jìn yī	0
+前兵九进一	qián bīng jiǔ jìn yī	0
+前兵九平八	qián bīng jiǔ píng bā	0
+前兵六进一	qián bīng liù jìn yī	0
+前兵六平七	qián bīng liù píng qī	0
+前兵六平五	qián bīng liù píng wǔ	0
+前兵平八	qián bīng píng bā	0
+前兵平二	qián bīng píng èr	0
+前兵平九	qián bīng píng jiǔ	0
+前兵平六	qián bīng píng liù	0
+前兵平七	qián bīng píng qī	0
+前兵平三	qián bīng píng sān	0
+前兵平四	qián bīng píng sì	0
+前兵平五	qián bīng píng wǔ	0
+前兵平一	qián bīng píng yī	0
+前兵七进一	qián bīng qī jìn yī	0
+前兵七平八	qián bīng qī píng bā	0
+前兵七平六	qián bīng qī píng liù	0
+前兵三进一	qián bīng sān jìn yī	0
+前兵三平二	qián bīng sān píng èr	0
+前兵三平四	qián bīng sān píng sì	0
+前兵四进一	qián bīng sì jìn yī	0
+前兵四平三	qián bīng sì píng sān	0
+前兵四平五	qián bīng sì píng wǔ	0
+前兵五进一	qián bīng wǔ jìn yī	0
+前兵五平六	qián bīng wǔ píng liù	0
+前兵五平四	qián bīng wǔ píng sì	0
+前兵一进一	qián bīng yí jìn yī	0
+前兵一平二	qián bīng yī píng èr	0
+前车进	qián chē jìn	0
+前车进八	qián chē jìn bā	0
+前车进二	qián chē jìn èr	0
+前车进六	qián chē jìn liù	0
+前车进七	qián chē jìn qī	0
+前车进三	qián chē jìn sān	0
+前车进四	qián chē jìn sì	0
+前车进五	qián chē jìn wǔ	0
+前车进一	qián chē jìn yī	5
+前车平	qián chē píng	0
+前车平八	qián chē píng bā	0
+前车平二	qián chē píng èr	0
+前车平九	qián chē píng jiǔ	0
+前车平六	qián chē píng liù	0
+前车平七	qián chē píng qī	0
+前车平三	qián chē píng sān	0
+前车平四	qián chē píng sì	0
+前车平五	qián chē píng wǔ	0
+前车平一	qián chē píng yī	0
+前车退	qián chē tuì	0
+前车退八	qián chē tuì bā	0
+前车退二	qián chē tuì èr	0
+前车退六	qián chē tuì liù	0
+前车退七	qián chē tuì qī	0
+前车退三	qián chē tuì sān	0
+前车退四	qián chē tuì sì	0
+前车退五	qián chē tuì wǔ	0
+前车退一	qián chē tuì yī	1
+前車进	qián jū jìn	0
+前俥进八	qián jū jìn bā	0
+前車进八	qián jū jìn bā	0
+前俥进二	qián jū jìn èr	0
+前車进二	qián jū jìn èr	0
+前俥进六	qián jū jìn liù	0
+前車进六	qián jū jìn liù	0
+前俥进七	qián jū jìn qī	0
+前車进七	qián jū jìn qī	0
+前俥进三	qián jū jìn sān	0
+前車进三	qián jū jìn sān	0
+前俥进四	qián jū jìn sì	0
+前車进四	qián jū jìn sì	0
+前俥进五	qián jū jìn wǔ	0
+前車进五	qián jū jìn wǔ	0
+前俥进一	qián jū jìn yī	0
+前車进一	qián jū jìn yī	0
+前車平	qián jū píng	0
+前俥平八	qián jū píng bā	0
+前車平八	qián jū píng bā	0
+前俥平二	qián jū píng èr	0
+前車平二	qián jū píng èr	0
+前俥平九	qián jū píng jiǔ	0
+前車平九	qián jū píng jiǔ	0
+前俥平六	qián jū píng liù	0
+前車平六	qián jū píng liù	0
+前俥平七	qián jū píng qī	0
+前車平七	qián jū píng qī	0
+前俥平三	qián jū píng sān	0
+前車平三	qián jū píng sān	0
+前俥平四	qián jū píng sì	0
+前車平四	qián jū píng sì	0
+前俥平五	qián jū píng wǔ	0
+前車平五	qián jū píng wǔ	0
+前俥平一	qián jū píng yī	0
+前車平一	qián jū píng yī	0
+前車退	qián jū tuì	0
+前俥退八	qián jū tuì bā	0
+前車退八	qián jū tuì bā	0
+前俥退二	qián jū tuì èr	0
+前車退二	qián jū tuì èr	0
+前俥退六	qián jū tuì liù	0
+前車退六	qián jū tuì liù	0
+前俥退七	qián jū tuì qī	0
+前車退七	qián jū tuì qī	0
+前俥退三	qián jū tuì sān	0
+前車退三	qián jū tuì sān	0
+前俥退四	qián jū tuì sì	0
+前車退四	qián jū tuì sì	0
+前俥退五	qián jū tuì wǔ	0
+前車退五	qián jū tuì wǔ	0
+前俥退一	qián jū tuì yī	0
+前車退一	qián jū tuì yī	0
+前馬进	qián mǎ jìn	0
+前马进	qián mǎ jìn	0
+前傌进八	qián mà jìn bā	0
+前馬进八	qián mǎ jìn bā	0
+前马进八	qián mǎ jìn bā	0
+前傌进二	qián mà jìn èr	0
+前馬进二	qián mǎ jìn èr	0
+前马进二	qián mǎ jìn èr	0
+前傌进九	qián mà jìn jiǔ	0
+前馬进九	qián mǎ jìn jiǔ	0
+前马进九	qián mǎ jìn jiǔ	0
+前傌进六	qián mà jìn liù	0
+前馬进六	qián mǎ jìn liù	0
+前马进六	qián mǎ jìn liù	0
+前傌进七	qián mà jìn qī	0
+前馬进七	qián mǎ jìn qī	0
+前马进七	qián mǎ jìn qī	0
+前傌进三	qián mà jìn sān	0
+前馬进三	qián mǎ jìn sān	0
+前马进三	qián mǎ jìn sān	0
+前傌进四	qián mà jìn sì	0
+前馬进四	qián mǎ jìn sì	0
+前马进四	qián mǎ jìn sì	1
+前傌进五	qián mà jìn wǔ	0
+前馬进五	qián mǎ jìn wǔ	0
+前马进五	qián mǎ jìn wǔ	0
+前傌进一	qián mà jìn yī	0
+前馬进一	qián mǎ jìn yī	0
+前马进一	qián mǎ jìn yī	0
+前馬退	qián mǎ tuì	0
+前马退	qián mǎ tuì	0
+前傌退八	qián mà tuì bā	0
+前馬退八	qián mǎ tuì bā	0
+前马退八	qián mǎ tuì bā	0
+前傌退二	qián mà tuì èr	0
+前馬退二	qián mǎ tuì èr	0
+前马退二	qián mǎ tuì èr	0
+前傌退九	qián mà tuì jiǔ	0
+前馬退九	qián mǎ tuì jiǔ	0
+前马退九	qián mǎ tuì jiǔ	0
+前傌退六	qián mà tuì liù	0
+前馬退六	qián mǎ tuì liù	0
+前马退六	qián mǎ tuì liù	0
+前傌退七	qián mà tuì qī	0
+前馬退七	qián mǎ tuì qī	0
+前马退七	qián mǎ tuì qī	0
+前傌退三	qián mà tuì sān	0
+前馬退三	qián mǎ tuì sān	0
+前马退三	qián mǎ tuì sān	0
+前傌退四	qián mà tuì sì	0
+前馬退四	qián mǎ tuì sì	0
+前马退四	qián mǎ tuì sì	0
+前傌退五	qián mà tuì wǔ	0
+前馬退五	qián mǎ tuì wǔ	0
+前马退五	qián mǎ tuì wǔ	0
+前傌退一	qián mà tuì yī	0
+前馬退一	qián mǎ tuì yī	0
+前马退一	qián mǎ tuì yī	0
+前炮进	qián pào jìn	0
+前砲进	qián pào jìn	0
+前炮进八	qián pào jìn bā	0
+前砲进八	qián pào jìn bā	0
+前炮进二	qián pào jìn èr	0
+前砲进二	qián pào jìn èr	0
+前炮进六	qián pào jìn liù	0
+前砲进六	qián pào jìn liù	0
+前炮进七	qián pào jìn qī	0
+前砲进七	qián pào jìn qī	0
+前炮进三	qián pào jìn sān	0
+前砲进三	qián pào jìn sān	0
+前炮进四	qián pào jìn sì	0
+前砲进四	qián pào jìn sì	0
+前炮进五	qián pào jìn wǔ	0
+前砲进五	qián pào jìn wǔ	0
+前炮进一	qián pào jìn yī	0
+前砲进一	qián pào jìn yī	0
+前炮平	qián pào píng	0
+前砲平	qián pào píng	0
+前炮平八	qián pào píng bā	0
+前砲平八	qián pào píng bā	0
+前炮平二	qián pào píng èr	0
+前砲平二	qián pào píng èr	0
+前炮平九	qián pào píng jiǔ	0
+前砲平九	qián pào píng jiǔ	0
+前炮平六	qián pào píng liù	0
+前砲平六	qián pào píng liù	0
+前炮平七	qián pào píng qī	0
+前砲平七	qián pào píng qī	0
+前炮平三	qián pào píng sān	0
+前砲平三	qián pào píng sān	0
+前炮平四	qián pào píng sì	0
+前砲平四	qián pào píng sì	0
+前炮平五	qián pào píng wǔ	1
+前砲平五	qián pào píng wǔ	0
+前炮平一	qián pào píng yī	0
+前砲平一	qián pào píng yī	0
+前炮退	qián pào tuì	0
+前砲退	qián pào tuì	0
+前炮退八	qián pào tuì bā	0
+前砲退八	qián pào tuì bā	0
+前炮退二	qián pào tuì èr	0
+前砲退二	qián pào tuì èr	0
+前炮退九	qián pào tuì jiǔ	0
+前砲退九	qián pào tuì jiǔ	0
+前炮退六	qián pào tuì liù	0
+前砲退六	qián pào tuì liù	0
+前炮退七	qián pào tuì qī	0
+前砲退七	qián pào tuì qī	0
+前炮退三	qián pào tuì sān	0
+前砲退三	qián pào tuì sān	0
+前炮退四	qián pào tuì sì	0
+前砲退四	qián pào tuì sì	0
+前炮退五	qián pào tuì wǔ	0
+前砲退五	qián pào tuì wǔ	0
+前炮退一	qián pào tuì yī	0
+前砲退一	qián pào tuì yī	0
+前卒进	qián zú jìn	0
+前卒平	qián zú píng	0
+三兵进一	sān bīng jìn yī	0
+三兵平八	sān bīng píng bā	0
+三兵平二	sān bīng píng èr	0
+三兵平九	sān bīng píng jiǔ	0
+三兵平六	sān bīng píng liù	0
+三兵平七	sān bīng píng qī	0
+三兵平三	sān bīng píng sān	0
+三兵平四	sān bīng píng sì	0
+三兵平五	sān bīng píng wǔ	0
+三兵平一	sān bīng píng yī	0
+三卒进	sān zú jìn	0
+三卒平	sān zú píng	0
+士进	shì jìn	0
+仕六进五	shì liù jìn wǔ	0
+士六进五	shì liù jìn wǔ	2
+仕六退五	shì liù tuì wǔ	0
+士六退五	shì liù tuì wǔ	0
+仕四进五	shì sì jìn wǔ	1
+士四进五	shì sì jìn wǔ	0
+仕四退五	shì sì tuì wǔ	0
+士四退五	shì sì tuì wǔ	0
+士退	shì tuì	0
+仕五进六	shì wǔ jìn liù	0
+士五进六	shì wǔ jìn liù	0
+仕五进四	shì wǔ jìn sì	0
+士五进四	shì wǔ jìn sì	0
+仕五退六	shì wǔ tuì liù	0
+士五退六	shì wǔ tuì liù	0
+仕五退四	shì wǔ tuì sì	0
+士五退四	shì wǔ tuì sì	0
+帅六进一	shuài liù jìn yī	0
+帥六进一	shuài liù jìn yī	0
+帅六平五	shuài liù píng wǔ	1
+帥六平五	shuài liù píng wǔ	0
+帅六退一	shuài liù tuì yī	0
+帥六退一	shuài liù tuì yī	0
+帅四进一	shuài sì jìn yī	0
+帥四进一	shuài sì jìn yī	0
+帅四平五	shuài sì píng wǔ	0
+帥四平五	shuài sì píng wǔ	0
+帅四退一	shuài sì tuì yī	0
+帥四退一	shuài sì tuì yī	0
+帅五进一	shuài wǔ jìn yī	10
+帥五进一	shuài wǔ jìn yī	0
+帅五平六	shuài wǔ píng liù	0
+帥五平六	shuài wǔ píng liù	0
+帅五平四	shuài wǔ píng sì	1
+帥五平四	shuài wǔ píng sì	0
+帅五退一	shuài wǔ tuì yī	1
+帥五退一	shuài wǔ tuì yī	0
+四兵进一	sì bīng jìn yī	0
+四兵平八	sì bīng píng bā	0
+四兵平二	sì bīng píng èr	0
+四兵平九	sì bīng píng jiǔ	0
+四兵平六	sì bīng píng liù	0
+四兵平七	sì bīng píng qī	0
+四兵平三	sì bīng píng sān	0
+四兵平四	sì bīng píng sì	0
+四兵平五	sì bīng píng wǔ	0
+四兵平一	sì bīng píng yī	0
+四卒进	sì zú jìn	0
+四卒平	sì zú píng	0
+象进	xiàng jìn	4
+相九进七	xiāng jiǔ jìn qī	0
+相九退七	xiāng jiǔ tuì qī	0
+相七进九	xiāng qī jìn jiǔ	0
+相七进五	xiāng qī jìn wǔ	1
+相七退九	xiāng qī tuì jiǔ	0
+相七退五	xiāng qī tuì wǔ	0
+相三进五	xiàng sān jìn wǔ	3
+相三进一	xiàng sān jìn yī	2
+相三退五	xiàng sān tuì wǔ	2
+相三退一	xiàng sān tuì yī	1
+象退	xiàng tuì	0
+相五进七	xiāng wǔ jìn qī	0
+相五进三	xiāng wǔ jìn sān	0
+相五退七	xiāng wǔ tuì qī	0
+相五退三	xiāng wǔ tuì sān	0
+相一进三	xiāng yí jìn sān	0
+相一退三	xiāng yí tuì sān	1
+中兵进一	zhōng bīng jìn yī	1
+中兵平八	zhōng bīng píng bā	0
+中兵平二	zhōng bīng píng èr	0
+中兵平九	zhōng bīng píng jiǔ	0
+中兵平六	zhōng bīng píng liù	0
+中兵平七	zhōng bīng píng qī	0
+中兵平三	zhōng bīng píng sān	0
+中兵平四	zhōng bīng píng sì	0
+中兵平五	zhōng bīng píng wǔ	0
+中兵平一	zhōng bīng píng yī	0
+中卒进	zhōng zú jìn	0
+中卒平	zhōng zú píng	0
+卒进	zú jìn	0
+卒平	zú píng	0
+暗根子	àn gēn zi	0
+按规行棋	àn guī xíng qí	0
+按时拨钟	àn shí bō zhōng	0
+按时加钟	àn shí jiā zhōng	0
+暗捉	àn zhuō	1
+拔簧马	bá huáng mǎ	5
+八角马	bā jiǎo mǎ	8
+百局象棋谱	bǎi jú xiàng qí pǔ	1
+白马卧槽	bái mǎ wò cáo	0
+败势	bài shì	19
+半途列炮	bàn tú liè pào	3
+半途顺炮	bàn tú shùn pào	0
+保全精兵	bǎo quán jīng bīng	0
+北斗棋苑选粹	běi dǒu qí yuàn xuǎn cuì	0
+北京中加	běi jīng zhōng jiā	0
+边马	biān mǎ	22
+边马对还中炮	biān mǎ duì hái zhōng pào	0
+兵行线	bīng xíng xiàn	0
+卜凤波	bo fèng bō	0
+不变作负	bú biàn zuò fù	1
+不变作和	bú biàn zuò hé	5
+布局骗着与对策	bù jú piàn zháo yǔ duì cè	1
+布局研究	bù jú yán jiū	0
+才溢	cái yì	1
+蔡忠诚	cài zhōng chéng	0
+曹岩磊	cáo yán lěi	6
+侧面虎	cè miàn hǔ	5
+长打	cháng dǎ	44
+长兑	cháng duì	0
+长跟	cháng gēn	0
+长将	cháng jiāng	0
+长拦	cháng lán	1
+长杀	cháng shā	2
+长献	cháng xiàn	0
+长捉	cháng zhuō	6
+撤车将	chè chē jiāng	0
+车炮抽杀	chē pào chōu shā	1
+车前马后须相应	chē qián mǎ hòu xū xiāng yìng	1
+车入花心	chē rù huā xīn	0
+陈翀	chén chōng	0
+陈富杰	chén fù jié	0
+陈海华	chén hǎi huá	2
+陈罗平	chén luó píng	0
+陈启明	chén qǐ míng	2
+程进超	chéng jìn chāo	0
+程鸣	chéng míng	2
+楚汉六凤	chǔ hàn liù fèng	0
+从没捉到捉	cóng méi zhuō dào zhuō	0
+大胆穿心	dà dǎn chuān xīn	1
+大连益春堂	dà lián yì chūn táng	0
+大占优势	dà zhàn yōu shì	6
+待过河兵	dài guò hé bīng	0
+待判局面	dài pàn jú miàn	1
+单兵擒王	dān bīng qín wáng	1
+单缺仕	dān quē shì	0
+单缺相	dān quē xiàng	1
+单提马	dān tí mǎ	12
+单霞丽	dān xiá lì	0
+党斐	dǎng fěi	0
+得子得势	dé zǐ dé shì	0
+得子得先各得子	dé zǐ de xiān gè dé zǐ	0
+得子失势	dé zǐ shī shì	0
+得子失先却是输	dé zǐ shī xiān què shì shū	1
+等着困敌	děng zháo kùn dí	0
+低兵	dī bīng	4
+底兵	dǐ bīng	12
+地方棋协大师	dì fāng qí xié dà shī	0
+调动子力	diào dòng zǐ lì	0
+叠炮	dié pào	2
+东北三虎	dōng běi sān hǔ	0
+对兵局	duì bīng jú	3
+兑其主力	duì qí zhǔ lì	0
+对头兵	duì tóu bīng	2
+兑子夺先	duì zǐ duó xiān	0
+兑子夺子	duì zǐ duó zǐ	0
+兑子解困	duì zǐ jiě kùn	0
+兑子取胜	duì zǐ qǔ shèng	0
+兑子取势	duì zǐ qǔ shì	0
+兑子战术	duì zǐ zhàn shù	6
+多打对多打	duō dǎ duì duō dǎ	0
+二打对二闲	èr dǎ duì èr xián	0
+二打二还打	èr dǎ èr hái dǎ	0
+二打一还打	èr dǎ yī huán dǎ	0
+二级棋士	èr jí qí shì	2
+二将对二闲	èr jiāng duì èr xián	0
+二将二还将	èr jiàng èr hái jiāng	0
+二闲对一打一闲	èr xián duì yì dǎ yì xián	0
+二捉	èr zhuō	1
+二字车	èr zì chē	0
+反宫马	fǎn gōng mǎ	15
+反宫马专集	fǎn gōng mǎ zhuān jí	1
+范思远	fàn sī yuǎn	0
+飞相	fēi xiāng	15
+飞相对金钩炮	fēi xiāng duì jīn gōu pào	0
+飞相对起马	fēi xiāng duì qǐ mǎ	0
+飞相对挺卒	fēi xiāng duì tǐng zú	0
+飞相局	fēi xiāng jú	15
+飞相局对右过宫炮	fēi xiāng jú duì yòu guò gōng pào	0
+飞相局对左士角炮	fēi xiāng jú duì zuǒ shì jiǎo pào	0
+飞相局对左中炮	fēi xiāng jú duì zuǒ zhōng pào	0
+飞左象	fēi zuǒ xiàng	1
+封锁敌路	fēng suǒ dí lù	0
+封锁战术	fēng suǒ zhàn shù	1
+傅信仁	fù xìn rén	0
+高兵	gāo bīng	0
+葛维浦	gé wéi pǔ	0
+隔一步杀	gé yí bù shā	0
+宫顶线	gōng dǐng xiàn	5
+固己乱敌	gù jǐ luàn dí	0
+古谱	gǔ pǔ	34
+拐角马	guǎi jiǎo mǎ	4
+广东东莞长安	guǎng dōng dōng guǎn cháng ān	0
+龟背炮	guī bèi pào	1
+归心马	guī xīn mǎ	1
+过宫敛炮	guò gōng liǎn pào	0
+过宫马	guò gōng mǎ	0
+过宫炮对还中炮	guò gōng pào duì hái zhōng pào	0
+过肋	guò lèi	0
+郭丽萍	guō lì píng	2
+还中炮	hái zhōng pào	1
+河北金环钢构	hé běi jīn huán gāng gòu	0
+河边无青草不用多嘴牛	hé biān wú qīng cǎo bú yòng duō zuǐ niú	0
+何刚	hé gāng	11
+合击战术	hé jī zhàn shù	0
+河界线	hé jiè xiàn	1
+和势	hé shì	0
+河头兵	hé tóu bīng	0
+河头车	hé tóu chē	0
+黑方变着	hēi fāng biàn zháo	0
+黑负	hēi fù	3
+黑高右横车	hēi gāo yòu héng chē	0
+黑进路卒转中炮对屏风马	hēi jìn lù zú zhuǎn zhōng pào duì píng fēng mǎ	0
+黑进炮压马	hēi jìn pào yā mǎ	0
+黑进卒	hēi jìn zú	0
+黑进卒右炮巡河	hēi jìn zú yòu pào xún hé	0
+黑进卒右炮压马	hēi jìn zú yòu pào yā mǎ	0
+黑进卒左炮封车	hēi jìn zú zuǒ pào fēng chē	0
+黑径冲卒	hēi jìng chōng zú	0
+黑龙江大庆市红岗	hēi lóng jiāng dà qìng shì hóng gǎng	0
+黑平右炮亮车	hēi píng yòu pào liàng chē	0
+黑弃路卒	hēi qì lù zú	0
+黑上右士	hēi shàng yòu shì	0
+黑上右象	hēi shàng yòu xiàng	0
+黑上左象	hēi shàng zuǒ xiàng	0
+黑胜	hēi shèng	62
+黑双横车	hēi shuāng héng chē	0
+黑右车巡河	hēi yòu chē xún hé	0
+黑右士角炮	hēi yòu shì jiǎo pào	0
+黑右中炮	hēi yòu zhōng pào	0
+黑左车巡河	hēi zuǒ chē xún hé	0
+黑左过宫炮	hēi zuǒ guò gōng pào	0
+红兵底炮	hóng bīng dǐ pào	0
+红兑三路兵	hóng duì sān lù bīng	0
+红方变着	hóng fāng biàn zháo	0
+红负	hóng fù	1
+红高左横车	hóng gāo zuǒ héng chē	0
+红横车占左肋	hóng héng chē zhàn zuǒ lèi	0
+红急进中兵	hóng jí jìn zhōng bīng	0
+红进七兵	hóng jìn qī bīng	0
+红进七兵边马	hóng jìn qī bīng biān mǎ	0
+红进左炮捉马	hóng jìn zuǒ pào zhuō mǎ	0
+红两头蛇	hóng liǎng tóu shé	0
+红两头蛇左车过河	hóng liǎng tóu shé zuǒ chē guò hé	0
+红两头蛇左相飞边	hóng liǎng tóu shé zuǒ xiàng fēi biān	0
+红平六路炮	hóng píng liù lù pào	0
+红平炮压马	hóng píng pào yā mǎ	0
+红平七路炮	hóng píng qī lù pào	0
+红七路马盘河	hóng qī lù mǎ pán hé	0
+红上右正马	hóng shàng yòu zhèng mǎ	0
+红胜	hóng shèng	16
+红双横车正马	hóng shuāng héng chē zhèng mǎ	0
+红双弃兵	hóng shuāng qì bīng	0
+红五九炮	hóng wǔ jiǔ pào	0
+红卸中炮	hóng xiè zhōng pào	0
+红邀兑三路兵	hóng yāo duì sān lù bīng	0
+红右车过河	hóng yòu chē guò hé	0
+红右中炮	hóng yòu zhōng pào	0
+红正马	hóng zhèng mǎ	0
+洪智	hóng zhì	12
+红直车正马	hóng zhí chē zhèng mǎ	0
+红直横车	hóng zhí héng chē	0
+红左马屯边	hóng zuǒ mǎ tún biān	0
+红左炮过河	hóng zuǒ pào guò hé	0
+湖北中盐宏博队	hú běi zhōng yán hóng bó duì	0
+互进拐角马	hù jìn guǎi jiǎo mǎ	0
+互进三兵	hù jìn sān bīng	1
+互有顾忌	hù yǒu gù jì	0
+胡远茂	hú yuǎn mào	0
+虎坐中堂	hǔ zuò zhōng táng	1
+花士象	huā shì xiàng	3
+华夏七鹰	huá xià qī yīng	0
+花心车	huā xīn chē	0
+花心卒	huā xīn zú	0
+缓开车	huǎn kāi chē	2
+黄海林	huáng hǎi lín	0
+黄政	huáng zhèng	0
+计时方案	jì shí fāng àn	2
+吉翔	jí xiáng	21
+夹车炮	jiā chē pào	8
+蒋川	jiǎng chuān	22
+蒋凤山	jiǎng fèng shān	0
+江湖残局	jiāng hú cán jú	15
+江南四燕	jiāng nán sì yàn	0
+江苏金陵人酒店	jiāng sū jīn líng rén jiǔ diàn	0
+蒋志梁	jiǎng zhì liáng	1
+借车使炮	jiè chē shǐ pào	1
+借炮使马	jiè pào shǐ mǎ	1
+金波	jīn bō	129
+金钩炮	jīn gōu pào	6
+金钩炮对起马	jīn gōu pào duì qǐ mǎ	0
+金海英	jīn hǎi yīng	0
+进炮应须要辅车	jìn pào yìng xū yào fǔ chē	0
+靳玉砚	jìn yù yàn	1
+禁止着法	jìn zhǐ zhāo fǎ	1
+精选着法	jīng xuǎn zhāo fǎ	0
+景学义	jǐng xué yì	0
+橘中秘	jú zhōng mì	16
+开滦煤矿股份	kāi luán méi kuàng gǔ fèn	0
+开通子力	kāi tōng zǐ lì	0
+空头炮	kōng tóu pào	8
+落子无悔	lào zǐ wú huǐ	68
+肋车	lèi chē	2
+肋道	lèi dào	17
+冷巷炮	lěng xiàng pào	0
+黎德志	lí dé zhì	0
+李鸿嘉	lǐ hóng jiā	0
+李家华	lǐ jiā huá	0
+立马车	lì mǎ chē	0
+李群	lǐ qún	243
+李少庚	lǐ shǎo gēng	1
+李望祥	lǐ wàng xiáng	0
+敛炮	liǎn pào	1
+联子配合	lián zǐ pèi hé	0
+两鬼拍门	liǎng guǐ pāi mén	0
+廖二平	liào èr píng	0
+列炮	liè pào	17
+岭南双龙	lǐng nán shuāng lóng	0
+流行布局新变探索	liú xíng bù jú xīn biàn tàn suǒ	0
+刘宗泽	liú zōng zé	1
+马炮仕相全	mǎ pào shì xiāng quán	0
+马士象全	mǎ shì xiàng quán	5
+马头炮	mǎ tóu pào	0
+梅花谱	méi huā pǔ	3
+梅花三六	méi huā sān liù	0
+梅娜	méi nà	0
+闷杀	mèn shā	34
+苗利明	miáo lì míng	0
+苗永鹏	miáo yǒng péng	0
+明捉	míng zhuō	0
+摸子走子	mō zǐ zǒu zi	1
+谋而后行	móu ér hòu xíng	0
+牟海勤	móu hǎi qín	0
+谋子战术	móu zǐ zhàn shù	1
+尼姑打伞	ní gū dǎ sǎn	0
+倪敏	ní mǐn	0
+逆手炮	nì shǒu pào	0
+藕断丝牵	ǒu duàn sī qiān	0
+欧阳琦琳	ōu yáng qí lín	0
+排局研究	pái jú yán jiū	1
+盘河马探秘	pán hé mǎ tàn mì	0
+炮碾丹砂	pào niǎn dān shā	5
+匹马单刀	pǐ mǎ dān dāo	0
+七兵	qī bīng	7
+七斗星杯象甲联赛	qī dòu xīng bēi xiàng jiǎ lián sài	0
+棋规	qí guī	25
+棋规交流	qí guī jiāo liú	0
+骑河	qí hé	8
+棋理	qí lǐ	99
+棋例裁决	qí lì cái jué	0
+棋联大师	qí lián dà shī	0
+起马	qǐ mǎ	11
+起马对挺卒	qǐ mǎ duì tǐng zú	0
+起马局	qǐ mǎ jú	9
+弃马十三着	qì mǎ shí sān zháo	11
+棋评	qí píng	2
+奇趣象棋排局谱	qí qù xiàng qí pái jú pǔ	0
+棋书	qí shū	16
+弃象陷车	qì xiàng xiàn chē	0
+棋协大师	qí xié dà shī	13
+启新高尔夫杯全国象棋甲级联赛	qǐ xīn gāo ěr fū bēi quán guó xiàng qí jiǎ jí lián sài	0
+起着	qǐ zháo	1132
+弃子成和	qì zǐ chéng hé	0
+弃子解困	qì zǐ jiě kùn	0
+弃子谋子	qì zǐ móu zǐ	0
+弃子取势	qì zǐ qǔ shì	6
+弃子入局	qì zǐ rù jú	0
+弃子陷子	qì zǐ xiàn zǐ	0
+弃子战术	qì zǐ zhàn shù	1
+七卒	qī zú	0
+千里照面	qiān lǐ zhào miàn	0
+牵制战术	qiān zhì zhàn shù	4
+巧连成局	qiǎo lián chéng jú	0
+屈头屏风马	qū tóu píng fēng mǎ	0
+权衡缓急	quán héng huǎn jí	0
+三兵	sān bīng	17
+三车闹士	sān chē nào shì	4
+三级棋士	sān jí qí shì	3
+三仙炼丹	sān xiān liàn dān	1
+三卒	sān zú	0
+杀法	shā fǎ	229
+杀棋	shā qí	54
+杀着	shā zháo	35
+上海金外滩	shàng hǎi jīn wài tān	0
+舍小救大	shě xiǎo jiù dà	0
+审局	shěn jú	5
+审局度势	shěn jú dù shì	1
+审势	shěn shì	4
+神州八骏	shén zhōu bā jùn	0
+审子	shěn zǐ	0
+胜定	shèng dìng	2
+士角炮对起马局	shì jiǎo pào duì qǐ mǎ jú	0
+士角炮对挺卒	shì jiǎo pào duì tǐng zú	0
+事林广记	shì lín guǎng jì	5
+适情雅趣	shì qíng yǎ qù	16
+适情雅趣象棋古谱新编	shì qíng yǎ qù xiàng qí gǔ pǔ xīn biān	0
+实用残局	shí yòng cán jú	12
+实战中的误区	shí zhàn zhōng de wù qū	0
+失子得势	shī zǐ dé shì	0
+失子失势	shī zǐ shī shì	0
+数闲	shù xián	0
+栓链	shuān liàn	0
+拴链困敌	shuān liàn kùn dí	0
+双杯献酒	shuāng bēi xiàn jiǔ	1
+双车献酒	shuāng chē xiàn jiǔ	0
+双献酒	shuāng xiàn jiǔ	1
+双车错	shuāng chē cuò	9
+双将	shuāng jiāng	5
+双敬酒	shuāng jìng jiǔ	0
+双马饮泉	shuāng mǎ yǐn quán	7
+双炮过河	shuāng pào guò hé	5
+双弃兵	shuāng qì bīng	0
+双闲酒杯	shuāng xián jiǔ bēi	0
+顺炮	shùn pào	40
+顺炮横车对直车	shùn pào héng chē duì zhí chē	3
+顺炮直车边马对缓开车	shùn pào zhí chē biān mǎ duì huǎn kāi chē	0
+顺炮直车对横车	shùn pào zhí chē duì héng chē	0
+顺炮直车对缓开车	shùn pào zhí chē duì huǎn kāi chē	0
+顺炮直车进七兵对缓开车	shùn pào zhí chē jìn qī bīng duì huǎn kāi chē	0
+顺炮直车五六炮对横车	shùn pào zhí chē wǔ liù pào duì héng chē	0
+顺手炮	shùn shǒu pào	6
+四车相见	sì chē xiāng jiàn	1
+丝线牵牛	sī xiàn qiān niú	0
+送吃	sòng chī	0
+算度深远	suàn dù shēn yuǎn	2
+孙勇征	sūn yǒng zhēng	0
+锁喉带箭	suǒ hóu dài jiàn	0
+太监追皇帝	tài jiàn zhuī huáng dì	2
+韬略元机	tāo lüè yuán jī	1
+特级大师象棋实战布局	tè jí dà shī xiàng qí shí zhàn bù jú	0
+特级国际大师	tè jí guó jì dà shī	0
+提吃	tí chī	0
+天地炮	tiān dì pào	10
+铁门栓	tiě mén shuān	15
+贴身车	tiē shēn chē	1
+贴时竞叫	tiē shí jìng jiào	3
+挺兵	tǐng bīng	7
+挺兵对还中炮	tǐng bīng duì hái zhōng pào	0
+挺兵对金钩炮	tǐng bīng duì jīn gōu pào	0
+挺兵对进马	tǐng bīng duì jìn mǎ	0
+挺兵对起马	tǐng bīng duì qǐ mǎ	0
+停着	tíng zháo	285
+挺卒	tǐng zú	3
+同线车	tóng xiàn chē	0
+突破战术	tū pò zhàn shù	0
+退象	tuì xiàng	0
+王孔兴	wáng kǒng xīng	0
+王跃飞	wáng yuè fēi	0
+稳步缓攻	wěn bù huǎn gōng	0
+窝心炮	wō xīn pào	2
+五八炮对屏风马	wǔ bā pào duì píng fēng mǎ	0
+五八炮进三兵对屏风马	wǔ bā pào jìn sān bīng duì píng fēng mǎ	1
+五八炮进正马对屏风马	wǔ bā pào jìn zhèng mǎ duì píng fēng mǎ	0
+无根子	wú gēn zi	0
+武俊强	wǔ jùn qiáng	1
+五六炮	wǔ liù pào	3
+五六炮对反宫马	wǔ liù pào duì fǎn gōng mǎ	0
+五七炮对反宫马	wǔ qī pào duì fǎn gōng mǎ	0
+五七炮对屏风马	wǔ qī pào duì píng fēng mǎ	1
+五七炮双弃兵对反宫马	wǔ qī pào shuāng qì bīng duì fǎn gōng mǎ	0
+伍霞	wǔ xiá	0
+袭其不备	xí qí bú bèi	0
+厦门港务控股	xià mén gǎng wù kòng gǔ	0
+先负	xiān fù	4
+先弃后取	xiān qì hòu qǔ	8
+仙人指路对金钩炮	xiān rén zhǐ lù duì jīn gōu pào	0
+仙人指路对卒底炮	xiān rén zhǐ lù duì zú dǐ pào	1
+仙人指路对卒底炮飞左象	xiān rén zhǐ lù duì zú dǐ pào fēi zuǒ xiàng	0
+仙人指路对卒底炮上马	xiān rén zhǐ lù duì zú dǐ pào shàng mǎ	0
+先胜	xiān shèng	147
+闲着	xián zhāo	757
+象棋残局新论	xiàng qí cán jú xīn lùn	2
+象棋棋例与待判局面的裁决	xiàng qí qí lì yǔ dài pàn jú miàn de cái jué	0
+象棋史话	xiàng qí shǐ huà	0
+象棋世家	xiàng qí shì jiā	0
+象棋十诀	xiàng qí shí jué	1
+象棋实战精妙杀法例	xiàng qí shí zhàn jīng miào shā fǎ lì	0
+象棋形势判断	xiàng qí xíng shì pàn duàn	0
+象棋业余贰级	xiàng qí yè yú èr jí	0
+象棋业余陆级	xiàng qí yè yú lù jí	0
+象棋业余叁级	xiàng qí yè yú sān jí	0
+象棋业余肆级	xiàng qí yè yú sì jí	0
+象棋业余伍级	xiàng qí yè yú wǔ jí	0
+象棋业余壹级	xiàng qí yè yú yī jí	0
+象棋中局杀势	xiàng qí zhōng jú shā shì	0
+谢岿	xiè kuī	0
+谢思明	xiè sī míng	0
+谢业枧	xiè yè jiǎn	0
+心武残编	xīn wǔ cán biān	1
+行棋处理	xíng qí chǔ lǐ	0
+胸有全局	xiōng yǒu quán jú	0
+徐健秒	xú jiàn miǎo	0
+许银川中残局精华	xǔ yín chuān zhōng cán jú jīng huá	0
+选机突破	xuǎn jī tū pò	0
+薛文强	xuē wén qiáng	0
+颜成龙	yán chéng lóng	0
+言穆江	yán mù jiāng	0
+羊肠九曲	yáng cháng jiǔ qū	0
+杨德琪	yáng dé qí	0
+杨官璘	yáng guān lín	12
+羊角士	yáng jiǎo shì	1
+一打一闲	yì dǎ yì xián	0
+以攻坏攻	yǐ gōng huài gōng	0
+已过河兵	yǐ guò hé bīng	0
+以缓制急	yǐ huǎn zhì jí	0
+一级棋士	yì jí qí shì	8
+一将一杀	yí jiàng yì shā	1
+一将一捉	yí jiàng yī zhuō	0
+以快打慢	yǐ kuài dǎ màn	7
+弈林精华	yì lín jīng huá	0
+弈林新编	yì lín xīn biān	1
+弈林雄狮	yì lín xióng shī	0
+一杀一捉	yì shā yī zhuō	0
+一矢双雕	yī shǐ shuāng diāo	0
+以稳对稳	yǐ wěn duì wěn	0
+一着两用	yì zhāo liǎng yòng	0
+因敌变化	yīn dí biàn huà	4
+应着	yìng zháo	67
+用时制度	yòng shí zhì dù	2
+有根子	yǒu gēn zi	3
+宇兵	yǔ bīng	1
+寓守于攻	yù shǒu yú gōng	0
+袁洪梁	yuán hóng liáng	0
+渊深海阔	yuān shēn hǎi kuò	1
+原位卒	yuán wèi zú	0
+鸳鸯炮	yuān yāng pào	2
+运调	yùn tiáo	3
+允许着法	yǔn xǔ zhāo fǎ	0
+运子得子	yùn zǐ dé zǐ	0
+运子夺先	yùn zǐ duó xiān	0
+运子合击	yùn zǐ hé jī	0
+运子解困	yùn zǐ jiě kùn	0
+运子取势	yùn zǐ qǔ shì	2
+运子入局	yùn zǐ rù jú	0
+运子战术	yùn zǐ zhàn shù	0
+占据要道	zhàn jù yào dào	0
+占肋	zhàn lèi	4
+张申宏	zhāng shēn hóng	0
+张影富	zhāng yǐng fù	0
+照将	zhào jiāng	0
+赵汝权	zhào rǔ quán	0
+着中有数	zháo zhōng yǒu shù	0
+正头车	zhèng tóu chē	0
+郑一泓	zhèng yī hóng	0
+智弈棋评	zhì yì qí píng	0
+智弈象棋论坛	zhì yì xiàng qí lùn tán	0
+中宫炮	zhōng gōng pào	0
+中国甘肃通信移动	zhōng guó gān sù tōng xìn yí dòng	0
+中国象棋兵法种	zhōng guó xiàng qí bīng fǎ zhǒng	0
+中国象棋教科书	zhōng guó xiàng qí jiào kē shū	0
+中国象棋入门与提高问答	zhōng guó xiàng qí rù mén yǔ tí gāo wèn dá	0
+中局成杀	zhōng jú chéng shā	0
+中局得子	zhōng jú dé zǐ	0
+中局夺先	zhōng jú duó xiān	0
+中局谋和	zhōng jú móu hé	0
+中局占优	zhōng jú zhàn yōu	1
+中盘搏杀	zhōng pán bó shā	0
+中炮对半途列炮	zhōng pào duì bàn tú liè pào	0
+中炮对补士敛炮	zhōng pào duì bǔ shì liǎn pào	0
+中炮对单提马	zhōng pào duì dān tí mǎ	1
+中炮对叠炮	zhōng pào duì dié pào	0
+中炮对反宫马	zhōng pào duì fǎn gōng mǎ	2
+中炮对龟背炮	zhōng pào duì guī bèi pào	1
+中炮对横车敛炮	zhōng pào duì héng chē liǎn pào	0
+中炮对三步虎转列炮	zhōng pào duì sān bù hǔ zhuǎn liè pào	0
+中炮对右三步虎	zhōng pào duì yòu sān bù hǔ	0
+中炮对鸳鸯炮	zhōng pào duì yuān yāng pào	0
+中炮对左中炮转列炮	zhōng pào duì zuǒ zhōng pào zhuǎn liè pào	0
+中炮过河车边马对屏风马左马盘河	zhōng pào guò hé chē biān mǎ duì píng fēng mǎ zuǒ mǎ pán hé	0
+中炮过河车对屏风马高车保马	zhōng pào guò hé chē duì píng fēng mǎ gāo chē bǎo mǎ	0
+中炮过和车对屏风马横车	zhōng pào guò hé chē duì píng fēng mǎ héng chē	0
+中炮过河车对屏风马平炮兑车	zhōng pào guò hé chē duì píng fēng mǎ píng pào duì chē	0
+中炮过河车对屏风马上士象	zhōng pào guò hé chē duì píng fēng mǎ shàng shì xiàng	0
+中炮过河车对屏风马左马盘河	zhōng pào guò hé chē duì píng fēng mǎ zuǒ mǎ pán hé	0
+中炮过河车急进中兵对屏风马平炮兑车	zhōng pào guò hé chē jí jìn zhōng bīng duì píng fēng mǎ píng pào duì chē	0
+中炮过河车进中兵对屏风马两头蛇	zhōng pào guò hé chē jìn zhōng bīng duì píng fēng mǎ liǎng tóu shé	0
+中炮过河车七路马对屏风马平炮兑车	zhōng pào guò hé chē qī lù mǎ duì píng fēng mǎ píng pào duì chē	1
+中炮过河车正马对屏风马两头蛇	zhōng pào guò hé chē zhèng mǎ duì píng fēng mǎ liǎng tóu shé	0
+中炮横车对反宫马	zhōng pào héng chē duì fǎn gōng mǎ	0
+中炮横车盘头马对屏风马	zhōng pào héng chē pán tóu mǎ duì píng fēng mǎ	0
+中炮横车七路马对屏风马	zhōng pào héng chē qī lù mǎ duì píng fēng mǎ	0
+中炮进七兵过河车对反宫马	zhōng pào jìn qī bīng guò hé chē duì fǎn gōng mǎ	0
+中炮七路马对三步虎转列炮	zhōng pào qī lù mǎ duì sān bù hǔ zhuǎn liè pào	0
+中炮巡河炮对反宫马	zhōng pào xún hé pào duì fǎn gōng mǎ	0
+中炮巡河炮对屏风马三步虎	zhōng pào xún hé pào duì píng fēng mǎ sān bù hǔ	0
+中炮直车对屏风马卒河口炮	zhōng pào zhí chē duì píng fēng mǎ zú hé kǒu pào	0
+中炮直车对左炮封车转半途列炮	zhōng pào zhí chē duì zuǒ pào fēng chē zhuǎn bàn tú liè pào	0
+中炮直车七路马对屏风马双炮过河	zhōng pào zhí chē qī lù mǎ duì píng fēng mǎ shuāng pào guò hé	0
+中原五豹	zhōng yuán wǔ bào	0
+中卒	zhōng zú	16
+朱琮思	zhū cóng sī	0
+竹香斋	zhú xiāng zhāi	2
+自来出洞无敌手象棋古谱新编	zì lái chū dòng wú dí shǒu xiàng qí gǔ pǔ xīn biān	0
+子力价值	zǐ lì jià zhí	38
+阻碍敌军	zǔ ài dí jūn	2
+卒林线	zú lín xiàn	3
+做杀	zuò shā	0
+左士角炮	zuǒ shì jiǎo pào	0
+左文静	zuǒ wén jìng	27
+左中炮	zuǒ zhōng pào	3
+后车进九	hòu chē jìn jiǔ	0
+后车退九	hòu chē tuì jiǔ	0
+后砲退九	hòu pào tuì jiǔ	0
+前车进九	qián chē jìn jiǔ	0
+前车退九	qián chē tuì jiǔ	0
+前砲进九	qián pào jìn jiǔ	0
+八平	bā píng	2
+八卒	bā zú	0
+白脸将	bái liǎn jiāng	11
+摆中炮	bǎi zhōng pào	2
+白赚一象	bái zhuàn yī xiàng	0
+包抄入侵	bāo chāo rù qīn	0
+北京选手	běi jīng xuǎn shǒu	1
+背士将	bèi shì jiāng	0
+本轮开始前	běn lún kāi shǐ qián	0
+逼黑	bī hēi	3
+逼进红方帅府	bī jìn hóng fāng shuài fǔ	0
+逼仕	bī shì	0
+避仕	bì shì	0
+必须变着	bì xū biàn zháo	0
+变二	biàn èr	1
+边卒	biān zú	11
+蹩马腿	bié mǎ tuǐ	14
+兵八	bīng bā	0
+兵二	bīng èr	1
+兵二平四	bīng èr píng sì	0
+兵九	bīng jiǔ	1
+兵九进一卒	bīng jiǔ jìn yī zú	0
+并卡肋	bìng kǎ lèi	0
+兵六	bīng liù	2
+兵破	bīng pò	1
+兵七	bīng qī	0
+兵三	bīng sān	1
+兵三平五	bīng sān píng wǔ	0
+兵四	bīng sì	14
+兵四进一士	bīng sì jìn yī shì	0
+兵五	bīng wǔ	4
+兵五进一炮	bīng wǔ jìn yī pào	0
+兵一	bīng yī	1
+兵一进一马	bīng yí jìn yī mǎ	0
+并在下一着	bìng zài xià yì zhāo	0
+兵之危	bīng zhī wēi	0
+不吃子	bù chī zǐ	2
+不限步数	bú xiàn bù shù	0
+不准在同一直线上	bù zhǔn zài tóng yī zhí xiàn shàng	0
+踩掉红马	cǎi diào hóng mǎ	0
+踩黑边卒	cǎi hēi biān zú	0
+裁判员也	cái pàn yuán yě	4
+踩双	cǎi shuāng	2
+残局形势	cán jú xíng shì	0
+残棋技艺	cán qí jì yì	0
+残棋炮归家	cán qí pào guī jiā	1
+残棋圣手	cán qí shèng shǒu	0
+缠角马	chán jiǎo mǎ	0
+车八进	chē bā jìn	0
+车八平	chē bā píng	0
+车八退	chē bā tuì	0
+车二进	chē èr jìn	0
+车二平	chē èr píng	0
+车二退	chē èr tuì	0
+车九进	chē jiǔ jìn	0
+车九平	chē jiǔ píng	0
+车九退	chē jiǔ tuì	0
+车控	chē kòng	9
+车六进	chē liù jìn	0
+车六平	chē liù píng	0
+车六退	chē liù tuì	0
+车每一着	chē měi yì zhāo	0
+撤炮	chè pào	0
+车七进	chē qī jìn	0
+车七平	chē qī píng	0
+车七退	chē qī tuì	0
+车三进	chē sān jìn	0
+车三平	chē sān píng	0
+车三退	chē sān tuì	0
+车四进	chē sì jìn	0
+车四平	chē sì píng	0
+车四退	chē sì tuì	0
+车五进	chē wǔ jìn	0
+车五平	chē wǔ píng	0
+车五退	chē wǔ tuì	0
+车心马角	chē xīn mǎ jiǎo	0
+车一进	chē yí jìn	0
+车一平	chē yī píng	0
+车一退	chē yí tuì	0
+沉底月	chén dǐ yuè	1
+陈寒峰	chén hán fēng	0
+程吉俊	chéng jí jùn	0
+成名局	chéng míng jú	0
+称为铁门栓妙杀	chēng wéi tiě mén shuān miào shā	0
+吃底象	chī dǐ xiàng	0
+吃马	chī mǎ	0
+吃子	chī zǐ	147
+冲卒	chōng zú	1
+抽将	chōu jiāng	0
+出帅	chū shuài	2
+除帅	chú shuài	0
+出现循环反复	chū xiàn xún huán fǎn fù	0
+此局由于	cǐ jú yóu yú	0
+此象	cǐ xiàng	1
+此着	cǐ zháo	3
+从左路	cóng zuǒ lù	0
+错着百例	cuò zháo bǎi lì	0
+打死黑卒	dǎ sǐ hēi zú	0
+打死红仕	dǎ sǐ hóng shì	0
+打相	dǎ xiāng	2
+打象	dǎ xiàng	0
+担竿炮	dān gān pào	1
+但黑方也有	dàn hēi fāng yě yǒu	0
+但黑有	dàn hēi yǒu	0
+单缺相胜	dān quē xiàng shèng	0
+当田字中心	dāng tián zì zhōng xīn	0
+的规定时	de guī dìng shí	0
+得仕	de shì	1
+得子得先各得子	dé zǐ děi xiān gè dé zǐ	0
+底炮	dǐ pào	2
+底士	dǐ shì	10
+底线防守	dǐ xiàn fáng shǒu	10
+叠叠炮	dié dié pào	0
+董旭彬	dǒng xù bīn	0
+都没有提和	dōu méi yǒu tí hé	0
+斗炮局	dòu pào jú	1
+对兵	duì bīng	2
+兑车	duì chē	12
+对方得胜	duì fāng dé shèng	0
+对黑方	duì hēi fāng	0
+对局时	duì jú shí	0
+兑马	duì mǎ	1
+对面笑	duì miàn xiào	3
+兑炮	duì pào	0
+对屏风马	duì píng fēng mǎ	17
+对子棋	duì zi qí	1
+扼控肋道	è kòng lèi dào	0
+鄂象	è xiàng	0
+遏制黑	è zhì hēi	0
+二车	èr chē	3
+二打一还打	èr dǎ yī hái dǎ	0
+而径走	ér jìng zǒu	0
+二退	èr tuì	28
+而占领叉点	ér zhàn lǐng chā diǎn	0
+二卒	èr zú	0
+反先	fǎn xiān	9
+方车	fāng chē	0
+方的攻势	fāng de gōng shì	2
+方多	fāng duō	0
+方可按动	fāng kě àn dòng	0
+方欠行认负	fāng qiàn xíng rèn fù	0
+方认负	fāng rèn fù	0
+方胜定	fāng shèng dìng	1
+方实现了	fāng shí xiàn le	1
+方士象残缺	fāng shì xiàng cán quē	0
+方无直	fāng wú zhí	0
+方终以	fāng zhōng yǐ	0
+飞错了马	fēi cuò le mǎ	0
+飞高象	fēi gāo xiàng	0
+非经对方提和一次	fēi jīng duì fāng tí hé yí cì	0
+分为红	fēn wéi hóng	15
+封将门	fēng jiàng mén	0
+封棋着法有误	fēng qí zhāo fǎ yǒu wù	0
+封死将门	fēng sǐ jiàng mén	0
+否则红有	fǒu zé hóng yǒu	0
+伏沉	fú chén	1
+伏马	fú mǎ	4
+伏杀	fú shā	9
+改走将	gǎi zǒu jiāng	0
+高头兵	gāo tóu bīng	0
+隔步成杀	gé bù chéng shā	0
+各分七种	gè fēn qī zhǒng	0
+格拉拉	gé lā lā	0
+葛维蒲	gé wéi pú	0
+攻窝心马	gōng wō xīn mǎ	0
+共有九十个交叉点	gòng yǒu jiǔ shí gè jiāo chā diǎn	0
+挂盘讲解	guà pán jiǎng jiě	0
+寡士怯双车	guǎ shì qiè shuāng chē	0
+观秤	guān chèng	0
+官和	guān hé	0
+广东惠州华轩象棋队	guǎng dōng huì zhōu huá xuān xiàng qí duì	0
+广东吕钦	guǎng dōng lǚ qīn	0
+广东小将	guǎng dōng xiǎo jiàng	0
+归心炮	guī xīn pào	1
+过河车	guò hé chē	12
+河界	hé jiè	14
+和十道横线	hé shí dào héng xiàn	0
+河头马	hé tóu mǎ	0
+黑必胜	hēi bì shèng	20
+黑冲卒无奈	hēi chōng zú wú nài	0
+黑出将	hēi chū jiàng	0
+黑方必须	hēi fāng bì xū	0
+黑方只有	hēi fāng zhǐ yǒu	1
+黑两组	hēi liǎng zǔ	0
+黑马紧贴红马而行	hēi mǎ jǐn tiē hóng mǎ ér xíng	0
+黑炮	hēi pào	56
+黑如	hēi rú	2
+黑如改走	hēi rú gǎi zǒu	0
+黑若	hēi ruò	0
+黑胜定	hēi shèng dìng	0
+黑也	hēi yě	0
+黑亦	hēi yì	1
+横车	héng chē	31
+横走	héng zǒu	55
+横走都可以	héng zǒu dōu kě yǐ	0
+红败局已定	hóng bài jú yǐ dìng	0
+红兵	hóng bīng	8
+红此着	hóng cǐ zháo	0
+红炮	hóng pào	6
+红棋	hóng qí	19
+红棋子	hóng qí zǐ	0
+红如	hóng rú	0
+轰卒照将	hōng zú zhào jiāng	0
+后兵	hòu bīng	4
+后兵平	hòu bīng píng	0
+后马	hòu mǎ	1
+后中先	hòu zhōng xiān	2
+后卒进一	hòu zú jìn yī	0
+后卒平四	hòu zú píng sì	0
+湖北队主帅	hú běi duì zhǔ shuài	0
+湖北宏宇队	hú běi hóng yǔ duì	0
+湖北柳大华	hú běi liǔ dà huá	0
+护双卒	hù shuāng zú	0
+华轩杯全国象棋甲级联赛	huá xuān bēi quán guó xiàng qí jiǎ jí lián sài	0
+划有交叉线	huà yǒu jiāo chā xiàn	0
+缓手	huǎn shǒu	12
+换双卒	huàn shuāng zú	0
+回合的残局形势	huí hé de cán jú xíng shì	0
+回合时	huí hé shí	0
+回合时的	huí hé shí de	1
+惠州华轩杯	huì zhōu huá xuān bēi	0
+或一横	huò yì héng	1
+或主动送吃	huò zhǔ dòng sòng chī	0
+或走成和棋为止	huò zǒu chéng hé qí wéi zhǐ	0
+及结局图棋局	jí jié jú tú qí jú	0
+即使黑马	jí shǐ hēi mǎ	0
+计时钟	jì shí zhōng	15
+将帅捕杀	jiàng shuài bǔ shā	0
+交叉组成	jiāo chā zǔ chéng	2
+交流棋艺	jiāo liú qí yì	0
+进八	jìn bā	17
+紧凑老练	jǐn còu lǎo liàn	0
+进二	jìn èr	1
+进九	jìn jiǔ	3
+紧靠一直	jǐn kào yì zhí	0
+进六	jìn liù	6
+进七	jìn qī	3
+进七兵	jìn qī bīng	1
+进三	jìn sān	2
+进三兵	jìn sān bīng	1
+进四	jìn sì	8
+进五	jìn wǔ	7
+紧要之着	jǐn yào zhī zháo	0
+进一	jìn yī	3
+进一马	jìn yì mǎ	0
+精警异常	jīng jǐng yì cháng	1
+九道直线	jiǔ dào zhí xiàn	0
+九炮	jiǔ pào	4
+就算和棋	jiù suàn hé qí	1
+就算输棋	jiù suàn shū qí	0
+局面属实	jú miàn shǔ shí	0
+具体对阵为	jù tǐ duì zhèn wèi	0
+卷下	juǎn xià	2
+均为拒绝	jūn wéi jù jué	0
+均在马蹄之下	jūn zài mǎ tí zhī xià	0
+可打死红兵	kě dǎ sǐ hóng bīng	0
+客队身份	kè duì shēn fèn	2
+可见黑第	kě jiàn hēi dì	0
+可以直进	kě yǐ zhí jìn	0
+控局	kòng jú	20
+控局得胜	kòng jú dé shèng	0
+控局制胜	kòng jú zhì shèng	0
+空心炮	kōng xīn pào	0
+困法	kùn fǎ	0
+拦炮	lán pào	0
+老兵建功	lǎo bīng jiàn gōng	0
+勒车马	lè chē mǎ	0
+李智屏	lǐ zhì píng	0
+连环炮	lián huán pào	7
+连战两轮	lián zhàn liǎng lún	0
+两款属于提和	liǎng kuǎn shǔ yú tí hé	0
+列手炮	liè shǒu pào	1
+另一方必须回避	lìng yì fāng bì xū huí bì	0
+另一方已	lìng yì fāng yǐ	0
+六士	liù shì	1
+六十回合规则	liù shí huí hé guī zé	0
+路边卒	lù biān zú	0
+路车	lù chē	65
+路河头	lù hé tóu	0
+路炮	lù pào	9
+掠黑	lüè hēi	0
+掠仕获胜	lüè shì huò shèng	0
+掠相	lüè xiāng	0
+轮到走棋的一方	lún dào zǒu qí de yì fāng	2
+轮走的	lún zǒu de	0
+落家老练之着	luò jiā lǎo liàn zhī zháo	0
+马八	mǎ bā	9
+马八进七车	mǎ bā jìn qī chē	0
+马长捉兵	mǎ cháng zhuō bīng	0
+马出路	mǎ chū lù	1
+马后炮杀	mǎ hòu pào shā	0
+马九	mǎ jiǔ	14
+马九进七车	mǎ jiǔ jìn qī chē	0
+马六进五车	mǎ liù jìn wǔ chē	0
+马每着走	mǎ měi zháo zǒu	0
+马炮	mǎ pào	106
+马炮兵	mǎ pào bīng	6
+马炮双兵	mǎ pào shuāng bīng	0
+马炮双卒士象	mǎ pào shuāng zú shì xiàng	0
+马七	mǎ qī	9
+马七进五车	mǎ qī jìn wǔ chē	0
+马三进五车	mǎ sān jìn wǔ chē	0
+马四进五车	mǎ sì jìn wǔ chē	0
+马五	mǎ wǔ	15
+马五进六车	mǎ wǔ jìn liù chē	0
+马象牵	mǎ xiàng qiān	0
+马亦难逃遁	mǎ yì nán táo dùn	0
+马走日字	mǎ zǒu rì zì	0
+马卒	mǎ zú	0
+每一着	měi yì zhāo	0
+每着	měi zháo	0
+每着可以	měi zháo kě yǐ	0
+每组十六个	měi zǔ shí liù gè	0
+闷宫	mèn gōng	20
+孟昭忠对	mèng zhāo zhōng duì	0
+瞄打	miáo dǎ	2
+妙用马	miào yòng mǎ	0
+妙用炮	miào yòng pào	0
+妙用双马	miào yòng shuāng mǎ	0
+妙用双炮	miào yòng shuāng pào	0
+名为献马	míng wéi xiàn mǎ	0
+末着	mò zháo	0
+谋兵取胜	móu bīng qǔ shèng	0
+那需要大约	nà xū yào dà yuē	0
+男子组桂冠	nán zǐ zǔ guì guān	0
+内蒙古选手	nèi měng gǔ xuǎn shǒu	0
+逆相局	nì xiàng jú	0
+年全国个人赛	nián quán guó gè rén sài	1
+排局	pái jú	113
+判和	pàn hé	0
+盘全和	pán quán hé	0
+炮八	pào bā	0
+炮八进	pào bā jìn	0
+炮八平	pào bā píng	0
+炮八退	pào bā tuì	0
+炮打隔子	pào dǎ gé zǐ	0
+炮二	pào èr	1
+炮二进	pào èr jìn	0
+跑二平	pǎo èr píng	1
+炮二退	pào èr tuì	0
+炮管制	pào guǎn zhì	0
+炮九	pào jiǔ	0
+炮九进	pào jiǔ jìn	0
+炮九平	pào jiǔ píng	0
+炮九退	pào jiǔ tuì	0
+炮六	pào liù	0
+炮六进	pào liù jìn	0
+炮六平	pào liù píng	0
+炮六退	pào liù tuì	0
+炮七	pào qī	0
+炮七进	pào qī jìn	0
+炮七平	pào qī píng	0
+炮七平四将	pào qī píng sì jiāng	0
+炮七退	pào qī tuì	0
+炮三	pào sān	13
+炮三进	pào sān jìn	0
+炮三平	pào sān píng	0
+炮三退	pào sān tuì	0
+炮四	pào sì	0
+炮四进	pào sì jìn	0
+炮四平	pào sì píng	0
+炮四退	pào sì tuì	0
+炮五	pào wǔ	0
+炮五进	pào wǔ jìn	0
+炮五平	pào wǔ píng	0
+炮五退	pào wǔ tuì	0
+炮一	pào yī	3
+炮一进	pào yí jìn	1
+炮一平	pào yī píng	0
+炮一退	pào yí tuì	0
+炮镇中路	pào zhèn zhōng lù	0
+炮卒	pào zú	1
+偏马局	piān mǎ jú	0
+平八	píng bā	41
+平二	píng èr	4
+平九	píng jiǔ	3
+平六	píng liù	2
+平炮	píng pào	9
+平炮打扫	píng pào dǎ sǎo	0
+平七	píng qī	32
+平七马	píng qī mǎ	0
+平三	píng sān	8
+平四	píng sì	8
+平五	píng wǔ	12
+平五卒	píng wǔ zú	0
+平中炮	píng zhōng pào	0
+破仕	pò shì	0
+破仕夺关	pò shì duó guān	0
+破仕掠相	pò shì lüè xiāng	0
+浦东队	pǔ dōng duì	0
+弃兵争先	qì bīng zhēng xiān	1
+棋例	qí lì	10
+七马	qī mǎ	4
+棋盘中间	qí pán zhōng jiān	2
+棋谱来源	qí pǔ lái yuán	0
+弃士打马	qì shì dǎ mǎ	0
+其它棋子	qí tā qí zǐ	4
+棋子吃掉	qí zǐ chī diào	2
+棋子能够	qí zǐ néng gòu	1
+弃卒破仕	qì zú pò shì	0
+前兵	qián bīng	15
+前兵平	qián bīng píng	0
+前马	qián mǎ	0
+前炮	qián pào	5
+前卒进一	qián zú jìn yī	0
+去化解被	qù huà jiě bèi	1
+去炮	qù pào	0
+取胜较难	qǔ shèng jiào nán	0
+取胜可能	qǔ shèng kě néng	0
+去卒	qù zú	0
+全国象棋甲级联赛	quán guó xiàng qí jiǎ jí lián sài	0
+全国象棋锦标赛	quán guó xiàng qí jǐn biāo sài	0
+全国象棋青年锦标赛	quán guó xiàng qí qīng nián jǐn biāo sài	0
+然后亮帅助攻	rán hòu liàng shuài zhù gōng	0
+如改走	rú gǎi zǒu	0
+如改走兵	rú gǎi zǒu bīng	0
+如改走车	rú gǎi zǒu chē	1
+如改走马	rú gǎi zǒu mǎ	0
+如改走炮	rú gǎi zǒu pào	0
+如黑	rú hēi	3
+如急于走	rú jí yú zǒu	0
+如一方	rú yì fāng	0
+软硬炮	ruǎn yìng pào	0
+赛吉林	sài jí lín	0
+塞相眼	sāi xiāng yǎn	0
+三步虎	sān bù hǔ	5
+三进兵	sān jìn bīng	3
+三子归边	sān zǐ guī biān	8
+杀势取胜	shā shì qǔ shèng	0
+山顶公	shān dǐng gōng	0
+山东选手	shān dōng xuǎn shǒu	1
+上海浦东花木广洋队	shàng hǎi pǔ dōng huā mù guǎng yáng duì	0
+上仕	shàng shì	2
+深厚的功夫	shēn hòu de gōng fu	1
+甚为巧妙	shèn wéi qiǎo miào	0
+升将三楼	shēng jiāng sān lóu	0
+胜炮	shèng pào	8
+升炮巡河	shēng pào xún hé	1
+胜双	shèng shuāng	11
+是残棋	shì cán qí	0
+士各两个	shì gè liǎng gè	0
+士六	shì liù	1
+仕六进五车	shì liù jìn wǔ chē	0
+仕六退五车	shì liù tuì wǔ chē	0
+仕六退五卒	shì liù tuì wǔ zú	0
+实乃讹诈	shí nǎi é zhà	0
+士四	shì sì	1
+仕四进五车	shì sì jìn wǔ chē	0
+仕四进五将	shì sì jìn wǔ jiàng	0
+仕四进五炮	shì sì jìn wǔ pào	0
+仕四退五车	shì sì tuì wǔ chē	0
+仕四退五士	shì sì tuì wǔ shì	0
+仕四退五卒	shì sì tuì wǔ zú	0
+士五	shì wǔ	4
+仕五进六车	shì wǔ jìn liù chē	0
+仕五进六马	shì wǔ jìn liù mǎ	0
+仕五进六炮	shì wǔ jìn liù pào	0
+仕五进六士	shì wǔ jìn liù shì	0
+仕五进六卒	shì wǔ jìn liù zú	0
+仕五进四炮	shì wǔ jìn sì pào	0
+仕五退四车	shì wǔ tuì sì chē	0
+仕五退四炮	shì wǔ tuì sì pào	0
+仕五退四士	shì wǔ tuì sì shì	0
+仕相	shì xiāng	7
+士象	shì xiàng	89
+仕相全	shì xiāng quán	0
+实则为亮帅	shí zé wéi liàng shuài	0
+实战着法是	shí zhàn zhāo fǎ shì	0
+帅和将	shuài hé jiāng	0
+帅六	shuài liù	1
+帅六进一将	shuài liù jìn yī jiāng	0
+帅六平五车	shuài liù píng wǔ chē	0
+帅六平五将	shuài liù píng wǔ jiāng	0
+帅六平五马	shuài liù píng wǔ mǎ	0
+帅六平五炮	shuài liù píng wǔ pào	0
+帅六平五士	shuài liù píng wǔ shì	0
+帅六平五象	shuài liù píng wǔ xiàng	0
+帅六平五卒	shuài liù píng wǔ zú	0
+帅六退一车	shuài liù tuì yī chē	0
+帅六退一马	shuài liù tuì yī mǎ	0
+帅每一着	shuài měi yì zhāo	0
+帅四	shuài sì	0
+帅四平五车	shuài sì píng wǔ chē	0
+帅四平五马	shuài sì píng wǔ mǎ	0
+帅四平五炮	shuài sì píng wǔ pào	0
+帅四平五象	shuài sì píng wǔ xiàng	0
+帅四平五卒	shuài sì píng wǔ zú	0
+帅五	shuài wǔ	0
+帅五进一车	shuài wǔ jìn yī chē	0
+帅五进一炮	shuài wǔ jìn yī pào	0
+帅五平六车	shuài wǔ píng liù chē	0
+帅五平六将	shuài wǔ píng liù jiāng	0
+帅五平六马	shuài wǔ píng liù mǎ	0
+帅五平六炮	shuài wǔ píng liù pào	0
+帅五平六士	shuài wǔ píng liù shì	0
+帅五平六象	shuài wǔ píng liù xiàng	0
+帅五平六卒	shuài wǔ píng liù zú	0
+帅五平四车	shuài wǔ píng sì chē	0
+帅五平四马	shuài wǔ píng sì mǎ	0
+帅五平四炮	shuài wǔ píng sì pào	0
+帅五退一车	shuài wǔ tuì yī chē	0
+帅五退一马	shuài wǔ tuì yī mǎ	0
+帅五退一炮	shuài wǔ tuì yī pào	0
+双兵	shuāng bīng	14
+双方各走了一着	shuāng fāng gè zǒu liǎo yì zhāo	0
+双方均无	shuāng fāng jūn wú	22
+双方轮流各走一着	shuāng fāng lún liú gè zǒu yì zhāo	1
+双方排阵	shuāng fāng pái zhèn	0
+双方走棋	shuāng fāng zǒu qí	1
+双关门	shuāng guān mén	0
+双炮	shuāng pào	86
+双卒	shuāng zú	3
+四盘棋	sì pán qí	1
+四炮	sì pào	9
+四台比赛	sì tái bǐ sài	0
+算准入局	suàn zhǔn rù jú	0
+所走着法	suǒ zǒu zhāo fǎ	0
+特森	tè sēn	12
+提和	tí hé	0
+提和次数对等	tí hé cì shù duì děng	0
+提和的一方	tí hé de yì fāng	0
+提议作和	tí yì zuò hé	0
+跳吃	tiào chī	0
+贴将	tiē jiāng	0
+铁门栓妙杀	tiě mén shuān miào shā	0
+铁门栓妙杀例	tiě mén shuān miào shā lì	0
+铁门栓杀法获胜	tiě mén shuān shā fǎ huò shèng	0
+同对方将	tóng duì fāng jiāng	0
+同时己方其它棋子	tóng shí jǐ fāng qí tā qí zǐ	0
+投子认负	tóu zi rèn fù	13
+退八	tuì bā	1
+退二	tuì èr	8
+退九	tuì jiǔ	0
+退六	tuì liù	1
+退马反击	tuì mǎ fǎn jī	0
+退炮	tuì pào	20
+退七	tuì qī	1
+退三	tuì sān	4
+退四	tuì sì	0
+退五	tuì wǔ	1
+退一	tuì yī	10
+未走满	wèi zǒu mǎn	0
+卧槽马杀	wò cáo mǎ shā	2
+五八炮	wǔ bā pào	3
+无车棋	wú chē qí	0
+五进	wǔ jìn	13
+五进四	wǔ jìn sì	2
+五九炮	wǔ jiǔ pào	0
+五平	wǔ píng	1
+五七炮对屏风马进七卒	wǔ qī pào duì píng fēng mǎ jìn qī zú	0
+误走	wù zǒu	9
+五卒	wǔ zú	7
+献车	xiàn chē	1
+先锋马	xiān fēng mǎ	0
+献马妙极	xiàn mǎ miào jí	0
+先手逼和	xiān shǒu bī hé	0
+先手对阵	xiān shǒu duì zhèn	1
+先手求稳健	xiān shǒu qiú wěn jiàn	0
+先手战	xiān shǒu zhàn	0
+象甲联赛	xiàng jiǎ lián sài	5
+相九	xiāng jiǔ	2
+相七	xiāng qī	0
+象棋盘	xiàng qí pán	4
+象棋特级大师	xiàng qí tè jí dà shī	7
+相七退九车	xiāng qī tuì jiǔ chē	0
+相三	xiāng sān	5
+象头卒	xiàng tóu zú	0
+相五	xiāng wǔ	2
+相五进三车	xiāng wǔ jìn sān chē	0
+相五退三车	xiāng wǔ tuì sān chē	0
+相五退三炮	xiāng wǔ tuì sān pào	0
+相走田字	xiāng zǒu tián zì	0
+消除黑方	xiāo chú hēi fāng	1
+胁帅	xié shuài	0
+斜线走一步	xié xiàn zǒu yí bù	2
+蟹眼炮	xiè yǎn pào	0
+斜走两步	xié zǒu liǎng bù	1
+袖手炮	xiù shǒu pào	0
+压马	yā mǎ	11
+掩护小卒	yǎn hù xiǎo zú	0
+掩护小卒过河	yǎn hù xiǎo zú guò hé	0
+杨汉民	yáng hàn mín	0
+要去方向	yào qù fāng xiàng	0
+也非跳不可了	yě fēi tiào bù kě le	0
+也可以横走一步	yě kě yǐ héng zǒu yí bù	0
+移车	yí chē	7
+一方出现	yì fāng chū xiàn	0
+一方的棋子	yī fāng de qí zǐ	3
+一方提和	yì fāng tí hé	0
+亦红优	yì hóng yōu	0
+以后黑炮	yǐ hòu hēi pào	0
+亦可改走	yì kě gǎi zǒu	0
+弈完第	yì wán dì	0
+以下黑	yǐ xià hēi	0
+已先占据	yǐ xiān zhàn jù	0
+一象	yī xiàng	10
+一斜	yī xié	24
+意欲大胆穿心	yì yù dà dǎn chuān xīn	0
+弈至第	yì zhì dì	1
+一至九	yī zhì jiǔ	1
+一卒	yī zú	32
+应当变着	yīng dāng biàn zháo	0
+应当变着而不变	yīng dāng biàn zháo ér bú biàn	0
+应对不佳	yìng duì bù jiā	1
+应改	yīng gǎi	2
+应使双方	yīng shǐ shuāng fāng	0
+应走着数	yìng zǒu zhāo shù	0
+用炮	yòng pào	28
+用时太多	yòng shí tài duō	0
+用中文数字	yòng zhōng wén shù zì	3
+有别的棋子挡住	yǒu bié de qí zǐ dǎng zhù	1
+由此入局	yóu cǐ rù jú	0
+有对方棋子存在	yǒu duì fāng qí zǐ cún zài	0
+有权判为和棋	yǒu quán pàn wéi hé qí	0
+右帅	yòu shuài	0
+由于黑方	yóu yú hēi fāng	1
+由执红棋	yóu zhí hóng qí	1
+约恩	yuē ēn	19
+运马	yùn mǎ	3
+在布局后	zài bù jú hòu	0
+再次提和	zài cì tí hé	0
+在对局时	zài duì jú shí	2
+再马	zài mǎ	1
+在没有过	zài méi yǒu guò	0
+再仕	zài shì	7
+则马	zé mǎ	0
+则马二	zé mǎ èr	0
+则仕	zé shì	12
+则帅	zé shuài	7
+则帅五	zé shuài wǔ	0
+则相三	zé xiāng sān	0
+则卒	zé zú	2
+战略思维	zhàn lüè sī wéi	94
+战术技巧	zhàn shù jì qiǎo	0
+张学潮	zhāng xué cháo	1
+着法红先	zhāo fǎ hóng xiān	0
+着法老练	zhāo fǎ lǎo liàn	0
+赵子仪	zhào zǐ yí	0
+着改走	zháo gǎi zǒu	0
+争夺对手	zhēng duó duì shǒu	1
+直车	zhí chē	13
+直横车	zhí héng chē	0
+直接对面	zhí jiē duì miàn	0
+只能在提和后	zhǐ néng zài tí hé hòu	0
+制胜妙法	zhì shèng miào fǎ	0
+直退	zhí tuì	4
+只许向前直走一步	zhǐ xǔ xiàng qián zhí zǒu yí bù	0
+只许走一步	zhǐ xǔ zǒu yí bù	0
+只有炮吃子	zhǐ yǒu pào chī zǐ	1
+制中	zhì zhōng	0
+中国象棋冠军	zhōng guó xiàng qí guàn jūn	1
+中国象棋锦标赛	zhōng guó xiàng qí jǐn biāo sài	0
+中国象棋谱库	zhōng guó xiàng qí pǔ kù	0
+中国象棋世界锦标赛	zhōng guó xiàng qí shì jiè jǐn biāo sài	0
+中后局	zhōng hòu jú	1
+中局混战	zhōng jú hùn zhàn	0
+中局阶段	zhōng jú jiē duàn	10
+中路取势	zhōng lù qǔ shì	0
+重炮杀	chóng pào shā	7
+主队身份	zhǔ duì shēn fèn	0
+转入中局	zhuǎn rù zhōng jú	0
+准备赶走	zhǔn bèi gǎn zǒu	0
+准备平中	zhǔn bèi píng zhōng	0
+准备镇中	zhǔn bèi zhèn zhōng	0
+子力位置	zǐ lì wèi zhì	14
+自然限着	zì rán xiàn zháo	5
+走法同车一样	zǒu fǎ tóng chē yí yàng	0
+走棋和吃子	zǒu qí hé chī zǐ	0
+走一着棋时	zǒu yì zhāo qí shí	0
+卒分两翼	zú fēn liǎng yì	0
+组攻	zǔ gōng	0
+卒五个	zú wǔ gè	0

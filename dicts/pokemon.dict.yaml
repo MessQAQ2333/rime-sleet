@@ -1,0 +1,6205 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# Pokémon Simplified Chinese dictionary scraped from wiki.52poke.com
+#
+# Author: MessQAQ2333
+# Source: https://wiki.52poke.com/api.php (zh-cn)
+# Tone-annotated: Unicode diacritics via scripts/tone_annotator.py
+
+---
+name: pokemon
+version: "2026.12.25"
+sort: by_weight
+...
+
+# 宝可梦
+厄鬼椪	è guǐ pèng	200
+喷火龙	pēn huǒ lóng	200
+固拉多	gù lā duō	200
+多龙巴鲁托	duō lóng bā lǔ tuō	200
+太乐巴戈斯	tài lè bā gē sī	200
+妙蛙种子	miào wā zhǒng zǐ	200
+密勒顿	mì lè dùn	200
+故勒顿	gù lè dùn	200
+沙奈朵	shā nài duǒ	200
+炽焰咆哮虎	chì yàn páo xiào hǔ	200
+烈咬陆鲨	liè yǎo lù shā	200
+烈空坐	liè kōng zuò	200
+甲贺忍蛙	jiǎ hè rěn wā	200
+皮卡丘	pí kǎ qiū	200
+盖欧卡	gài ōu kǎ	200
+耿鬼	gěng guǐ	200
+谜拟丘	mí nǐ qiū	200
+超梦	chāo mèng	200
+超级进化	chāo jí jìn huà	200
+路卡利欧	lù kǎ lì ōu	200
+阿尔宙斯	ā ěr zhòu sī	200
+三首恶龙	sān shǒu è lóng	190
+仆斩将军	pū zhǎn jiāng jūn	190
+仙子伊布	xiān zǐ yī bù	190
+伊布	yī bù	190
+卡比兽	kǎ bǐ shòu	190
+古剑豹	gǔ jiàn bào	190
+古玉鱼	gǔ yù yú	190
+可达鸭	kě dá yā	190
+呆火鳄	dāi huǒ è	190
+坚盾剑怪	jiān dùn jiàn guài	190
+奈克洛兹玛	nài kè luò zī mǎ	190
+小火龙	xiǎo huǒ lóng	190
+巨金怪	jù jīn guài	190
+巨钳螳螂	jù qián táng láng	190
+巨锻匠	jù duàn jiàng	190
+帕路奇亚	pà lù qí yà	190
+帝牙卢卡	dì yá lú kǎ	190
+弃世猴	qì shì hóu	190
+快龙	kuài lóng	190
+振翼发	zhèn yì fà	190
+新叶喵	xīn yè miāo	190
+无极汰那	wú jí tài nà	190
+暴飞龙	bào fēi lóng	190
+木木枭	mù mù xiāo	190
+杰尼龟	jié ní guī	190
+桃歹郎	táo dǎi láng	190
+武道熊师	wǔ dào xióng shī	190
+洛奇亚	luò qí yà	190
+洛托姆	luò tuō mǔ	190
+润水鸭	rùn shuǐ yā	190
+火焰鸡	huǒ yàn jī	190
+火神蛾	huǒ shén é	190
+班基拉斯	bān jī lā sī	190
+百变怪	bǎi biàn guài	190
+索罗亚克	suǒ luó yà kè	190
+苍响	cāng xiǎng	190
+蕾冠王	lěi guān wáng	190
+藏玛然特	zàng mǎ rán tè	190
+赛富豪	sài fù háo	190
+轰擂金刚猩	hōng léi jīn gāng xīng	190
+轰鸣月	hōng míng yuè	190
+达克莱伊	dá kè lái yī	190
+钢铠鸦	gāng kǎi yā	190
+铁包袱	tiě bāo fu	190
+铁武者	tiě wǔ zhě	190
+铁臂膀	tiě bì bǎng	190
+闪焰王牌	shǎn yàn wáng pái	190
+雄伟牙	xióng wěi yá	190
+颤弦蝾螈	chàn xián róng yuán	190
+骑拉帝纳	qí lā dì nà	190
+骨纹巨声鳄	gǔ wén jù shēng è	190
+魔幻假面喵	mó huàn jiǎ miàn miāo	190
+黏美龙	nián měi lóng	190
+代欧奇希斯	dài ōu qí xī sī	180
+伊裴尔塔尔	yī péi ěr tǎ ěr	180
+凤王	fèng wáng	180
+古简蜗	gǔ jiǎn wō	180
+古鼎鹿	gǔ dǐng lù	180
+哲尔尼亚斯	zhé ěr ní yà sī	180
+基拉祈	jī lā qí	180
+基格尔德	jī gé ěr dé	180
+妙蛙花	miào wā huā	180
+巨沼怪	jù zhǎo guài	180
+急冻鸟	jí dòng niǎo	180
+拉普拉斯	lā pǔ lā sī	180
+捷克罗姆	jié kè luó mǔ	180
+时拉比	shí lā bǐ	180
+暴鲤龙	bào lǐ lóng	180
+梦幻	mèng huàn	180
+水君	shuǐ jūn	180
+水箭龟	shuǐ jiàn guī	180
+波加曼	bō jiā màn	180
+火焰鸟	huǒ yàn niǎo	180
+狂欢浪舞鸭	kuáng huān làng wǔ yā	180
+狙射树枭	jū shè shù xiāo	180
+索尔迦雷欧	suǒ ěr jiā léi ōu	180
+美纳斯	měi nà sī	180
+胖丁	pàng dīng	180
+莱希拉姆	lái xī lā mǔ	180
+蜥蜴王	xī yì wáng	180
+酋雷姆	qiú léi mǔ	180
+闪电鸟	shǎn diàn niǎo	180
+露奈雅拉	lù nài yǎ lā	180
+炎帝	yán dì	170
+雷公	léi gōng	170
+乐园守护龙	lè yuán shǒu hù lóng	160
+亚克诺姆	yà kè nuò mǔ	160
+代拉基翁	dài lā jī wēng	160
+传说中的英雄	chuán shuō zhōng de yīng xióng	160
+传说之王与爱马	chuán shuō zhī wáng yǔ ài mǎ	160
+传说的大型鸟宝可梦	chuán shuō de dà xíng niǎo bǎo kě mèng	160
+传说的宇宙宝可梦	chuán shuō de yǔ zhòu bǎo kě mèng	160
+传说的宝可梦	chuán shuō de bǎo kě mèng	160
+传说的宝可梦组合	chuán shuō de bǎo kě mèng zǔ hé	160
+传说的巨人	chuán shuō de jù rén	160
+传说的气场宝可梦	chuán shuō de qì chǎng bǎo kě mèng	160
+传说的鸟宝可梦	chuán shuō de niǎo bǎo kě mèng	160
+传说的龙宝可梦	chuán shuō de lóng bǎo kě mèng	160
+克雷色利亚	kè léi sè lì yà	160
+凤王亲卫队	fèng wáng qīn wèi duì	160
+凯路迪欧	kǎi lù dí ōu	160
+勾帕路翁	gōu pà lù wēng	160
+卡咪龟	kǎ mī guī	160
+卡璞·哞哞	kǎ pú mōu mōu	160
+卡璞·蝶蝶	kǎ pú dié dié	160
+卡璞·鳍鳍	kǎ pú qí qí	160
+卡璞·鸣鸣	kǎ pú míng míng	160
+吉雉鸡	jí zhì jī	160
+吼叫尾	hǒu jiào wěi	160
+四颚针龙	sì è zhēn lóng	160
+土地云	tǔ dì yún	160
+圣剑士	shèng jiàn shì	160
+垒磊石	lěi lěi shí	160
+多边兽	duō biān shòu	160
+够赞狗	gòu zàn gǒu	160
+妙蛙草	miào wā cǎo	160
+宝伴	bǎo bàn	160
+属性：空	shǔ xìng kōng	160
+席多蓝恩	xí duō lán ēn	160
+幻之宝可梦	huàn zhī bǎo kě mèng	160
+恶食大王	è shí dà wáng	160
+悖谬宝可梦	bèi miù bǎo kě mèng	160
+愿增猿	yuàn zēng yuán	160
+拉帝亚斯	lā dì yà sī	160
+拉帝欧斯	lā dì ōu sī	160
+捷拉奥拉	jié lā ào lā	160
+无限宝可梦	wú xiàn bǎo kě mèng	160
+梦与月的宝可梦	mèng yǔ yuè de bǎo kě mèng	160
+毒贝比	dú bèi bǐ	160
+比克提尼	bǐ kè tí ní	160
+沙铁皮	shā tiě pí	160
+波尔凯尼恩	bō ěr kǎi ní ēn	160
+波荡水	bō dàng shuǐ	160
+湖之传说的宝可梦	hú zhī chuán shuō de bǎo kě mèng	160
+火恐龙	huǒ kǒng lóng	160
+灵幽马	líng yōu mǎ	160
+灾祸之宝	zāi huò zhī bǎo	160
+熊徒弟	xióng tú dì	160
+爆肌蚊	bào jī wén	160
+爬地翅	pá de chì	160
+猛恶菇	měng è gū	160
+猛雷鼓	měng léi gǔ	160
+玛夏多	mǎ xià duō	160
+玛纳霏	mǎ nà fēi	160
+由克希	yóu kè xī	160
+电束木	diàn shù mù	160
+盖诺赛克特	gài nuò sài kè tè	160
+眷恋云	juàn liàn yún	160
+砰头小丑	pēng tóu xiǎo chǒu	160
+破空焰	pò kōng yàn	160
+神之主	shén zhī zhǔ	160
+神话的宝可梦	shén huà de bǎo kě mèng	160
+科斯莫古	kē sī mò gǔ	160
+科斯莫姆	kē sī mò mǔ	160
+究极异兽	jiū jí yì shòu	160
+纸御剑	zhǐ yù jiàn	160
+美录坦	měi lù tǎn	160
+美录梅塔	měi lù méi tǎ	160
+美洛耶塔	měi luò yé tǎ	160
+艾姆利多	ài mǔ lì duō	160
+萨戮德	sà lù dé	160
+蒂安希	dì ān xī	160
+费洛美螂	fèi luò měi láng	160
+超古代宝可梦	chāo gǔ dài bǎo kě mèng	160
+铁头壳	tiě tóu ké	160
+铁斑叶	tiě bān yè	160
+铁毒蛾	tiě dú é	160
+铁火辉夜	tiě huǒ huī yè	160
+铁磐岩	tiě pán yán	160
+铁脖颈	tiě bó gěng	160
+铁荆棘	tiě jīng jí	160
+铁辙迹	tiě zhé jì	160
+银伴战兽	yín bàn zhàn shòu	160
+雪暴马	xuě bào mǎ	160
+雷吉奇卡斯	léi jí qí kǎ sī	160
+雷吉斯奇鲁	léi jí sī qí lǔ	160
+雷吉洛克	léi jí luò kè	160
+雷吉艾勒奇	léi jí ài lè qí	160
+雷吉艾斯	léi jí ài sī	160
+雷吉铎拉戈	léi jí duó lā gē	160
+雷电云	léi diàn yún	160
+霏欧纳	fēi ōu nà	160
+龙卷云	lóng juǎn yún	160
+喵喵	miāo miāo	150
+一家鼠	yī jiā shǔ	140
+一对鼠	yí duì shǔ	140
+七夕青鸟	qī xī qīng niǎo	140
+万针鱼	wàn zhēn yú	140
+三合一磁怪	sān hé yī cí guài	140
+三地鼠	sān dì shǔ	140
+三海地鼠	sān hǎi dì shǔ	140
+三蜜蜂	sān mì fēng	140
+下石鸟	xià shí niǎo	140
+不良蛙	bù liáng wā	140
+丑丑鱼	chǒu chǒu yú	140
+东施喵	dōng shī miāo	140
+丰蜜龙	fēng mì lóng	140
+乌贼王	wū zéi wáng	140
+乌鸦头头	wū yā tou tóu	140
+乐天河童	lè tiān hé tóng	140
+人造细胞卵	rén zào xì bāo luǎn	140
+以欧路普	yǐ ōu lù pǔ	140
+优雅猫	yōu yǎ māo	140
+伞电蜥	sǎn diàn xī	140
+伦琴猫	lún qín māo	140
+伪螳草	wěi táng cǎo	140
+佛烈托斯	fó liè tuō sī	140
+保姆曼波	bǎo mǔ màn bō	140
+保姆虫	bǎo mǔ chóng	140
+信使鸟	xìn shǐ niǎo	140
+修建老匠	xiū jiàn lǎo jiàng	140
+偶叫獒	ǒu jiào áo	140
+催眠貘	cuī mián mò	140
+傲骨燕	ào gǔ yàn	140
+光电伞蜥	guāng diàn sǎn xī	140
+光蚪仔	guāng dǒu zǎi	140
+八爪武师	bā zhuǎ wǔ shī	140
+兰螳花	lán táng huā	140
+具甲武者	jù jiǎ wǔ zhě	140
+冰伊布	bīng yī bù	140
+冰岩怪	bīng yán guài	140
+冰砌鹅	bīng qì é	140
+冰雪巨龙	bīng xuě jù lóng	140
+冰雪龙	bīng xuě lóng	140
+冰鬼护	bīng guǐ hù	140
+冷水猴	lěng shuǐ hóu	140
+冷水猿	lěng shuǐ yuán	140
+冻原熊	dòng yuán xióng	140
+冻脊龙	dòng jǐ lóng	140
+凉脊龙	liáng jǐ lóng	140
+几何雪花	jǐ hé xuě huā	140
+凯罗斯	kǎi luó sī	140
+列阵兵	liè zhèn bīng	140
+利欧路	lì ōu lù	140
+利牙鱼	lì yá yú	140
+刺尾虫	cì wěi chóng	140
+刺梭鱼	cì suō yú	140
+刺球仙人掌	cì qiú xiān rén zhǎng	140
+刺甲贝	cì jiǎ bèi	140
+刺龙王	cì lóng wáng	140
+劈斧螳螂	pī fǔ táng láng	140
+劈斩司令	pī zhǎn sī lìng	140
+力壮鸡	lì zhuàng jī	140
+功夫鼬	gōng fu yòu	140
+勇基拉	yǒng jī lā	140
+勇士雄鹰	yǒng shì xióng yīng	140
+勒克猫	lè kè māo	140
+勾魂眼	gōu hún yǎn	140
+化石盔	huà shí kuī	140
+化石翼龙	huà shí yì lóng	140
+千面避役	qiān miàn bì yì	140
+单卵细胞球	dān luǎn xì bāo qiú	140
+单首龙	dān shǒu lóng	140
+南瓜怪人	nán guā guài rén	140
+南瓜精	nán guā jīng	140
+卡拉卡拉	kǎ lā kǎ lā	140
+卡蒂狗	kǎ dì gǒu	140
+卷卷耳	juǎn juǎn ěr	140
+原盖海龟	yuán gài hǎi guī	140
+原野水母	yuán yě shuǐ mǔ	140
+叉字蝠	chā zì fú	140
+双倍多多冰	shuāng bèi duō duō bīng	140
+双刃丸	shuāng rèn wán	140
+双剑鞘	shuāng jiàn qiào	140
+双卵细胞球	shuāng luǎn xì bāo qiú	140
+双尾怪手	shuāng wěi guài shǒu	140
+双弹瓦斯	shuāng dàn wǎ sī	140
+双斧战龙	shuāng fǔ zhàn lóng	140
+双首暴龙	shuāng shǒu bào lóng	140
+变涩蜥	biàn sè xī	140
+变隐龙	biàn yǐn lóng	140
+口呆花	kǒu dāi huā	140
+古月鸟	gǔ yuè niǎo	140
+古空棘鱼	gǔ kōng jí yú	140
+可可多拉	kě kě duō lā	140
+可多拉	kě duō lā	140
+叶伊布	yè yī bù	140
+吃吼霸	chī hǒu bà	140
+吉利蛋	jí lì dàn	140
+向尾喵	xiàng wěi miāo	140
+向日种子	xiàng rì zhǒng zi	140
+向日花怪	xiàng rì huā guài	140
+君主蛇	jūn zhǔ shé	140
+吞食兽	tūn shí shòu	140
+吼爆弹	hǒu bào dàn	140
+吼鲸王	hǒu jīng wáng	140
+呆呆兽	dāi dāi shòu	140
+呆呆王	dāi dāi wáng	140
+呆壳兽	dāi ké shòu	140
+呆火驼	dāi huǒ tuó	140
+呱呱泡蛙	gū gū pào wā	140
+呱头蛙	guā tóu wā	140
+咕咕鸽	gū gū gē	140
+咕妞妞	gū niū niū	140
+咚咚鼠	dōng dōng shǔ	140
+咩利羊	miē lì yáng	140
+咬咬龟	yǎo yǎo guī	140
+哈克龙	hā kè lóng	140
+哈力栗	hā lì lì	140
+哈约克	hā yuē kè	140
+哎呀球菇	āi yā qiú gū	140
+哥德宝宝	gē dé bǎo bao	140
+哥德小姐	gē dé xiǎo jiě	140
+哥德小童	gē dé xiǎo tóng	140
+哥达鸭	gē dá yā	140
+哭哭面具	kū kū miàn jù	140
+啃果虫	kěn guǒ chóng	140
+啪咚猴	pā dōng hóu	140
+啪嚓海胆	pā chā hǎi dǎn	140
+喇叭啄鸟	lǎ bā zhuó niǎo	140
+喇叭芽	lǎ bā yá	140
+喵头目	miāo tóu mù	140
+喷嚏熊	pēn tì xióng	140
+喷火驼	pēn huǒ tuó	140
+嘎啦嘎啦	gā lā gā lā	140
+嘟嘟利	dū dū lì	140
+噗噗猪	pū pū zhū	140
+噗隆隆	pū lóng lóng	140
+噬沙堡爷	shì shā bǎo yé	140
+四季鹿	sì jì lù	140
+团珠蛛	tuán zhū zhū	140
+图图犬	tú tú quǎn	140
+圆丝蛛	yuán sī zhū	140
+圆法师	yuán fǎ shī	140
+圆蝌蚪	yuán kē dǒu	140
+圆陆鲨	yuán lù shā	140
+圈圈熊	quān quān xióng	140
+土台龟	tǔ tái guī	140
+土居忍士	tǔ jū rěn shì	140
+土狼犬	tǔ láng quǎn	140
+土龙弟弟	tǔ lóng dì di	140
+土龙节节	tǔ lóng jié jié	140
+地幔岩	dì màn yán	140
+坐骑小羊	zuò qí xiǎo yáng	140
+坐骑山羊	zuò qí shān yáng	140
+坚果哑铃	jiān guǒ yǎ líng	140
+坦克臭鼬	tǎn kè chòu yòu	140
+垃垃藻	lā lā zǎo	140
+堵拦熊	dǔ lán xióng	140
+墓仔狗	mù zǎi gǒu	140
+墓扬犬	mù yáng quǎn	140
+墨海马	mò hǎi mǎ	140
+多丽米亚	duō lì mǐ yà	140
+多刺菊石兽	duō cì jú shí shòu	140
+多多冰	duō duō bīng	140
+多边兽2型	duō biān shòu èr xíng	140
+多边兽乙型	duō biān shòu yǐ xíng	140
+多龙奇	duō lóng qí	140
+多龙梅西亚	duō lóng méi xī yà	140
+夜巡灵	yè xún líng	140
+夜盗火蜥	yè dào huǒ xī	140
+大力鳄	dà lì è	140
+大嘴娃	dà zuǐ wá	140
+大嘴蝠	dà zuǐ fú	140
+大嘴雀	dà zuǐ què	140
+大嘴鸥	dà zuǐ ōu	140
+大奶罐	dà nǎi guàn	140
+大宇怪	dà yǔ guài	140
+大尾立	dà wěi lì	140
+大岩蛇	dà yán shé	140
+大朝北鼻	dà cháo běi bí	140
+大比鸟	dà bǐ niǎo	140
+大炭车	dà tàn chē	140
+大狃拉	dà niǔ lā	140
+大狼犬	dà láng quǎn	140
+大王燕	dà wáng yàn	140
+大王铜象	dà wáng tóng xiàng	140
+大电海燕	dà diàn hǎi yàn	140
+大舌舔	dà shé tiǎn	140
+大舌贝	dà shé bèi	140
+大葱鸭	dà cōng yā	140
+大针蜂	dà zhēn fēng	140
+大钢蛇	dà gāng shé	140
+大钳蟹	dà qián xiè	140
+大颚蚁	dà è yǐ	140
+天然雀	tiān rán què	140
+天然鸟	tiān rán niǎo	140
+天秤偶	tiān chèng ǒu	140
+天罩虫	tiān zhào chóng	140
+天蝎王	tiān xiē wáng	140
+太古盔甲	tài gǔ kuī jiǎ	140
+太古羽虫	tài gǔ yǔ chóng	140
+太阳伊布	tài yáng yī bù	140
+太阳岩	tài yáng yán	140
+太阳珊瑚	tài yáng shān hú	140
+头巾混混	tóu jīn hùn hùn	140
+头盖龙	tóu gài lóng	140
+奇诺栗鼠	qí nuò lì shǔ	140
+奇鲁莉安	qí lǔ lì ān	140
+奇麒麟	qí qí lín	140
+奥利瓦	ào lì wǎ	140
+奥利纽	ào lì niǔ	140
+好啦鱿	hǎo la yóu	140
+好坏星	hǎo huài xīng	140
+好胜毛蟹	hào shèng máo xiè	140
+好胜蟹	hào shèng xiè	140
+妖火红狐	yāo huǒ hóng hú	140
+姆克儿	mǔ kè ér	140
+姆克鸟	mǔ kè niǎo	140
+姆克鹰	mǔ kè yīng	140
+始祖大鸟	shǐ zǔ dà niǎo	140
+始祖小鸟	shǐ zǔ xiǎo niǎo	140
+安瓢虫	ān piáo chóng	140
+宝包茧	bǎo bāo jiǎn	140
+宝宝丁	bǎo bao dīng	140
+宝宝暴龙	bǎo bao bào lóng	140
+宝石海星	bǎo shí hǎi xīng	140
+宝贝龙	bǎo bèi lóng	140
+小仙奶	xiǎo xiān nǎi	140
+小卡比兽	xiǎo kǎ bǐ shòu	140
+小嘴蜗	xiǎo zuǐ wō	140
+小小象	xiǎo xiǎo xiàng	140
+小山猪	xiǎo shān zhū	140
+小拉达	xiǎo lā dá	140
+小拳石	xiǎo quán shí	140
+小木灵	xiǎo mù líng	140
+小果然	xiǎo guǒ rán	140
+小海狮	xiǎo hǎi shī	140
+小火焰猴	xiǎo huǒ yàn hóu	140
+小火马	xiǎo huǒ mǎ	140
+小灰怪	xiǎo huī guài	140
+小炭仔	xiǎo tàn zǎi	140
+小狮狮	xiǎo shī shī	140
+小猫怪	xiǎo māo guài	140
+小球飞鱼	xiǎo qiú fēi yú	140
+小碎钻	xiǎo suì zuàn	140
+小磁怪	xiǎo cí guài	140
+小福蛋	xiǎo fú dàn	140
+小笃儿	xiǎo dǔ ér	140
+小箭雀	xiǎo jiàn què	140
+小约克	xiǎo yuē kè	140
+小锯鳄	xiǎo jù è	140
+小锻匠	xiǎo duàn jiàng	140
+小陨星	xiǎo yǔn xīng	140
+尖牙笼	jiān yá lóng	140
+尖牙陆鲨	jiān yá lù shā	140
+尼多兰	ní duō lán	140
+尼多力诺	ní duō lì nuò	140
+尼多后	ní duō hòu	140
+尼多娜	ní duō nà	140
+尼多朗	ní duō lǎng	140
+岩殿居蟹	yán diàn jū xiè	140
+岩狗狗	yán gǒu gou	140
+巧锻匠	qiǎo duàn jiàng	140
+巨炭山	jù tàn shān	140
+巨牙鲨	jù yá shā	140
+巨石丁	jù shí dīng	140
+巨翅飞鱼	jù chì fēi yú	140
+巨蔓藤	jù màn téng	140
+巨钳蟹	jù qián xiè	140
+差不多娃娃	chà bu duō wá wa	140
+巴大蝶	bā dà dié	140
+巴布土拨	bā bù tǔ bō	140
+布土拨	bù tǔ bō	140
+布莉姆温	bù lì mǔ wēn	140
+布里卡隆	bù lǐ kǎ lóng	140
+布鲁皇	bù lǔ huáng	140
+师父鼬	shī fu yòu	140
+帕奇利兹	pà qí lì zī	140
+帝牙海狮	dì yá hǎi shī	140
+帝王拿波	dì wáng ná bō	140
+幕下力士	mù xià lì shì	140
+幸福蛋	xìng fú dàn	140
+幼基拉斯	yòu jī lā sī	140
+幼棉棉	yòu mián mián	140
+幽尾玄鱼	yōu wěi xuán yú	140
+庞岩怪	páng yán guài	140
+引梦貘人	yǐn mèng mò rén	140
+弱丁鱼	ruò dīng yú	140
+强颚鸡母虫	qiáng è jī mǔ chóng	140
+彷徨夜灵	páng huáng yè líng	140
+心蝙蝠	xīn biān fú	140
+心鳞宝	xīn lín bǎo	140
+快拳郎	kuài quán láng	140
+念力土偶	niàn lì tǔ ǒu	140
+怒鹦哥	nù yīng gē	140
+怖思壶	bù sī hú	140
+怖纳噬草	bù nà shì cǎo	140
+怨影娃娃	yuàn yǐng wá wa	140
+怪颚龙	guài è lóng	140
+恰雷姆	qià léi mǔ	140
+惊角鹿	jīng jiǎo lù	140
+懒人獭	lǎn rén tǎ	140
+战槌龙	zhàn chuí lóng	140
+战舞郎	zhàn wǔ láng	140
+戟脊龙	jǐ jǐ lóng	140
+戴鲁比	dài lǔ bǐ	140
+戽斗尖梭	hù dǒu jiān suō	140
+扒手猫	pá shǒu māo	140
+打击鬼	dǎ jī guǐ	140
+托戈德玛尔	tuō gē dé mǎ ěr	140
+投掷猴	tóu zhì hóu	140
+投摔鬼	tóu shuāi guǐ	140
+投羽枭	tóu yǔ xiāo	140
+护城龙	hù chéng lóng	140
+拉鲁拉丝	lā lǔ lā sī	140
+拖拖蚓	tuō tuō yǐn	140
+拳拳蛸	quán quán shāo	140
+拳海参	quán hǎi shēn	140
+捣蛋小妖	dǎo dàn xiǎo yāo	140
+掘地兔	jué dì tù	140
+掘掘兔	jué jué tù	140
+探探鼠	tàn tàn shǔ	140
+提布莉姆	tí bù lì mǔ	140
+搬运小匠	bān yùn xiǎo jiàng	140
+摇篮百合	yáo lán bǎi hé	140
+摔角鹰人	shuāi jiǎo yīng rén	140
+摩托蜥	mó tuō xī	140
+摩鲁蛾	mó lǔ é	140
+操陷蛛	cāo xiàn zhū	140
+敏捷虫	mǐn jié chóng	140
+敲音猴	qiāo yīn hóu	140
+斑斑马	bān bān mǎ	140
+斗笠菇	dǒu lì gū	140
+斧牙龙	fǔ yá lóng	140
+斯魔茶	sī mó chá	140
+无壳海兔	wú ké hǎi tù	140
+无畏小子	wú wèi xiǎo zi	140
+晃晃斑	huàng huàng bān	140
+普隆隆姆	pǔ lóng lóng mǔ	140
+晶光花	jīng guāng huā	140
+晶光芽	jīng guāng yá	140
+暖暖猪	nuǎn nuǎn zhū	140
+暴噬龟	bào shì guī	140
+暴雪王	bào xuě wáng	140
+月亮伊布	yuè liàng yī bù	140
+月月熊	yuè yuè xióng	140
+朝北鼻	cháo běi bí	140
+木守宫	mù shǒu gōng	140
+木棉球	mù mián qiú	140
+未知图腾	wèi zhī tú téng	140
+朽木妖	xiǔ mù yāo	140
+杖尾鳞甲龙	zhàng wěi lín jiǎ lóng	140
+来悲粗茶	lái bēi cū chá	140
+来悲茶	lái bēi chá	140
+来电汪	lái diàn wāng	140
+果然翁	guǒ rán wēng	140
+树才怪	shù cái guài	140
+树枕尾熊	shù zhěn wěi xióng	140
+树林龟	shù lín guī	140
+梦妖魔	mèng yāo mó	140
+梦梦蚀	mèng mèng shí	140
+梦歌仙人掌	mèng gē xiān rén zhǎng	140
+森林蜥蜴	sēn lín xī yì	140
+榛果球	zhēn guǒ qiú	140
+樱花宝	yīng huā bǎo	140
+樱花鱼	yīng huā yú	140
+橡实果	xiàng shí guǒ	140
+正电拍拍	zhèng diàn pāi pāi	140
+步哨鼠	bù shào shǔ	140
+毒刺水母	dú cì shuǐ mǔ	140
+毒粉蛾	dú fěn é	140
+毒蔷薇	dú qiáng wēi	140
+毒藻龙	dú zǎo lóng	140
+毒骷蛙	dú kū wā	140
+比比鸟	bǐ bǐ niǎo	140
+毛头小鹰	máo tóu xiǎo yīng	140
+毛崖蟹	máo yá xiè	140
+毛毛角羊	máo máo jiǎo yáng	140
+毛辫羊	máo biàn yáng	140
+毽子棉	jiàn zǐ mián	140
+毽子花	jiàn zi huā	140
+毽子草	jiàn zi cǎo	140
+水伊布	shuǐ yī bù	140
+水晶灯火灵	shuǐ jīng dēng huǒ líng	140
+水水獭	shuǐ shuǐ tǎ	140
+水跃鱼	shuǐ yuè yú	140
+沙丘娃	shā qiū wá	140
+沙包蛇	shā bāo shé	140
+沙基拉斯	shā jī lā sī	140
+沙河马	shā hé mǎ	140
+沙漠蜻蜓	shā mò qīng tíng	140
+沙螺蟒	shā luó mǎng	140
+沙铃仙人掌	shā líng xiān rén zhǎng	140
+河马兽	hé mǎ shòu	140
+沼跃鱼	zhǎo yuè yú	140
+泡沫栗鼠	pào mò lì shǔ	140
+波克基古	bō kè jī gǔ	140
+波克基斯	bō kè jī sī	140
+波克比	bō kè bǐ	140
+波士可多拉	bō shì kě duō lā	140
+波普海豚	bō pǔ hǎi tún	140
+波皇子	bō huáng zǐ	140
+泥偶小人	ní ǒu xiǎo rén	140
+泥偶巨人	ní ǒu jù rén	140
+泥巴鱼	ní ba yú	140
+泥泥鳅	ní ní qiū	140
+泥驴仔	ní lǘ zǎi	140
+泪眼蜥	lèi yǎn xī	140
+泳圈鼬	yǒng quān yòu	140
+派拉斯	pài lā sī	140
+派拉斯特	pài lā sī tè	140
+流氓鳄	liú máng è	140
+浩大鲸	hào dà jīng	140
+浮潜鼬	fú qián yòu	140
+海兔兽	hǎi tù shòu	140
+海刺龙	hǎi cì lóng	140
+海地鼠	hǎi dì shǔ	140
+海星星	hǎi xīng xīng	140
+海豚侠	hǎi tún xiá	140
+海豹球	hǎi bào qiú	140
+海魔狮	hǎi mó shī	140
+涂标客	tú biāo kè	140
+涌跃鸭	yǒng yuè yā	140
+混混鳄	hùn hùn è	140
+溜溜糖球	liū liū táng qiú	140
+溶食兽	róng shí shòu	140
+滋汁鼹	zī zhī yǎn	140
+滑滑小子	huá huá xiǎo zi	140
+滚滚蝙蝠	gǔn gǔn biān fú	140
+滴蛛霸	dī zhū bà	140
+火伊布	huǒ yī bù	140
+火岩鼠	huǒ yán shǔ	140
+火斑喵	huǒ bān miāo	140
+火暴兽	huǒ bào shòu	140
+火暴猴	huǒ bào hóu	140
+火炎狮	huǒ yán shī	140
+火球鼠	huǒ qiú shǔ	140
+火箭雀	huǒ jiàn què	140
+火红不倒翁	huǒ hóng bù dǎo wēng	140
+灯火幽灵	dēng huǒ yōu líng	140
+灯笼鱼	dēng lóng yú	140
+灯罩夜菇	dēng zhào yè gū	140
+灰尘山	huī chén shān	140
+炎武王	yán wǔ wáng	140
+炎热喵	yán rè miāo	140
+炒炒猪	chǎo chǎo zhū	140
+炙烫鳄	zhì tàng è	140
+炭小侍	tàn xiǎo shì	140
+烈焰猴	liè yàn hóu	140
+烈箭鹰	liè jiàn yīng	140
+烈腿蝗	liè tuǐ huáng	140
+烛光灵	zhú guāng líng	140
+烧火蚣	shāo huǒ gōng	140
+热带龙	rè dài lóng	140
+热辣娃	rè là wá	140
+焚焰蚣	fén yàn gōng	140
+焰后蜥	yàn hòu xī	140
+煤炭龟	méi tàn guī	140
+熊宝宝	xióng bǎo bao	140
+熔岩虫	róng yán chóng	140
+熔岩蜗牛	róng yán wō niú	140
+熔蚁兽	róng yǐ shòu	140
+燃烧虫	rán shāo chóng	140
+爆炸头水牛	bào zhà tóu shuǐ niú	140
+爆焰龟兽	bào yàn guī shòu	140
+爆音怪	bào yīn guài	140
+爆香猴	bào xiāng hóu	140
+爆香猿	bào xiāng yuán	140
+爱吃豚	ài chī tún	140
+爱心鱼	ài xīn yú	140
+爱管侍	ài guǎn shì	140
+狗仔包	gǒu zǎi bāo	140
+狠辣椒	hěn là jiāo	140
+狡小狐	jiǎo xiǎo hú	140
+狡猾天狗	jiǎo huá tiān gǒu	140
+狩猎凤蝶	shòu liè fèng dié	140
+独剑鞘	dú jiàn qiào	140
+独角犀牛	dú jiǎo xī niú	140
+独角虫	dú jiǎo chóng	140
+猎斑鱼	liè bān yú	140
+猛火猴	měng huǒ hóu	140
+猫头夜鹰	māo tóu yè yīng	140
+猫老大	māo lǎo dà	140
+猫鼬少	māo yòu shǎo	140
+猫鼬探长	māo yòu tàn zhǎng	140
+猫鼬斩	māo yòu zhǎn	140
+猾大狐	huá dà hú	140
+獒教父	áo jiào fù	140
+玛力露	mǎ lì lù	140
+玛沙那	mǎ shā nà	140
+玛狃拉	mǎ niǔ lā	140
+玛瑙水母	mǎ nǎo shuǐ mǔ	140
+球球海狮	qiú qiú hǎi shī	140
+甜冷美后	tián lěng měi hòu	140
+甜甜萤	tián tián yíng	140
+甜竹竹	tián zhú zhú	140
+甜舞妮	tián wǔ nī	140
+甲壳茧	jiǎ ké jiǎn	140
+甲壳龙	jiǎ ké lóng	140
+电击兽	diàn jī shòu	140
+电击怪	diàn jī guài	140
+电击魔兽	diàn jī mó shòu	140
+电海燕	diàn hǎi yàn	140
+电灯怪	diàn dēng guài	140
+电电虫	diàn diàn chóng	140
+电肚蛙	diàn dù wā	140
+电萤虫	diàn yíng chóng	140
+电蜘蛛	diàn zhī zhū	140
+电音婴	diàn yīn yīng	140
+电飞鼠	diàn fēi shǔ	140
+白海狮	bái hǎi shī	140
+白蓬蓬	bái péng péng	140
+百合根娃娃	bǎi hé gēn wá wa	140
+百足蜈蚣	bǎi zú wú gōng	140
+皮宝宝	pí bǎo bao	140
+盆才怪	pén cái guài	140
+盐石垒	yán shí lěi	140
+盐石宝	yán shí bǎo	140
+盐石巨灵	yán shí jù líng	140
+盔甲鸟	kuī jiǎ niǎo	140
+盖盖虫	gài gài chóng	140
+直冲熊	zhí chōng xióng	140
+盾甲茧	dùn jiǎ jiǎn	140
+盾甲龙	dùn jiǎ lóng	140
+睡睡菇	shuì shuì gū	140
+石丸子	shí wán zi	140
+石居蟹	shí jū xiè	140
+破破舵轮	pò pò duò lún	140
+破破袋	pò pò dài	140
+磨牙彩皮鱼	mó yá cǎi pí yú	140
+秃鹰丫头	tū yīng yā tou	140
+秃鹰娜	tū yīng nà	140
+种子铁球	zhǒng zi tiě qiú	140
+稚山雀	zhì shān què	140
+穿山王	chuān shān wáng	140
+穿山鼠	chuān shān shǔ	140
+穿着熊	chuān zhuó xióng	140
+章鱼桶	zhāng yú tǒng	140
+童偶熊	tóng ǒu xióng	140
+米立龙	mǐ lì lóng	140
+粉蝶虫	fěn dié chóng	140
+粉蝶蛹	fěn dié yǒng	140
+粉香香	fěn xiāng xiāng	140
+索侦虫	suǒ zhēn chóng	140
+索罗亚	suǒ luó yà	140
+索财灵	suǒ cái líng	140
+红莲铠骑	hóng lián kǎi qí	140
+纳噬草	nà shì cǎo	140
+绅士蛾	shēn shì é	140
+结草贵妇	jié cǎo guì fù	140
+绵绵泡芙	mián mián pào fú	140
+绿毛虫	lǜ máo chóng	140
+缠红鹤	chán hóng hè	140
+罗丝雷朵	luó sī léi duǒ	140
+老翁龙	lǎo wēng lóng	140
+聒噪鸟	guō zào niǎo	140
+肋骨海龟	lèi gǔ hǎi guī	140
+胆小虫	dǎn xiǎo chóng	140
+胖甜妮	pàng tián nī	140
+胖胖哈力	pàng pàng hā lì	140
+脱壳忍者	tuō ké rěn zhě	140
+腾蹴小将	téng cù xiǎo jiàng	140
+自爆磁怪	zì bào cí guài	140
+臭臭花	chòu chòu huā	140
+臭鼬噗	chòu yòu pū	140
+舞天鹅	wǔ tiān é	140
+艾路雷朵	ài lù léi duǒ	140
+芭瓢虫	bā piáo chóng	140
+花叶蒂	huā yè dì	140
+花岩怪	huā yán guài	140
+花椰猴	huā yē hóu	140
+花椰猿	huā yē yuán	140
+花洁夫人	huā jié fū rén	140
+花漾海狮	huā yàng hǎi shī	140
+花疗环环	huā liáo huán huán	140
+花舞鸟	huā wǔ niǎo	140
+花蓓蓓	huā bèi bèi	140
+芳香精	fāng xiāng jīng	140
+苍炎刃鬼	cāng yán rèn guǐ	140
+苹裹龙	píng guǒ lóng	140
+茸茸羊	róng róng yáng	140
+草苗龟	cǎo miáo guī	140
+荧光鱼	yíng guāng yú	140
+莫鲁贝可	mò lǔ bèi kě	140
+莲叶童子	lián yè tóng zǐ	140
+莲帽小童	lián mào xiǎo tóng	140
+菊石兽	jú shí shòu	140
+菊草叶	jú cǎo yè	140
+萌芽鹿	méng yá lù	140
+落雷兽	luò léi shòu	140
+葱游兵	cōng yóu bīng	140
+蒂蕾喵	dì lěi miāo	140
+蓝蟾蜍	lán chán chú	140
+蔓藤怪	màn téng guài	140
+藏饱栗鼠	cáng bǎo lì shǔ	140
+藤藤蛇	téng téng shé	140
+蘑蘑菇	mó mó gu	140
+虫宝包	chóng bǎo bāo	140
+虫滚泥	chóng gǔn ní	140
+虫甲圣	chóng jiǎ shèng	140
+虫电宝	chóng diàn bǎo	140
+蚊香君	wén xiāng jūn	140
+蚊香泳士	wén xiāng yǒng shì	140
+蚊香蛙皇	wén xiāng wā huáng	140
+蚊香蝌蚪	wén xiāng kē dǒu	140
+蜂女王	fēng nǚ wáng	140
+蜈蚣王	wú gōng wáng	140
+蜜集大蛇	mì jí dà shé	140
+蜻蜻蜓	qīng qīng tíng	140
+蝶结萌虻	dié jié méng méng	140
+螺钉地鼠	luó dīng dì shǔ	140
+蟾蜍王	chán chú wáng	140
+裙儿小姐	qún ér xiǎo jiě	140
+裹蜜虫	guǒ mì chóng	140
+西狮海壬	xī shī hǎi rén	140
+角金鱼	jiǎo jīn yú	140
+触手百合	chù shǒu bǎi hé	140
+诅咒娃娃	zǔ zhòu wá wa	140
+诈唬魔	zhà hǔ mó	140
+诡角鹿	guǐ jiǎo lù	140
+请假王	qǐng jià wáng	140
+豆蟋蟀	dòu xī shuài	140
+豆豆鸽	dòu dòu gē	140
+象征鸟	xiàng zhēng niǎo	140
+象牙猪	xiàng yá zhū	140
+负电拍拍	fù diàn pāi pāi	140
+败露球菇	bài lù qiú gū	140
+贪心栗鼠	tān xīn lì shǔ	140
+赤面龙	chì miàn lóng	140
+赫拉克罗斯	hè lā kè luó sī	140
+走路草	zǒu lù cǎo	140
+超坏星	chāo huài xīng	140
+超甲狂犀	chāo jiǎ kuáng xī	140
+超能妙喵	chāo néng miào miāo	140
+超能艳鸵	chāo néng yàn tuó	140
+超音波幼虫	chāo yīn bō yòu chóng	140
+跳跳猪	tiào tiào zhū	140
+踏冰人偶	tà bīng rén ǒu	140
+车轮球	chē lún qiú	140
+轻身鳕	qīng shēn xuě	140
+达摩狒狒	dá mó fèi fèi	140
+过动猿	guò dòng yuán	140
+远古巨蜓	yuǎn gǔ jù tíng	140
+迭失板	dié shī bǎn	140
+迭失棺	dié shī guān	140
+迷你冰	mí nǐ bīng	140
+迷你芙	mí nǐ fú	140
+迷你龙	mí nǐ lóng	140
+迷唇姐	mí chún jiě	140
+迷唇娃	mí chún wá	140
+迷布莉姆	mí bù lì mǔ	140
+逐电犬	zhú diàn quǎn	140
+重泥挽马	zhòng ní wǎn mǎ	140
+野蛮鲈鱼	yě mán lú yú	140
+金属怪	jīn shǔ guài	140
+金鱼王	jīn yú wáng	140
+钢炮臂虾	gāng pào bì xiā	140
+钥圈儿	yào quān er	140
+钳尾蝎	qián wěi xiē	140
+钻角犀兽	zuàn jiǎo xī shòu	140
+铁哑铃	tiě yǎ líng	140
+铁壳蛹	tiě ké yǒng	140
+铁掌力士	tiě zhǎng lì shì	140
+铁炮鱼	tiě pào yú	140
+铁臂枪虾	tiě bì qiāng xiā	140
+铁螯龙虾	tiě áo lóng xiā	140
+铁面忍者	tiě miàn rěn zhě	140
+铁骨土人	tiě gǔ tǔ rén	140
+铃铛响	líng dang xiǎng	140
+铜镜怪	tóng jìng guài	140
+铝钢桥龙	lǚ gāng qiáo lóng	140
+铳嘴大鸟	chòng zuǐ dà niǎo	140
+锹农炮虫	qiāo nóng pào chóng	140
+镰刀盔	lián dāo kuī	140
+长尾怪手	cháng wěi guài shǒu	140
+长尾火狐	cháng wěi huǒ hú	140
+长毛巨魔	cháng máo jù mó	140
+长毛猪	cháng máo zhū	140
+长翅鸥	cháng chì ōu	140
+长耳兔	cháng ěr tù	140
+长鼻叶	cháng bí yè	140
+阿利多斯	ā lì duō sī	140
+阿勃梭鲁	ā bó suō lǔ	140
+阿柏怪	ā bǎi guài	140
+阿柏蛇	ā bǎi shé	140
+陆地水母	lù dì shuǐ mǔ	140
+隆隆岩	lóng lóng yán	140
+隆隆石	lóng lóng shí	140
+随风球	suí fēng qiú	140
+雨翅蛾	yǔ chì é	140
+雪吞虫	xuě tūn chóng	140
+雪妖女	xuě yāo nǚ	140
+雪童子	xuě tóng zǐ	140
+雪笠怪	xuě lì guài	140
+雪绒蛾	xuě róng é	140
+雷伊布	léi yī bù	140
+雷电兽	léi diàn shòu	140
+雷电斑马	léi diàn bān mǎ	140
+雷鸟海兽	léi niǎo hǎi shòu	140
+雷鸟龙	léi niǎo lóng	140
+霓虹鱼	ní hóng yú	140
+霜奶仙	shuāng nǎi xiān	140
+露力丽	lù lì lì	140
+霸道熊猫	bà dào xióng māo	140
+霹雳电球	pī lì diàn qiú	140
+青绵鸟	qīng mián niǎo	140
+青藤蛇	qīng téng shé	140
+青铜钟	qīng tóng zhōng	140
+音波龙	yīn bō lóng	140
+顽皮熊猫	wán pí xióng māo	140
+顽皮雷弹	wán pí léi dàn	140
+风妖精	fēng yāo jīng	140
+风速狗	fēng sù gǒu	140
+风铃铃	fēng líng líng	140
+飘浮泡泡	piāo fú pào pào	140
+飘飘球	piāo piāo qiú	140
+飘飘雏	piāo piāo chú	140
+飘香豚	piāo xiāng tún	140
+飞天螳螂	fēi tiān táng láng	140
+飞腿郎	fēi tuǐ láng	140
+食梦梦	shí mèng mèng	140
+饭匙蛇	fàn shi shé	140
+驹刀小兵	jū dāo xiǎo bīng	140
+骑士蜗牛	qí shì wō niú	140
+高傲雉鸡	gāo ào zhì jī	140
+鬃岩狼人	zōng yán láng rén	140
+鬼斯通	guǐ sī tōng	140
+魅力喵	mèi lì miāo	140
+魔墙人偶	mó qiáng rén ǒu	140
+魔尼尼	mó ní ní	140
+魔灵珊瑚	mó líng shān hú	140
+鲤鱼王	lǐ yú wáng	140
+鲶鱼王	nián yú wáng	140
+鳃鱼海兽	sāi yú hǎi shòu	140
+鳞甲龙	lín jiǎ lóng	140
+鸭嘴宝宝	yā zuǐ bǎo bao	140
+鸭嘴火兽	yā zuǐ huǒ shòu	140
+鸭嘴炎兽	yā zuǐ yán shòu	140
+鸭宝宝	yā bǎo bao	140
+麒麟奇	qí lín qí	140
+麻花犬	má huā quǎn	140
+麻麻小鱼	má má xiǎo yú	140
+麻麻鳗	má má mán	140
+麻麻鳗鱼王	má má mán yú wáng	140
+黏美儿	nián měi ér	140
+黏黏宝	nián nián bǎo	140
+黑夜魔灵	hēi yè mó líng	140
+黑暗鸦	hēi àn yā	140
+黑眼鳄	hēi yǎn è	140
+黑鲁加	hēi lǔ jiā	140
+齿轮儿	chǐ lún ér	140
+齿轮怪	chǐ lún guài	140
+龙头地鼠	lóng tóu dì shǔ	140
+龙王蝎	lóng wáng xiē	140
+龙虾小兵	lóng xiā xiǎo bīng	140
+龟脚脚	guī jiǎo jiǎo	140
+龟足巨铠	guī zú jù kǎi	140
+裂空座	liè kōng zuò	120
+嗡蝠	wēng fú	110
+土王	tǔ wáng	110
+妙喵	miào miāo	110
+布拨	bù bō	110
+滴蛛	dī zhū	110
+狃拉	niǔ lā	110
+臭泥	chòu ní	110
+蓝鳄	lán è	110
+蓝鸦	lán yā	110
+走鲸	zǒu jīng	110
+酷豹	kù bào	110
+铜象	tóng xiàng	110
+千针鱼	qiān zhēn yú	45
+含羞苞	hán xiū bāo	45
+吼吼鲸	hǒu hǒu jīng	45
+大剑鬼	dà jiàn guǐ	45
+大尾狸	dà wěi lí	45
+大牙狸	dà yá lí	45
+大竺葵	dà zhú kuí	45
+大食花	dà shí huā	45
+尼多王	ní duō wáng	45
+彩粉蝶	cǎi fěn dié	45
+智挥猩	zhì huī xīng	45
+椰蛋树	yē dàn shù	45
+樱花儿	yīng huā er	45
+毕力吉翁	bì lì jí wēng	45
+火狐狸	huǒ hú li	45
+火稚鸡	huǒ zhì jī	45
+炎兔儿	yán tù er	45
+烈焰马	liè yàn mǎ	45
+玛力露丽	mǎ lì lù lì	45
+玛机雅娜	mǎ jī yǎ nà	45
+珍珠贝	zhēn zhū bèi	45
+瓦斯弹	wǎ sī dàn	45
+皮可西	pí kě xī	45
+结草儿	jié cǎo ér	45
+美丽花	měi lì huā	45
+肯泰罗	kěn tài luó	45
+胖可丁	pàng kě dīng	45
+臭臭泥	chòu chòu ní	45
+虚吾伊德	xū wú yī dé	45
+蛇纹熊	shé wén xióng	45
+超音蝠	chāo yīn fú	45
+铁甲蛹	tiě jiǎ yǒng	45
+铝钢龙	lǚ gāng lóng	45
+长毛狗	cháng máo gǒu	45
+霸王花	bà wáng huā	45
+音箱蟀	yīn xiāng shuài	45
+鳃鱼龙	sāi yú lóng	45
+乌波	wū bō	25
+六尾	liù wěi	25
+冰宝	bīng bǎo	25
+壶壶	hú hú	25
+大舌头	dà shé tou	25
+守护神	shǒu hù shén	25
+尾立	wěi lì	25
+布鲁	bù lǔ	25
+月桂叶	yuè guì yè	25
+月石	yuè shí	25
+梦妖	mèng yāo	25
+沼王	zhǎo wáng	25
+烈雀	liè què	25
+牙牙	yá yá	25
+猴怪	hóu guài	25
+皮丘	pí qiū	25
+胖嘟嘟	pàng dū dū	25
+胡地	hú dì	25
+胡帕	hú pà	25
+萌虻	méng méng	25
+袋兽	dài shòu	25
+谢米	xiè mǐ	25
+豪力	háo lì	25
+轻飘飘	qīng piāo piāo	25
+铁蚁	tiě yǐ	25
+雷丘	léi qiū	25
+顿甲	dùn jiǎ	25
+鬼斯	guǐ sī	25
+齿轮组	chǐ lún zǔ	25
+九尾	jiǔ wěi	15
+凯西	kǎi xī	15
+咕咕	gū gū	15
+嘟嘟	dū dū	15
+地鼠	dì shǔ	15
+天蝎	tiān xiē	15
+怪力	guài lì	15
+拉达	lā dá	15
+毛球	máo qiú	15
+电龙	diàn lóng	15
+皮皮	pí pí	15
+腕力	wàn lì	15
+化身	huà shēn	10
+波波	bō bō	10
+蛋蛋	dàn dàn	10
+
+# 宝可梦形态
+一击流武道熊师	yì jī liú wǔ dào xióng shī	110
+伽勒尔双弹瓦斯	jiā lè ěr shuāng dàn wǎ sī	110
+伽勒尔呆呆兽	jiā lè ěr dāi dāi shòu	110
+伽勒尔呆呆王	jiā lè ěr dāi dāi wáng	110
+伽勒尔呆壳兽	jiā lè ěr dāi ké shòu	110
+伽勒尔哭哭面具	jiā lè ěr kū kū miàn jù	110
+伽勒尔喵喵	jiā lè ěr miāo miāo	110
+伽勒尔大葱鸭	jiā lè ěr dà cōng yā	110
+伽勒尔太阳珊瑚	jiā lè ěr tài yáng shān hú	110
+伽勒尔小火马	jiā lè ěr xiǎo huǒ mǎ	110
+伽勒尔急冻鸟	jiā lè ěr jí dòng niǎo	110
+伽勒尔泥巴鱼	jiā lè ěr ní ba yú	110
+伽勒尔火焰鸟	jiā lè ěr huǒ yàn niǎo	110
+伽勒尔火红不倒翁	jiā lè ěr huǒ hóng bù dǎo wēng	110
+伽勒尔烈焰马	jiā lè ěr liè yàn mǎ	110
+伽勒尔直冲熊	jiā lè ěr zhí chōng xióng	110
+伽勒尔蛇纹熊	jiā lè ěr shé wén xióng	110
+伽勒尔达摩狒狒	jiā lè ěr dá mó fèi fèi	110
+伽勒尔闪电鸟	jiā lè ěr shǎn diàn niǎo	110
+伽勒尔魔墙人偶	jiā lè ěr mó qiáng rén ǒu	110
+切割洛托姆	qiē gē luò tuō mǔ	110
+加热洛托姆	jiā rè luò tuō mǔ	110
+原始固拉多	yuán shǐ gù lā duō	110
+原始盖欧卡	yuán shǐ gài ōu kǎ	110
+小智版甲贺忍蛙	xiǎo zhì bǎn jiǎ hè rěn wā	110
+帕底亚乌波	pà dǐ yà wū bō	110
+帕底亚肯泰罗	pà dǐ yà kěn tài luó	110
+拂晓之翼	fú xiǎo zhī yì	110
+旋转洛托姆	xuán zhuǎn luò tuō mǔ	110
+无极巨化无极汰那	wú jí jù huà wú jí tài nà	110
+暗黑酋雷姆	àn hēi qiú léi mǔ	110
+水井面具	shuǐ jǐng miàn jù	110
+洗翠冰岩怪	xǐ cuì bīng yán guài	110
+洗翠勇士雄鹰	xǐ cuì yǒng shì xióng yīng	110
+洗翠千针鱼	xǐ cuì qiān zhēn yú	110
+洗翠卡蒂狗	xǐ cuì kǎ dì gǒu	110
+洗翠大剑鬼	xǐ cuì dà jiàn guǐ	110
+洗翠火暴兽	xǐ cuì huǒ bào shòu	110
+洗翠狃拉	xǐ cuì niǔ lā	110
+洗翠狙射树枭	xǐ cuì jū shè shù xiāo	110
+洗翠索罗亚	xǐ cuì suǒ luó yà	110
+洗翠索罗亚克	xǐ cuì suǒ luó yà kè	110
+洗翠裙儿小姐	xǐ cuì qún ér xiǎo jiě	110
+洗翠霹雳电球	xǐ cuì pī lì diàn qiú	110
+洗翠顽皮雷弹	xǐ cuì wán pí léi dàn	110
+洗翠风速狗	xǐ cuì fēng sù gǒu	110
+洗翠黏美儿	xǐ cuì nián měi ér	110
+洗翠黏美龙	xǐ cuì nián měi lóng	110
+清洗洛托姆	qīng xǐ luò tuō mǔ	110
+火灶面具	huǒ zào miàn jù	110
+焰白酋雷姆	yàn bái qiú léi mǔ	110
+白马蕾冠王	bái mǎ lěi guān wáng	110
+础石面具	chǔ shí miàn jù	110
+碧草面具	bì cǎo miàn jù	110
+究极奈克洛兹玛	jiū jí nài kè luò zī mǎ	110
+结冰洛托姆	jié bīng luò tuō mǔ	110
+羁绊变身	jī bàn biàn shēn	110
+胡帕解放	hú pà jiě fàng	110
+苍响剑之王	cāng xiǎng jiàn zhī wáng	110
+藏玛然特盾之王	zàng mǎ rán tè dùn zhī wáng	110
+赫月月月熊	hè yuè yuè yuè xióng	110
+超极巨化丰蜜龙	chāo jí jù huà fēng mì lóng	110
+超极巨化以欧路普	chāo jí jù huà yǐ ōu lù pǔ	110
+超极巨化伊布	chāo jí jù huà yī bù	110
+超极巨化千面避役	chāo jí jù huà qiān miàn bì yì	110
+超极巨化卡比兽	chāo jí jù huà kǎ bǐ shòu	110
+超极巨化喵喵	chāo jí jù huà miāo miāo	110
+超极巨化喷火龙	chāo jí jù huà pēn huǒ lóng	110
+超极巨化大王铜象	chāo jí jù huà dà wáng tóng xiàng	110
+超极巨化妙蛙花	chāo jí jù huà miào wā huā	110
+超极巨化巨炭山	chāo jí jù huà jù tàn shān	110
+超极巨化巨钳蟹	chāo jí jù huà jù qián xiè	110
+超极巨化巴大蝶	chāo jí jù huà bā dà dié	110
+超极巨化布莉姆温	chāo jí jù huà bù lì mǔ wēn	110
+超极巨化怪力	chāo jí jù huà guài lì	110
+超极巨化拉普拉斯	chāo jí jù huà lā pǔ lā sī	110
+超极巨化暴噬龟	chāo jí jù huà bào shì guī	110
+超极巨化武道熊师	chāo jí jù huà wǔ dào xióng shī	110
+超极巨化水箭龟	chāo jí jù huà shuǐ jiàn guī	110
+超极巨化沙螺蟒	chāo jí jù huà shā luó mǎng	110
+超极巨化灰尘山	chāo jí jù huà huī chén shān	110
+超极巨化焚焰蚣	chāo jí jù huà fén yàn gōng	110
+超极巨化皮卡丘	chāo jí jù huà pí kǎ qiū	110
+超极巨化美录梅塔	chāo jí jù huà měi lù méi tǎ	110
+超极巨化耿鬼	chāo jí jù huà gěng guǐ	110
+超极巨化苹裹龙	chāo jí jù huà píng guǒ lóng	110
+超极巨化轰擂金刚猩	chāo jí jù huà hōng léi jīn gāng xīng	110
+超极巨化钢铠鸦	chāo jí jù huà gāng kǎi yā	110
+超极巨化铝钢龙	chāo jí jù huà lǚ gāng lóng	110
+超极巨化长毛巨魔	chāo jí jù huà cháng máo jù mó	110
+超极巨化闪焰王牌	chāo jí jù huà shǎn yàn wáng pái	110
+超极巨化霜奶仙	chāo jí jù huà shuāng nǎi xiān	110
+超极巨化颤弦蝾螈	chāo jí jù huà chàn xián róng yuán	110
+超级七夕青鸟	chāo jí qī xī qīng niǎo	110
+超级乌贼王	chāo jí wū zéi wáng	110
+超级具甲武者	chāo jí jù jiǎ wǔ zhě	110
+超级冰鬼护	chāo jí bīng guǐ hù	110
+超级凯罗斯	chāo jí kǎi luó sī	110
+超级列阵兵	chāo jí liè zhèn bīng	110
+超级勾魂眼	chāo jí gōu hún yǎn	110
+超级化石翼龙	chāo jí huà shí yì lóng	110
+超级呆壳兽	chāo jí dāi ké shòu	110
+超级喷火驼	chāo jí pēn huǒ tuó	110
+超级喷火龙	chāo jí pēn huǒ lóng	110
+超级喷火龙X	chāo jí pēn huǒ lóng x	110
+超级喷火龙Y	chāo jí pēn huǒ lóng y	110
+超级基格尔德	chāo jí jī gé ěr dé	110
+超级大力鳄	chāo jí dà lì è	110
+超级大嘴娃	chāo jí dà zuǐ wá	110
+超级大比鸟	chāo jí dà bǐ niǎo	110
+超级大竺葵	chāo jí dà zhú kuí	110
+超级大针蜂	chāo jí dà zhēn fēng	110
+超级大钢蛇	chāo jí dà gāng shé	110
+超级大食花	chāo jí dà shí huā	110
+超级头巾混混	chāo jí tóu jīn hùn hùn	110
+超级好胜毛蟹	chāo jí hào shèng máo xiè	110
+超级妖火红狐	chāo jí yāo huǒ hóng hú	110
+超级妙蛙花	chāo jí miào wā huā	110
+超级姆克鹰	chāo jí mǔ kè yīng	110
+超级宝石海星	chāo jí bǎo shí hǎi xīng	110
+超级巨沼怪	chāo jí jù zhǎo guài	110
+超级巨牙鲨	chāo jí jù yá shā	110
+超级巨金怪	chāo jí jù jīn guài	110
+超级巨钳螳螂	chāo jí jù qián táng láng	110
+超级差不多娃娃	chāo jí chà bu duō wá wa	110
+超级布里卡隆	chāo jí bù lǐ kǎ lóng	110
+超级席多蓝恩	chāo jí xí duō lán ēn	110
+超级快龙	chāo jí kuài lóng	110
+超级恰雷姆	chāo jí qià léi mǔ	110
+超级戟脊龙	chāo jí jǐ jǐ lóng	110
+超级拉帝亚斯	chāo jí lā dì yà sī	110
+超级拉帝欧斯	chāo jí lā dì ōu sī	110
+超级捷拉奥拉	chāo jí jié lā ào lā	110
+超级摔角鹰人	chāo jí shuāi jiǎo yīng rén	110
+超级晶光花	chāo jí jīng guāng huā	110
+超级暴雪王	chāo jí bào xuě wáng	110
+超级暴飞龙	chāo jí bào fēi lóng	110
+超级暴鲤龙	chāo jí bào lǐ lóng	110
+超级毒藻龙	chāo jí dú zǎo lóng	110
+超级水晶灯火灵	chāo jí shuǐ jīng dēng huǒ líng	110
+超级水箭龟	chāo jí shuǐ jiàn guī	110
+超级沙奈朵	chāo jí shā nài duǒ	110
+超级波士可多拉	chāo jí bō shì kě duō lā	110
+超级泥偶巨人	chāo jí ní ǒu jù rén	110
+超级火炎狮	chāo jí huǒ yán shī	110
+超级火焰鸡	chāo jí huǒ yàn jī	110
+超级炎武王	chāo jí yán wǔ wáng	110
+超级烈咬陆鲨	chāo jí liè yǎo lù shā	110
+超级烈空坐	chāo jí liè kōng zuò	110
+超级狠辣椒	chāo jí hěn là jiāo	110
+超级玛机雅娜	chāo jí mǎ jī yǎ nà	110
+超级班基拉斯	chāo jí bān jī lā sī	110
+超级甲贺忍蛙	chāo jí jiǎ hè rěn wā	110
+超级电龙	chāo jí diàn lóng	110
+超级皮可西	chāo jí pí kě xī	110
+超级盔甲鸟	chāo jí kuī jiǎ niǎo	110
+超级米立龙	chāo jí mǐ lì lóng	110
+超级老翁龙	chāo jí lǎo wēng lóng	110
+超级耿鬼	chāo jí gěng guǐ	110
+超级胡地	chāo jí hú dì	110
+超级艾路雷朵	chāo jí ài lù léi duǒ	110
+超级花叶蒂	chāo jí huā yè dì	110
+超级蒂安希	chāo jí dì ān xī	110
+超级蜈蚣王	chāo jí wú gōng wáng	110
+超级蜥蜴王	chāo jí xī yì wáng	110
+超级袋兽	chāo jí dài shòu	110
+超级诅咒娃娃	chāo jí zǔ zhòu wá wa	110
+超级赫拉克罗斯	chāo jí hè lā kè luó sī	110
+超级超梦	chāo jí chāo mèng	110
+超级超梦X	chāo jí chāo mèng x	110
+超级超梦Y	chāo jí chāo mèng y	110
+超级超能妙喵	chāo jí chāo néng miào miāo	110
+超级路卡利欧	chāo jí lù kǎ lì ōu	110
+超级达克莱伊	chāo jí dá kè lái yī	110
+超级长耳兔	chāo jí cháng ěr tù	110
+超级阿勃梭鲁	chāo jí ā bó suō lǔ	110
+超级雪妖女	chāo jí xuě yāo nǚ	110
+超级雷丘	chāo jí léi qiū	110
+超级雷电兽	chāo jí léi diàn shòu	110
+超级风铃铃	chāo jí fēng líng líng	110
+超级麻麻鳗鱼王	chāo jí má má mán yú wáng	110
+超级黑鲁加	chāo jí hēi lǔ jiā	110
+超级龙头地鼠	chāo jí lóng tóu dì shǔ	110
+超级龟足巨铠	chāo jí guī zú jù kǎi	110
+连击流武道熊师	lián jī liú wǔ dào xióng shī	110
+阿罗拉三地鼠	ā luó lā sān dì shǔ	110
+阿罗拉九尾	ā luó lā jiǔ wěi	110
+阿罗拉六尾	ā luó lā liù wěi	110
+阿罗拉喵喵	ā luó lā miāo miāo	110
+阿罗拉嘎啦嘎啦	ā luó lā gā lā gā lā	110
+阿罗拉地鼠	ā luó lā dì shǔ	110
+阿罗拉小拉达	ā luó lā xiǎo lā dá	110
+阿罗拉小拳石	ā luó lā xiǎo quán shí	110
+阿罗拉拉达	ā luó lā lā dá	110
+阿罗拉椰蛋树	ā luó lā yē dàn shù	110
+阿罗拉猫老大	ā luó lā māo lǎo dà	110
+阿罗拉穿山王	ā luó lā chuān shān wáng	110
+阿罗拉穿山鼠	ā luó lā chuān shān shǔ	110
+阿罗拉臭泥	ā luó lā chòu ní	110
+阿罗拉臭臭泥	ā luó lā chòu chòu ní	110
+阿罗拉隆隆岩	ā luó lā lóng lóng yán	110
+阿罗拉隆隆石	ā luó lā lóng lóng shí	110
+阿罗拉雷丘	ā luó lā léi qiū	110
+黄昏之鬃	huáng hūn zhī zōng	110
+黑马蕾冠王	hēi mǎ lěi guān wáng	110
+
+# 招式
+十万伏特	shí wàn fú tè	200
+Z招式	z zhāo shì	190
+戏法空间	xì fǎ kōng jiān	190
+流星群	liú xīng qún	190
+冰冻光束	bīng dòng guāng shù	180
+太晶爆发	tài jīng bào fā	180
+巨兽斩	jù shòu zhǎn	180
+恶之波动	è zhī bō dòng	180
+暗影球	àn yǐng qiú	180
+月亮之力	yuè liàng zhī lì	180
+近身战	jìn shēn zhàn	180
+龙星群	lóng xīng qún	180
+DD金勾臂	dd jīn gōu bì	125
+七星夺魂腿	qī xīng duó hún tuǐ	125
+万圣夜	wàn shèng yè	125
+三旋击	sān xuán jī	125
+三连箭	sān lián jiàn	125
+三连踢	sān lián tī	125
+三连钻	sān lián zuàn	125
+三重攻击	sān chóng gōng jī	125
+下压踢	xià yā tī	125
+下盘踢	xià pán tī	125
+专用招式	zhuān yòng zhāo shì	125
+丛林治疗	cóng lín zhì liáo	125
+临别礼物	lín bié lǐ wù	125
+九彩升华齐聚顶	jiǔ cǎi shēng huá qí jù dǐng	125
+二连击	èr lián jī	125
+二连劈	èr lián pī	125
+二连踢	èr lián tī	125
+亚空裂斩	yà kōng liè zhǎn	125
+交错火焰	jiāo cuò huǒ yàn	125
+交错闪电	jiāo cuò shǎn diàn	125
+亮亮风暴	liàng liàng fēng bào	125
+亲密无间大乱揍	qīn mì wú jiàn dà luàn zòu	125
+伏特攻击	fú tè gōng jī	125
+伏特替换	fú tè tì huàn	125
+传递礼物	chuán dì lǐ wù	125
+信号光束	xìn hào guāng shù	125
+修长之角	xiū cháng zhī jiǎo	125
+借力摔	jiè lì shuāi	125
+假跪真撞	jiǎ guì zhēn zhuàng	125
+催眠粉	cuī mián fěn	125
+充电光束	chōng diàn guāng shù	125
+光子喷涌	guāng zǐ pēn yǒng	125
+克命爪	kè mìng zhuǎ	125
+全力无双激烈拳	quán lì wú shuāng jī liè quán	125
+全开猛撞	quán kāi měng zhuàng	125
+冰冰霜冻	bīng bīng shuāng dòng	125
+冰冷视线	bīng lěng shì xiàn	125
+冰冻之风	bīng dòng zhī fēng	125
+冰冻伏特	bīng dòng fú tè	125
+冰冻拳	bīng dòng quán	125
+冰冻牙	bīng dòng yá	125
+冰山风	bīng shān fēng	125
+冰柱坠击	bīng zhù zhuì jī	125
+冲天拳	chōng tiān quán	125
+出奇一击	chū qí yì jī	125
+击掌奇袭	jī zhǎng qí xí	125
+分担痛楚	fēn dān tòng chǔ	125
+制裁光砾	zhì cái guāng lì	125
+刷刷茶炮	shuā shuā chá pào	125
+剧毒暴冲	jù dú bào chōng	125
+剧毒牙	jù dú yá	125
+力量互换	lì liàng hù huàn	125
+力量宝石	lì liàng bǎo shí	125
+力量平分	lì liàng píng fēn	125
+力量戏法	lì liàng xì fǎ	125
+力量转换	lì liàng zhuǎn huàn	125
+加农光炮	jiā nóng guāng pào	125
+加农水炮	jiā nóng shuǐ pào	125
+勇气填充	yǒng qì tián chōng	125
+勇鸟猛攻	yǒng niǎo měng gōng	125
+化为己用	huà wèi jǐ yòng	125
+十万马力	shí wàn mǎ lì	125
+十字剪	shí zì jiǎn	125
+十字劈	shí zì pī	125
+十字毒刃	shí zì dú rèn	125
+千变万花	qiān biàn wàn huā	125
+千波激荡	qiān bō jī dàng	125
+千箭齐发	qiān jiàn qí fā	125
+单纯光束	dān chún guāng shù	125
+原始之力	yuán shǐ zhī lì	125
+双倍奉还	shuāng bèi fèng huán	125
+双光束	shuāng guāng shù	125
+双刃头锤	shuāng rèn tóu chuí	125
+反射壁	fǎn shè bì	125
+变化招式	biàn huà zhāo shì	125
+古老之歌	gǔ lǎo zhī gē	125
+可怕面孔	kě pà miàn kǒng	125
+可爱星星飞天撞	kě ài xīng xīng fēi tiān zhuàng	125
+叶绿爆震	yè lǜ bào zhèn	125
+同步干扰	tóng bù gān rǎo	125
+吸取之吻	xī qǔ zhī wěn	125
+吸取力量	xī qǔ lì liàng	125
+吸取拳	xī qǔ quán	125
+哗哗气场	huā huā qì chǎng	125
+唤醒巴掌	huàn xǐng bā zhang	125
+喷射拳	pēn shè quán	125
+喷射火焰	pēn shè huǒ yàn	125
+回复封锁	huí fù fēng suǒ	125
+回复指令	huí fù zhǐ lìng	125
+回旋踢	huí xuán tī	125
+地球上投	dì qiú shàng tóu	125
+地隆啸天大终结	de lóng xiào tiān dà zhōng jié	125
+坏坏领域	huài huài lǐng yù	125
+垃圾射击	lā jī shè jī	125
+增强拳	zēng qiáng quán	125
+复生祈祷	fù shēng qí dǎo	125
+多属性攻击	duō shǔ xìng gōng jī	125
+大地之力	dà dì zhī lì	125
+大地掌控	dà dì zhǎng kòng	125
+大地波动	dà dì bō dòng	125
+大地神力	dà dì shén lì	125
+大声咆哮	dà shēng páo xiào	125
+大字爆炎	dà zì bào yán	125
+大愤慨	dà fèn kǎi	125
+大蛇瞪眼	dà shé dèng yǎn	125
+大闹一番	dà nào yì fān	125
+天使之吻	tiān shǐ zhī wěn	125
+奇妙空间	qí miào kōng jiān	125
+奇异之光	qí yì zhī guāng	125
+奇异之风	qí yì zhī fēng	125
+奇迹之眼	qí jì zhī yǎn	125
+妖精之锁	yāo jīng zhī suǒ	125
+妖精之风	yāo jīng zhī fēng	125
+子弹拳	zǐ dàn quán	125
+宇宙力量	yǔ zhòu lì liàng	125
+寄生种子	jì shēng zhǒng zǐ	125
+尖刺加农炮	jiān cì jiā nóng pào	125
+尖刺臂	jiān cì bì	125
+尖刺防守	jiān cì fáng shǒu	125
+尖石攻击	jiān shí gōng jī	125
+居合劈	jū hé pī	125
+屏障猛攻	píng zhàng měng gōng	125
+山岚摔	shān lán shuāi	125
+岩石封锁	yán shí fēng suǒ	125
+岩石打磨	yán shí dǎ mó	125
+岩石炮	yán shí pào	125
+岩石爆击	yán shí bào jī	125
+巨人卫士·阿罗拉	jù rén wèi shì ā luó lā	125
+巨兽弹	jù shòu dàn	125
+巨剑突击	jù jiàn tū jī	125
+巨力锤	jù lì chuí	125
+巨龙威能	jù lóng wēi néng	125
+幸运咒语	xìng yùn zhòu yǔ	125
+幻象光线	huàn xiàng guāng xiàn	125
+广域战力	guǎng yù zhàn lì	125
+广域破坏	guǎng yù pò huài	125
+广域防守	guǎng yù fáng shǒu	125
+异次元洞	yì cì yuán dòng	125
+异次元猛攻	yì cì yuán měng gōng	125
+强刃攻击	qiáng rèn gōng jī	125
+强力钻	qiáng lì zuàn	125
+强力鞭打	qiáng lì biān dǎ	125
+强酸剧毒灭绝雨	qiáng suān jù dú miè jué yǔ	125
+归天之翼	guī tiān zhī yì	125
+归无之光	guī wú zhī guāng	125
+彗星拳	huì xīng quán	125
+影子偷袭	yǐng zi tōu xí	125
+影子分身	yǐng zi fēn shēn	125
+心之眼	xīn zhī yǎn	125
+心灵互换	xīn líng hù huàn	125
+快手还击	kuài shǒu huán jī	125
+快速折返	kuài sù zhé fǎn	125
+快速防守	kuài sù fáng shǒu	125
+急速折返	jí sù zhé fǎn	125
+怪异电波	guài yì diàn bō	125
+恶意追击	è yì zhuī jī	125
+恶魔之吻	è mó zhī wěn	125
+悔念剑	huǐ niàn jiàn	125
+您先请	nín xiān qǐng	125
+惊爆大头	jīng bào dà tóu	125
+意念头锤	yì niàn tou chuí	125
+意念移物	yì niàn yí wù	125
+愤怒之拳	fèn nù zhī quán	125
+愤怒粉	fèn nù fěn	125
+愤怒门牙	fèn nù mén yá	125
+戏法防守	xì fǎ fáng shǒu	125
+打草结	dǎ cǎo jié	125
+扫尾拍打	sǎo wěi pāi dǎ	125
+找伙伴	zhǎo huǒ bàn	125
+折弯汤匙	zhé wān tāng chí	125
+抛下狠话	pāo xià hěn huà	125
+抛物面充电	pāo wù miàn chōng diàn	125
+捕兽夹	bǔ shòu jiā	125
+掀榻榻米	xiān tà tà mǐ	125
+摇晃舞	yáo huàng wǔ	125
+撕裂爪	sī liè zhuǎ	125
+攻击指令	gōng jī zhǐ lìng	125
+断崖之剑	duàn yá zhī jiàn	125
+新月祈祷	xīn yuè qí dǎo	125
+新月舞	xīn yuè wǔ	125
+旋风刀	xuán fēng dāo	125
+无尽暗夜之诱惑	wú jìn àn yè zhī yòu huò	125
+无极光束	wú jí guāng shù	125
+日光刃	rì guāng rèn	125
+日光回旋下苍穹	rì guāng huí xuán xià cāng qióng	125
+日光束	rì guāng shù	125
+时光咆哮	shí guāng páo xiào	125
+晶光星群	jīng guāng xīng qún	125
+晶光转转	jīng guāng zhuǎn zhuǎn	125
+暗冥强击	àn míng qiáng jī	125
+暗影之光	àn yǐng zhī guāng	125
+暗影之骨	àn yǐng zhī gǔ	125
+暗影偷盗	àn yǐng tōu dào	125
+暗影拳	àn yǐng quán	125
+暗影潜袭	àn yǐng qián xí	125
+暗影爪	àn yǐng zhuǎ	125
+暗袭要害	àn xí yào hài	125
+暗黑洞	àn hēi dòng	125
+暗黑爆破	àn hēi bào pò	125
+月华飞溅落灵霄	yuè huá fēi jiàn luò líng xiāo	125
+木枝突刺	mù zhī tū cì	125
+极光幕	jí guāng mù	125
+极光束	jí guāng shù	125
+极寒冷焰	jí hán lěng yàn	125
+极巨大地	jí jù dà de	125
+极巨妖精	jí jù yāo jīng	125
+极巨寒冰	jí jù hán bīng	125
+极巨岩石	jí jù yán shí	125
+极巨幽魂	jí jù yōu hún	125
+极巨恶霸	jí jù è bà	125
+极巨拳斗	jí jù quán dòu	125
+极巨攻击	jí jù gōng jī	125
+极巨水流	jí jù shuǐ liú	125
+极巨火爆	jí jù huǒ bào	125
+极巨炮	jí jù pào	125
+极巨草原	jí jù cǎo yuán	125
+极巨虫蛊	jí jù chóng gǔ	125
+极巨超能	jí jù chāo néng	125
+极巨酸毒	jí jù suān dú	125
+极巨钢铁	jí jù gāng tiě	125
+极巨闪电	jí jù shǎn diàn	125
+极巨防壁	jí jù fáng bì	125
+极巨飞冲	jí jù fēi chōng	125
+极巨龙骑	jí jù lóng qí	125
+极恶飞跃粉碎击	jí è fēi yuè fěn suì jī	125
+极落钳	jí luò qián	125
+极速俯冲轰烈撞	jí sù fǔ chōng hōng liè zhuàng	125
+枯叶风暴	kū yè fēng bào	125
+核心惩罚者	hé xīn chéng fá zhě	125
+根源波动	gēn yuán bō dòng	125
+格斗暴冲	gé dòu bào chōng	125
+棉孢子	mián bāo zǐ	125
+棉花防守	mián huā fáng shǒu	125
+棘藤棒	jí téng bàng	125
+森林咒术	sēn lín zhòu shù	125
+棱角化	léng jiǎo huà	125
+棱镜镭射	léng jìng léi shè	125
+欢乐时光	huān lè shí guāng	125
+毁天灭地巨岩坠	huǐ tiān miè dì jù yán zhuì	125
+毒千针	dú qiān zhēn	125
+毒液冲击	dú yè chōng jī	125
+毒液陷阱	dú yè xiàn jǐng	125
+毒瓦斯	dú wǎ sī	125
+气味侦测	qì wèi zhēn cè	125
+气场之翼	qì chǎng zhī yì	125
+气场轮	qì chǎng lún	125
+气旋攻击	qì xuán gōng jī	125
+气象球	qì xiàng qiú	125
+水之波动	shuǐ zhī bō dòng	125
+水之誓约	shuǐ zhī shì yuē	125
+水波刀	shuǐ bō dāo	125
+水流喷射	shuǐ liú pēn shè	125
+水流尾	shuǐ liú wěi	125
+水流环	shuǐ liú huán	125
+水流裂破	shuǐ liú liè pò	125
+水流连打	shuǐ liú lián dǎ	125
+污泥攻击	wū ní gōng jī	125
+污泥波	wū ní bō	125
+污泥炸弹	wū ní zhà dàn	125
+沥青射击	lì qīng shè jī	125
+治愈之愿	zhì yù zhī yuàn	125
+治愈波动	zhì yù bō dòng	125
+治愈铃声	zhì yù líng shēng	125
+泡影的咏叹调	pào yǐng de yǒng tàn diào	125
+泡沫光线	pào mò guāng xiàn	125
+波动冲	bō dòng chōng	125
+波导弹	bō dǎo dàn	125
+泥巴射击	ní ba shè jī	125
+泥巴炸弹	ní ba zhà dàn	125
+洁净光芒	jié jìng guāng máng	125
+活活气泡	huó huó qì pào	125
+流星光束	liú xīng guāng shù	125
+流星突击	liú xīng tū jī	125
+流星闪冲	liú xīng shǎn chōng	125
+流水旋舞	liú shuǐ xuán wǔ	125
+流沙深渊	liú shā shēn yuān	125
+海神庄严交响乐	hǎi shén zhuāng yán jiāo xiǎng yuè	125
+淘金潮	táo jīn cháo	125
+深渊突刺	shēn yuān tū cì	125
+深渊翻滚	shēn yuān fān gǔn	125
+清除之烟	qīng chú zhī yān	125
+清除浓雾	qīng chú nóng wù	125
+溶解液	róng jiě yè	125
+滔滔冲浪	tāo tāo chōng làng	125
+潜灵奇袭	qián líng qí xí	125
+激狂大地万里冰	jī kuáng dà dì wàn lǐ bīng	125
+火之舞	huǒ zhī wǔ	125
+火之誓约	huǒ zhī shì yuē	125
+火焰守护	huǒ yàn shǒu hù	125
+火焰弹	huǒ yàn dàn	125
+火焰拳	huǒ yàn quán	125
+火焰旋涡	huǒ yàn xuán wō	125
+火焰牙	huǒ yàn yá	125
+火焰球	huǒ yàn qiú	125
+火焰踢	huǒ yàn tī	125
+火焰轮	huǒ yàn lún	125
+火焰鞭	huǒ yàn biān	125
+火箭头锤	huǒ jiàn tóu chuí	125
+灵魂冲击	líng hún chōng jī	125
+灼热暴冲	zhuó rè bào chōng	125
+炽魂热舞烈音爆	chì hún rè wǔ liè yīn bào	125
+烈火深渊	liè huǒ shēn yuān	125
+烈焰溅射	liè yàn jiàn shè	125
+烦恼种子	fán nǎo zhǒng zi	125
+热带踢	rè dài tī	125
+热沙大地	rè shā dà dì	125
+热沙风暴	rè shā fēng bào	125
+焚天灭世炽光爆	fén tiān miè shì chì guāng bào	125
+熊熊火爆	xióng xióng huǒ bào	125
+熔岩风暴	róng yán fēng bào	125
+爆炸头突击	bào zhà tóu tū jī	125
+爆炸烈焰	bào zhà liè yàn	125
+爆裂拳	bào liè quán	125
+爆音波	bào yīn bō	125
+爱心印章	ài xīn yìn zhāng	125
+物理招式	wù lǐ zhāo shì	125
+特性互换	tè xìng hù huàn	125
+特殊招式	tè shū zhāo shì	125
+狂舞挥打	kuáng wǔ huī dǎ	125
+狼啸石牙飓风暴	láng xiào shí yá jù fēng bào	125
+玉石俱碎	yù shí jù suì	125
+王者盾牌	wáng zhě dùn pái	125
+玩泥巴	wán ní ba	125
+琉光冲激	liú guāng chōng jī	125
+瑜伽姿势	yú jiā zī shì	125
+甜甜香气	tián tián xiāng qì	125
+生命水滴	shēng mìng shuǐ dī	125
+电光一闪	diàn guāng yì shǎn	125
+电光双击	diàn guāng shuāng jī	125
+电光束	diàn guāng shù	125
+电击波	diàn jī bō	125
+电力上升	diàn lì shàng shēng	125
+电气场地	diàn qì chǎng dì	125
+电电加速	diàn diàn jiā sù	125
+电磁飘浮	diàn cí piāo fú	125
+疯狂伏特	fēng kuáng fú tè	125
+疯狂植物	fēng kuáng zhí wù	125
+疯狂滚压	fēng kuáng gǔn yā	125
+疾速转轮	jí sù zhuàn lún	125
+百万吨重拳	bǎi wàn dūn zhòng quán	125
+百万吨重踢	bǎi wàn dūn zhòng tī	125
+皮卡皮卡必杀击	pí kǎ pí kǎ bì shā jī	125
+直冲钻	zhí chōng zuàn	125
+看我嘛	kàn wǒ ma	125
+真气弹	zhēn qì dàn	125
+真气拳	zhēn qì quán	125
+瞬间失忆	shùn jiān shī yì	125
+砰砰击破	pēng pēng jī pò	125
+破坏光线	pò huài guāng xiàn	125
+破灭之光	pò miè zhī guāng	125
+破灭之愿	pò miè zhī yuàn	125
+磁场操控	cí chǎng cāo kòng	125
+磁铁炸弹	cí tiě zhà dàn	125
+神圣之火	shén shèng zhī huǒ	125
+神奇蒸汽	shén qí zhēng qì	125
+神秘之剑	shén mì zhī jiàn	125
+神秘之力	shén mì zhī lì	125
+神秘守护	shén mì shǒu hù	125
+神通力	shén tōng lì	125
+神鸟猛击	shén niǎo měng jī	125
+种子机关枪	zhǒng zǐ jī guān qiāng	125
+种子炸弹	zhǒng zǐ zhà dàn	125
+种子闪光	zhǒng zi shǎn guāng	125
+秘剑·千重涛	mì jiàn qiān chóng tāo	125
+秘密之力	mì mì zhī lì	125
+究极巨龙震天地	jiū jí jù lóng zhèn tiān dì	125
+究极无敌大冲撞	jiū jí wú dí dà chōng zhuàng	125
+空手劈	kōng shǒu pī	125
+空气之刃	kōng qì zhī rèn	125
+空气利刃	kōng qì lì rèn	125
+突飞猛扑	tū fēi měng pū	125
+章鱼桶炮	zhāng yú tǒng pào	125
+等离子浴	děng lí zǐ yù	125
+等离子闪电拳	děng lí zǐ shǎn diàn quán	125
+精神之牙	jīng shén zhī yá	125
+精神冲击	jīng shén chōng jī	125
+精神击破	jīng shen jī pò	125
+精神利刃	jīng shen lì rèn	125
+精神剑	jīng shén jiàn	125
+精神噪音	jīng shen zào yīn	125
+精神场地	jīng shen chǎng dì	125
+精神强念	jīng shén qiáng niàn	125
+精神波	jīng shen bō	125
+精神突进	jīng shen tū jìn	125
+精神转移	jīng shen zhuǎn yí	125
+糖浆炸弹	táng jiāng zhà dàn	125
+紧咬不放	jǐn yǎo bú fàng	125
+终极伏特狂雷闪	zhōng jí fú tè kuáng léi shǎn	125
+终极冲击	zhōng jí chōng jī	125
+终极吸取	zhōng jí xī qǔ	125
+终焉之歌	zhōng yān zhī gē	125
+终结门牙	zhōng jié mén yá	125
+绚烂缤纷花怒放	xuàn làn bīn fēn huā nù fàng	125
+绝对捕食回旋斩	jué duì bǔ shí huí xuán zhǎn	125
+缩入壳中	suō rù ké zhōng	125
+羽毛舞	yǔ máo wǔ	125
+翅膀攻击	chì bǎng gōng jī	125
+聚宝功	jù bǎo gōng	125
+能量球	néng liàng qiú	125
+腐蚀气体	fǔ shí qì tǐ	125
+臂贝武器	bì bèi wǔ qì	125
+自我再生	zì wǒ zài shēng	125
+自我激励	zì wǒ jī lì	125
+自然之力	zì rán zhī lì	125
+自然之怒	zì rán zhī nù	125
+自然之恩	zì rán zhī ēn	125
+至高精神破坏波	zhì gāo jīng shen pò huài bō	125
+致命针刺	zhì mìng zhēn cì	125
+舍身冲撞	shě shēn chōng zhuàng	125
+花朵加农炮	huā duǒ jiā nóng pào	125
+花瓣舞	huā bàn wǔ	125
+花粉团	huā fěn tuán	125
+芳香治疗	fāng xiāng zhì liáo	125
+芳香薄雾	fāng xiāng bó wù	125
+茁茁炸弹	zhuó zhuó zhà dàn	125
+草之誓约	cǎo zhī shì yuē	125
+蒸汽爆炸	zhēng qì bào zhà	125
+蓄能焰袭	xù néng yàn xí	125
+薄雾场地	bó wù chǎng dì	125
+薄雾炸裂	bó wù zhà liè	125
+薄雾球	bó wù qiú	125
+蘑菇孢子	mó gu bāo zǐ	125
+虫之抵抗	chóng zhī dǐ kàng	125
+蟹钳锤	xiè qián chuí	125
+觉醒之舞	jué xǐng zhī wǔ	125
+觉醒力量	jué xǐng lì liàng	125
+认真起来大爆击	rèn zhēn qǐ lái dà bào jī	125
+诡异咒语	guǐ yì zhòu yǔ	125
+贝壳刃	bèi ké rèn	125
+贝壳夹击	bèi ké jiā jī	125
+起源超新星大爆炸	qǐ yuán chāo xīn xīng dà bào zhà	125
+超强极限爆焰弹	chāo qiáng jí xiàn bào yàn dàn	125
+超极巨万雷轰顶	chāo jí jù wàn léi hōng dǐng	125
+超极巨会心一击	chāo jí jù huì xīn yì jī	125
+超极巨劣化衰变	chāo jí jù liè huà shuāi biàn	125
+超极巨地狱灭焰	chāo jí jù dì yù miè yàn	125
+超极巨天谴雷诛	chāo jí jù tiān qiǎn léi zhū	125
+超极巨天道七星	chāo jí jù tiān dào qī xīng	125
+超极巨夺命一击	chāo jí jù duó mìng yì jī	125
+超极巨岩阵以待	chāo jí jù yán zhèn yǐ dài	125
+超极巨幸福圆满	chāo jí jù xìng fú yuán mǎn	125
+超极巨幻影幽魂	chāo jí jù huàn yǐng yōu hún	125
+超极巨异毒电场	chāo jí jù yì dú diàn chǎng	125
+超极巨旋风袭卷	chāo jí jù xuàn fēng xí juǎn	125
+超极巨极光旋律	chāo jí jù jí guāng xuán lǜ	125
+超极巨水砲轰灭	chāo jí jù shuǐ pào hōng miè	125
+超极巨沙尘漫天	chāo jí jù shā chén màn tiān	125
+超极巨流水连击	chāo jí jù liú shuǐ lián jī	125
+超极巨液金熔击	chāo jí jù yè jīn róng jī	125
+超极巨激漩泡涡	chāo jí jù jī xuán pào wō	125
+超极巨灰飞鞭灭	chāo jí jù huī fēi biān miè	125
+超极巨炎石喷发	chāo jí jù yán shí pēn fā	125
+超极巨热情拥抱	chāo jí jù rè qíng yōng bào	125
+超极巨特大金币	chāo jí jù tè dà jīn bì	125
+超极巨狂擂乱打	chāo jí jù kuáng lèi luàn dǎ	125
+超极巨狙击神射	chāo jí jù jū jī shén shè	125
+超极巨琼浆玉液	chāo jí jù qióng jiāng yù yè	125
+超极巨百火焚野	chāo jí jù bǎi huǒ fén yě	125
+超极巨睡魔降临	chāo jí jù shuì mó jiàng lín	125
+超极巨破阵火球	chāo jí jù pò zhèn huǒ qiú	125
+超极巨臭气冲天	chāo jí jù chòu qì chōng tiān	125
+超极巨蝶影蛊惑	chāo jí jù dié yǐng gǔ huò	125
+超极巨资源再生	chāo jí jù zī yuán zài shēng	125
+超极巨酸不溜丢	chāo jí jù suān bù liū diū	125
+超极巨钢铁阵法	chāo jí jù gāng tiě zhèn fǎ	125
+超级吸取	chāo jí xī qǔ	125
+超级水流大漩涡	chāo jí shuǐ liú dà xuán wō	125
+超级角击	chāo jí jiǎo jī	125
+超绝螺旋连击	chāo jué luó xuán lián jī	125
+超音波	chāo yīn bō	125
+蹭蹭脸颊	cèng cèng liǎn jiá	125
+身体轻量化	shēn tǐ qīng liàng huà	125
+辅助力量	fǔ zhù lì liàng	125
+辅助齿轮	fǔ zhù chǐ lún	125
+辣椒精华	là jiāo jīng huá	125
+迅子利刃	xùn zǐ lì rèn	125
+迎头一击	yíng tóu yì jī	125
+进化时学会的招式	jìn huà shí xué huì de zhāo shì	125
+连环巴掌	lián huán bā zhǎng	125
+连续拳	lián xù quán	125
+迷昏拳	mí hūn quán	125
+逐步击破	zhú bù jī pò	125
+速度互换	sù dù hù huàn	125
+遮天蔽日暗影箭	zhē tiān bì rì àn yǐng jiàn	125
+邪毒锁链	xié dú suǒ liàn	125
+酸液炸弹	suān yè zhà dàn	125
+重磅冲撞	zhòng bàng chōng zhuàng	125
+金属爆炸	jīn shǔ bào zhà	125
+金属爪	jīn shǔ zhuǎ	125
+金属音	jīn shǔ yīn	125
+钢拳双击	gāng quán shuāng jī	125
+钻石风暴	zuàn shí fēng bào	125
+铁滚轮	tiě gǔn lún	125
+铁蹄光线	tiě tí guāng xiàn	125
+铠农炮	kǎi nóng pào	125
+银色旋风	yín sè xuàn fēng	125
+镜光射击	jìng guāng shè jī	125
+镜面属性	jìng miàn shǔ xìng	125
+闪焰冲锋	shǎn yàn chōng fēng	125
+闪焰高歌	shǎn yàn gāo gē	125
+闪电强袭	shǎn diàn qiáng xí	125
+闪电猛冲	shǎn diàn měng chōng	125
+闪闪雷光	shǎn shǎn léi guāng	125
+防守互换	fáng shǒu hù huàn	125
+防守平分	fáng shǒu píng fēn	125
+防御指令	fáng yù zhǐ lìng	125
+阳春风暴	yáng chūn fēng bào	125
+陀螺球	tuó luó qiú	125
+陷阱甲壳	xiàn jǐng jiǎ ké	125
+随机光	suí jī guāng	125
+隐形岩	yǐn xíng yán	125
+雷电囚笼	léi diàn qiú lóng	125
+雷电拳	léi diàn quán	125
+雷电牙	léi diàn yá	125
+雷鸣蹴击	léi míng cù jī	125
+青草场地	qīng cǎo chǎng dì	125
+青草搅拌器	qīng cǎo jiǎo bàn qì	125
+青草滑梯	qīng cǎo huá tī	125
+音速拳	yīn sù quán	125
+预知未来	yù zhī wèi lái	125
+飘飘坠落	piāo piāo zhuì luò	125
+飞叶快刀	fēi yè kuài dāo	125
+飞叶风暴	fēi yè fēng bào	125
+飞弹针	fēi dàn zhēn	125
+飞水手里剑	fēi shuǐ shǒu lǐ jiàn	125
+飞膝踢	fēi xī tī	125
+飞身重压	fēi shēn zhòng yā	125
+驾雷驭电戏冲浪	jià léi yù diàn xì chōng làng	125
+骨头回力镖	gǔ tou huí lì biāo	125
+骨棒乱打	gǔ bàng luàn dǎ	125
+高温重压	gāo wēn zhòng yā	125
+高科技光炮	gāo kē jì guāng pào	125
+高速星星	gāo sù xīng xing	125
+高速移动	gāo sù yí dòng	125
+魂舞烈音爆	hún wǔ liè yīn bào	125
+魅惑之声	mèi huò zhī shēng	125
+魅诱之声	mèi yòu zhī shēng	125
+魔法反射	mó fǎ fǎn shè	125
+魔法叶	mó fǎ yè	125
+魔法暴冲	mó fǎ bào chōng	125
+魔法火焰	mó fǎ huǒ yàn	125
+魔法空间	mó fǎ kōng jiān	125
+魔法粉	mó fǎ fěn	125
+魔法闪耀	mó fǎ shǎn yào	125
+鲜花防守	xiān huā fáng shǒu	125
+鳞片噪音	lín piàn zào yīn	125
+鸟嘴加农炮	niǎo zuǐ jiā nóng pào	125
+鸣雷风暴	míng léi fēng bào	125
+麻痹粉	má bì fěn	125
+麻麻刺刺	má má cì cì	125
+麻麻电击	má má diàn jī	125
+黏黏网	nián nián wǎng	125
+黑夜魔影	hēi yè mó yǐng	125
+黑暗冲锋	hēi àn chōng fēng	125
+黑暗平分	hēi àn píng fēn	125
+黑暗急冻	hēi àn jí dòng	125
+黑暗恐慌	hēi àn kǒng huāng	125
+黑暗招式	hēi àn zhāo shì	125
+黑暗攻击	hēi àn gōng jī	125
+黑暗暴冲	hēi àn bào chōng	125
+黑暗气旋	hēi àn qì xuán	125
+黑暗气象	hēi àn qì xiàng	125
+黑暗火炎	hēi àn huǒ yán	125
+黑暗终结	hēi àn zhōng jié	125
+黑暗闪电	hēi àn shǎn diàn	125
+黑洞吞噬万物灭	hēi dòng tūn shì wàn wù miè	125
+黑色目光	hēi sè mù guāng	125
+鼠数儿	shǔ shù er	125
+齿轮飞盘	chǐ lún fēi pán	125
+龙之俯冲	lóng zhī fǔ chōng	125
+龙之怒	lóng zhī nù	125
+龙之波动	lóng zhī bō dòng	125
+龙之舞	lóng zhī wǔ	125
+龙声鼓舞	lóng shēng gǔ wǔ	125
+急冻光线	jí dòng guāng xiàn	120
+V热焰	v rè yàn	80
+乱抓	luàn zhuā	80
+仆斩	pú zhǎn	80
+光墙	guāng qiáng	80
+冰息	bīng xī	80
+冰旋	bīng xuán	80
+冰砾	bīng lì	80
+冰锤	bīng chuí	80
+冲岩	chōng yán	80
+劈瓦	pī wǎ	80
+双针	shuāng zhēn	80
+叶刃	yè rèn	80
+啄钻	zhuó zuàn	80
+圆瞳	yuán tóng	80
+地裂	dì liè	80
+头锤	tóu chuí	80
+岩崩	yán bēng	80
+岩斧	yán fǔ	80
+巨声	jù shēng	80
+巴投	bā tóu	80
+怒牛	nù niú	80
+战吼	zhàn hǒu	80
+拍落	pāi luò	80
+拦堵	lán dǔ	80
+挥指	huī zhǐ	80
+换档	huàn dàng	80
+掉包	diào bāo	80
+掷泥	zhì ní	80
+掷锚	zhì máo	80
+撒菱	sǎ líng	80
+攀瀑	pān pù	80
+断尾	duàn wěi	80
+星碎	xīng suì	80
+木槌	mù chuí	80
+木角	mù jiǎo	80
+毒丝	dú sī	80
+毒击	dú jī	80
+毒尾	dú wěi	80
+毒菱	dú líng	80
+泼沙	pō shā	80
+浊雾	zhuó wù	80
+潮旋	cháo xuán	80
+灵骚	líng sāo	80
+炸蛋	zhà dàn	80
+烧净	shāo jìng	80
+爬击	pá jī	80
+甩肉	shuǎi ròu	80
+电喙	diàn huì	80
+电球	diàn qiú	80
+盘蜷	pán quán	80
+硬压	yìng yā	80
+碎岩	suì yán	80
+磨爪	mó zhǎo	80
+紧束	jǐn shù	80
+纹理2	wén lǐ èr	80
+线阱	xiàn jǐng	80
+细雪	xì xuě	80
+缝影	féng yǐng	80
+羽栖	yǔ qī	80
+腹鼓	fù gǔ	80
+臂锤	bì chuí	80
+舌舔	shé tiǎn	80
+花疗	huā liáo	80
+草笛	cǎo dí	80
+藤鞭	téng biān	80
+虫咬	chóng yǎo	80
+虫扑	chóng pū	80
+蛸固	shāo gù	80
+角撞	jiǎo zhuàng	80
+角钻	jiǎo zuān	80
+钢翼	gāng yì	80
+铁尾	tiě wěi	80
+长嚎	cháng háo	80
+集沙	jí shā	80
+雪矛	xuě máo	80
+青焰	qīng yàn	80
+音爆	yīn bào	80
+食梦	shí mèng	80
+骨棒	gǔ bàng	80
+鳃咬	sāi yǎo	80
+鳞射	lín shè	80
+鼓击	gǔ jī	80
+龙息	lóng xī	80
+龙箭	lóng jiàn	80
+龙锤	lóng chuí	80
+交换场地	jiāo huàn chǎng dì	45
+冤冤相报	yuān yuān xiāng bào	45
+冰封世界	bīng fēng shì jiè	45
+冷冻干燥	lěng dòng gān zào	45
+刺耳声	cì ěr shēng	45
+千万伏特	qiān wàn fú tè	45
+定身法	dìng shēn fǎ	45
+泪眼汪汪	lèi yǎn wāng wāng	45
+真空波	zhēn kōng bō	45
+胜利之舞	shèng lì zhī wǔ	45
+乱击	luàn jī	25
+以牙还牙	yǐ yá huán yá	25
+保护色	bǎo hù sè	25
+假哭	jiǎ kū	25
+催眠术	cuī mián shù	25
+冷笑话	lěng xiào hua	25
+变圆	biàn yuán	25
+同命	tóng mìng	25
+和睦相处	hé mù xiāng chǔ	25
+喋喋不休	dié dié bù xiū	25
+喷烟	pēn yān	25
+回收利用	huí shōu lì yòng	25
+大快朵颐	dà kuài duǒ yí	25
+大扫除	dà sǎo chú	25
+大晴天	dà qíng tiān	25
+大灾难	dà zāi nàn	25
+妒火	dù huǒ	25
+怒火中烧	nù huǒ zhōng shāo	25
+手下留情	shǒu xià liú qíng	25
+扑击	pū jī	25
+抢先一步	qiǎng xiān yí bù	25
+换场	huàn chǎng	25
+摇尾巴	yáo wěi ba	25
+毒粉	dú fěn	25
+毒针	dú zhēn	25
+泰山压顶	tài shān yā dǐng	25
+泼冷水	pō lěng shuǐ	25
+浊流	zhuó liú	25
+烟幕	yān mù	25
+焕然一新	huàn rán yì xīn	25
+燕返	yàn fǎn	25
+猛扑	měng pū	25
+猛推	měng tuī	25
+猛撞	měng zhuàng	25
+电磁炮	diàn cí pào	25
+画龙点睛	huà lóng diǎn jīng	25
+盐腌	yán yān	25
+瞬间移动	shùn jiān yí dòng	25
+磷火	lín huǒ	25
+祸不单行	huò bù dān xíng	25
+移花接木	yí huā jiē mù	25
+纠缠不休	jiū chán bù xiū	25
+绑紧	bǎng jǐn	25
+绝处逢生	jué chù féng shēng	25
+绝对零度	jué duì líng dù	25
+绞紧	jiǎo jǐn	25
+群魔乱舞	qún mó luàn wǔ	25
+聚光灯	jù guāng dēng	25
+背水一战	bèi shuǐ yí zhàn	25
+自我暗示	zì wǒ àn shì	25
+自由落体	zì yóu luò tǐ	25
+苹果酸	píng guǒ suān	25
+落英缤纷	luò yīng bīn fēn	25
+虚张声势	xū zhāng shēng shì	25
+蝶舞	dié wǔ	25
+豁出去	huō chu qu	25
+轮唱	lún chàng	25
+重踏	zhòng tà	25
+镜面反射	jìng miàn fǎn shè	25
+震级	zhèn jí	25
+高速旋转	gāo sù xuán zhuǎn	25
+鹦鹉学舌	yīng wǔ xué shé	25
+万有引力	wàn yǒu yǐn lì	18
+光合作用	guāng hé zuò yòng	18
+再来一次	zài lái yí cì	18
+喝牛奶	hē niú nǎi	18
+大爆炸	dà bào zhà	18
+无理取闹	wú lǐ qǔ nào	18
+暴风雪	bào fēng xuě	18
+水蒸气	shuǐ zhēng qì	18
+点到为止	diǎn dào wéi zhǐ	18
+电磁波	diàn cí bō	18
+龙卷风	lóng juǎn fēng	18
+上菜	shàng cài	15
+仿效	fǎng xiào	15
+佯攻	yáng gōng	15
+写生	xiě shēng	15
+冰锥	bīng zhuī	15
+冰雹	bīng báo	15
+击落	jī luò	15
+剑舞	jiàn wǔ	15
+劈开	pī kāi	15
+双翼	shuāng yì	15
+发劲	fā jìn	15
+变硬	biàn yìng	15
+号令	hào lìng	15
+吐丝	tǔ sī	15
+吹飞	chuī fēi	15
+吼叫	hǒu jiào	15
+咒术	zhòu shù	15
+咬住	yǎo zhù	15
+咬碎	yǎo suì	15
+哈欠	hā qian	15
+啄食	zhuó shí	15
+喷水	pēn shuǐ	15
+喷火	pēn huǒ	15
+圣剑	shèng jiàn	15
+夹住	jiā zhù	15
+嬉闹	xī nào	15
+密语	mì yǔ	15
+念力	niàn lì	15
+恶梦	è mèng	15
+戏法	xì fǎ	15
+打嗝	dǎ gé	15
+打雷	dǎ léi	15
+打鼾	dǎ hān	15
+扫墓	sǎo mù	15
+投球	tóu qiú	15
+报恩	bào ēn	15
+拍击	pāi jī	15
+挖洞	wā dòng	15
+挠痒	náo yǎng	15
+挡路	dǎng lù	15
+挺住	tǐng zhù	15
+捏碎	niē suì	15
+接棒	jiē bàng	15
+搏命	bó mìng	15
+摔打	shuāi dǎ	15
+晨光	chén guāng	15
+暴风	bào fēng	15
+杂技	zá jì	15
+查封	chá fēng	15
+梦话	mèng huà	15
+水枪	shuǐ qiāng	15
+水炮	shuǐ pào	15
+求雨	qiú yǔ	15
+沙暴	shā bào	15
+泄愤	xiè fèn	15
+浸水	jìn shuǐ	15
+溶化	róng huà	15
+点穴	diǎn xué	15
+燃尽	rán jìn	15
+玩水	wán shuǐ	15
+生蛋	shēng dàn	15
+电光	diàn guāng	15
+白雾	bái wù	15
+瞪眼	dèng yǎn	15
+破壳	pò ké	15
+破音	pò yīn	15
+硬撑	yìng chēng	15
+碉堡	diāo bǎo	15
+祈愿	qí yuàn	15
+神速	shén sù	15
+粉尘	fěn chén	15
+聚气	jù qì	15
+胃液	wèi yè	15
+茶会	chá huì	15
+萤火	yíng huǒ	15
+落石	luò shí	15
+虫鸣	chóng míng	15
+蛛网	zhū wǎng	15
+蛮力	mán lì	15
+蛮干	mán gàn	15
+血月	xuè yuè	15
+起风	qǐ fēng	15
+跃起	yuè qǐ	15
+跺脚	duò jiǎo	15
+踢倒	tī dào	15
+输电	shū diàn	15
+迁怒	qiān nù	15
+连斩	lián zhǎn	15
+追打	zhuī dǎ	15
+逆鳞	nì lín	15
+铁壁	tiě bì	15
+铁头	tiě tóu	15
+闭关	bì guān	15
+雪景	xuě jǐng	15
+飞踢	fēi tī	15
+黑雾	hēi wù	15
+龙尾	lóng wěi	15
+龙爪	lóng zhǎo	15
+借助	jiè zhù	10
+健美	jiàn měi	10
+偷懒	tōu lǎn	10
+充电	chōng diàn	10
+冥想	míng xiǎng	10
+冰球	bīng qiú	10
+冲浪	chōng làng	10
+净化	jìng huà	10
+剧毒	jù dú	10
+变小	biàn xiǎo	10
+变身	biàn shēn	10
+叫声	jiào shēng	10
+吞下	tūn xià	10
+吵闹	chǎo nào	10
+吸取	xī qǔ	10
+吹捧	chuī pěng	10
+命中	mìng zhōng	10
+唱歌	chàng gē	10
+喷出	pēn chū	10
+嚣张	xiāo zhāng	10
+回声	huí shēng	10
+围攻	wéi gōng	10
+地震	dì zhèn	10
+复仇	fù chóu	10
+威力	wēi lì	10
+守住	shǒu zhù	10
+封印	fēng yìn	10
+小偷	xiǎo tōu	10
+屏障	píng zhàng	10
+帮助	bāng zhù	10
+庆祝	qìng zhù	10
+延后	yán hòu	10
+弹跳	tán tiào	10
+忍耐	rěn nài	10
+怨念	yuàn niàn	10
+怨恨	yuàn hèn	10
+惊吓	jīng xià	10
+惩罚	chéng fá	10
+愤怒	fèn nù	10
+扎根	zhā gēn	10
+扮演	bàn yǎn	10
+抓狂	zhuā kuáng	10
+投掷	tóu zhì	10
+报仇	bào chóu	10
+报复	bào fù	10
+指导	zhǐ dǎo	10
+挑衅	tiǎo xìn	10
+挣扎	zhēng zhá	10
+描绘	miáo huì	10
+撒娇	sā jiāo	10
+撞击	zhuàng jī	10
+攀岩	pān yán	10
+放电	fàng diàn	10
+替身	tì shēn	10
+月光	yuè guāng	10
+树叶	shù yè	10
+模仿	mó fǎng	10
+汲取	jí qǔ	10
+泡沫	pào mò	10
+清醒	qīng xǐng	10
+渴望	kě wàng	10
+滚动	gǔn dòng	10
+潜水	qián shuǐ	10
+火花	huǒ huā	10
+热水	rè shuǐ	10
+热风	rè fēng	10
+牵手	qiān shǒu	10
+狙击	jū jī	10
+王牌	wáng pái	10
+珍藏	zhēn cáng	10
+生长	shēng zhǎng	10
+电击	diàn jī	10
+电网	diàn wǎng	10
+盐水	yán shuǐ	10
+看穿	kàn chuān	10
+睡觉	shuì jiào	10
+磨砺	mó lì	10
+礼物	lǐ wù	10
+突袭	tū xí	10
+纹理	wén lǐ	10
+缠绕	chán rào	10
+耕地	gēng dì	10
+范围	fàn wéi	10
+蓄力	xù lì	10
+装饰	zhuāng shì	10
+识破	shí pò	10
+诡计	guǐ jì	10
+诱惑	yòu huò	10
+起草	qǐ cǎo	10
+踩踏	cǎi tà	10
+迅雷	xùn léi	10
+过热	guò rè	10
+迷人	mí rén	10
+重力	zhòng lì	10
+锁定	suǒ dìng	10
+闪光	shǎn guāng	10
+雪崩	xuě bēng	10
+雷击	léi jī	10
+顺风	shùn fēng	10
+颠倒	diān dǎo	10
+飞翔	fēi xiáng	10
+
+# 特性
+唱反调	chàng fǎn diào	190
+变幻自如	biàn huàn zì rú	180
+多重鳞片	duō chóng lín piàn	180
+恶作剧之心	è zuò jù zhī xīn	180
+魔法防守	mó fǎ fáng shǒu	180
+大力士	dà lì shì	140
+威吓	wēi hè	140
+一口导弹	yì kǒu dǎo dàn	125
+一猩一意	yī xīng yí yì	125
+一般皮肤	yì bān pí fū	125
+不屈之盾	bù qū zhī dùn	125
+不挠之剑	bù náo zhī jiàn	125
+专属特性	zhuān shǔ tè xìng	125
+中毒激升	zhòng dú jī shēng	125
+亲子爱	qīn zǐ ài	125
+人马一体	rén mǎ yì tǐ	125
+健壮胸肌	jiàn zhuàng xiōng jī	125
+兆级电压	zhào jí diàn yā	125
+先行治疗	xiān xíng zhì liáo	125
+全能变身	quán néng biàn shēn	125
+再生力	zài shēng lì	125
+冰冻之躯	bīng dòng zhī qū	125
+冰冻皮肤	bīng dòng pí fū	125
+冰鳞粉	bīng lín fěn	125
+冲浪之尾	chōng làng zhī wěi	125
+化学之力	huà xué zhī lì	125
+化学变化气体	huà xué biàn huà qì tǐ	125
+危险回避	wēi xiǎn huí bì	125
+危险预知	wēi xiǎn yù zhī	125
+厚脂肪	hòu zhī fáng	125
+友情防守	yǒu qíng fáng shǒu	125
+受热激升	shòu rè jī shēng	125
+变身者	biàn shēn zhě	125
+古代活性	gǔ dài huó xìng	125
+叶子防守	yè zi fáng shǒu	125
+同台共演	tóng tái gòng yǎn	125
+咒术之躯	zhòu shù zhī qū	125
+坚硬岩石	jiān yìng yán shí	125
+坚硬脑袋	jiān yìng nǎo dai	125
+太晶变形	tài jīng biàn xíng	125
+太晶甲壳	tài jīng jiǎ ké	125
+太阳之力	tài yáng zhī lì	125
+夸克充能	kuā kè chōng néng	125
+奇迹皮肤	qí jì pí fū	125
+女王的威严	nǚ wáng de wēi yán	125
+妖精气场	yāo jīng qì chǎng	125
+妖精皮肤	yāo jīng pí fū	125
+始源之海	shǐ yuán zhī hǎi	125
+干燥皮肤	gān zào pí fū	125
+幻影防守	huàn yǐng fáng shǒu	125
+庞克摇滚	páng kè yáo gǔn	125
+异兽提升	yì shòu tí shēng	125
+强壮之颚	qiáng zhuàng zhī è	125
+强子引擎	qiáng zǐ yǐn qíng	125
+归零化境	guī líng huà jìng	125
+德尔塔气流	dé ěr tǎ qì liú	125
+心情不定	xīn qíng bú dìng	125
+怪力钳	guài lì qián	125
+恒净之躯	héng jìng zhī qū	125
+悠游自如	yōu yóu zì rú	125
+愤怒甲壳	fèn nù jiǎ ké	125
+愤怒穴位	fèn nù xué wèi	125
+战斗切换	zhàn dòu qiē huàn	125
+战斗盔甲	zhàn dòu kuī jiǎ	125
+技术高手	jì shù gāo shǒu	125
+掉出种子	diào chū zhǒng zi	125
+接球手	jiē qiú shǒu	125
+斗争心	dòu zhēng xīn	125
+无关天气	wú guān tiān qì	125
+无形拳	wú xíng quán	125
+无防守	wú fáng shǒu	125
+暗黑气场	àn hēi qì chǎng	125
+棱镜装甲	léng jìng zhuāng jiǎ	125
+正义之心	zhèng yì zhī xīn	125
+毒傀儡	dú kuǐ lěi	125
+毒满地	dú mǎn dì	125
+毒锁链	dú suǒ liàn	125
+毛皮大衣	máo pí dà yī	125
+气场破坏	qì chǎng pò huài	125
+污泥浆	wū ní jiāng	125
+沙之力	shā zhī lì	125
+治愈之心	zhì yù zhī xīn	125
+波导防护	bō dǎo fáng hù	125
+洁净之盐	jié jìng zhī yán	125
+涡轮火焰	wō lún huǒ yàn	125
+湿润之声	shī rùn zhī shēng	125
+湿润之躯	shī rùn zhī qū	125
+漆黑嘶鸣	qī hēi sī míng	125
+火焰之躯	huǒ yàn zhī qū	125
+火焰鬃毛	huǒ yàn zōng máo	125
+灭亡之躯	miè wáng zhī qū	125
+灾祸之剑	zāi huò zhī jiàn	125
+灾祸之玉	zāi huò zhī yù	125
+灾祸之简	zāi huò zhī jiǎn	125
+灾祸之鼎	zāi huò zhī dǐng	125
+焦香之躯	jiāo xiāng zhī qū	125
+熔岩铠甲	róng yán kǎi jiǎ	125
+牵绊变身	qiān bàn biàn shēn	125
+瑜伽之力	yú jiā zhī lì	125
+甘露之蜜	gān lù zhī mì	125
+甩不掉的气味	shuǎi bú diào de qì wèi	125
+电力转换	diàn lì zhuǎn huàn	125
+电晶体	diàn jīng tǐ	125
+电气制造者	diàn qì zhì zào zhě	125
+电气引擎	diàn qì yǐn qíng	125
+电气皮肤	diàn qì pí fū	125
+界限盾壳	jiè xiàn dùn ké	125
+疾风之翼	jí fēng zhī yì	125
+白色烟雾	bái sè yān wù	125
+看门犬	kān mén quǎn	125
+硬壳盔甲	yìng ké kuī jiǎ	125
+碎裂铠甲	suì liè kǎi jiǎ	125
+神奇守护	shén qí shǒu hù	125
+神奇鳞片	shén qí lín piàn	125
+粉彩护幕	fěn cǎi hù mù	125
+粗糙皮肤	cū cāo pí fū	125
+精神制造者	jīng shen zhì zào zhě	125
+精神力	jīng shén lì	125
+终结之地	zhōng jié zhī dì	125
+结冻头	jié dòng tóu	125
+绝对睡眠	jué duì shuì mián	125
+绯红脉动	fēi hóng mài dòng	125
+群聚变形	qún jù biàn xíng	125
+胜利之星	shèng lì zhī xīng	125
+能量点	néng liàng diǎn	125
+脑核之力	nǎo hé zhī lì	125
+自信过度	zì xìn guò dù	125
+自然回复	zì rán huí fù	125
+自由者	zì yóu zhě	125
+花之礼	huā zhī lǐ	125
+芳香幕	fāng xiāng mù	125
+苍白嘶鸣	cāng bái sī míng	125
+草之毛皮	cǎo zhī máo pí	125
+菌丝之力	jūn sī zhī lì	125
+薄雾制造者	bó wù zhì zào zhě	125
+虫之预感	chóng zhī yù gǎn	125
+螺旋尾鳍	luó xuán wěi qí	125
+贯穿钻	guàn chuān zuàn	125
+超幸运	chāo xìng yùn	125
+超级发射器	chāo jí fā shè qì	125
+超级日光	chāo jí rì guāng	125
+跃跃欲逃	yuè yuè yù táo	125
+辣椒喷发	là jiāo pēn fā	125
+达摩模式	dá mó mó shì	125
+连续攻击	lián xù gōng jī	125
+迷人之躯	mí rén zhī qū	125
+遇水凝固	yù shuǐ níng gù	125
+金属防护	jīn shǔ fáng hù	125
+钢之意志	gāng zhī yì zhì	125
+钢能力者	gāng néng lì zhě	125
+锐利目光	ruì lì mù guāng	125
+青草制造者	qīng cǎo zhì zào zhě	125
+面影辉映	miàn yǐng huī yìng	125
+预知梦	yù zhī mèng	125
+飞出的内在物	fēi chū de nèi zài wù	125
+飞行皮肤	fēi xíng pí fū	125
+饱了又饿	bǎo le yòu è	125
+魔法镜	mó fǎ jìng	125
+鲜艳之躯	xiān yàn zhī qū	125
+鳗鳗高升	mán mán gāo shēng	125
+黄金之躯	huáng jīn zhī qū	125
+龙皮肤	lóng pí fū	125
+AR系统	ar xì tǒng	80
+吐沙	tǔ shā	80
+尾甲	wěi jiǎ	80
+怪药	guài yào	80
+慢出	màn chū	80
+拨沙	bō shā	80
+拨雪	bō xuě	80
+搬岩	bān yán	80
+毒疗	dú liáo	80
+气闸	qì zhá	80
+沙穴	shā xué	80
+沙隐	shā yǐn	80
+甜幕	tián mù	80
+硬爪	yìng zhuǎ	80
+花幕	huā mù	80
+诱爆	yòu bào	80
+踩影	cǎi yǐng	80
+速击	sù jī	80
+铁刺	tiě cì	80
+镜甲	jìng jiǎ	80
+除障	chú zhàng	80
+雨盘	yǔ pán	80
+雪隐	xuě yǐn	80
+食土	shí tǔ	80
+魂心	hún xīn	80
+鳞粉	lín fěn	80
+龙颚	lóng è	80
+不屈之心	bù qū zhī xīn	45
+多属性	duō shǔ xìng	45
+怒火冲天	nù huǒ chōng tiān	45
+慢启动	màn qǐ dòng	45
+贪吃鬼	tān chī guǐ	45
+轻金属	qīng jīn shǔ	45
+不仁不义	bù rén bú yì	25
+不服输	bù fú shū	25
+发号施令	fā hào shī lìng	25
+叶绿素	yè lǜ sù	25
+心灵感应	xīn líng gǎn yìng	25
+我行我素	wǒ xíng wǒ sù	25
+扬沙	yáng shā	25
+持久力	chí jiǔ lì	25
+有色眼镜	yǒu sè yǎn jìng	25
+毛茸茸	máo róng róng	25
+水幕	shuǐ mù	25
+热交换	rè jiāo huàn	25
+蓄电	xù diàn	25
+蓄电池	xù diàn chí	25
+适应力	shì yìng lì	25
+避雷针	bì léi zhēn	25
+阴晴不定	yīn qíng bú dìng	25
+顺手牵羊	shùn shǒu qiān yáng	25
+颊囊	jiá náng	25
+风力发电	fēng lì fā diàn	25
+飞毛腿	fēi máo tuǐ	25
+黏滑	nián huá	25
+压迫感	yā pò gǎn	18
+木乃伊	mù nǎi yī	18
+狙击手	jū jī shǒu	18
+紧张感	jǐn zhāng gǎn	18
+蒸汽机	zhēng qì jī	18
+重金属	zhòng jīn shǔ	18
+魔术师	mó shù shī	18
+不眠	bù mián	15
+乘风	chéng fēng	15
+储水	chǔ shuǐ	15
+卷发	juǎn fà	15
+反刍	fǎn chú	15
+吸盘	xī pán	15
+复眼	fù yǎn	15
+天恩	tiān ēn	15
+好胜	hào shèng	15
+孢子	bāo zǐ	15
+干劲	gàn jìn	15
+引水	yǐn shuǐ	15
+引火	yǐn huǒ	15
+心眼	xīn yǎn	15
+拟态	nǐ tài	15
+捡拾	jiǎn shí	15
+捡球	jiǎn qiú	15
+棉絮	mián xù	15
+款待	kuǎn dài	15
+正电	zhèng diàn	15
+毒刺	dú cì	15
+毒手	dú shǒu	15
+游魂	yóu hún	15
+激流	jī liú	15
+特级	tè jí	15
+猛火	měng huǒ	15
+画皮	huà pí	15
+破格	pò gé	15
+纯朴	chún pǔ	15
+耐热	nài rè	15
+舍身	shě shēn	15
+茂盛	mào shèng	15
+蜕皮	tuì pí	15
+负电	fù diàn	15
+蹒跚	pán shān	15
+蹲守	dūn shǒu	15
+轻装	qīng zhuāng	15
+远隔	yuǎn gé	15
+采蜜	cǎi mì	15
+锋锐	fēng ruì	15
+防尘	fáng chén	15
+降雪	jiàng xuě	15
+飘浮	piāo fú	15
+食草	shí cǎo	15
+鱼群	yú qún	15
+黏着	nián zhuó	15
+下载	xià zài	10
+免疫	miǎn yì	10
+共生	gòng shēng	10
+分析	fēn xī	10
+加速	jiā sù	10
+单纯	dān chún	10
+发光	fā guāng	10
+变色	biàn sè	10
+同步	tóng bù	10
+坚毅	jiān yì	10
+复制	fù zhì	10
+大将	dà jiàng	10
+察觉	chá jué	10
+幻觉	huàn jué	10
+强行	qiáng xíng	10
+恶臭	è chòu	10
+懒惰	lǎn duò	10
+收获	shōu huò	10
+日照	rì zhào	10
+早起	zǎo qǐ	10
+杂音	zá yīn	10
+柔软	róu ruǎn	10
+梦魇	mèng yǎn	10
+毅力	yì lì	10
+水泡	shuǐ pào	10
+活力	huó lì	10
+湿气	shī qì	10
+熟成	shú chéng	10
+磁力	cí lì	10
+穿透	chuān tòu	10
+笨拙	bèn zhuō	10
+结实	jiē shi	10
+胆怯	dǎn qiè	10
+胆量	dǎn liàng	10
+腐蚀	fǔ shí	10
+舞者	wǔ zhě	10
+跟风	gēn fēng	10
+软弱	ruǎn ruò	10
+过滤	guò lǜ	10
+迟钝	chí dùn	10
+逃跑	táo pǎo	10
+铁拳	tiě quán	10
+防弹	fáng dàn	10
+降雨	jiàng yǔ	10
+隔音	gé yīn	10
+静电	jìng diàn	10
+
+# 道具
+大师球	dà shī qiú	200
+特性膏药	tè xìng gāo yào	200
+讲究围巾	jiǎng jiū wéi jīn	200
+凸凸头盔	tū tū tóu kuī	190
+气势披带	qì shì pī dài	190
+生命宝珠	shēng mìng bǎo zhū	190
+突击背心	tū jī bèi xīn	190
+讲究头带	jiǎng jiū tóu dài	190
+讲究眼镜	jiǎng jiū yǎn jìng	190
+进化奇石	jìn huà qí shí	190
+厚底靴	hòu dǐ xuē	180
+吃剩的东西	chī shèng de dōng xi	180
+弱点保险	ruò diǎn bǎo xiǎn	180
+特性胶囊	tè xìng jiāo náng	180
+究极球	jiū jí qiú	180
+超级球	chāo jí qiú	180
+高级球	gāo jí qiú	180
+DS播放器	ds bō fàng qì	120
+GB播放器	gb bō fàng qì	120
+GOGO护目镜	gogo hù mù jìng	120
+GO狩猎球	go shòu liè qiú	120
+HP增强剂	hp zēng qiáng jì	120
+PP单项全补剂	pp dān xiàng quán bǔ jì	120
+PP单项小补剂	pp dān xiàng xiǎo bǔ jì	120
+PP多项全补剂	pp duō xiàng quán bǔ jì	120
+PP多项小补剂	pp duō xiàng xiǎo bǔ jì	120
+PP提升剂	pp tí shēng jì	120
+PP极限提升剂	pp jí xiàn tí shēng jì	120
+TMV自由票	tmv zì yóu piào	120
+Z强力手环	z qiáng lì shǒu huán	120
+一对鼠的毛	yí duì shǔ de máo	120
+一般太晶碎块	yì bān tài jīng suì kuài	120
+一般宝石	yì bān bǎo shí	120
+一边的耳环	yì biān de ěr huán	120
+七彩通行船券	qī cǎi tōng xíng chuán quàn	120
+万能伞	wàn néng sǎn	120
+万能粉	wàn néng fěn	120
+三岛通行船券	sān dǎo tōng xíng chuán quàn	120
+三蜜蜂的蜜	sān mì fēng de mì	120
+上锁的容器	shàng suǒ de róng qì	120
+下石鸟的羽毛	xià shí niǎo de yǔ máo	120
+不变之石	bú biàn zhī shí	120
+不良蛙的毒素	bù liáng wā de dú sù	120
+不融冰	bù róng bīng	120
+丑丑鱼的鳞片	chǒu chǒu yú de lín piàn	120
+丝绸围巾	sī chóu wéi jīn	120
+丰缘的粗盐	fēng yuán de cū yán	120
+丸子珍珠	wán zi zhēn zhū	120
+久久肥	jiǔ jiǔ féi	120
+乌波的黏液	wū bō de nián yè	120
+乐天薄荷	lè tiān bò he	120
+乐芭果	lè bā guǒ	120
+乐队的签名	yuè duì de qiān míng	120
+亚克诺姆之牙	yà kè nuò mǔ zhī yá	120
+亚开果	yà kāi guǒ	120
+仓库钥匙	cāng kù yào shi	120
+他人的遗失物	tā rén de yí shī wù	120
+代币盒	dài bì hé	120
+代拉基翁的点心	dài lā jī wēng de diǎn xīn	120
+伊利马的一般Z	yī lì mǎ de yì bān z	120
+伊布的毛	yī bù de máo	120
+伊布的糖果	yī bù de táng guǒ	120
+伊布邮件	yī bù yóu jiàn	120
+传说石板	chuán shuō shí bǎn	120
+伪螳草的叶片	wěi táng cǎo de yè piàn	120
+似珍石	sì zhēn shí	120
+伽勒豆蔻手环	jiā lè dòu kòu shǒu huán	120
+伽勒豆蔻枝	jiā lè dòu kòu zhī	120
+伽勒豆蔻花圈	jiā lè dòu kòu huā quān	120
+体力之羽	tǐ lì zhī yǔ	120
+体力粘糕	tǐ lì zhān gāo	120
+佛柑果	fó gān guǒ	120
+保姆曼波的黏液	bǎo mǔ màn bō de nián yè	120
+信使鸟的行李	xìn shǐ niǎo de xíng li	120
+偶叫獒的牙	ǒu jiào áo de yá	120
+催眠貘的毛	cuī mián mò de máo	120
+催眠貘的糖果	cuī mián mò de táng guǒ	120
+元气根	yuán qì gēn	120
+元气粉	yuán qì fěn	120
+元气糖果	yuán qì táng guǒ	120
+先制之爪	xiān zhì zhī zhǎo	120
+先机球	xiān jī qiú	120
+光之石	guāng zhī shí	120
+光之黏土	guāng zhī nián tǔ	120
+光明石	guāng míng shí	120
+光滑泥球	guāng huá ní qiú	120
+光蚪仔的黏液	guāng dǒu zǎi de nián yè	120
+光辉石	guāng huī shí	120
+光辉花瓣	guāng huī huā bàn	120
+全一环	quán yì huán	120
+全复药	quán fù yào	120
+全息影像通讯器	quán xī yǐng xiàng tōng xùn qì	120
+全满药	quán mǎn yào	120
+公园球	gōng yuán qiú	120
+六尾的毛	liù wěi de máo	120
+六尾的糖果	liù wěi de táng guǒ	120
+兰紫色花蜜	lán zǐ sè huā mì	120
+兰萨果	lán sà guǒ	120
+关都石板	guān dū shí bǎn	120
+兴奋香水	xīng fèn xiāng shuǐ	120
+内敛薄荷	nèi liǎn bò he	120
+冒险笔记	mào xiǎn bǐ jì	120
+冰之宝石	bīng zhī bǎo shí	120
+冰之石	bīng zhī shí	120
+冰冷岩石	bīng lěng yán shí	120
+冰冻卡带	bīng dòng kǎ dài	120
+冰冻的果实	bīng dòng de guǒ shí	120
+冰太晶碎块	bīng tài jīng suì kuài	120
+冰宝的冰	bīng bǎo de bīng	120
+冰柱石板	bīng zhù shí bǎn	120
+冰砌鹅的羽绒	bīng qì é de yǔ róng	120
+冰萝卜	bīng luó bo	120
+冰雪存储碟	bīng xuě cún chǔ dié	120
+冲浪邮件	chōng làng yóu jiàn	120
+冷静薄荷	lěng jìng bò he	120
+净空石板	jìng kōng shí bǎn	120
+净空粘糕	jìng kōng zhān gāo	120
+凉脊龙的鳞片	liáng jǐ lóng de lín piàn	120
+几何雪花的冰	jǐ hé xuě huā de bīng	120
+凡作茶碗	fán zuò chá wǎn	120
+凤梨片	fèng lí piàn	120
+凤王的点心	fèng wáng de diǎn xīn	120
+凯罗斯的糖果	kǎi luó sī de táng guǒ	120
+凯西的糖果	kǎi xī de táng guǒ	120
+凰梨果	huáng lí guǒ	120
+列阵兵的汗	liè zhèn bīng de hàn	120
+初次邮件	chū cì yóu jiàn	120
+利木果	lì mù guǒ	120
+利欧路的毛	lì ōu lù de máo	120
+刺梭鱼的鳞片	cì suō yú de lín piàn	120
+刺球仙人掌的刺	cì qiú xiān rén zhǎng de cì	120
+刺耳果	cì ěr guǒ	120
+刺角果	cì jiǎo guǒ	120
+剑舞菇	jiàn wǔ gū	120
+剧毒宝珠	jù dú bǎo zhū	120
+剧毒石板	jù dú shí bǎn	120
+力量头带	lì liàng tóu dài	120
+力量强化	lì liàng qiáng huà	120
+力量护腕	lì liàng hù wàn	120
+力量护踝	lì liàng hù huái	120
+力量束带	lì liàng shù dài	120
+力量糖果	lì liàng táng guǒ	120
+力量腰带	lì liàng yāo dài	120
+力量负重	lì liàng fù zhòng	120
+力量镜	lì liàng jìng	120
+功夫鼬的爪子	gōng fu yòu de zhuǎ zǐ	120
+劲劲肥	jìn jìn féi	120
+劲爽汽水	jìn shuǎng qì shuǐ	120
+勇敢薄荷	yǒng gǎn bò he	120
+勾帕路翁的点心	gōu pà lù wēng de diǎn xīn	120
+勾魂眼的宝石	gōu hún yǎn de bǎo shí	120
+勿花果	wù huā guǒ	120
+化石海兽	huà shí hǎi shòu	120
+化石盔的糖果	huà shí kuī de táng guǒ	120
+化石翼龙的糖果	huà shí yì lóng de táng guǒ	120
+化石鱼	huà shí yú	120
+化石鸟	huà shí niǎo	120
+化石龙	huà shí lóng	120
+匿声喷雾	nì shēng pēn wù	120
+千针鱼的刺	qiān zhēn yú de cì	120
+千香果	qiān xiāng guǒ	120
+升级数据	shēng jí shù jù	120
+华丽大赛参加证	huá lì dà sài cān jiā zhèng	120
+单卵细胞球的凝胶	dān luǎn xì bāo qiú de níng jiāo	120
+单首龙的鳞片	dān shǒu lóng de lín piàn	120
+南国贝壳	nán guó bèi ké	120
+博士的信	bó shì de xìn	120
+博士的面罩	bó shì de miàn zhào	120
+博格文件C	bó gé wén jiàn c	120
+博格文件D	bó gé wén jiàn d	120
+博格文件F	bó gé wén jiàn f	120
+博格文件H	bó gé wén jiàn h	120
+博格文件R	bó gé wén jiàn r	120
+博识眼镜	bó shí yǎn jìng	120
+卡娜莉面包	kǎ nà lì miàn bāo	120
+卡拉卡拉的糖果	kǎ lā kǎ lā de táng guǒ	120
+卡比丘	kǎ bǐ qiū	120
+卡比兽Z	kǎ bǐ shòu z	120
+卡比兽的糖果	kǎ bǐ shòu de táng guǒ	120
+卡洛斯勋章	kǎ luò sī xūn zhāng	120
+卡蒂狗的毛	kǎ dì gǒu de máo	120
+卡蒂狗的糖果	kǎ dì gǒu de táng guǒ	120
+即时通讯器	jí shí tōng xùn qì	120
+即食咖喱	jí shí gā lí	120
+即食肉排	jí shí ròu pái	120
+厉害中药	lì hai zhōng yào	120
+厉害伤药	lì hai shāng yào	120
+厉害密阿雷格雷派饼	lì hai mì ā léi gé léi pài bǐng	120
+厉害耳塞	lì hai ěr sāi	120
+厉害钓竿	lì hai diào gān	120
+原野水母的薄片	yuán yě shuǐ mǔ de báo piàn	120
+友友球	yǒu yǒu qiú	120
+双人票	shuāng rén piào	120
+双倍腌菜	shuāng bèi yān cài	120
+发电厂通行证	fā diàn chǎng tōng xíng zhèng	120
+发电厂钥匙	fā diàn chǎng yào shi	120
+变身邮件	biàn shēn yóu jiàn	120
+古代之壶	gǔ dài zhī hú	120
+古代手镯	gǔ dài shǒu zhuó	120
+古代护符	gǔ dài hù fú	120
+古代王冠	gǔ dài wáng guān	120
+古代石像	gǔ dài shí xiàng	120
+古代金币	gǔ dài jīn bì	120
+古代铜币	gǔ dài tóng bì	120
+古代银币	gǔ dài yín bì	120
+古月鸟的羽绒	gǔ yuè niǎo de yǔ róng	120
+古老日记	gǔ lǎo rì jì	120
+古老诗文1	gǔ lǎo shī wén yī	120
+古老诗文10	gǔ lǎo shī wén yī líng	120
+古老诗文11	gǔ lǎo shī wén yī yī	120
+古老诗文12	gǔ lǎo shī wén yī èr	120
+古老诗文13	gǔ lǎo shī wén yī sān	120
+古老诗文14	gǔ lǎo shī wén yī sì	120
+古老诗文15	gǔ lǎo shī wén yī wǔ	120
+古老诗文16	gǔ lǎo shī wén yī liù	120
+古老诗文17	gǔ lǎo shī wén yī qī	120
+古老诗文18	gǔ lǎo shī wén yī bā	120
+古老诗文19	gǔ lǎo shī wén yī jiǔ	120
+古老诗文2	gǔ lǎo shī wén èr	120
+古老诗文20	gǔ lǎo shī wén èr líng	120
+古老诗文3	gǔ lǎo shī wén sān	120
+古老诗文4	gǔ lǎo shī wén sì	120
+古老诗文5	gǔ lǎo shī wén wǔ	120
+古老诗文6	gǔ lǎo shī wén liù	120
+古老诗文7	gǔ lǎo shī wén qī	120
+古老诗文8	gǔ lǎo shī wén bā	120
+古老诗文9	gǔ lǎo shī wén jiǔ	120
+古航海图	gǔ háng hǎi tú	120
+可交换道具	kě jiāo huàn dào jù	120
+可爱邮件	kě ài yóu jiàn	120
+可疑补丁	kě yí bǔ dīng	120
+可能被永久错过的道具	kě néng bèi yǒng jiǔ cuò guò de dào jù	120
+可达鸭喷壶	kě dá yā pēn hú	120
+可达鸭的糖果	kě dá yā de táng guǒ	120
+可达鸭的羽绒	kě dá yā de yǔ róng	120
+右转台座L	yòu zhuǎn tái zuò l	120
+右转台座M	yòu zhuǎn tái zuò m	120
+右转台座XL	yòu zhuǎn tái zuò xl	120
+右转台座XS	yòu zhuǎn tái zuò xs	120
+叶之石	yè zhī shí	120
+吃吼霸的胡须	chī hǒu bà de hú xū	120
+吃惊肥	chī jīng féi	120
+吉利拳	jí lì quán	120
+吉利蛋的糖果	jí lì dàn de táng guǒ	120
+后攻之尾	hòu gōng zhī wěi	120
+向尾喵的尾巴	xiàng wěi miāo de wěi ba	120
+向日种子的叶片	xiàng rì zhǒng zi de yè piàn	120
+吼吼鲸喷壶	hǒu hǒu jīng pēn hú	120
+呆呆兽的爪子	dāi dāi shòu de zhuǎ zǐ	120
+呆呆兽的糖果	dāi dāi shòu de táng guǒ	120
+呆火驼的熔岩	dāi huǒ tuó de róng yán	120
+命中强化	mìng zhōng qiáng huà	120
+命运的折弯汤匙	mìng yùn de zhé wān tāng chí	120
+咒术之符	zhòu shù zhī fú	120
+咒术之铠	zhòu shù zhī kǎi	120
+咕咕的羽毛	gū gū de yǔ máo	120
+咚咚鼠的毛	dōng dōng shǔ de máo	120
+咩利羊的毛球	miē lì yáng de máo qiú	120
+咬咬龟的爪子	yǎo yǎo guī de zhuǎ zǐ	120
+哈密果	hā mì guǒ	120
+哎呀球菇的孢子	āi yā qiú gū de bāo zǐ	120
+哞哞乳酪	mōu mōu rǔ lào	120
+哞哞鲜奶	mōu mōu xiān nǎi	120
+哥德宝宝的睫毛	gē dé bǎo bao de jié máo	120
+啃果虫的果汁	kěn guǒ chóng de guǒ zhī	120
+啪嚓海胆的针	pā chā hǎi dǎn de zhēn	120
+喇叭芽的糖果	lǎ bā yá de táng guǒ	120
+喇叭芽的藤蔓	lǎ bā yá de téng màn	120
+喜爱邮件	xǐ ài yóu jiàn	120
+喵喵的毛	miāo miāo de máo	120
+喵喵的糖果	miāo miāo de táng guǒ	120
+喷嚏熊的毛	pēn tì xióng de máo	120
+嗡蝠的毛	wēng fú de máo	120
+嘉珍果	jiā zhēn guǒ	120
+嘟嘟的糖果	dū dū de táng guǒ	120
+嘟嘟的羽绒	dū dū de yǔ róng	120
+噗隆隆的气体	pū lóng lóng de qì tǐ	120
+噼里啪啦糖果	pī lǐ pā lā táng guǒ	120
+四季鹿的毛	sì jì lù de máo	120
+四角台座L	sì jiǎo tái zuò l	120
+四角台座M	sì jiǎo tái zuò m	120
+四角台座S	sì jiǎo tái zuò s	120
+四角台座XL	sì jiǎo tái zuò xl	120
+四角台座XS	sì jiǎo tái zuò xs	120
+回复口袋	huí fù kǒu dài	120
+回复道具	huí fù dào jù	120
+回复邮件	huí fù yóu jiàn	120
+团珠蛛的丝	tuán zhū zhū de sī	120
+固执薄荷	gù zhi bò he	120
+固拉多的点心	gù lā duō de diǎn xīn	120
+图图犬的墨汁	tú tú quǎn de mò zhī	120
+圆丝蛛的丝	yuán sī zhū de sī	120
+圆庆票	yuán qìng piào	120
+圆形台座L	yuán xíng tái zuò l	120
+圆形台座M	yuán xíng tái zuò m	120
+圆形台座XL	yuán xíng tái zuò xl	120
+圆形台座XS	yuán xíng tái zuò xs	120
+圆形护符	yuán xíng hù fú	120
+圆法师的蜕壳	yuán fǎ shī de tuì ké	120
+圆陆鲨的鳞片	yuán lù shā de lín piàn	120
+土狼犬的牙	tǔ láng quǎn de yá	120
+土豆沙拉	tǔ dòu shā lā	120
+土龙弟弟的鳞片	tǔ lóng dì di de lín piàn	120
+地下通路钥匙	dì xià tōng lù yào shi	120
+地下钥匙	dì xià yào shi	120
+地铁钥匙	dì tiě yào shi	120
+地面太晶碎块	dì miàn tài jīng suì kuài	120
+地面宝石	dì miàn bǎo shí	120
+地鼠的土	dì shǔ de tǔ	120
+地鼠的糖果	dì shǔ de táng guǒ	120
+坐骑小羊的叶片	zuò qí xiǎo yáng de yè piàn	120
+坚坚矿	jiān jiān kuàng	120
+垃垃藻的碎藻	lā lā zǎo de suì zǎo	120
+城都石板	chéng dū shí bǎn	120
+城镇地图	chéng zhèn dì tú	120
+基因之楔	jī yīn zhī xiē	120
+基因石板	jī yīn shí bǎn	120
+基格尔德多面体	jī gé ěr dé duō miàn tǐ	120
+墓仔狗的蜡	mù zǎi gǒu de là	120
+墨海马的墨汁	mò hǎi mǎ de mò zhī	120
+墨海马的糖果	mò hǎi mǎ de táng guǒ	120
+墨莓果	mò méi guǒ	120
+声音记录器	shēng yīn jì lù qì	120
+复古邮件	fù gǔ yóu jiàn	120
+复合金属	fù hé jīn shǔ	120
+复活草	fù huó cǎo	120
+复苏道具	fù sū dào jù	120
+多边兽的碎片	duō biān shòu de suì piàn	120
+多边兽的糖果	duō biān shòu de táng guǒ	120
+多重强化	duō chóng qiáng huà	120
+多龙梅西亚的粉	duō lóng méi xī yà de fěn	120
+夜巡灵的碎片	yè xún líng de suì piàn	120
+夜盗火蜥的气体	yè dào huǒ xī de qì tǐ	120
+大地存储碟	dà dì cún chǔ dié	120
+大地石板	dà dì shí bǎn	120
+大地膜	dà dì mó	120
+大岩蛇的糖果	dà yán shé de táng guǒ	120
+大师黄油	dà shī huáng yóu	120
+大木的信	dà mù de xìn	120
+大根茎	dà gēn jīng	120
+大海石板	dà hǎi shí bǎn	120
+大珍珠	dà zhēn zhū	120
+大白宝玉	dà bái bǎo yù	120
+大白金宝玉	dà bái jīn bǎo yù	120
+大竹笋	dà zhú sǔn	120
+大胆薄荷	dà dǎn bò he	120
+大舌头的糖果	dà shé tou de táng guǒ	120
+大舌贝的珍珠	dà shé bèi de zhēn zhū	120
+大舌贝的糖果	dà shé bèi de táng guǒ	120
+大葱鸭的糖果	dà cōng yā de táng guǒ	120
+大蘑菇	dà mó gu	120
+大金刚宝玉	dà jīn gāng bǎo yù	120
+大钳蟹的糖果	dà qián xiè de táng guǒ	120
+大陆石板	dà lù shí bǎn	120
+大颚蚁的壳	dà è yǐ de ké	120
+大马拉萨达	dà mǎ lā sà dá	120
+天界之笛	tiān jiè zhī dí	120
+天真薄荷	tiān zhēn bò he	120
+天空石板	tiān kōng shí bǎn	120
+天蓝玉石	tiān lán yù shí	120
+天蝎的牙	tiān xiē de yá	120
+太晶珠	tài jīng zhū	120
+太阳之笛	tài yáng zhī dí	120
+太阳碎片	tài yáng suì piàn	120
+头盖化石	tóu gài huà shí	120
+头盖龙的刺	tóu gài lóng de cì	120
+头领凭证	tóu lǐng píng zhèng	120
+奇异卡片	qí yì kǎ piàn	120
+奇异果片	qí yì guǒ piàn	120
+奇异球	qí yì qiú	120
+奇异薰香	qí yì xūn xiāng	120
+奇秘果	qí mì guǒ	120
+奇迹的果实	qí jì de guǒ shí	120
+奇迹种子	qí jì zhǒng zi	120
+奇迹邮件	qí jì yóu jiàn	120
+奈克洛兹玛的点心	nài kè luò zī mǎ de diǎn xīn	120
+奈克洛索尔合体器	nài kè luò suǒ ěr hé tǐ qì	120
+奈克洛露奈合体器	nài kè luò lù nài hé tǐ qì	120
+奋斗岩	fèn dòu yán	120
+奋斗沙	fèn dòu shā	120
+奋斗石	fèn dòu shí	120
+奋斗砾	fèn dòu lì	120
+奋斗等级提升道具	fèn dòu děng jí tí shēng dào jù	120
+奖牌盒	jiǎng pái hé	120
+奥利瓦油	ào lì wǎ yóu	120
+好中药	hǎo zhōng yào	120
+好伤药	hǎo shāng yào	120
+好啦鱿的墨汁	hǎo la yóu de mò zhī	120
+好坏星的刺	hǎo huài xīng de cì	120
+好胜蟹的壳	hào shèng xiè de ké	120
+好钓竿	hǎo diào gān	120
+妖怪石板	yāo guài shí bǎn	120
+妖精之羽	yāo jīng zhī yǔ	120
+妖精太晶碎块	yāo jīng tài jīng suì kuài	120
+妖精存储碟	yāo jīng cún chǔ dié	120
+妖精宝石	yāo jīng bǎo shí	120
+妖精石板	yāo jīng shí bǎn	120
+妙喵的毛	miào miāo de máo	120
+妙蛙种子的糖果	miào wā zhǒng zǐ de táng guǒ	120
+姆克儿的羽毛	mǔ kè ér de yǔ máo	120
+娑罗沙布蕾	suō luó shā bù lěi	120
+子茄果	zǐ qié guǒ	120
+学习装置	xué xí zhuāng zhì	120
+守护糖果	shǒu hù táng guǒ	120
+守护糖果L	shǒu hù táng guǒ l	120
+守护糖果XL	shǒu hù táng guǒ xl	120
+安抚之铃	ān fǔ zhī líng	120
+定期月票	dìng qī yuè piào	120
+宝可尾草	bǎo kě wěi cǎo	120
+宝可方块	bǎo kě fāng kuài	120
+宝可方块套装	bǎo kě fāng kuài tào zhuāng	120
+宝可方块盒	bǎo kě fāng kuài hé	120
+宝可梦之笛	bǎo kě mèng zhī dí	120
+宝可梦木娃娃	bǎo kě mèng mù wá wa	120
+宝可梦的蛋兑换券	bǎo kě mèng de dàn duì huàn quàn	120
+宝可梦盒	bǎo kě mèng hé	120
+宝可追踪	bǎo kě zhuī zōng	120
+宝宝丁的毛	bǎo bao dīng de máo	120
+宝物袋	bǎo wù dài	120
+宝芙蕾	bǎo fú lěi	120
+宝芬盒	bǎo fēn hé	120
+宝贝龙的鳞片	bǎo bèi lóng de lín piàn	120
+客房服务	kè fáng fú wù	120
+客房的钥匙	kè fáng de yào shi	120
+家乡玛芬	jiā xiāng mǎ fēn	120
+密勒顿的球	mì lè dùn de qiú	120
+密探斗篷	mì tàn dǒu peng	120
+密阿雷格雷派饼	mì ā léi gé léi pài bǐng	120
+密阿雷黄油	mì ā léi huáng yóu	120
+对战口袋	duì zhàn kǒu dài	120
+对战搜寻器	duì zhàn sōu xún qì	120
+对战记录器	duì zhàn jì lù qì	120
+对焦镜	duì jiāo jìng	120
+小仙奶的奶油	xiǎo xiān nǎi de nǎi yóu	120
+小卡比兽的牙	xiǎo kǎ bǐ shòu de yá	120
+小块石板	xiǎo kuài shí bǎn	120
+小小花束	xiǎo xiǎo huā shù	120
+小小象的爪子	xiǎo xiǎo xiàng de zhuǎ zǐ	120
+小山猪的毛	xiǎo shān zhū de máo	120
+小拉达的糖果	xiǎo lā dá de táng guǒ	120
+小拳石的碎片	xiǎo quán shí de suì piàn	120
+小拳石的糖果	xiǎo quán shí de táng guǒ	120
+小木灵的枝条	xiǎo mù líng de zhī tiáo	120
+小海狮的毛	xiǎo hǎi shī de máo	120
+小海狮的糖果	xiǎo hǎi shī de táng guǒ	120
+小火马的糖果	xiǎo huǒ mǎ de táng guǒ	120
+小火龙的糖果	xiǎo huǒ lóng de táng guǒ	120
+小炭仔的煤炭	xiǎo tàn zǎi de méi tàn	120
+小狮狮的鬃毛	xiǎo shī shī de zōng máo	120
+小猫怪的牙	xiǎo māo guài de yá	120
+小番茄块	xiǎo fān qié kuài	120
+小碎钻的宝石	xiǎo suì zuàn de bǎo shí	120
+小磁怪的糖果	xiǎo cí guài de táng guǒ	120
+小磁怪的螺丝	xiǎo cí guài de luó sī	120
+小福蛋的掉落物	xiǎo fú dàn de diào luò wù	120
+小竹笋	xiǎo zhú sǔn	120
+小笃儿的羽毛	xiǎo dǔ ér de yǔ máo	120
+小箭雀的羽毛	xiǎo jiàn què de yǔ máo	120
+小锻匠的毛	xiǎo duàn jiàng de máo	120
+小陨星的壳	xiǎo yǔn xīng de ké	120
+小黄瓜片	xiǎo huáng guā piàn	120
+尼多兰的糖果	ní duō lán de táng guǒ	120
+尼多朗的糖果	ní duō lǎng de táng guǒ	120
+尾立的毛	wěi lì de máo	120
+山之镇宝	shān zhī zhèn bǎo	120
+岩狗狗的岩石	yán gǒu gou de yán shí	120
+岩石太晶碎块	yán shí tài jīng suì kuài	120
+岩石存储碟	yán shí cún chǔ dié	120
+岩石宝石	yán shí bǎo shí	120
+岩石石板	yán shí shí bǎn	120
+岩石薰香	yán shí xūn xiāng	120
+岳竹果	yuè zhú guǒ	120
+巢穴球	cháo xué qiú	120
+工艺制作	gōng yì zhì zuò	120
+工艺套组	gōng yì tào zǔ	120
+左转台座L	zuǒ zhuǎn tái zuò l	120
+左转台座M	zuǒ zhuǎn tái zuò m	120
+左转台座XL	zuǒ zhuǎn tái zuò xl	120
+左转台座XS	zuǒ zhuǎn tái zuò xs	120
+巧可果	qiǎo kě guǒ	120
+巨大金珠	jù dà jīn zhū	120
+巨石丁的岩石	jù shí dīng de yán shí	120
+巨重球	jù zhòng qiú	120
+巴哈罐头	bā hā guàn tou	120
+布拨的毛	bù bō de máo	120
+布鲁的毛	bù lǔ de máo	120
+帅哥券	shuài gē quàn	120
+帕奇利兹的毛	pà qí lì zī de máo	120
+常见石	cháng jiàn shí	120
+幕下力士的汗	mù xià lì shì de hàn	120
+幸运草糖饰	xìng yùn cǎo táng shì	120
+幸运薰香	xìng yùn xūn xiāng	120
+幸运蛋	xìng yùn dàn	120
+幻之桃桃果	huàn zhī táo táo guǒ	120
+幼基拉斯的爪子	yòu jī lā sī de zhuǎ zǐ	120
+幽尾玄鱼丸	yōu wěi xuán yú wán	120
+幽灵太晶碎块	yōu líng tài jīng suì kuài	120
+幽灵存储碟	yōu líng cún chǔ dié	120
+幽灵宝石	yōu líng bǎo shí	120
+庆祝之铠	qìng zhù zhī kǎi	120
+异奇果	yì qí guǒ	120
+异次元佛柑果	yì cì yuán fó gān guǒ	120
+异次元利木果	yì cì yuán lì mù guǒ	120
+异次元刺耳果	yì cì yuán cì ěr guǒ	120
+异次元千香果	yì cì yuán qiān xiāng guǒ	120
+异次元哈密果	yì cì yuán hā mì guǒ	120
+异次元巧可果	yì cì yuán qiǎo kě guǒ	120
+异次元扁樱果	yì cì yuán biǎn yīng guǒ	120
+异次元文柚果	yì cì yuán wén yòu guǒ	120
+异次元木子果	yì cì yuán mù zǐ guǒ	120
+异次元柿仔果	yì cì yuán shì zǎi guǒ	120
+异次元桃桃果	yì cì yuán táo táo guǒ	120
+异次元棱瓜果	yì cì yuán léng guā guǒ	120
+异次元榴石果	yì cì yuán liú shí guǒ	120
+异次元樱子果	yì cì yuán yīng zǐ guǒ	120
+异次元橙橙果	yì cì yuán chéng chéng guǒ	120
+异次元比巴果	yì cì yuán bǐ bā guǒ	120
+异次元洛玫果	yì cì yuán luò méi guǒ	120
+异次元灯浆果	yì cì yuán dēng jiāng guǒ	120
+异次元烛木果	yì cì yuán zhú mù guǒ	120
+异次元番荔果	yì cì yuán fān lì guǒ	120
+异次元福禄果	yì cì yuán fú lù guǒ	120
+异次元罗子果	yì cì yuán luó zǐ guǒ	120
+异次元腰木果	yì cì yuán yāo mù guǒ	120
+异次元茄番果	yì cì yuán qié fān guǒ	120
+异次元草蚕果	yì cì yuán cǎo cán guǒ	120
+异次元莓榴果	yì cì yuán méi liú guǒ	120
+异次元莓莓果	yì cì yuán méi méi guǒ	120
+异次元莲蒲果	yì cì yuán lián pú guǒ	120
+异次元萄葡果	yì cì yuán táo pú guǒ	120
+异次元藻根果	yì cì yuán zǎo gēn guǒ	120
+异次元通通果	yì cì yuán tōng tōng guǒ	120
+异次元零余果	yì cì yuán líng yú guǒ	120
+异次元霹霹果	yì cì yuán pī pī guǒ	120
+异次元黄油	yì cì yuán huáng yóu	120
+引导石板	yǐn dǎo shí bǎn	120
+引虫香水	yǐn chóng xiāng shuǐ	120
+弯曲的汤匙	wān qū de tāng chí	120
+弹子萁	dàn zǐ qí	120
+强制锻炼器	qiáng zhì duàn liàn qì	120
+强力香草	qiáng lì xiāng cǎo	120
+强化口袋	qiáng huà kǒu dài	120
+强化零件	qiáng huà líng jiàn	120
+强颚鸡母虫的丝	qiáng è jī mǔ chóng de sī	120
+彗星碎片	huì xīng suì piàn	120
+彩色螺丝	cǎi sè luó sī	120
+彩虹徽章	cǎi hóng huī zhāng	120
+彩虹石板	cǎi hóng shí bǎn	120
+影分菇	yǐng fēn gū	120
+影子邮件	yǐng zi yóu jiàn	120
+得文侦测镜	dé wén zhēn cè jìng	120
+得文潜水装备	dé wén qián shuǐ zhuāng bèi	120
+得文的物品	de wén de wù pǐn	120
+心之水滴	xīn zhī shuǐ dī	120
+心之石板	xīn zhī shí bǎn	120
+心之鳞片	xīn zhī lín piàn	120
+心动香水	xīn dòng xiāng shuǐ	120
+心形甜点	xīn xíng tián diǎn	120
+心灵糖果	xīn líng táng guǒ	120
+心灵香草	xīn líng xiāng cǎo	120
+心鳞宝的鳞片	xīn lín bǎo de lín piàn	120
+快拳郎的糖果	kuài quán láng de táng guǒ	120
+怒鹦哥的羽毛	nù yīng gē de yǔ máo	120
+怕寂寞薄荷	pà jì mò bò he	120
+急冻鸟的点心	jí dòng niǎo de diǎn xīn	120
+急冻鸟的糖果	jí dòng niǎo de táng guǒ	120
+急躁薄荷	jí zào bò he	120
+怨影娃娃的残片	yuàn yǐng wá wa de cán piàn	120
+恶之宝石	è zhī bǎo shí	120
+恶之挂轴	è zhī guà zhóu	120
+恶太晶碎块	è tài jīng suì kuài	120
+恶颜石板	è yán shí bǎn	120
+悠闲薄荷	yōu xián bò he	120
+悠闲薰香	yōu xián xūn xiāng	120
+惊声藻	jīng shēng zǎo	120
+惊角鹿的毛	jīng jiǎo lù de máo	120
+惩戒之壶	chéng jiè zhī hú	120
+愉悦香水	yú yuè xiāng shuǐ	120
+感谢邮件	gǎn xiè yóu jiàn	120
+愤怒馒头	fèn nù mán tou	120
+慎重薄荷	shèn zhòng bò he	120
+慢吞吞薄荷	màn tūn tūn bò he	120
+懒人獭的毛	lǎn rén tǎ de máo	120
+战斗存储碟	zhàn dòu cún chǔ dié	120
+战斗道具	zhàn dòu dào jù	120
+戴鲁比的牙	dài lǔ bǐ de yá	120
+房间钥匙	fáng jiān yào shi	120
+扁樱果	biǎn yīng guǒ	120
+手机洛托姆	shǒu jī luò tuō mǔ	120
+打空保险	dǎ kōng bǎo xiǎn	120
+投掷猴的毛	tóu zhì hóu de máo	120
+投掷用道具	tóu zhì yòng dào jù	120
+折价券	zhé jià quàn	120
+护符金币	hù fú jīn bì	120
+抵抗之羽	dǐ kàng zhī yǔ	120
+抵抗粘糕	dǐ kàng zhān gāo	120
+拉帝亚斯的点心	lā dì yà sī de diǎn xīn	120
+拉帝欧斯的点心	lā dì ōu sī de diǎn xīn	120
+拉普拉斯的眼泪	lā pǔ lā sī de yǎn lèi	120
+拉普拉斯的糖果	lā pǔ lā sī de táng guǒ	120
+拉鲁拉丝的掉落物	lā lǔ lā sī de diào luò wù	120
+拖拖蚓的锈	tuō tuō yǐn de xiù	120
+招式学习器	zhāo shì xué xí qì	120
+招式学习器盒	zhāo shì xué xí qì hé	120
+拳头石板	quán tou shí bǎn	120
+持有物	chí yǒu wù	120
+挖洞钻	wā dòng zuàn	120
+捕捉口袋	bǔ zhuō kǒu dài	120
+捕网球	bǔ wǎng qiú	120
+换装箱	huàn zhuāng xiāng	120
+捣蛋小妖的毛	dǎo dàn xiǎo yāo de máo	120
+捷克罗姆的点心	jié kè luó mǔ de diǎn xīn	120
+掉落物	diào luò wù	120
+探宝器	tàn bǎo qì	120
+探险套装	tàn xiǎn tào zhuāng	120
+探险心得	tàn xiǎn xīn dé	120
+推荐邮件	tuī jiàn yóu jiàn	120
+搬运小匠的汗	bān yùn xiǎo jiàng de hàn	120
+摔角鹰人的羽绒	shuāi jiǎo yīng rén de yǔ róng	120
+摩托蜥的鳞片	mó tuō xī de lín piàn	120
+攻击增强剂	gōng jī zēng qiáng jì	120
+故勒顿的球	gù lè dùn de qiú	120
+敏捷糖果	mǐn jié táng guǒ	120
+教学电视	jiào xué diàn shì	120
+文柚果	wén yòu guǒ	120
+斑斑马的鬃毛	bān bān mǎ de zōng máo	120
+斯魔茶的粉	sī mó chá de fěn	120
+新月之羽	xīn yuè zhī yǔ	120
+无壳海兔的黏液	wú ké hǎi tù de nián yè	120
+无畏小子的汗	wú wèi xiǎo zi de hàn	120
+无限之笛	wú xiàn zhī dí	120
+无限船票	wú xiàn chuán piào	120
+无青果	wú qīng guǒ	120
+日之石	rì zhī shí	120
+时之笛	shí zhī dí	120
+时之镇宝	shí zhī zhèn bǎo	120
+时尚名人卡	shí shàng míng rén kǎ	120
+旺旺谷	wàng wàng gǔ	120
+星星沙子	xīng xing shā zi	120
+星星碎片	xīng xīng suì piàn	120
+星星糖饰	xīng xing táng shì	120
+星晶太晶碎块	xīng jīng tài jīng suì kuài	120
+星桃果	xīng táo guǒ	120
+晶光芽的结晶	jīng guāng yá de jié jīng	120
+晶晶蜜	jīng jīng mì	120
+晶耀护符	jīng yào hù fú	120
+智力之羽	zhì lì zhī yǔ	120
+智力粘糕	zhì lì zhān gāo	120
+智挥猩的毛	zhì huī xīng de máo	120
+智皮卡Z	zhì pí kǎ z	120
+暗之石	àn zhī shí	120
+暗夜台座L	àn yè tái zuò l	120
+暗夜台座XL	àn yè tái zuò xl	120
+暴风石板	bào fēng shí bǎn	120
+替身护符1	tì shēn hù fú yī	120
+替身护符2	tì shēn hù fú èr	120
+替身护符3	tì shēn hù fú sān	120
+替身护符4	tì shēn hù fú sì	120
+替身护符5	tì shēn hù fú wǔ	120
+月之石	yuè zhī shí	120
+月亮之笛	yuè liàng zhī dí	120
+月亮球	yuè liàng qiú	120
+月亮碎片	yuè liàng suì piàn	120
+有多种形象的道具	yǒu duō zhǒng xíng xiàng de dào jù	120
+朋友手册	péng you shǒu cè	120
+朝北鼻的碎片	cháo běi bí de suì piàn	120
+木子果	mù zǐ guǒ	120
+木棉球的棉絮	mù mián qiú de mián xù	120
+木纹邮件	mù wén yóu jiàn	120
+木雕王冠	mù diāo wáng guān	120
+未知图腾笔记	wèi zhī tú téng bǐ jì	120
+朱之书	zhū zhī shū	120
+朱红色宝珠	zhū hóng sè bǎo zhū	120
+朱红色花蜜	zhū hóng sè huā mì	120
+机变骰子	jī biàn tóu zi	120
+机械邮件	jī xiè yóu jiàn	120
+杏仔果	xìng zǎi guǒ	120
+材料袋	cái liào dài	120
+杖尾鳞甲龙Z	zhàng wěi lín jiǎ lóng z	120
+来悲茶的碎片	lái bēi chá de suì piàn	120
+杰作茶碗	jié zuò chá wǎn	120
+杰尼龟喷壶	jié ní guī pēn hú	120
+杰尼龟的糖果	jié ní guī de táng guǒ	120
+松掉的弹簧	sōng diào de tán huáng	120
+极光船票	jí guāng chuán piào	120
+极巨甜蜜	jí jù tián mì	120
+极巨糖果	jí jù táng guǒ	120
+极巨结晶	jí jù jié jīng	120
+极巨腕带	jí jù wàn dài	120
+极巨菇菇	jí jù gū gū	120
+极矿石	jí kuàng shí	120
+果汁牛奶	guǒ zhī niú nǎi	120
+枝荔果	zhī lì guǒ	120
+柔软沙子	róu ruǎn shā zi	120
+柿仔果	shì zǎi guǒ	120
+树叶信	shù yè xìn	120
+树枕尾熊的爪子	shù zhěn wěi xióng de zhuǎ zǐ	120
+树果汁	shù guǒ zhī	120
+树果种植盆	shù guǒ zhòng zhí pén	120
+树果袋	shù guǒ dài	120
+根状化石	gēn zhuàng huà shí	120
+格斗太晶碎块	gé dòu tài jīng suì kuài	120
+格斗宝石	gé dòu bǎo shí	120
+桃桃果	táo táo guǒ	120
+桃粉色花蜜	táo fěn sè huā mì	120
+桐木箱	tóng mù xiāng	120
+桔色徽章	jú sè huī zhāng	120
+桥梁邮件C	qiáo liáng yóu jiàn c	120
+桥梁邮件H	qiáo liáng yóu jiàn h	120
+桥梁邮件S	qiáo liáng yóu jiàn s	120
+桥梁邮件V	qiáo liáng yóu jiàn v	120
+桥梁邮件W	qiáo liáng yóu jiàn w	120
+梦之烟雾	mèng zhī yān wù	120
+梦境球	mèng jìng qiú	120
+梦境邮件	mèng jìng yóu jiàn	120
+梦妖的眼泪	mèng yāo de yǎn lèi	120
+梦幻的糖果	mèng huàn de táng guǒ	120
+梦幻邮件	mèng huàn yóu jiàn	120
+森之羊羹	sēn zhī yáng gēng	120
+森之镇宝	sēn zhī zhèn bǎo	120
+棱瓜果	léng guā guǒ	120
+椰木果	yē mù guǒ	120
+榛果球的壳	zhēn guǒ qiú de ké	120
+榴石果	liú shí guǒ	120
+模仿香草	mó fǎng xiāng cǎo	120
+樱子果	yīng zǐ guǒ	120
+橙橙果	chéng chéng guǒ	120
+橙色徽章	chéng sè huī zhāng	120
+橙色花瓣	chéng sè huā bàn	120
+橙色邮件	chéng sè yóu jiàn	120
+橡实果的枝条	xiàng shí guǒ de zhī tiáo	120
+檬柠果	méng níng guǒ	120
+正电拍拍的毛	zhèng diàn pāi pāi de máo	120
+正门钥匙	zhèng mén yào shi	120
+毁坏石板	huǐ huài shí bǎn	120
+毒之宝石	dú zhī bǎo shí	120
+毒太晶碎块	dú tài jīng suì kuài	120
+毒存储碟	dú cún chǔ dié	120
+比巴果	bǐ bā guǒ	120
+毕力吉翁的点心	bì lì jí wēng de diǎn xīn	120
+毛头小鹰的羽毛	máo tóu xiǎo yīng de yǔ máo	120
+毛崖蟹棒	máo yá xiè bàng	120
+毛崖蟹的钳子	máo yá xiè de qián zi	120
+毛球的牙	máo qiú de yá	120
+毛球的糖果	máo qiú de táng guǒ	120
+毽子草的叶片	jiàn zi cǎo de yè piàn	120
+气势头带	qì shì tóu dài	120
+水之宝石	shuǐ zhī bǎo shí	120
+水之挂轴	shuǐ zhī guà zhóu	120
+水之石	shuǐ zhī shí	120
+水君的点心	shuǐ jūn de diǎn xīn	120
+水太晶碎块	shuǐ tài jīng suì kuài	120
+水流卡带	shuǐ liú kǎ dài	120
+水滴石板	shuǐ dī shí bǎn	120
+水煮蛋	shuǐ zhǔ dàn	120
+水煮蛋片	shuǐ zhǔ dàn piàn	120
+水玉色之带	shuǐ yù sè zhī dài	120
+水色邮件	shuǐ sè yóu jiàn	120
+水边香草	shuǐ biān xiāng cǎo	120
+永恒之冰	yǒng héng zhī bīng	120
+汉堡排	hàn bǎo pái	120
+沉重球	chén zhòng qiú	120
+沙丘娃的沙	shā qiū wá de shā	120
+沙包蛇的沙	shā bāo shé de shā	120
+沙沙岩石	shā shā yán shí	120
+沙河马的沙	shā hé mǎ de shā	120
+沙滩萝卜	shā tān luó bo	120
+沙鳞果	shā lín guǒ	120
+治愈球	zhì yù qiú	120
+沼之镇宝	zhǎo zhī zhèn bǎo	120
+泡沫奶油	pào mò nǎi yóu	120
+泡沫栗鼠的毛	pào mò lì shǔ de máo	120
+波普海豚的黏液	bō pǔ hǎi tún de nián yè	120
+波波的糖果	bō bō de táng guǒ	120
+波涛邮件	bō tāo yóu jiàn	120
+泥偶小人的碎片	ní ǒu xiǎo rén de suì piàn	120
+泥泥鳅的黏液	ní ní qiū de nián yè	120
+泥炭块	ní tàn kuài	120
+泥驴仔的泥巴	ní lǘ zǎi de ní ba	120
+泳圈鼬的毛	yǒng quān yòu de máo	120
+洁净之符	jié jìng zhī fú	120
+洁净薰香	jié jìng xūn xiāng	120
+洋葱片	yáng cōng piàn	120
+洛奇亚的点心	luò qí yà de diǎn xīn	120
+洛托姆之力	luò tuō mǔ zhī lì	120
+洛托姆型录	luò tuō mǔ xíng lù	120
+洛托姆的电力	luò tuō mǔ de diàn lì	120
+洛托姆自行车	luò tuō mǔ zì xíng chē	120
+洛拍棒	luò pāi bàng	120
+洛玫果	luò méi guǒ	120
+活力块	huó lì kuài	120
+活力小树枝	huó lì xiǎo shù zhī	120
+活力碎片	huó lì suì piàn	120
+活力蕾	huó lì lěi	120
+派拉斯的糖果	pài lā sī de táng guǒ	120
+浅滩海盐	qiǎn tān hǎi yán	120
+浅滩贝壳	qiǎn tān bèi ké	120
+浑圆之石	hún yuán zhī shí	120
+海地鼠的沙	hǎi dì shǔ de shā	120
+海声铃铛	hǎi shēng líng dang	120
+海岱的钱包	hǎi dài de qián bāo	120
+海星星的糖果	hǎi xīng xīng de táng guǒ	120
+海洋装	hǎi yáng zhuāng	120
+海潮薰香	hǎi cháo xūn xiāng	120
+海边的玻璃	hǎi biān de bō li	120
+消除麻痹的果实	xiāo chú má bì de guǒ shí	120
+涟漪薰香	lián yī xūn xiāng	120
+淘气薄荷	táo qì bò he	120
+深海之牙	shēn hǎi zhī yá	120
+深海鳞片	shēn hǎi lín piàn	120
+深灰米果	shēn huī mǐ guǒ	120
+深红徽章	shēn hóng huī zhāng	120
+清净坠饰	qīng jìng zhuì shì	120
+清水存储碟	qīng shuǐ cún chǔ dié	120
+温和薄荷	wēn hé bò he	120
+温顺薄荷	wēn shùn bò he	120
+港口邮件	gǎng kǒu yóu jiàn	120
+湿湿肥	shī shī féi	120
+溜溜糖球的蜜	liū liū táng qiú de mì	120
+溶食兽的黏液	róng shí shòu de nián yè	120
+滋汁鼹的墨汁	zī zhī yǎn de mò zhī	120
+滑滑小子的汗	huá huá xiǎo zi de hàn	120
+滚滚豆	gǔn gǔn dòu	120
+滴蛛的丝	dī zhū de sī	120
+演出礼服	yǎn chū lǐ fú	120
+演出礼裙	yǎn chū lǐ qún	120
+潜水球	qián shuǐ qiú	120
+潮湿岩石	cháo shī yán shí	120
+火之宝石	huǒ zhī bǎo shí	120
+火之石	huǒ zhī shí	120
+火太晶碎块	huǒ tài jīng suì kuài	120
+火山镇宝	huǒ shān zhèn bǎo	120
+火山镇石	huǒ shān zhèn shí	120
+火焰卡带	huǒ yàn kǎ dài	120
+火焰存储碟	huǒ yàn cún chǔ dié	120
+火焰宝珠	huǒ yàn bǎo zhū	120
+火焰鸟的点心	huǒ yàn niǎo de diǎn xīn	120
+火焰鸟的糖果	huǒ yàn niǎo de táng guǒ	120
+火球石板	huǒ qiú shí bǎn	120
+灯浆果	dēng jiāng guǒ	120
+灯笼鱼的电力	dēng lóng yú de diàn lì	120
+灰色徽章	huī sè huī zhāng	120
+灵幽马的点心	líng yōu mǎ de diǎn xīn	120
+灵界之布	líng jiè zhī bù	120
+灼伤药	zhuó shāng yào	120
+炎帝的点心	yán dì de diǎn xīn	120
+炭小侍的煤灰	tàn xiǎo shì de méi huī	120
+炸物拼盘	zhá wù pīn pán	120
+炸鱼片	zhà yú piàn	120
+炽热岩石	chì rè yán shí	120
+炽焰咆哮虎Z	chì yàn páo xiào hǔ z	120
+烈空坐的点心	liè kōng zuò de diǎn xīn	120
+烈雀的糖果	liè què de táng guǒ	120
+烛光灵的煤灰	zhú guāng líng de méi huī	120
+烛木果	zhú mù guǒ	120
+烟熏尾巴	yān xūn wěi ba	120
+烟熏鱼片	yān xūn yú piàn	120
+烟雾球	yān wù qiú	120
+烧烤的果实	shāo kǎo de guǒ shí	120
+热带邮件	rè dài yóu jiàn	120
+热带龙的叶片	rè dài lóng de yè piàn	120
+热椒果	rè jiāo guǒ	120
+热辣娃的种子	rè là wá de zhǒng zi	120
+焦点镜	jiāo diǎn jìng	120
+煎培根	jiān péi gēn	120
+煎辣香肠	jiān là xiāng cháng	120
+煤炭龟的煤炭	méi tàn guī de méi tàn	120
+熊宝宝的爪子	xióng bǎo bao de zhuǎ zǐ	120
+熊徒弟的点心	xióng tú dì de diǎn xīn	120
+熔岩增幅器	róng yán zēng fú qì	120
+熔岩标志	róng yán biāo zhì	120
+熔岩虫的熔岩	róng yán chóng de róng yán	120
+熔岩装	róng yán zhuāng	120
+燃烧虫的毛	rán shāo chóng de máo	120
+爪子化石	zhuǎ zǐ huà shí	120
+爱吃豚的毛	ài chī tún de máo	120
+爱心糖饰	ài xīn táng shì	120
+爱心鱼的鳞片	ài xīn yú de lín piàn	120
+爱管侍的毛	ài guǎn shì de máo	120
+爽喉喷雾	shuǎng hóu pēn wù	120
+爽朗薄荷	shuǎng lǎng bò he	120
+牙牙的鳞片	yá yá de lín piàn	120
+物品箱	wù pǐn xiāng	120
+牵绊缰绳	qiān bàn jiāng shéng	120
+特性护具	tè xìng hù jù	120
+特攻增强剂	tè gōng zēng qiáng jì	120
+特攻强化	tè gōng qiáng huà	120
+特选苹果	tè xuǎn píng guǒ	120
+特防增强剂	tè fáng zēng qiáng jì	120
+特防强化	tè fáng qiáng huà	120
+状态治愈道具	zhuàng tài zhì yù dào jù	120
+狃拉的爪子	niǔ lā de zhuǎ zǐ	120
+狗仔包的毛	gǒu zǎi bāo de máo	120
+狙射树枭Z	jū shè shù xiāo z	120
+狩猎球	shòu liè qiú	120
+独角犀牛的牙	dú jiǎo xī niú de yá	120
+独角犀牛的糖果	dú jiǎo xī niú de táng guǒ	120
+独角虫的糖果	dú jiǎo chóng de táng guǒ	120
+猫鼬少的毛	māo yòu shǎo de máo	120
+猫鼬斩的爪子	māo yòu zhǎn de zhuǎ zǐ	120
+猴怪的毛	hóu guài de máo	120
+猴怪的糖果	hóu guài de táng guǒ	120
+玉虫石板	yù chóng shí bǎn	120
+玉黍果	yù shǔ guǒ	120
+王冠车票	wáng guān chē piào	120
+王者之证	wáng zhě zhī zhèng	120
+玛夏多Z	mǎ xià duō z	120
+玛沙那的汗	mǎ shā nà de hàn	120
+玛瑙水母的糖果	mǎ nǎo shuǐ mǔ de táng guǒ	120
+玛瑙水母的针	mǎ nǎo shuǐ mǔ de zhēn	120
+现形镜	xiàn xíng jìng	120
+玳萝的遗忘物	dài luó de yí wàng wù	120
+玻璃哨	bō li shào	120
+珍珠台座L	zhēn zhū tái zuò l	120
+珍珠台座XL	zhēn zhū tái zuò xl	120
+珠宝邮件	zhū bǎo yóu jiàn	120
+球果摇摇杯	qiú guǒ yáo yáo bēi	120
+球果果	qiú guǒ guǒ	120
+球果盒	qiú guǒ hé	120
+瓜西果	guā xī guǒ	120
+瓦斯弹的气体	wǎ sī dàn de qì tǐ	120
+瓦斯弹的糖果	wǎ sī dàn de táng guǒ	120
+甜松露	tián sōng lù	120
+甜甜苹果	tián tián píng guǒ	120
+甜甜萤的汁液	tián tián yíng de zhī yè	120
+甜甜蜜	tián tián mì	120
+甜竹竹的汗	tián zhú zhú de hàn	120
+甜蜜球	tián mì qiú	120
+生火腿	shēng huǒ tuǐ	120
+生花果	shēng huā guǒ	120
+由克希之爪	yóu kè xī zhī zhǎo	120
+甲壳化石	jiǎ ké huà shí	120
+电之宝石	diàn zhī bǎo shí	120
+电击兽的糖果	diàn jī shòu de táng guǒ	120
+电击怪的毛	diàn jī guài de máo	120
+电力增幅器	diàn lì zēng fú qì	120
+电太晶碎块	diàn tài jīng suì kuài	120
+电子存储碟	diàn zǐ cún chǔ dié	120
+电梯之钥	diàn tī zhī yào	120
+电梯钥匙	diàn tī yào shi	120
+电气球	diàn qì qiú	120
+电气种子	diàn qì zhǒng zi	120
+电海燕的羽毛	diàn hǎi yàn de yǔ máo	120
+电电虫的丝	diàn diàn chóng de sī	120
+电萤虫的汁液	diàn yíng chóng de zhī yè	120
+电音婴的电力	diàn yīn yīng de diàn lì	120
+留下的精灵球	liú xià de jīng líng qiú	120
+番荔果	fān lì guǒ	120
+白玉宝珠	bái yù bǎo zhū	120
+白色玻璃哨	bái sè bō li shào	120
+白色香草	bái sè xiāng cǎo	120
+白色鬃毛	bái sè zōng máo	120
+白金宝珠	bái jīn bǎo zhū	120
+白银喷雾	bái yín pēn wù	120
+白银香水	bái yín xiāng shuǐ	120
+百变怪的糖果	bǎi biàn guài de táng guǒ	120
+百变怪的黏糊	bǎi biàn guài de nián hu	120
+百合根娃娃的叶片	bǎi hé gēn wá wa de yè piàn	120
+皮丘的毛	pí qiū de máo	120
+皮卡丘Z	pí kǎ qiū z	120
+皮卡丘的糖果	pí kǎ qiū de táng guǒ	120
+皮宝宝的毛	pí bǎo bao de máo	120
+皮皮玩偶	pí pí wán ǒu	120
+皮皮的糖果	pí pí de táng guǒ	120
+盆才怪的眼泪	pén cái guài de yǎn lèi	120
+盐石宝的盐	yán shí bǎo de yán	120
+监狱钥匙	jiān yù yào shi	120
+盔甲鸟的羽毛	kuī jiǎ niǎo de yǔ máo	120
+盖欧卡的点心	gài ōu kǎ de diǎn xīn	120
+盾甲化石	dùn jiǎ huà shí	120
+盾甲龙的爪子	dùn jiǎ lóng de zhuǎ zǐ	120
+瞬发之羽	shùn fā zhī yǔ	120
+瞬发粘糕	shùn fā zhān gāo	120
+知识糖果	zhī shi táng guǒ	120
+知识糖果L	zhī shi táng guǒ l	120
+知识糖果XL	zhī shi táng guǒ xl	120
+石板碎块	shí bǎn suì kuài	120
+矿诱团	kuàng yòu tuán	120
+研究所的钥匙卡A	yán jiū suǒ de yào shi kǎ a	120
+研究所的钥匙卡B	yán jiū suǒ de yào shi kǎ b	120
+研究所的钥匙卡C	yán jiū suǒ de yào shi kǎ c	120
+研究所的钥匙卡M	yán jiū suǒ de yào shi kǎ m	120
+研究所的钥匙卡X	yán jiū suǒ de yào shi kǎ x	120
+破坏基因	pò huài jī yīn	120
+破损日记	pò sǔn rì jì	120
+破旧钓竿	pò jiù diào gān	120
+破裂的茶壶	pò liè de chá hú	120
+硕果肥	shuò guǒ féi	120
+硬石头	yìng shí tou	120
+碎瓦片	suì wǎ piàn	120
+碧之时尚名人卡	bì zhī shí shàng míng rén kǎ	120
+碧绿石板	bì lǜ shí bǎn	120
+磁浮列车自由票	cí fú liè chē zì yóu piào	120
+磨牙彩皮鱼的牙齿	mó yá cǎi pí yú de yá chǐ	120
+祝庆玛芬	zhù qìng mǎ fēn	120
+神奇的果实	shén qí de guǒ shí	120
+神奇石板	shén qí shí bǎn	120
+神奇糖果	shén qí táng guǒ	120
+神奇蛋	shén qí dàn	120
+神秘摆设	shén mì bǎi shè	120
+神秘水滴	shén mì shuǐ dī	120
+神秘船票	shén mì chuán piào	120
+神阖之笛	shén hé zhī dí	120
+福禄果	fú lù guǒ	120
+离洞绳	lí dòng shéng	120
+秃鹰丫头的羽毛	tū yīng yā tou de yǔ máo	120
+秘传之药	mì chuán zhī yào	120
+秘密琥珀	mì mì hǔ pò	120
+秘密钥匙	mì mì yào shi	120
+稚山雀的羽毛	zhì shān què de yǔ máo	120
+究极奈克洛Z	jiū jí nài kè luò z	120
+究极黄油	jiū jí huáng yóu	120
+空之镇宝	kōng zhī zhèn bǎo	120
+穿山鼠的爪子	chuān shān shǔ de zhuǎ zǐ	120
+穿山鼠的糖果	chuān shān shǔ de táng guǒ	120
+竞赛球	jìng sài qiú	120
+等离子卡	děng lí zǐ kǎ	120
+等级球	děng jí qiú	120
+签名玩偶	qiān míng wán ǒu	120
+米立龙的鳞片	mǐ lì lóng de lín piàn	120
+粉末瓶	fěn mò píng	120
+粉笔石	fěn bǐ shí	120
+粉红头巾	fěn hóng tóu jīn	120
+粉红徽章	fěn hóng huī zhāng	120
+粉红色丝带	fěn hóng sè sī dài	120
+粉红色卡娜莉玩偶	fěn hóng sè kǎ nà lì wán ǒu	120
+粉红花瓣	fěn hóng huā bàn	120
+粉蝶虫的粉	fěn dié chóng de fěn	120
+粗枝大葱	cū zhī dà cōng	120
+粗绞肉香肠	cū jiǎo ròu xiāng cháng	120
+粗骨头	cū gǔ tou	120
+粘粘肥	nián nián féi	120
+精神之羽	jīng shén zhī yǔ	120
+精神存储碟	jīng shen cún chǔ dié	120
+精神种子	jīng shen zhǒng zi	120
+精神粘糕	jīng shen zhān gāo	120
+精通种子	jīng tōng zhǒng zi	120
+糯糯菇	nuò nuò gū	120
+索妮亚的书	suǒ nī yà de shū	120
+索尔迦雷欧Z	suǒ ěr jiā léi ōu z	120
+索尔迦雷欧的点心	suǒ ěr jiā léi ōu de diǎn xīn	120
+索罗亚的毛	suǒ luó yà de máo	120
+索财灵的硬币	suǒ cái líng de yìng bì	120
+紧绑束带	jǐn bǎng shù dài	120
+紧缠钩爪	jǐn chán gōu zhǎo	120
+紫之书	zǐ zhī shū	120
+紫色花瓣	zǐ sè huā bàn	120
+红椒片	hóng jiāo piàn	120
+红洋葱	hóng yáng cōng	120
+红色ID徽章	hóng sè id huī zhāng	120
+红色卡娜莉玩偶	hóng sè kǎ nà lì wán ǒu	120
+红色头巾	hóng sè tóu jīn	120
+红色玻璃哨	hóng sè bō li shào	120
+红色碎片	hóng sè suì piàn	120
+红色花瓣	hóng sè huā bàn	120
+红色锁链	hóng sè suǒ liàn	120
+红色鳞片	hóng sè lín piàn	120
+纪念戒指	jì niàn jiè zhǐ	120
+纪念球	jì niàn qiú	120
+纳噬草的枝条	nà shì cǎo de zhī tiáo	120
+经验护符	jīng yàn hù fú	120
+经验糖果L	jīng yàn táng guǒ l	120
+经验糖果M	jīng yàn táng guǒ m	120
+经验糖果S	jīng yàn táng guǒ s	120
+经验糖果XL	jīng yàn táng guǒ xl	120
+经验糖果XS	jīng yàn táng guǒ xs	120
+结晶碎片	jié jīng suì piàn	120
+给大吾的信	gěi dà wú de xìn	120
+绿毛虫的糖果	lǜ máo chóng de táng guǒ	120
+绿色ID徽章	lǜ sè id huī zhāng	120
+绿色卡娜莉玩偶	lǜ sè kǎ nà lì wán ǒu	120
+绿色头巾	lǜ sè tóu jīn	120
+绿色徽章	lǜ sè huī zhāng	120
+绿色碎片	lǜ sè suì piàn	120
+绿色花瓣	lǜ sè huā bàn	120
+缠红鹤的羽绒	chán hóng hè de yǔ róng	120
+缺损的茶壶	quē sǔn de chá hú	120
+罗子果	luó zǐ guǒ	120
+美丽之羽	měi lì zhī yǔ	120
+美丽空壳	měi lì kōng ké	120
+美丽鳞片	měi lì lín piàn	120
+美味之水	měi wèi zhī shuǐ	120
+美味垃圾	měi wèi lā jī	120
+美味尾巴	měi wèi wěi ba	120
+美录坦的糖果	měi lù tǎn de táng guǒ	120
+羽毛化石	yǔ máo huà shí	120
+联系绳	lián xì shéng	120
+肌力之羽	jī lì zhī yǔ	120
+肌力粘糕	jī lì zhān gāo	120
+肖像邮件	xiào xiàng yóu jiàn	120
+肯泰罗的毛	kěn tài luó de máo	120
+肯泰罗的糖果	kěn tài luó de táng guǒ	120
+胆小薄荷	dǎn xiǎo bò he	120
+胆怯球	dǎn qiè qiú	120
+背盖化石	bèi gài huà shí	120
+胖丁的糖果	pàng dīng de táng guǒ	120
+能力防守	néng lì fáng shǒu	120
+脏围巾	zāng wéi jīn	120
+脏手帕	zāng shǒu pà	120
+腐朽的剑	fǔ xiǔ de jiàn	120
+腐朽的盾	fǔ xiǔ de dùn	120
+腕力的糖果	wàn lì de táng guǒ	120
+腰木果	yāo mù guǒ	120
+自大薄荷	zì dà bò he	120
+自由船票	zì yóu chuán piào	120
+臭泥的毒素	chòu ní de dú sù	120
+臭泥的糖果	chòu ní de táng guǒ	120
+臭鼬噗的毛	chòu yòu pū de máo	120
+艾姆利多之翅	ài mǔ lì duō zhī chì	120
+芒芒果	máng máng guǒ	120
+芝士片	zhī shì piàn	120
+芭亚果	bā yà guǒ	120
+花啤果	huā pí guǒ	120
+花岩怪的碎片	huā yán guài de suì piàn	120
+花朵糖饰	huā duǒ táng shì	120
+花朵薰香	huā duǒ xūn xiāng	120
+花案邮件	huā àn yóu jiàn	120
+花疗环环的花	huā liáo huán huán de huā	120
+花舞鸟的羽毛	huā wǔ niǎo de yǔ máo	120
+花蓓蓓的花粉	huā bèi bèi de huā fěn	120
+芳香蘑菇	fāng xiāng mó gu	120
+苦凉果	kǔ liáng guǒ	120
+苦涩的果实	kǔ sè de guǒ shí	120
+苹果片	píng guǒ piàn	120
+苹野果	píng yě guǒ	120
+茄番果	qié fān guǒ	120
+茸丹果	róng dān guǒ	120
+草之宝石	cǎo zhī bǎo shí	120
+草太晶碎块	cǎo tài jīng suì kuài	120
+草绿色宝珠	cǎo lǜ sè bǎo zhū	120
+草莓片	cǎo méi piàn	120
+草莓糖饰	cǎo méi táng shì	120
+草蚕果	cǎo cán guǒ	120
+荧光鱼的鳞片	yíng guāng yú de lín piàn	120
+莓榴果	méi liú guǒ	120
+莓莓果	méi méi guǒ	120
+莫鲁贝可的种子	mò lǔ bèi kě de zhǒng zi	120
+莱希拉姆的点心	lái xī lā mǔ de diǎn xīn	120
+莲叶童子喷壶	lián yè tóng zǐ pēn hú	120
+莲叶童子的叶片	lián yè tóng zǐ de yè piàn	120
+莲蒲果	lián pú guǒ	120
+菇诱团	gū yòu tuán	120
+菊石兽的糖果	jú shí shòu de táng guǒ	120
+萄葡果	táo pú guǒ	120
+萌虻的粉	méng méng de fěn	120
+萝卜种子	luó bo zhǒng zi	120
+营养饮料	yíng yǎng yǐn liào	120
+葛拉西蒂亚花	gé lā xī dì yà huā	120
+葱首果	cōng shǒu guǒ	120
+葵秋果	kuí qiū guǒ	120
+蒜蒜果	suàn suàn guǒ	120
+蓝之光碟	lán zhī guāng dié	120
+蓝之时尚名人卡	lán zhī shí shàng míng rén kǎ	120
+蓝天石板	lán tiān shí bǎn	120
+蓝天邮件	lán tiān yóu jiàn	120
+蓝色ID徽章	lán sè id huī zhāng	120
+蓝色卡娜莉玩偶	lán sè kǎ nà lì wán ǒu	120
+蓝色头巾	lán sè tóu jīn	120
+蓝色徽章	lán sè huī zhāng	120
+蓝色玻璃哨	lán sè bō li shào	120
+蓝色碎片	lán sè suì piàn	120
+蓝色花瓣	lán sè huā bàn	120
+蔓莓果	màn méi guǒ	120
+蔓藤怪的糖果	màn téng guài de táng guǒ	120
+蕉香果	jiāo xiāng guǒ	120
+薄荷的果实	bò he de guǒ shí	120
+薄雾种子	bó wù zhǒng zi	120
+藻根果	zǎo gēn guǒ	120
+蘑蘑菇的孢子	mó mó gu de bāo zǐ	120
+虫之宝石	chóng zhī bǎo shí	120
+虫太晶碎块	chóng tài jīng suì kuài	120
+虫子存储碟	chóng zi cún chǔ dié	120
+虫宝包的叶片	chóng bǎo bāo de yè piàn	120
+虫滚泥的泥巴	chóng gǔn ní de ní ba	120
+虹色之羽	hóng sè zhī yǔ	120
+虹色之花	hóng sè zhī huā	120
+蚊香蝌蚪的糖果	wén xiāng kē dǒu de táng guǒ	120
+蚊香蝌蚪的黏液	wén xiāng kē dǒu de nián yè	120
+蛀球果	zhù qiú guǒ	120
+蛋蛋的壳	dàn dàn de ké	120
+蛋蛋的糖果	dàn dàn de táng guǒ	120
+蜜汁苹果	mì zhī píng guǒ	120
+蜜诱团	mì yòu tuán	120
+蜻蜻蜓的刺	qīng qīng tíng de cì	120
+蝴蝶结糖饰	hú dié jié táng shì	120
+螺钉地鼠的爪子	luó dīng dì shǔ de zhuǎ zǐ	120
+衣物箱	yī wù xiāng	120
+袋兽的糖果	dài shòu de táng guǒ	120
+袋装土豆	dài zhuāng tǔ dòu	120
+袋装果实	dài zhuāng guǒ shí	120
+袋装蔬菜	dài zhuāng shū cài	120
+袋装蕈菇	dài zhuāng xùn gū	120
+装饰物品编号表	zhuāng shì wù pǐn biān hào biǎo	120
+西尔佛检视镜	xī ěr fó jiǎn shì jìng	120
+西梨果	xī lí guǒ	120
+西狮海壬Z	xī shī hǎi rén z	120
+要害攻击	yào hài gōng jī	120
+要害松露	yào hài sōng lù	120
+规则书	guī zé shū	120
+觉醒之石	jué xǐng zhī shí	120
+角金鱼的糖果	jiǎo jīn yú de táng guǒ	120
+解冻药	jiě dòng yào	120
+解毒的果实	jiě dú de guǒ shí	120
+解眠药	jiě mián yào	120
+解麻药	jiě má yào	120
+计时球	jì shí qiú	120
+认真薄荷	rèn zhēn bò he	120
+讲究粽	jiǎng jiu zòng	120
+许愿星	xǔ yuàn xīng	120
+许愿星块	xǔ yuàn xīng kuài	120
+许愿星碎片	xǔ yuàn xīng suì piàn	120
+证章护符	zhèng zhāng hù fú	120
+询问邮件	xún wèn yóu jiàn	120
+诱团原料	yòu tuán yuán liào	120
+诱饵球	yòu ěr qiú	120
+谜之水晶	mí zhī shuǐ jīng	120
+谜之碎片L	mí zhī suì piàn l	120
+谜之碎片S	mí zhī suì piàn s	120
+谜拟丘的残片	mí nǐ qiū de cán piàn	120
+谜芝果	mí zhī guǒ	120
+谷诱团	gǔ yòu tuán	120
+豆子罐头	dòu zi guàn tou	120
+豆蟋蟀的爪子	dòu xī shuài de zhuǎ zǐ	120
+豆诱团	dòu yòu tuán	120
+豪华球	háo huá qiú	120
+贝壳之铃	bèi ké zhī líng	120
+贝壳化石	bèi ké huà shí	120
+负电拍拍的毛	fù diàn pāi pāi de máo	120
+贪心栗鼠的毛	tān xīn lì shǔ de máo	120
+贴纸盒	tiē zhǐ hé	120
+贴纸袋	tiē zhǐ dài	120
+贵重球	guì zhòng qiú	120
+贵重道具	guì zhòng dào jù	120
+贵重骨头	guì zhòng gǔ tou	120
+资料卡01	zī liào kǎ líng yī	120
+资料卡02	zī liào kǎ líng èr	120
+资料卡03	zī liào kǎ líng sān	120
+资料卡04	zī liào kǎ líng sì	120
+资料卡05	zī liào kǎ líng wǔ	120
+资料卡06	zī liào kǎ líng liù	120
+资料卡07	zī liào kǎ líng qī	120
+资料卡08	zī liào kǎ líng bā	120
+资料卡09	zī liào kǎ líng jiǔ	120
+资料卡10	zī liào kǎ yī líng	120
+资料卡11	zī liào kǎ yī yī	120
+资料卡12	zī liào kǎ yī èr	120
+资料卡13	zī liào kǎ yī sān	120
+资料卡14	zī liào kǎ yī sì	120
+资料卡15	zī liào kǎ yī wǔ	120
+资料卡16	zī liào kǎ yī liù	120
+资料卡17	zī liào kǎ yī qī	120
+资料卡18	zī liào kǎ yī bā	120
+资料卡19	zī liào kǎ yī jiǔ	120
+资料卡20	zī liào kǎ èr líng	120
+资料卡21	zī liào kǎ èr yī	120
+资料卡22	zī liào kǎ èr èr	120
+资料卡23	zī liào kǎ èr sān	120
+资料卡24	zī liào kǎ èr sì	120
+资料卡25	zī liào kǎ èr wǔ	120
+资料卡26	zī liào kǎ èr liù	120
+资料卡27	zī liào kǎ èr qī	120
+赫拉克罗斯的爪子	hè lā kè luó sī de zhuǎ zǐ	120
+走路草的叶片	zǒu lù cǎo de yè piàn	120
+走路草的糖果	zǒu lù cǎo de táng guǒ	120
+走鲸的油脂	zǒu jīng de yóu zhī	120
+起源球	qǐ yuán qiú	120
+起源矿石	qǐ yuán kuàng shí	120
+超效肥	chāo xiào féi	120
+超极粉	chāo jí fěn	120
+超梦的糖果	chāo mèng de táng guǒ	120
+超级吊坠	chāo jí diào zhuì	120
+超级坠饰	chāo jí zhuì shì	120
+超级头冠	chāo jí tóu guān	120
+超级手套	chāo jí shǒu tào	120
+超级手镯	chāo jí shǒu zhuó	120
+超级护腕	chāo jí hù wàn	120
+超级环	chāo jí huán	120
+超级眼镜	chāo jí yǎn jìng	120
+超级石	chāo jí shí	120
+超级碎片	chāo jí suì piàn	120
+超级脚镯	chāo jí jiǎo zhuó	120
+超级船锚	chāo jí chuán máo	120
+超级领针	chāo jí lǐng zhēn	120
+超级黄油	chāo jí huáng yóu	120
+超能力Z	chāo néng lì z	120
+超能力太晶碎块	chāo néng lì tài jīng suì kuài	120
+超能力宝石	chāo néng lì bǎo shí	120
+超重球	chāo zhòng qiú	120
+超音蝠的糖果	chāo yīn fú de táng guǒ	120
+越野自行车	yuè yě zì xíng chē	120
+跑步鞋	pǎo bù xié	120
+跳跳猪的珍珠	tiào tiào zhū de zhēn zhū	120
+轻身鳕的鱼片	qīng shēn xuě de yú piàn	120
+达人带	dá rén dài	120
+近似道具	jìn sì dào jù	120
+进化道具	jìn huà dào jù	120
+进攻药丸	jìn gōng yào wán	120
+迷你芙的油	mí nǐ fú de yóu	120
+迷你龙的糖果	mí nǐ lóng de táng guǒ	120
+迷你龙的鳞片	mí nǐ lóng de lín piàn	120
+迷唇姐的糖果	mí chún jiě de táng guǒ	120
+迷布莉姆的掉落物	mí bù lì mǔ de diào luò wù	120
+逃脱按键	táo tuō àn jiàn	120
+透明台座L	tòu míng tái zuò l	120
+透明台座M	tòu míng tái zuò m	120
+透明台座S	tòu míng tái zuò s	120
+透明台座XL	tòu míng tái zuò xl	120
+透明台座XS	tòu míng tái zuò xs	120
+透明铃铛	tòu míng líng dang	120
+通通果	tōng tōng guǒ	120
+速度增强剂	sù dù zēng qiáng jì	120
+速度强化	sù dù qiáng huà	120
+速度球	sù dù qiú	120
+速度粉	sù dù fěn	120
+速速肥	sù sù féi	120
+道具编号表	dào jù biān hào biǎo	120
+遗忘物	yí wàng wù	120
+避难背包	bì nàn bēi bāo	120
+邀请邮件	yāo qǐng yóu jiàn	120
+部位护具	bù wèi hù jù	120
+酋雷姆的点心	qiú léi mǔ de diǎn xīn	120
+配送物品1	pèi sòng wù pǐn yī	120
+配送物品2	pèi sòng wù pǐn èr	120
+配送物品3	pèi sòng wù pǐn sān	120
+酸酸苹果	suān suān píng guǒ	120
+酸黄瓜片	suān huáng guā piàn	120
+释出之玉	shì chū zhī yù	120
+释陀果	shì tuó guǒ	120
+重复球	chóng fù qiú	120
+重要信件	zhòng yào xìn jiàn	120
+重要物品	zhòng yào wù pǐn	120
+野莓糖饰	yě méi táng shì	120
+野蛮鲈鱼的牙	yě mán lú yú de yá	120
+野餐道具	yě cān dào jù	120
+金假牙	jīn jiǎ yá	120
+金刚宝珠	jīn gāng bǎo zhū	120
+金刚玉	jīn gāng yù	120
+金刚玉L	jīn gāng yù l	120
+金刚玉S	jīn gāng yù s	120
+金南果	jīn nán guǒ	120
+金属粉	jīn shǔ fěn	120
+金枕果	jīn zhěn guǒ	120
+金色凰梨果	jīn sè huáng lí guǒ	120
+金色卡娜莉玩偶	jīn sè kǎ nà lì wán ǒu	120
+金色叶子	jīn sè yè zi	120
+金色徽章	jīn sè huī zhāng	120
+金色王冠	jīn sè wáng guān	120
+金色蔓莓果	jīn sè màn méi guǒ	120
+金色蕉香果	jīn sè jiāo xiāng guǒ	120
+金黄色花蜜	jīn huáng sè huā mì	120
+釜炎仙贝	fǔ yán xiān bèi	120
+钢之宝石	gāng zhī bǎo shí	120
+钢太晶碎块	gāng tài jīng suì kuài	120
+钢铁存储碟	gāng tiě cún chǔ dié	120
+钢铁球	gāng tiě qiú	120
+钢铁石板	gāng tiě shí bǎn	120
+钥圈儿的钥匙	yào quān er de yào shi	120
+钻石台座L	zuàn shí tái zuò l	120
+钻石台座XL	zuàn shí tái zuò xl	120
+铁哑铃的爪子	tiě yǎ líng de zhuǎ zǐ	120
+铁壁木耳	tiě bì mù ěr	120
+铁臂枪虾的钳子	tiě bì qiāng xiā de qián zi	120
+铃薯果	líng shǔ guǒ	120
+铃铛响的碎片	líng dang xiǎng de suì piàn	120
+铜象的锈	tóng xiàng de xiù	120
+铜镜怪的碎片	tóng jìng guài de suì piàn	120
+铝钢龙的锈	lǚ gāng lóng de xiù	120
+铠甲矿石	kǎi jiǎ kuàng shí	120
+铠甲车票	kǎi jiǎ chē piào	120
+银河队钥匙	yín hé duì yào shi	120
+银色之羽	yín sè zhī yǔ	120
+银色凰梨果	yín sè huáng lí guǒ	120
+银色叶子	yín sè yè zi	120
+银色王冠	yín sè wáng guān	120
+银色蔓莓果	yín sè màn méi guǒ	120
+银色蕉香果	yín sè jiāo xiāng guǒ	120
+锐利之爪	ruì lì zhī zhǎo	120
+锐利之牙	ruì lì zhī yá	120
+锐利鸟嘴	ruì lì niǎo zuǐ	120
+长尾怪手的毛	cháng wěi guài shǒu de máo	120
+长翅鸥的羽毛	cháng chì ōu de yǔ máo	120
+闪亮邮件	shǎn liàng yóu jiàn	120
+闪电卡带	shǎn diàn kǎ dài	120
+闪电鸟的点心	shǎn diàn niǎo de diǎn xīn	120
+闪电鸟的糖果	shǎn diàn niǎo de táng guǒ	120
+闪耀护符	shǎn yào hù fú	120
+闪避强化	shǎn bì qiáng huà	120
+防守药丸	fáng shǒu yào wán	120
+防尘护目镜	fáng chén hù mù jìng	120
+防御增强剂	fáng yù zēng qiáng jì	120
+防御强化	fáng yù qiáng huà	120
+防晃护符	fáng huàng hù fú	120
+阿克罗玛机器	ā kè luó mǎ jī qì	120
+阿柏蛇的牙	ā bǎi shé de yá	120
+阿柏蛇的糖果	ā bǎi shé de táng guǒ	120
+阿罗雷Z	ā luó léi z	120
+阿西蕾水草	ā xī lěi shuǐ cǎo	120
+附着针	fù zhuó zhēn	120
+陈旧的信	chén jiù de xìn	120
+除虫喷雾	chú chóng pēn wù	120
+除虫草	chú chóng cǎo	120
+陨石碎片	yǔn shí suì piàn	120
+隐形眼镜盒	yǐn xíng yǎn jìng hé	120
+集灰袋	jí huī dài	120
+雪之镇宝	xuě zhī zhèn bǎo	120
+雪吞虫的丝	xuě tūn chóng de sī	120
+雪暴马的点心	xuě bào mǎ de diǎn xīn	120
+雪童子的毛	xuě tóng zǐ de máo	120
+雪笠怪的果实	xuě lì guài de guǒ shí	120
+零之秘宝	líng zhī mì bǎo	120
+零余果	líng yú guǒ	120
+雷之石	léi zhī shí	120
+雷公的点心	léi gōng de diǎn xīn	120
+雷电石板	léi diàn shí bǎn	120
+雾莲果	wù lián guǒ	120
+露力丽的毛	lù lì lì de máo	120
+露奈雅拉Z	lù nài yǎ lā z	120
+露奈雅拉的点心	lù nài yǎ lā de diǎn xīn	120
+露营组合	lù yíng zǔ hé	120
+霸主贴纸	bà zhǔ tiē zhǐ	120
+霹雳电球的电力	pī lì diàn qiú de diàn lì	120
+霹雳电球的糖果	pī lì diàn qiú de táng guǒ	120
+霹霹果	pī pī guǒ	120
+青椒片	qīng jiāo piàn	120
+青绵鸟的羽毛	qīng mián niǎo de yǔ máo	120
+青草存储碟	qīng cǎo cún chǔ dié	120
+青草种子	qīng cǎo zhǒng zi	120
+青豌果	qīng wān guǒ	120
+靛莓果	diàn méi guǒ	120
+靛蓝色宝珠	diàn lán sè bǎo zhū	120
+音符邮件	yīn fú yóu jiàn	120
+音速自行车	yīn sù zì xíng chē	120
+顽皮薄荷	wán pí bò he	120
+颚之化石	è zhī huà shí	120
+颠倒烧	diān dǎo shāo	120
+飘飘球的气体	piāo piāo qiú de qì tǐ	120
+飘飘雏的羽绒	piāo piāo chú de yǔ róng	120
+飞云冰淇淋	fēi yún bīng qí lín	120
+飞天螳螂的爪子	fēi tiān táng láng de zhuǎ zǐ	120
+飞天螳螂的糖果	fēi tiān táng láng de táng guǒ	120
+飞梭球	fēi suō qiú	120
+飞羽球	fēi yǔ qiú	120
+飞翔存储碟	fēi xiáng cún chǔ dié	120
+飞翼球	fēi yì qiú	120
+飞腿郎的糖果	fēi tuǐ láng de táng guǒ	120
+飞行太晶碎块	fēi xíng tài jīng suì kuài	120
+飞行宝石	fēi xíng bǎo shí	120
+饭匙蛇的牙	fàn chí shé de yá	120
+饰品盒	shì pǐn hé	120
+饱伯罐头	bǎo bó guàn tou	120
+饱腹薰香	bǎo fù xūn xiāng	120
+香料组合	xiāng liào zǔ hé	120
+香水盒	xiāng shuǐ hé	120
+香罗果	xiāng luó guǒ	120
+香草香肠	xiāng cǎo xiāng cháng	120
+香蕉片	xiāng jiāo piàn	120
+马志士的签名	mǎ zhì shì de qiān míng	120
+马虎薄荷	mǎ hu bò he	120
+驱劲能量	qū jìn néng liàng	120
+驹刀小兵的刀	jū dāo xiǎo bīng de dāo	120
+骑行装置	qí xíng zhuāng zhì	120
+高级黄油	gāo jí huáng yóu	120
+鬃岩狼人Z	zōng yán láng rén z	120
+鬼斯的气体	guǐ sī de qì tǐ	120
+鬼斯的糖果	guǐ sī de táng guǒ	120
+魔墙人偶的糖果	mó qiáng rén ǒu de táng guǒ	120
+鲜鲜奶油	xiān xiān nǎi yóu	120
+鲤鱼王的糖果	lǐ yú wáng de táng guǒ	120
+鲤鱼王的鳞片	lǐ yú wáng de lín piàn	120
+鳍之化石	qí zhī huà shí	120
+鸭嘴宝宝的毛	yā zuǐ bǎo bao de máo	120
+鸭嘴火兽的糖果	yā zuǐ huǒ shòu de táng guǒ	120
+鸭宝宝的羽毛	yā bǎo bao de yǔ máo	120
+麒麟奇的毛	qí lín qí de máo	120
+麻麻小鱼的黏液	má má xiǎo yú de nián yè	120
+黄椒片	huáng jiāo piàn	120
+黄色ID徽章	huáng sè id huī zhāng	120
+黄色头巾	huáng sè tóu jīn	120
+黄色玻璃哨	huáng sè bō li shào	120
+黄色碎片	huáng sè suì piàn	120
+黄色花瓣	huáng sè huā bàn	120
+黄金喷雾	huáng jīn pēn wù	120
+黄金的果实	huáng jīn de guǒ shí	120
+黄金香水	huáng jīn xiāng shuǐ	120
+黎明台座L	lí míng tái zuò l	120
+黎明台座XL	lí míng tái zuò xl	120
+黏黏宝的黏液	nián nián bǎo de nián yè	120
+黑奇石	hēi qí shí	120
+黑暗存储碟	hēi àn cún chǔ dié	120
+黑暗球	hēi àn qiú	120
+黑暗石	hēi àn shí	120
+黑暗鸦的宝物	hēi àn yā de bǎo wù	120
+黑玉石	hēi yù shí	120
+黑眼鳄的爪子	hēi yǎn è de zhuǎ zǐ	120
+黑色污泥	hēi sè wū ní	120
+黑色玻璃哨	hēi sè bō li shào	120
+黑色眼镜	hēi sè yǎn jìng	120
+黑色铁球	hēi sè tiě qiú	120
+黑色鬃毛	hēi sè zōng máo	120
+黑萝卜	hēi luó bo	120
+黑香料	hēi xiāng liào	120
+龙之宝石	lóng zhī bǎo shí	120
+龙之牙	lóng zhī yá	120
+龙之石	lóng zhī shí	120
+龙之石板	lóng zhī shí bǎn	120
+龙之骨	lóng zhī gǔ	120
+龙之鳞片	lóng zhī lín piàn	120
+龙太晶碎块	lóng tài jīng suì kuài	120
+龙存储碟	lóng cún chǔ dié	120
+龙火果	lóng huǒ guǒ	120
+龙睛果	lóng jīng guǒ	120
+龙虾小兵的壳	lóng xiā xiǎo bīng de ké	120
+DNA样本	dna yàng běn	75
+D盘	d pán	75
+F盘	f pán	75
+GS球	gs qiú	75
+L盘	l pán	75
+PP草	pp cǎo	75
+R盘	r pán	75
+U盘	u pán	75
+Z手环	z shǒu huán	75
+Z纯晶	z chún jīng	75
+一般Z	yì bān z	75
+伊布Z	yī bù z	75
+光粉	guāng fěn	75
+光苔	guāng tái	75
+冰Z	bīng z	75
+卡璞Z	kǎ pú z	75
+圣灰	shèng huī	75
+地面Z	dì miàn z	75
+声弹	shēng dàn	75
+妖精Z	yāo jīng z	75
+宝芬	bǎo fēn	75
+岩石Z	yán shí z	75
+幽灵Z	yōu líng z	75
+恶Z	è z	75
+格斗Z	gé dòu z	75
+梦幻Z	mèng huàn z	75
+楔石	xiē shí	75
+毒Z	dú z	75
+水Z	shuǐ z	75
+火Z	huǒ z	75
+烘蛋	hōng dàn	75
+烟芋	yān yù	75
+球壳	qiú ké	75
+电Z	diàn z	75
+疗草	liáo cǎo	75
+白玉L	bái yù l	75
+白玉S	bái yù s	75
+皇叶	huáng yè	75
+碎铁	suì tiě	75
+神石	shén shí	75
+红玉L	hóng yù l	75
+红玉S	hóng yù s	75
+细骨	xì gǔ	75
+绿玉L	lǜ yù l	75
+绿玉S	lǜ yù s	75
+草Z	cǎo z	75
+蓝玉L	lán yù l	75
+蓝玉S	lán yù s	75
+虫Z	chóng z	75
+谜拟QZ	mí nǐ qz	75
+轻石	qīng shí	75
+钢Z	gāng z	75
+钥石	yào shí	75
+镇宝	zhèn bǎo	75
+雪丸	xuě wán	75
+飞行Z	fēi xíng z	75
+麻糬	má shǔ	75
+黏丸	nián wán	75
+龙Z	lóng z	75
+万灵药	wàn líng yào	45
+即食面	jí shí miàn	45
+吐司面包	tǔ sī miàn bāo	45
+广角镜	guǎng jiǎo jìng	45
+拳击手套	quán jī shǒu tào	45
+推荐函	tuī jiàn hán	45
+数据卡	shù jù kǎ	45
+数据盘	shù jù pán	45
+机械零件	jī xiè líng jiàn	45
+点数卡	diǎn shù kǎ	45
+番茄片	fān qié piàn	45
+糖果罐	táng guǒ guàn	45
+解毒药	jiě dú yào	45
+豆瓣菜	dòu bàn cài	45
+轮滑鞋	lún huá xié	45
+遗失物	yí shī wù	45
+金属膜	jīn shǔ mó	45
+钥匙卡	yào shi kǎ	45
+伤药	shāng yào	25
+充电电池	chōng diàn diàn chí	25
+兑换券	duì huàn quàn	25
+化妆包	huà zhuāng bāo	25
+同步器	tóng bù qì	25
+小石头	xiǎo shí tou	25
+小蘑菇	xiǎo mó gu	25
+小辣椒	xiǎo là jiāo	25
+泥丸	ní wán	25
+火腿片	huǒ tuǐ piàn	25
+烟弹	yān dàn	25
+红宝石	hóng bǎo shí	25
+红玉	hóng yù	25
+蓝宝石	lán bǎo shí	25
+通心粉	tōng xīn fěn	25
+银粉	yín fěn	25
+香袋	xiāng dài	25
+三明治	sān míng zhì	18
+会员卡	huì yuán kǎ	18
+探测器	tàn cè qì	18
+牛油果	niú yóu guǒ	18
+自行车	zì xíng chē	18
+节拍器	jié pāi qì	18
+许可证	xǔ kě zhèng	18
+弹珠	dàn zhū	15
+护符	hù fú	15
+木炭	mù tàn	15
+木箱	mù xiāng	15
+标靶	biāo bǎ	15
+椰奶	yē nǎi	15
+玉石	yù shí	15
+球根	qiú gēn	15
+白玉	bái yù	15
+绿玉	lǜ yù	15
+罗勒	luó lè	15
+船票	chuán piào	15
+花蜜	huā mì	15
+蓝卡	lán kǎ	15
+蓝玉	lán yù	15
+软糖	ruǎn táng	15
+金珠	jīn zhū	15
+钓竿	diào gān	15
+钢牙	gāng yá	15
+黑带	hēi dài	15
+中药	zhōng yào	10
+代币	dài bì	10
+包裹	bāo guǒ	10
+化石	huà shí	10
+喷雾	pēn wù	10
+大葱	dà cōng	10
+奖牌	jiǎng pái	10
+宝物	bǎo wù	10
+护具	hù jù	10
+木材	mù cái	10
+材料	cái liào	10
+果实	guǒ shí	10
+气球	qì qiú	10
+特产	tè chǎn	10
+珍珠	zhēn zhū	10
+生菜	shēng cài	10
+相册	xiàng cè	10
+磁铁	cí tiě	10
+空白	kòng bái	10
+米饭	mǐ fàn	10
+糖果	táng guǒ	10
+红牌	hóng pái	10
+红线	hóng xiàn	10
+羽毛	yǔ máo	10
+肥料	féi liào	10
+薄荷	bò he	10
+装备	zhuāng bèi	10
+豆腐	dòu fu	10
+邮件	yóu jiàn	10
+陨石	yǔn shí	10
+雪球	xuě qiú	10
+面条	miàn tiáo	10
+食材	shí cái	10
+饮料	yǐn liào	10
+齿轮	chǐ lún	10
+
+# 地区与地点
+帕底亚	pà dǐ yà	200
+伽勒尔	jiā lè ěr	190
+阿罗拉	ā luó lā	190
+丰缘	fēng yuán	180
+关都	guān dū	180
+卡洛斯	kǎ luò sī	180
+对战塔	duì zhàn tǎ	180
+洗翠	xǐ cuì	180
+神奥	shén ào	180
+城都	chéng dū	170
+合众	hé zhòng	160
+10号野生特区	yī líng hào yě shēng tè qū	100
+11号野生特区	yī yī hào yě shēng tè qū	100
+12号野生特区	yī èr hào yě shēng tè qū	100
+13号野生特区	yī sān hào yě shēng tè qū	100
+14号野生特区	yī sì hào yě shēng tè qū	100
+15号野生特区	yī wǔ hào yě shēng tè qū	100
+16号野生特区	yī liù hào yě shēng tè qū	100
+17号野生特区	yī qī hào yě shēng tè qū	100
+18号野生特区	yī bā hào yě shēng tè qū	100
+19号野生特区	yī jiǔ hào yě shēng tè qū	100
+1号野生特区	yī hào yě shēng tè qū	100
+20号野生特区	èr líng hào yě shēng tè qū	100
+2号野生特区	èr hào yě shēng tè qū	100
+3号野生特区	sān hào yě shēng tè qū	100
+4号野生特区	sì hào yě shēng tè qū	100
+5号野生特区	wǔ hào yě shēng tè qū	100
+6号野生特区	liù hào yě shēng tè qū	100
+7号野生特区	qī hào yě shēng tè qū	100
+8号野生特区	bā hào yě shēng tè qū	100
+9号野生特区	jiǔ hào yě shēng tè qū	100
+N的城堡	n de chéng bǎo	100
+P2实验室	p èr shí yàn shì	100
+R9购物广场	r jiǔ gòu wù guǎng chǎng	100
+一开始的城镇	yì kāi shǐ de chéng zhèn	100
+七之岛	qī zhī dǎo	100
+七宝博物馆	qī bǎo bó wù guǎn	100
+七宝市	qī bǎo shì	100
+七星餐厅	qī xīng cān tīng	100
+三云岛	sān yún dǎo	100
+三岔平原	sān chà píng yuán	100
+三曜市	sān yào shì	100
+三曜餐厅	sān yào cān tīng	100
+三铁榴红店	sān tiě liú hóng diàn	100
+三铁浦蓝店	sān tiě pǔ lán diàn	100
+不思议花园	bù sī yì huā yuán	100
+专注森林	zhuān zhù sēn lín	100
+东帕底亚海	dōng pà dǐ yà hǎi	100
+东第1区	dōng dì yī qū	100
+东第2区	dōng dì èr qū	100
+东第3区	dōng dì sān qū	100
+东门镇	dōng mén zhèn	100
+严酷山	yán kù shān	100
+丰收遗迹	fēng shōu yí jì	100
+丰缘之原	fēng yuán zhī yuán	100
+丰缘地区	fēng yuán dì qū	100
+丰饶之祠	fēng ráo zhī cí	100
+串连地洞	chuàn lián dì dòng	100
+乌拉乌拉岛	wù lā wù lā dǎo	100
+乌拉乌拉海滩	wù lā wù lā hǎi tān	100
+乌拉乌拉花园	wù lā wù lā huā yuán	100
+乌波的保育园	wū bō de bǎo yù yuán	100
+乐土荒地	lè tǔ huāng dì	100
+九八酒吧	jiǔ bā jiǔ bā	100
+九路隧道	jiǔ lù suì dào	100
+乡下镇	xiāng xià zhèn	100
+乱世地区	luàn shì dì qū	100
+云海山道	yún hǎi shān dào	100
+云雾遗迹	yún wù yí jì	100
+互动广场	hù dòng guǎng chǎng	100
+互连洞	hù lián dòng	100
+亚尔特陆山	yà ěr tè lù shān	100
+亮晶晶空岛的城镇	liàng jīng jīng kōng dǎo de chéng zhèn	100
+人力自行车店	rén lì zì xíng chē diàn	100
+亿奥斯岛	yì ào sī dǎo	100
+代理人对战	dài lǐ rén duì zhàn	100
+以太之家	yǐ tài zhī jiā	100
+以太乐园	yǐ tài lè yuán	100
+以太基地	yǐ tài jī dì	100
+伊吕波三岛	yī lǚ bō sān dǎo	100
+伊布进化研究所	yī bù jìn huà yán jiū suǒ	100
+伊札贝岛	yī zhá bèi dǎo	100
+伙伴公园	huǒ bàn gōng yuán	100
+传送工厂	chuán sòng gōng chǎng	100
+伦度罗瑟	lún dù luó sè	100
+伽勒尔地区	jiā lè ěr dì qū	100
+伽勒尔矿山	jiā lè ěr kuàng shān	100
+住商混合大楼	zhù shāng hùn hé dà lóu	100
+信使鸟包包	xìn shǐ niǎo bāo bāo	100
+俪活美发沙龙	lì huó měi fà shā lóng	100
+修行岩屋	xiū xíng yán wū	100
+健身之海	jiàn shēn zhī hǎi	100
+光荣市	guāng róng shì	100
+光辉空洞	guāng huī kōng dòng	100
+入口大堂	rù kǒu dà táng	100
+全球奇迹交换中心	quán qiú qí jì jiāo huàn zhōng xīn	100
+全球终端	quán qiú zhōng duān	100
+全球贸易中心	quán qiú mào yì zhōng xīn	100
+全都友超市	quán dōu yǒu chāo shì	100
+六道木镇	liù dào mù zhèn	100
+关都之道馆	guān dū zhī dào guǎn	100
+关都可丽饼	guān dū kě lì bǐng	100
+关都地区	guān dū dì qū	100
+冒泡泡海底的城镇	mào pào pào hǎi dǐ de chéng zhèn	100
+冠军之路	guàn jūn zhī lù	100
+冬日大道	dōng rì dà dào	100
+冬蛰洞穴	dōng zhé dòng xué	100
+冬迎镇	dōng yíng zhèn	100
+冰之遗迹	bīng zhī yí jì	100
+冰山地道	bīng shān dì dào	100
+冰山基地	bīng shān jī dì	100
+冰山战场	bīng shān zhàn chǎng	100
+冰山遗迹	bīng shān yí jì	100
+冰岩块	bīng yán kuài	100
+冰柜道馆	bīng guì dào guǎn	100
+冰柜镇	bīng guì zhèn	100
+冰柱空洞	bīng zhù kōng dòng	100
+冰柱窟	bīng zhù kū	100
+冰河大空洞	bīng hé dà kōng dòng	100
+冰河阶坡	bīng hé jiē pō	100
+冰点雪原	bīng diǎn xuě yuán	100
+冰结洞窟	bīng jié dòng kū	100
+冰隙小径	bīng xì xiǎo jìng	100
+冰雪小径	bīng xuě xiǎo jìng	100
+冰鬼瀑	bīng guǐ pù	100
+冲野岛	chōng yě dǎo	100
+冷冻仓库	lěng dòng cāng kù	100
+冷水洞	lěng shuǐ dòng	100
+冻凝村	dòng níng cūn	100
+凛冽研究营	lǐn liè yán jiū yíng	100
+凛新镇	lǐn xīn zhèn	100
+凤王院	fèng wáng yuàn	100
+凯罗斯森林	kǎi luó sī sēn lín	100
+凯那市	kǎi nà shì	100
+凸隆隆山地的城镇	tū lóng lóng shān dì de chéng zhèn	100
+凹凸山道	āo tū shān dào	100
+分隔岭隧道	fēn gé lǐng suì dào	100
+列岛海域	liè dǎo hǎi yù	100
+列石山道	liè shí shān dào	100
+刚迦岛	gāng jiā dǎo	100
+创世之谷	chuàng shì zhī gǔ	100
+利亚多村	lì yà duō cūn	100
+利利小镇	lì lì xiǎo zhèn	100
+削石桥	xuē shí qiáo	100
+力士镇	lì shì zhèn	100
+加克乌鲁镇	jiā kè wū lǔ zhèn	100
+包厢沙龙	bāo xiāng shā lóng	100
+化朗镇	huà lǎng zhèn	100
+化石复原所	huà shí fù yuán suǒ	100
+北上中心	běi shàng zhōng xīn	100
+北上乡	běi shàng xiāng	100
+北上六选	běi shàng liù xuǎn	100
+北上原生区	běi shàng yuán shēng qū	100
+北上街道	běi shàng jiē dào	100
+北侧大道	běi cè dà dào	100
+北帕底亚海	běi pà dǐ yà hǎi	100
+北橙华市	běi chéng huá shì	100
+北第1区	běi dì yī qū	100
+北第2区	běi dì èr qū	100
+北第3区	běi dì sān qū	100
+十克拉山丘	shí kè lā shān qiū	100
+千禧镇	qiān xǐ zhèn	100
+华丽大赛会场	huá lì dà sài huì chǎng	100
+华蓝市	huá lán shì	100
+华蓝洞窟	huá lán dòng kū	100
+南侧大道	nán cè dà dào	100
+南帕底亚海	nán pà dǐ yà hǎi	100
+南方孤岛	nán fāng gū dǎo	100
+南方群岛	nán fāng qún dǎo	100
+南第1区	nán dì yī qū	100
+南第2区	nán dì èr qū	100
+南第3区	nán dì sān qū	100
+南第4区	nán dì sì qū	100
+南第5区	nán dì wǔ qū	100
+南第6区	nán dì liù qū	100
+卡可市	kǎ kě shì	100
+卡吉镇	kǎ jí zhèn	100
+卡拉蔚湾	kǎ lā wèi wān	100
+卡斯拉号	kǎ sī lā hào	100
+卡沙多市	kǎ shā duō shì	100
+卡洛斯发电厂	kǎ luò sī fā diàn chǎng	100
+卡洛斯地区	kǎ luò sī dì qū	100
+卡洛斯峡谷	kǎ luò sī xiá gǔ	100
+卡璞村	kǎ pú cūn	100
+卡绿隧道	kǎ lǜ suì dào	100
+卡莲多镇	kǎ lián duō zhèn	100
+卡车内部	kǎ chē nèi bù	100
+卡那兹市	kǎ nà zī shì	100
+印记树林	yìn jì shù lín	100
+原野基地	yuán yě jī dì	100
+友友乐咖啡馆	yǒu yǒu lè kā fēi guǎn	100
+双叶镇	shuāng yè zhèn	100
+双子岛	shuāng zǐ dǎo	100
+双拳塔	shuāng quán tǎ	100
+双龙市	shuāng lóng shì	100
+反转世界	fǎn zhuǎn shì jiè	100
+反转对战服务站	fǎn zhuǎn duì zhàn fú wù zhàn	100
+反转山	fǎn zhuǎn shān	100
+发呆公园	fā dāi gōng yuán	100
+变幻洞窟	biàn huàn dòng kū	100
+古代坟墓	gǔ dài fén mù	100
+古代城	gǔ dài chéng	100
+古代秘道	gǔ dài mì dào	100
+古代竞技场	gǔ dài jìng jì chǎng	100
+古代采石场	gǔ dài cǎi shí chǎng	100
+古昔隐居地	gǔ xī yǐn jū dì	100
+古木镇	gǔ mù zhèn	100
+古玫遗迹	gǔ méi yí jì	100
+古玫镇	gǔ méi zhèn	100
+古香镇	gǔ xiāng zhèn	100
+可疑宅邸	kě yí zhái dǐ	100
+可达鸭之湖	kě dá yā zhī hú	100
+可霓可市	kě ní kě shì	100
+史顿镇	shǐ dùn zhèn	100
+叶之镇	yè zhī zhèn	100
+合众地区	hé zhòng dì qū	100
+吉利蛋蛋	jí lì dàn dàn	100
+吉花市	jí huā shì	100
+吉鲁巴镇	jí lǔ bā zhèn	100
+名水镇	míng shuǐ zhèn	100
+名镜眼镜	míng jìng yǎn jìng	100
+向日花怪旅馆	xiàng rì huā guài lǚ guǎn	100
+含羞苞旅店	hán xiū bāo lǚ diàn	100
+听涛酒店	tīng tāo jiǔ diàn	100
+吹寄塔	chuī jì tǎ	100
+吹寄市	chuī jì shì	100
+吹寄洞穴	chuī jì dòng xué	100
+吹火岛	chuī huǒ dǎo	100
+吼吼鲸之岛	hǒu hǒu jīng zhī dǎo	100
+呆呆兽之井	dāi dāi shòu zhī jǐng	100
+呆呆兽寺院	dāi dāi shòu sì yuàn	100
+呆呆兽湖	dāi dāi shòu hú	100
+咚咚岛	dōng dōng dǎo	100
+哈伊纳沙漠	hā yī nà shā mò	100
+哎呀呀镇	āi yā yā zhèn	100
+哞哞牧场	mōu mōu mù chǎng	100
+唐草镇	táng cǎo zhèn	100
+唯我空间	wéi wǒ kōng jiān	100
+喇叭芽之塔	lǎ bā yá zhī tǎ	100
+喷火驼山丘	pēn huǒ tuó shān qiū	100
+喷火龙山谷	pēn huǒ lóng shān gǔ	100
+嘉门泰岛	jiā mén tài dǎo	100
+四季运河	sì jì yùn hé	100
+四季运河沿岸	sì jì yùn hé yán àn	100
+回忆之丘	huí yì zhī qiū	100
+回旋咖啡馆	huí xuán kā fēi guǎn	100
+回转梦想家	huí zhuǎn mèng xiǎng jiā	100
+回转梦想家高级餐厅	huí zhuǎn mèng xiǎng jiā gāo jí cān tīng	100
+圆丝蛛镇	yuán sī zhū zhèn	100
+圆庆广场	yuán qìng guǎng chǎng	100
+圆模道馆	yuán mó dào guǎn	100
+圆模镇	yuán mó zhèn	100
+圆环海湾	yuán huán hǎi wān	100
+圆筒桥	yuán tǒng qiáo	100
+圣司镇	shèng sī zhèn	100
+圣橙华花店	shèng chéng huá huā diàn	100
+圣特安努号	shèng tè ān nǔ hào	100
+圣繁花号	shèng fán huā hào	100
+地下大洞窟	dì xià dà dòng kū	100
+地下水脉空洞	dì xià shuǐ mài kōng dòng	100
+地底遗迹	dì dǐ yí jì	100
+地热发电厂	dì rè fā diàn chǎng	100
+地狱谷	dì yù gǔ	100
+地鼠之村	dì shǔ zhī cūn	100
+地鼠洞穴	dì shǔ dòng xué	100
+地鼠隧道	dì shǔ suì dào	100
+坚铁地区	jiān tiě dì qū	100
+埋藏之塔	mái cáng zhī tǎ	100
+城都地区	chéng dū dì qū	100
+基地营	jī dì yíng	100
+基布那高地	jī bù nà gāo dì	100
+堇青港	jǐn qīng gǎng	100
+塌菜草原	tā cài cǎo yuán	100
+塔吉西镇	tǎ jí xī zhèn	100
+夏日大道	xià rì dà dào	100
+夏漫岛	xià màn dǎo	100
+多多罗钢铁厂	duō duō luó gāng tiě chǎng	100
+大傻谷	dà shǎ gǔ	100
+大嘴沼泽	dà zuǐ zhǎo zé	100
+大岩蛇洞窟	dà yán shé dòng kū	100
+大志坡	dà zhì pō	100
+大木研究所	dà mù yán jiū suǒ	100
+大波波之岛	dà bō bō zhī dǎo	100
+大浪海滩	dà làng hǎi tān	100
+大湿地	dà shī dì	100
+大竞技场	dà jìng jì chǎng	100
+大锅湖	dà guō hú	100
+大颚蚁的地下迷宫	dà è yǐ de dì xià mí gōng	100
+大鱼隐岩	dà yú yǐn yán	100
+大鹏山	dà péng shān	100
+天冠山	tiān guān shān	100
+天冠山麓	tiān guān shān lù	100
+天堂之塔	tiān táng zhī tǎ	100
+天旱石窟	tiān hàn shí kū	100
+天母镇	tiān mǔ zhèn	100
+天气研究所	tiān qì yán jiū suǒ	100
+天然鸟之森	tiān rán niǎo zhī sēn	100
+天空之柱	tiān kōng zhī zhù	100
+天箭桥	tiān jiàn qiáo	100
+天青山	tiān qīng shān	100
+太古洞穴	tài gǔ dòng xué	100
+太阳菊镇	tài yáng jú zhèn	100
+头头工坊	tóu tóu gōng fāng	100
+夹饱堡	jiā bǎo bǎo	100
+奇幻桥	qí huàn qiáo	100
+奇楠市	qí nán shì	100
+奇迹自行车店	qí jì zì xíng chē diàn	100
+奖章尊爵会	jiǎng zhāng zūn jué huì	100
+奥兹高水坝	ào zī gāo shuǐ bà	100
+奥卜利比亚地区	ào bo lì bǐ yà dì qū	100
+奥鲁安斯之森	ào lǔ ān sī zhī sēn	100
+好奥乐墓园	hǎo ào lè mù yuán	100
+好奥乐市	hǎo ào lè shì	100
+好奥乐市郊	hǎo ào lè shì jiāo	100
+好鞋家	hǎo xié jiā	100
+妖精之泉	yāo jīng zhī quán	100
+姑娘镇	gū niang zhèn	100
+威尔兹岛	wēi ěr zī dǎo	100
+娑罗市	suō luó shì	100
+宁静湾	níng jìng wān	100
+安奇摩尼研究所	ān qí mó ní yán jiū suǒ	100
+安息墓地	ān xī mù dì	100
+定焦咖啡馆	dìng jiāo kā fēi guǎn	100
+宝伴广场	bǎo bàn guǎng chǎng	100
+宝可乌托邦	bǎo kě wū tuō bāng	100
+宝可全能竞技赛巨蛋	bǎo kě quán néng jìng jì sài jù dàn	100
+宝可公园	bǎo kě gōng yuán	100
+宝可度假地	bǎo kě dù jià dì	100
+宝可梦世界	bǎo kě mèng shì jiè	100
+宝可梦世界锦标赛	bǎo kě mèng shì jiè jǐn biāo sài	100
+宝可梦中心的咖啡区	bǎo kě mèng zhōng xīn de kā fēi qū	100
+宝可梦乡	bǎo kě mèng xiāng	100
+宝可梦保护区	bǎo kě mèng bǎo hù qū	100
+宝可梦卡牌岛	bǎo kě mèng kǎ pái dǎo	100
+宝可梦发烧友俱乐部	bǎo kě mèng fā shāo yǒu jù lè bù	100
+宝可梦园	bǎo kě mèng yuán	100
+宝可梦国家	bǎo kě mèng guó jiā	100
+宝可梦塔	bǎo kě mèng tǎ	100
+宝可梦夏令营	bǎo kě mèng xià lìng yíng	100
+宝可梦天堂度假村	bǎo kě mèng tiān táng dù jià cūn	100
+宝可梦好莱坞	bǎo kě mèng hǎo lái wù	100
+宝可梦学校	bǎo kě mèng xué xiào	100
+宝可梦对战俱乐部	bǎo kě mèng duì zhàn jù lè bù	100
+宝可梦对话中心	bǎo kě mèng duì huà zhōng xīn	100
+宝可梦屋	bǎo kě mèng wū	100
+宝可梦岛	bǎo kě mèng dǎo	100
+宝可梦巢穴	bǎo kě mèng cháo xué	100
+宝可梦忍术学园	bǎo kě mèng rěn shù xué yuán	100
+宝可梦报社	bǎo kě mèng bào shè	100
+宝可梦文明的遗迹	bǎo kě mèng wén míng de yí jì	100
+宝可梦暑期讲座	bǎo kě mèng shǔ qī jiǎng zuò	100
+宝可梦村	bǎo kě mèng cūn	100
+宝可梦梦境世界	bǎo kě mèng mèng jìng shì jiè	100
+宝可梦海洋研究所	bǎo kě mèng hǎi yáng yán jiū suǒ	100
+宝可梦研究学院	bǎo kě mèng yán jiū xué yuàn	100
+宝可梦秘巢	bǎo kě mèng mì cháo	100
+宝可梦联盟	bǎo kě mèng lián méng	100
+宝可梦联盟检定中心	bǎo kě mèng lián méng jiǎn dìng zhōng xīn	100
+宝可梦联盟正门	bǎo kě mèng lián méng zhèng mén	100
+宝可梦露营学校	bǎo kě mèng lù yíng xué xiào	100
+宝可表公司	bǎo kě biǎo gōng sī	100
+宝物岛	bǎo wù dǎo	100
+宝物库	bǎo wù kù	100
+宝芬料理厨房	bǎo fēn liào lǐ chú fáng	100
+宝食堂	bǎo shí táng	100
+宫廷廊街	gōng tíng láng jiē	100
+宫门市	gōng mén shì	100
+宫门竞技场	gōng mén jìng jì chǎng	100
+家缘市	jiā yuán shì	100
+密阿雷下水道	mì ā léi xià shuǐ dào	100
+密阿雷南站	mì ā léi nán zhàn	100
+密阿雷变电所	mì ā léi biàn diàn suǒ	100
+密阿雷市	mì ā léi shì	100
+密阿雷市的咖啡馆	mì ā léi shì de kā fēi guǎn	100
+密阿雷市的餐馆	mì ā léi shì de cān guǎn	100
+密阿雷美术馆	mì ā léi měi shù guǎn	100
+对决场	duì jué chǎng	100
+对战公园	duì zhàn gōng yuán	100
+对战咖啡馆	duì zhàn kā fēi guǎn	100
+对战地下铁	duì zhàn dì xià tiě	100
+对战城塞	duì zhàn chéng sāi	100
+对战屋	duì zhàn wū	100
+对战帐篷	duì zhàn zhàng péng	100
+对战度假地	duì zhàn dù jià dì	100
+对战开拓区	duì zhàn kāi tuò qū	100
+对战树	duì zhàn shù	100
+对战特区	duì zhàn tè qū	100
+对战迷咖啡馆	duì zhàn mí kā fēi guǎn	100
+导航灯塔	dǎo háng dēng tǎ	100
+小匙小径	xiǎo chí xiǎo jìng	100
+小匙镇	xiǎo chí zhèn	100
+小岛洞穴	xiǎo dǎo dòng xué	100
+小幸运	xiǎo xìng yùn	100
+小运动场	xiǎo yùn dòng chǎng	100
+少女峡	shào nǚ xiá	100
+尖山战斗场	jiān shān zhàn dòu chǎng	100
+尖钉镇	jiān dīng zhèn	100
+尚·璀璨	shàng cuǐ càn	100
+尚·雅致	shàng yǎ zhì	100
+尼比市	ní bǐ shì	100
+尼贝尔高原	ní bèi ěr gāo yuán	100
+履之国	lǚ zhī guó	100
+山中基地	shān zhōng jī dì	100
+山谷发电厂	shān gǔ fā diàn chǎng	100
+山路镇	shān lù zhèn	100
+山间小屋咖啡馆	shān jiān xiǎo wū kā fēi guǎn	100
+山顶基地	shān dǐng jī dì	100
+山顶遗迹	shān dǐng yí jì	100
+山麓基地	shān lù jī dì	100
+岩山遗迹	yán shān yí jì	100
+岩山隧道	yán shān suì dào	100
+岩石空洞	yán shí kōng dòng	100
+峡谷区	xiá gǔ qū	100
+巡礼者之路	xún lǐ zhě zhī lù	100
+工匠之穴	gōng jiàng zhī xué	100
+巨人凳岩	jù rén dèng yán	100
+巨人帽岩	jù rén mào yán	100
+巨人洞窟	jù rén dòng kū	100
+巨人睡榻	jù rén shuì tà	100
+巨人镜池	jù rén jìng chí	100
+巨人鞋底	jù rén xié dǐ	100
+巨木战场	jù mù zhàn chǎng	100
+巨树丘陵	jù shù qiū líng	100
+巨石原野	jù shí yuán yě	100
+巨金怪之山	jù jīn guài zhī shān	100
+巴尔法姆香殿	bā ěr fǎ mǔ xiāng diàn	100
+布告石室	bù gào shí shì	100
+布拉塔诺宝可梦研究所	bù lā tǎ nuò bǎo kě mèng yán jiū suǒ	100
+帅哥侦探事务所	shuài gē zhēn tàn shì wù suǒ	100
+帆巴吊桥	fān bā diào qiáo	100
+帆巴市	fān bā shì	100
+帕希欧	pà xī ōu	100
+帕底亚十景	pà dǐ yà shí jǐng	100
+帕底亚地区	pà dǐ yà dì qū	100
+帕底亚巨坑	pà dǐ yà jù kēng	100
+帕底亚鞋子中心	pà dǐ yà xié zi zhōng xīn	100
+帕生咖啡店	pà shēng kā fēi diàn	100
+帷幕市	wéi mù shì	100
+帷幕海角	wéi mù hǎi jiǎo	100
+帷幕游戏城	wéi mù yóu xì chéng	100
+帷幕百货	wéi mù bǎi huò	100
+常磐市	cháng pán shì	100
+常青市	cháng qīng shì	100
+常青森林	cháng qīng sēn lín	100
+幕斯顿山	mù sī dùn shān	100
+干巴巴荒野的城镇	gān bā bā huāng yě de chéng zhèn	100
+平碟镇	píng dié zhèn	100
+幸福廊街	xìng fú láng jiē	100
+幻之山脉	huàn zhī shān mài	100
+幻之岛	huàn zhī dǎo	100
+幻之森林	huàn zhī sēn lín	100
+幻之洞窟	huàn zhī dòng kū	100
+幻影之塔	huàn yǐng zhī tǎ	100
+幽影廊街	yōu yǐng láng jiē	100
+广阔空洞	guǎng kuò kōng dòng	100
+库加市	kù jiā shì	100
+库流水路	kù liú shuǐ lù	100
+开拍咖啡馆	kāi pāi kā fēi guǎn	100
+开拓区入口	kāi tuò qū rù kǒu	100
+开拓市	kāi tuò shì	100
+异次元密阿雷	yì cì yuán mì ā léi	100
+异次元扭洞	yì cì yuán niǔ dòng	100
+弓形岛	gōng xíng dǎo	100
+弗拉达利咖啡店	fú lā dá lì kā fēi diàn	100
+弗拉达利研究所	fú lā dá lì yán jiū suǒ	100
+强风镇	qiáng fēng zhèn	100
+归途洞窟	guī tú dòng kū	100
+彩悠市	cǎi yōu shì	100
+彩穗蓬花镇	cǎi suì péng huā zhèn	100
+彼岸遗迹	bǐ àn yí jì	100
+往战场的路	wǎng zhàn chǎng de lù	100
+得文公司	dé wén gōng sī	100
+微寐森林	wēi mèi sēn lín	100
+心之空洞	xīn zhī kōng dòng	100
+心形岩山	xīn xíng yán shān	100
+心齐湖	xīn qí hú	100
+心齐湖洞窟	xīn qí hú dòng kū	100
+心齐湖畔	xīn qí hú pàn	100
+忍者学园	rěn zhě xué yuán	100
+忍者村	rěn zhě cūn	100
+快乐镇	kuài lè zhèn	100
+思巧镇	sī qiǎo zhèn	100
+恋恋串烧	liàn liàn chuàn shāo	100
+恶之塔	è zhī tǎ	100
+愤怒之湖	fèn nù zhī hú	100
+慷待市	kāng dài shì	100
+慷待海滩	kāng dài hǎi tān	100
+懒人獭香蕉乐园	lǎn rén tǎ xiāng jiāo lè yuán	100
+戏水潟湖	xì shuǐ xì hú	100
+戏法屋	xì fǎ wū	100
+战争遗迹	zhàn zhēng yí jì	100
+战斗区	zhàn dòu qū	100
+战斗洞窟	zhàn dòu dòng kū	100
+战竞竞技场	zhàn jìng jìng jì chǎng	100
+战竞镇	zhàn jìng zhèn	100
+戴带屋	dài dài wū	100
+抉择遗迹	jué zé yí jì	100
+拉拉美村	lā lā měi cūn	100
+拉纳基拉山	lā nà jī lā shān	100
+拉鲁斯市	lā lǔ sī shì	100
+拳关丘陵	quán guān qiū líng	100
+拳关市	quán guān shì	100
+拳关竞技场	quán guān jìng jì chǎng	100
+挑战之路	tiǎo zhàn zhī lù	100
+挑战海滩	tiǎo zhàn hǎi tān	100
+揖礼原野	yī lǐ yuán yě	100
+播音塔	bō yīn tǎ	100
+擂钵山	léi bō shān	100
+攀崖崖	pān yá yá	100
+斗志洞窟	dòu zhì dòng kū	100
+斜坡村	xié pō cūn	100
+断崖入口	duàn yá rù kǒu	100
+断崖大空洞	duàn yá dà kōng dòng	100
+断崖洞窟	duàn yá dòng kū	100
+斯密鲁村	sī mì lǔ cūn	100
+新咖啡	xīn kā fēi	100
+新咖啡2号店	xīn kā fēi èr hào diàn	100
+新咖啡3号店	xīn kā fēi sān hào diàn	100
+新月岛	xīn yuè dǎo	100
+新玉池	xīn yù chí	100
+新紫堇	xīn zǐ jǐn	100
+新芽镇	xīn yá zhèn	100
+方可乐岛	fāng kě lè dǎo	100
+方块地区	fāng kuài dì qū	100
+无人发电厂	wú rén fā diàn chǎng	100
+无名平原	wú míng píng yuán	100
+无名洞窟	wú míng dòng kū	100
+无底沼泽大空洞	wú dǐ zhǎo zé dà kōng dòng	100
+日轮湖	rì lún hú	100
+日轮祭坛	rì lún jì tán	100
+旭日咖啡馆	xù rì kā fēi guǎn	100
+时尚服饰馆	shí shàng fú shì guǎn	100
+时空之塔	shí kōng zhī tǎ	100
+时髦咖啡馆	shí máo kā fēi guǎn	100
+时髦镇	shí máo zhèn	100
+旷野地带	kuàng yě dì dài	100
+旷野洞窟	kuàng yě dòng kū	100
+明镜湖	míng jìng hú	100
+昔日时光	xī rì shí guāng	100
+星影大空洞	xīng yǐng dà kōng dòng	100
+星空营地	xīng kōng yíng dì	100
+映雪市	yìng xuě shì	100
+春临镇	chūn lín zhèn	100
+春日大道	chūn rì dà dào	100
+普里加市	pǔ lǐ jiā shì	100
+晶光池	jīng guāng chí	100
+暖阳大空洞	nuǎn yáng dà kōng dòng	100
+暗沉沉海边的城镇	àn chén chén hǎi biān de chéng zhèn	100
+暮水镇	mù shuǐ zhèn	100
+月见山	yuè jiàn shān	100
+月见山广场	yuè jiàn shān guǎng chǎng	100
+月轮湖	yuè lún hú	100
+月轮祭坛	yuè lún jì tán	100
+朋友狩猎	péng you shòu liè	100
+望岛滩	wàng dǎo tān	100
+朝香镇	cháo xiāng zhèn	100
+朦胧洞窟	méng lóng dòng kū	100
+木守宫之森	mù shǒu gōng zhī sēn	100
+木杆镇	mù gǎn zhèn	100
+木根工程	mù gēn gōng chéng	100
+木通镇	mù tōng zhèn	100
+未白镇	wèi bái zhèn	100
+未知洞窟	wèi zhī dòng kū	100
+机擎市	jī qíng shì	100
+机擎市郊外	jī qíng shì jiāo wài	100
+机擎河岸	jī qíng hé àn	100
+机擎竞技场	jī qíng jìng jì chǎng	100
+村庄桥	cūn zhuāng qiáo	100
+村雨植物园	cūn yǔ zhí wù yuán	100
+来来来轩	lái lái lái xuān	100
+杰可罗拉群岛	jié kě luó lā qún dǎo	100
+杰可罗拉轮船	jié kě luó lā lún chuán	100
+松藻镇	sōng zǎo zhèn	100
+极地区	jí dì qū	100
+极巨巢穴	jí jù cháo xué	100
+极特潮	jí tè cháo	100
+极训咖啡馆	jí xùn kā fēi guǎn	100
+构木镇	gòu mù zhèn	100
+果汁馆	guǒ zhī guǎn	100
+果然翁之村	guǒ rán wēng zhī cūn	100
+枪之柱	qiāng zhī zhù	100
+枯叶市	kū yè shì	100
+枯叶市的学校	kū yè shì de xué xiào	100
+某格镇	mǒu gé zhèn	100
+栎树林	lì shù lín	100
+树果园	shù guǒ yuán	100
+树荫丛林	shù yīn cóng lín	100
+格斗道场	gé dòu dào chǎng	100
+桌台市	zhuō tái shì	100
+桔梗市	jié gěng shì	100
+桥间空地	qiáo jiān kòng dì	100
+桧垣市	guì yuán shì	100
+桧扇市	guì shàn shì	100
+桧皮镇	guì pí zhèn	100
+桩之镇	zhuāng zhī zhèn	100
+梣木镇	qín mù zhèn	100
+梦幻般的地方	mèng huàn bān de dì fāng	100
+梦斯岛	mèng sī dǎo	100
+梦的遗址	mèng de yí zhǐ	100
+森之洋馆	sēn zhī yáng guǎn	100
+森林膳房	sēn lín shàn fáng	100
+棱镜塔	léng jìng tǎ	100
+椰林村	yē lín cūn	100
+椰蛋树岛	yē dàn shù dǎo	100
+椰蛋森林	yē dàn sēn lín	100
+榴红1号街区	liú hóng yī hào jiē qū	100
+榴红2号街区	liú hóng èr hào jiē qū	100
+榴红3号街区	liú hóng sān hào jiē qū	100
+榴红4号街区	liú hóng sì hào jiē qū	100
+榴红5号街区	liú hóng wǔ hào jiē qū	100
+榴红6号街区	liú hóng liù hào jiē qū	100
+榴红7号街区	liú hóng qī hào jiē qū	100
+榴红8号街区	liú hóng bā hào jiē qū	100
+榴红区	liú hóng qū	100
+榴红大道	liú hóng dà dào	100
+横户镇	héng hù zhèn	100
+樱木研究所	yīng mù yán jiū suǒ	100
+樱花幼儿园	yīng huā yòu ér yuán	100
+橘子群岛	jú zi qún dǎo	100
+橙华市	chéng huá shì	100
+橙华森林	chéng huá sēn lín	100
+欧哈纳牧场	ōu hā nà mù chǎng	100
+欧哈纳镇	ōu hā nà zhèn	100
+欧圣路市	ōu shèng lù shì	100
+欧奇市	ōu qí shì	100
+欧雷地区	ōu léi dì qū	100
+欧鲁德朗城	ōu lǔ dé lǎng chéng	100
+正义社道场	zhèng yì shè dào chǎng	100
+正辉的灯塔	zhèng huī de dēng tǎ	100
+武斗镇	wǔ dòu zhèn	100
+歪曲洞穴	wāi qū dòng xué	100
+毁坏的世界	huǐ huài de shì jiè	100
+每日卓衣	měi rì zhuó yī	100
+毒粉蛾花田	dú fěn é huā tián	100
+比内克镇	bǐ nèi kè zhèn	100
+比翼市	bǐ yì shì	100
+水之塔	shuǐ zhī tǎ	100
+水流号	shuǐ liú hào	100
+水流度假地	shuǐ liú dù jià dì	100
+水箭龟之岛	shuǐ jiàn guī zhī dǎo	100
+水脉图书馆	shuǐ mài tú shū guǎn	100
+水脉市	shuǐ mài shì	100
+水舟竞技场	shuǐ zhōu jìng jì chǎng	100
+水舟镇	shuǐ zhōu zhèn	100
+水镜大空洞	shuǐ jìng dà kōng dòng	100
+水静市	shuǐ jìng shì	100
+水静百货	shuǐ jìng bǎi huò	100
+水静美术馆	shuǐ jìng měi shù guǎn	100
+永久森林	yǒng jiǔ sēn lín	100
+汇合大道	huì hé dà dào	100
+汇比镇	huì bǐ zhèn	100
+汇流河滩	huì liú hé tān	100
+汪汪咖啡馆	wāng wāng kā fēi guǎn	100
+沐光森林	mù guāng sēn lín	100
+沙尘洼地	shā chén wā dì	100
+沙比市	shā bǐ shì	100
+沙洲道	shā zhōu dào	100
+沙滩基地	shā tān jī dì	100
+沙漠的地下道	shā mò de dì xià dào	100
+沙漠遗迹	shā mò yí jì	100
+河原家镇	hé yuán jiā zhèn	100
+河口堤堰	hé kǒu dī yàn	100
+河岸空洞	hé àn kōng dòng	100
+泉源洞穴	quán yuán dòng xué	100
+法恩斯	fǎ ēn sī	100
+波克兰帝斯	bō kè lán dì sī	100
+波克比的乐园	bō kè bǐ de lè yuán	100
+波多罗山	bō duō luó shān	100
+波尼原野	bō ní yuán yě	100
+波尼古道	bō ní gǔ dào	100
+波尼大峡谷	bō ní dà xiá gǔ	100
+波尼岛	bō ní dǎo	100
+波尼旷野	bō ní kuàng yě	100
+波尼树林	bō ní shù lín	100
+波尼海岸	bō ní hǎi àn	100
+波尼海滩	bō ní hǎi tān	100
+波尼花园	bō ní huā yuán	100
+波尼险路	bō ní xiǎn lù	100
+波尼鼓浪岩岸	bō ní gǔ làng yán àn	100
+波波店	bō bō diàn	100
+泥炭台地	ní tàn tái dì	100
+洗翠地区	xǐ cuì dì qū	100
+洛兹大厦	luò zī dà shà	100
+洛托姆的房间	luò tuō mǔ de fáng jiān	100
+流星之里	liú xīng zhī lǐ	100
+流星山丘	liú xīng shān qiū	100
+流星瀑布	liú xīng pù bù	100
+浅滩洞穴	qiǎn tān dòng xué	100
+浅红市	qiǎn hóng shì	100
+浅葱市	qiǎn cōng shì	100
+浅葱湖	qiǎn cōng hú	100
+浅葱灯塔	qiǎn cōng dēng tǎ	100
+浅葱钓场	qiǎn cōng diào chǎng	100
+浅葱镇	qiǎn cōng zhèn	100
+浦蓝10号街区	pǔ lán yī líng hào jiē qū	100
+浦蓝1号街区	pǔ lán yī hào jiē qū	100
+浦蓝2号街区	pǔ lán èr hào jiē qū	100
+浦蓝3号街区	pǔ lán sān hào jiē qū	100
+浦蓝4号街区	pǔ lán sì hào jiē qū	100
+浦蓝5号街区	pǔ lán wǔ hào jiē qū	100
+浦蓝6号街区	pǔ lán liù hào jiē qū	100
+浦蓝7号街区	pǔ lán qī hào jiē qū	100
+浦蓝8号街区	pǔ lán bā hào jiē qū	100
+浦蓝9号街区	pǔ lán jiǔ hào jiē qū	100
+浦蓝区	pǔ lán qū	100
+浦蓝大道	pǔ lán dà dào	100
+浦蓝市集	pǔ lán shì jí	100
+海之窟	hǎi zhī kū	100
+海岱俱乐部	hǎi dài jù lè bù	100
+海岸区	hǎi àn qū	100
+海岸基地	hǎi àn jī dì	100
+海底洞窟	hǎi dǐ dòng kū	100
+海底遗迹	hǎi dǐ yí jì	100
+海洋居民之村	hǎi yáng jū mín zhī cūn	100
+海洋科学博物馆	hǎi yáng kē xué bó wù guǎn	100
+海洋队基地	hǎi yáng duì jī dì	100
+海洋隧道	hǎi yáng suì dào	100
+海渊1号	hǎi yuān yī hào	100
+海湾洞穴	hǎi wān dòng xué	100
+海滩洞穴	hǎi tān dòng xué	100
+海烈焰马号	hǎi liè yàn mǎ hào	100
+海玫瑰镇	hǎi méi gui zhèn	100
+海神之穴	hǎi shén zhī xué	100
+海紫堇	hǎi zǐ jǐn	100
+海草乐园	hǎi cǎo lè yuán	100
+海角小屋	hǎi jiǎo xiǎo wū	100
+海边小洞	hǎi biān xiǎo dòng	100
+海边洞穴	hǎi biān dòng xué	100
+海边自行车道	hǎi biān zì xíng chē dào	100
+海鸣洞窟	hǎi míng dòng kū	100
+涟漪湾	lián yī wān	100
+涟漪镇	lián yī zhèn	100
+深幽森林	shēn yōu sēn lín	100
+深灰市	shēn huī shì	100
+深灰科学博物馆	shēn huī kē xué bó wù guǎn	100
+深钵道馆	shēn bō dào guǎn	100
+深钵镇	shēn bō zhèn	100
+清凉湿原	qīng liáng shī yuán	100
+清澈崖	qīng chè yá	100
+清爽村	qīng shuǎng cūn	100
+清风车站	qīng fēng chē zhàn	100
+渍沁镇	zì qìn zhèn	100
+温暖的沙滩	wēn nuǎn de shā tān	100
+港泊镇	gǎng bó zhèn	100
+渺远村	miǎo yuǎn cūn	100
+湖畔大饭店	hú pàn dà fàn diàn	100
+湖畔洞窟	hú pàn dòng kū	100
+湖边露营区	hú biān lù yíng qū	100
+湛蓝市	zhàn lán shì	100
+湿地基地	shī dì jī dì	100
+湿地空洞	shī dì kōng dòng	100
+溪谷镇	xī gǔ zhèn	100
+溯传竞技场	sù chuán jìng jì chǎng	100
+溯传镇	sù chuán zhèn	100
+满月岛	mǎn yuè dǎo	100
+满金地下通道	mǎn jīn dì xià tōng dào	100
+满金市	mǎn jīn shì	100
+满金游戏城	mǎn jīn yóu xì chéng	100
+满金百货店	mǎn jīn bǎi huò diàn	100
+滨海塔	bīn hǎi tǎ	100
+滨海市	bīn hǎi shì	100
+演艺屋	yǎn yì wū	100
+漩涡岛	xuán wō dǎo	100
+潟湖镇	xì hú zhèn	100
+潺潺之丘	chán chán zhī qiū	100
+澄月廊街	chéng yuè láng jiē	100
+火光迷宫	huǒ guāng mí gōng	100
+火卢面包店	huǒ lú miàn bāo diàn	100
+火山口祠	huǒ shān kǒu cí	100
+火爆兽大空洞	huǒ bào shòu dà kōng dòng	100
+火特力山	huǒ tè lì shān	100
+火箭队城堡	huǒ jiàn duì chéng bǎo	100
+火箭队基地	huǒ jiàn duì jī dì	100
+火箭队训练学校	huǒ jiàn duì xùn liàn xué xiào	100
+灯塔研究所	dēng tǎ yán jiū suǒ	100
+灵魂之塔	líng hún zhī tǎ	100
+灵魂之家	líng hún zhī jiā	100
+烈焰小径	liè yàn xiǎo jìng	100
+烘烘沙漠	hōng hōng shā mò	100
+烛光灵大宅	zhú guāng líng dà zhái	100
+烟囱山	yān cōng shān	100
+烟墨市	yān mò shì	100
+烧焦塔	shāo jiāo tǎ	100
+热沙空洞	rè shā kōng dòng	100
+热身洞穴	rè shēn dòng xué	100
+焙固空洞	bèi gù kōng dòng	100
+焙固道馆	bèi gù dào guǎn	100
+焙固镇	bèi gù zhèn	100
+煦丽草原	xù lì cǎo yuán	100
+熊的比武场	xióng de bǐ wǔ chǎng	100
+熔岩战场	róng yán zhàn chǎng	100
+熔岩空洞	róng yán kōng dòng	100
+熔岩队基地	róng yán duì jī dì	100
+爪印之丘	zhǎo yìn zhī qiū	100
+爱奥尼亚酒店	ài ào ní yà jiǔ diàn	100
+爱普尼优街	ài pǔ ní yōu jiē	100
+爱能极	ài néng jí	100
+片栗镇	piàn lì zhèn	100
+牙牙湖东岸	yá yá hú dōng àn	100
+牙牙湖之眼	yá yá hú zhī yǎn	100
+牙牙湖西岸	yá yá hú xī àn	100
+牵绊咖啡馆	qiān bàn kā fēi guǎn	100
+特殊磁场	tè shū cí chǎng	100
+狩猎地带	shòu liè dì dài	100
+狩猎地带入口	shòu liè dì dài rù kǒu	100
+玉虹大厦	yù hóng dà shà	100
+玉虹大学	yù hóng dà xué	100
+玉虹市	yù hóng shì	100
+玉虹游戏城	yù hóng yóu xì chéng	100
+玉虹百货公司	yù hóng bǎi huò gōng sī	100
+王冠市	wáng guān shì	100
+王冠神殿	wáng guān shén diàn	100
+王冠雪原	wáng guān xuě yuán	100
+王良一小队基地	wáng liáng yì xiǎo duì jī dì	100
+王良四小队基地	wáng liáng sì xiǎo duì jī dì	100
+玛尔卡珠	mǎ ěr kǎ zhū	100
+玛瑙村	mǎ nǎo cūn	100
+玛纳罗竞技场	mǎ nà luó jìng jì chǎng	100
+玩偶镇	wán ǒu zhèn	100
+玫瑰公园	méi gui gōng yuán	100
+玫瑰岛	méi gui dǎo	100
+玻瓶市	bō píng shì	100
+玻瓶道馆	bō píng dào guǎn	100
+珍珠聚落	zhēn zhū jù luò	100
+球湖湖畔	qiú hú hú pàn	100
+琉璃市	liú lí shì	100
+琥珀之城	hǔ pò zhī chéng	100
+琼黄10号街区	qióng huáng yī líng hào jiē qū	100
+琼黄11号街区	qióng huáng yī yī hào jiē qū	100
+琼黄12号街区	qióng huáng yī èr hào jiē qū	100
+琼黄1号街区	qióng huáng yī hào jiē qū	100
+琼黄2号街区	qióng huáng èr hào jiē qū	100
+琼黄3号街区	qióng huáng sān hào jiē qū	100
+琼黄4号街区	qióng huáng sì hào jiē qū	100
+琼黄5号街区	qióng huáng wǔ hào jiē qū	100
+琼黄6号街区	qióng huáng liù hào jiē qū	100
+琼黄7号街区	qióng huáng qī hào jiē qū	100
+琼黄8号街区	qióng huáng bā hào jiē qū	100
+琼黄9号街区	qióng huáng jiǔ hào jiē qū	100
+琼黄区	qióng huáng qū	100
+琼黄大道	qióng huáng dà dào	100
+瑞弗勒岛	ruì fú lè dǎo	100
+瓦滋瓦岛	wǎ zī wǎ dǎo	100
+瓦特商店	wǎ tè shāng diàn	100
+甘菊岛	gān jú dǎo	100
+甜冷美滋	tián lěng měi zī	100
+生命遗迹	shēng mìng yí jì	100
+生存区	shēng cún qū	100
+生态巨蛋	shēng tài jù dàn	100
+由紫特区	yóu zǐ tè qū	100
+电气石岩窟	diàn qì shí yán kū	100
+电气石洞穴	diàn qì shí dòng xué	100
+电速密阿雷店	diàn sù mì ā léi diàn	100
+番红海	fān hóng hǎi	100
+登顶隧道	dēng dǐng suì dào	100
+白杨镇	bái yáng zhèn	100
+白森林	bái sēn lín	100
+白檀市	bái tán shì	100
+白檀森林	bái tán sēn lín	100
+白色树洞	bái sè shù dòng	100
+白色海岬	bái sè hǎi jiǎ	100
+白色遗迹	bái sè yí jì	100
+白色镇	bái sè zhèn	100
+白银山	bái yín shān	100
+白银镇	bái yín zhèn	100
+白雪山	bái xuě shān	100
+百代历史博物馆	bǎi dài lì shǐ bó wù guǎn	100
+百代大厦	bǎi dài dà shà	100
+百代市	bǎi dài shì	100
+百代森林	bǎi dài sēn lín	100
+百刻市	bǎi kè shì	100
+百廉家庭餐厅	bǎi lián jiā tíng cān tīng	100
+皇家合众号	huáng jiā hé zhòng hào	100
+皇家大道	huáng jiā dà dào	100
+皇家巨蛋	huáng jiā jù dàn	100
+皮卡丘园地	pí kǎ qiū yuán dì	100
+皮卡丘山谷	pí kǎ qiū shān gǔ	100
+皮卡丘的森林	pí kǎ qiū de sēn lín	100
+皮卡丘豪宅	pí kǎ qiū háo zhái	100
+盖亚那	gài yà nà	100
+真新镇	zhēn xīn zhèn	100
+真相遗迹	zhēn xiàng yí jì	100
+真砂平原	zhēn shā píng yuán	100
+真砂镇	zhēn shā zhèn	100
+眼镜乡	yǎn jìng xiāng	100
+睡莲镇	shuì lián zhèn	100
+睿智湖	ruì zhì hú	100
+睿智湖洞窟	ruì zhì hú dòng kū	100
+睿智湖畔	ruì zhì hú pàn	100
+瞬间交错调查队总部	shùn jiān jiāo cuò diào chá duì zǒng bù	100
+瞭望塔巨巢	liào wàng tǎ jù cháo	100
+瞭望塔旧址	liào wàng tǎ jiù zhǐ	100
+矢车森林	shǐ chē sēn lín	100
+石之洞窟	shí zhī dòng kū	100
+石头馆	shí tou guǎn	100
+石英高原	shí yīng gāo yuán	100
+石香镇	shí xiāng zhèn	100
+矽铍市	xī pī shì	100
+破浪号	pò làng hào	100
+破海之路	pò hǎi zhī lù	100
+祈祷广场	qí dǎo guǎng chǎng	100
+祝庆市	zhù qìng shì	100
+祝庆村	zhù qìng cūn	100
+祝庆电视台	zhù qìng diàn shì tái	100
+神前高岗	shén qián gāo gǎng	100
+神和镇	shén hé zhèn	100
+神和镇历史研究所	shén hé zhèn lì shǐ yán jiū suǒ	100
+神奥丸	shén ào wán	100
+神奥之原	shén ào zhī yuán	100
+神奥地区	shén ào dì qū	100
+神奥神殿	shén ào shén diàn	100
+神都遗迹	shén dū yí jì	100
+神阖寺院遗址	shén hé sì yuàn yí zhǐ	100
+神阖山道	shén hé shān dào	100
+禁忌森林	jìn jì sēn lín	100
+离岛海域	lí dǎo hǎi yù	100
+离散石滩	lí sàn shí tān	100
+秀丽世大酒店	xiù lì shì dà jiǔ diàn	100
+秋叶原博士的研究所	qiū yè yuán bó shì de yán jiū suǒ	100
+秋叶镇	qiū yè zhèn	100
+秋日大道	qiū rì dà dào	100
+秋露市	qiū lù shì	100
+种子铁球研究所	zhǒng zi tiě qiú yán jiū suǒ	100
+秘密基地	mì mì jī dì	100
+秘密小岛	mì mì xiǎo dǎo	100
+秘密小洞	mì mì xiǎo dòng	100
+秘密海滨	mì mì hǎi bīn	100
+秘密花圃	mì mì huā pǔ	100
+秘密钓场	mì mì diào chǎng	100
+穴扎镇	xué zhā zhèn	100
+究极丛林	jiū jí cóng lín	100
+究极之洞	jiū jí zhī dòng	100
+究极发电厂	jiū jí fā diàn chǎng	100
+究极大厦	jiū jí dà shà	100
+究极大都会	jiū jí dà dū huì	100
+究极峡谷	jiū jí xiá gǔ	100
+究极森林	jiū jí sēn lín	100
+究极沙漠	jiū jí shā mò	100
+究极深海	jiū jí shēn hǎi	100
+究极空间	jiū jí kōng jiān	100
+究极空间零地带	jiū jí kōng jiān líng dì dài	100
+空空空地	kōng kōng kòng dì	100
+空空镇	kōng kōng zhèn	100
+空间研究所	kōng jiān yán jiū suǒ	100
+穿着熊的巢穴	chuān zhuó xióng de cháo xué	100
+立志湖	lì zhì hú	100
+立志湖洞窟	lì zhì hú dòng kū	100
+立志湖畔	lì zhì hú pàn	100
+立浪镇	lì làng zhèn	100
+立涌市	lì yǒng shì	100
+立涌联合工业区	lì yǒng lián hé gōng yè qū	100
+笠云锥道	lì yún zhuī dào	100
+第1观测站	dì yī guān cè zhàn	100
+第2观测站	dì èr guān cè zhàn	100
+第3观测站	dì sān guān cè zhàn	100
+第4观测站	dì sì guān cè zhàn	100
+第一岛	dì yī dǎo	100
+第三岛	dì sān dǎo	100
+第二矿山	dì èr kuàng shān	100
+第零区	dì líng qū	100
+笼目镇	lóng mù zhèn	100
+等离子驱逐舰	děng lí zǐ qū zhú jiàn	100
+策星小队基地	cè xīng xiǎo duì jī dì	100
+算木牧场	suàn mù mù chǎng	100
+算木镇	suàn mù zhèn	100
+米亚查山	mǐ yà chá shān	100
+米季纳	mǐ jì nà	100
+米拉祖王国	mǐ lā zǔ wáng guó	100
+粉色广场	fěn sè guǎng chǎng	100
+精灵球工厂	jīng líng qiú gōng chǎng	100
+精灵球馆	jīng líng qiú guǎn	100
+精练之塔	jīng liàn zhī tǎ	100
+紫堇市	zǐ jǐn shì	100
+紫堇游戏城	zǐ jǐn yóu xì chéng	100
+紫堇电视台	zǐ jǐn diàn shì tái	100
+紫堇美食广场	zǐ jǐn měi shí guǎng chǎng	100
+紫苑播音塔	zǐ yuàn bō yīn tǎ	100
+紫苑镇	zǐ yuàn zhèn	100
+紫菫新城	zǐ jǐn xīn chéng	100
+红色广场	hóng sè guǎng chǎng	100
+红莲湿地	hóng lián shī dì	100
+红莲研究所	hóng lián yán jiū suǒ	100
+红莲镇	hóng lián zhèn	100
+纯白冻土	chún bái dòng tǔ	100
+终结洞窟	zhōng jié dòng kū	100
+绯红沼	fēi hóng zhǎo	100
+维拉火山公园	wéi lā huǒ shān gōng yuán	100
+绿岭宇宙中心	lǜ lǐng yǔ zhòu zhōng xīn	100
+绿岭市	lǜ lǐng shì	100
+绿色之馆	lǜ sè zhī guǎn	100
+绿色广场	lǜ sè guǎng chǎng	100
+绿茵镇	lǜ yīn zhèn	100
+缘朱市	yuán zhū shì	100
+缘朱舞场	yuán zhū wǔ chǎng	100
+罐头王	guàn tou wáng	100
+罗塔市	luó tǎ shì	100
+罗斯山	luó sī shān	100
+罗雀咖啡馆	luó què kā fēi guǎn	100
+羊胡草原	yáng hú cǎo yuán	100
+美乐美乐岛	měi lè měi lè dǎo	100
+美乐美乐海	měi lè měi lè hǎi	100
+美乐美乐花园	měi lè měi lè huā yuán	100
+美发沙龙	měi fà shā lóng	100
+美奇市	měi qí shì	100
+美容街	měi róng jiē	100
+美川镇	měi chuān zhèn	100
+美木实镇	měi mù shí zhèn	100
+美纳斯湖北岸	měi nà sī hú běi àn	100
+美纳斯湖南岸	měi nà sī hú nán àn	100
+群青海岸	qún qīng hǎi àn	100
+羽音原野	yǔ yīn yuán yě	100
+翠绿镇	cuì lǜ zhèn	100
+翡绿1号街区	fěi lǜ yī hào jiē qū	100
+翡绿2号街区	fěi lǜ èr hào jiē qū	100
+翡绿3号街区	fěi lǜ sān hào jiē qū	100
+翡绿4号街区	fěi lǜ sì hào jiē qū	100
+翡绿5号街区	fěi lǜ wǔ hào jiē qū	100
+翡绿6号街区	fěi lǜ liù hào jiē qū	100
+翡绿7号街区	fěi lǜ qī hào jiē qū	100
+翡绿8号街区	fěi lǜ bā hào jiē qū	100
+翡绿9号街区	fěi lǜ jiǔ hào jiē qū	100
+翡绿区	fěi lǜ qū	100
+翡绿大道	fěi lǜ dà dào	100
+老海岸码头	lǎo hǎi àn mǎ tóu	100
+耶比那镇	yé bǐ nà zhèn	100
+联合塔	lián hé tǎ	100
+联盟卫冕战	lián méng wèi miǎn zhàn	100
+联盟社	lián méng shè	100
+肚脐岩	dù qí yán	100
+能源工厂	néng yuán gōng chǎng	100
+自由庭园岛	zì yóu tíng yuán dǎo	100
+自豪的后院	zì háo de hòu yuàn	100
+舞台战场	wǔ tái zhàn chǎng	100
+舞姿竞技场	wǔ zī jìng jì chǎng	100
+舞姿镇	wǔ zī zhèn	100
+船上商店	chuán shàng shāng diàn	100
+艾特瓦鲁学校	ài tè wǎ lǔ xué xiào	100
+艾纳餐馆	ài nà cān guǎn	100
+艾茵多奥克	ài yīn duō ào kè	100
+芙丽市	fú lì shì	100
+芝拿镇	zhī ná zhèn	100
+花之乐园	huā zhī lè yuán	100
+花花世界花店	huā huā shì jiè huā diàn	100
+花苑花田	huā yuàn huā tián	100
+花苑镇	huā yuàn zhèn	100
+芽甘蓝镇	yá gān lán zhèn	100
+苏芳岛	sū fāng dǎo	100
+苏芳海岸	sū fāng hǎi àn	100
+苏芳钓场	sū fāng diào chǎng	100
+若叶镇	ruò yè zhèn	100
+英俊咖啡馆	yīng jùn kā fēi guǎn	100
+苹果之丘	píng guǒ zhī qiū	100
+茜红森林	qiàn hóng sēn lín	100
+茜红钓场	qiàn hóng diào chǎng	100
+茴香谷	huí xiāng gǔ	100
+茵郁市	yīn yù shì	100
+草原区	cǎo yuán qū	100
+草原空洞	cǎo yuán kōng dòng	100
+草路竞技场	cǎo lù jìng jì chǎng	100
+草路镇	cǎo lù zhèn	100
+荐田市	jiàn tián shì	100
+荒园开垦地	huāng yuán kāi kěn de	100
+荒地基地	huāng dì jī dì	100
+荒废酒店	huāng fèi jiǔ diàn	100
+荒漠市	huāng mò shì	100
+荒芜小道	huāng wú xiǎo dào	100
+荒野名胜区	huāng yě míng shèng qū	100
+菊老大之路	jú lǎo dà zhī lù	100
+菊苣村	jú jù cūn	100
+菲蕾地区	fēi lěi dì qū	100
+葛拉西蒂亚	gé lā xī dì yà	100
+葱郁洞窟	cōng yù dòng kū	100
+蒲公英岛	pú gōng yīng dǎo	100
+蓉粉1号街区	róng fěn yī hào jiē qū	100
+蓉粉2号街区	róng fěn èr hào jiē qū	100
+蓉粉3号街区	róng fěn sān hào jiē qū	100
+蓉粉4号街区	róng fěn sì hào jiē qū	100
+蓉粉5号街区	róng fěn wǔ hào jiē qū	100
+蓉粉6号街区	róng fěn liù hào jiē qū	100
+蓉粉7号街区	róng fěn qī hào jiē qū	100
+蓉粉8号街区	róng fěn bā hào jiē qū	100
+蓉粉9号街区	róng fěn jiǔ hào jiē qū	100
+蓉粉区	róng fěn qū	100
+蓉粉大道	róng fěn dà dào	100
+蓝普尔其	lán pǔ ěr qí	100
+蓝色广场	lán sè guǎng chǎng	100
+蓝色满月的瀑布	lán sè mǎn yuè de pù bù	100
+蓝莓学园	lán méi xué yuán	100
+蓝蒂尔地区	lán dì ěr dì qū	100
+蔚蓝湾	wèi lán wān	100
+薄荷镇	bò he zhèn	100
+藤花原	téng huā yuán	100
+藻玉镇	zǎo yù zhèn	100
+蘑蘑菇森林	mó mó gu sēn lín	100
+虚空之室	xū kōng zhī shì	100
+虹之谷	hóng zhī gǔ	100
+蜂巢岛	fēng cháo dǎo	100
+蜂巢海	fēng cháo hǎi	100
+裳之国	cháng zhī guó	100
+西尔佛公司	xī ěr fó gōng sī	100
+西帕底亚海	xī pà dǐ yà hǎi	100
+西第1区	xī dì yī qū	100
+西第2区	xī dì èr qū	100
+西第3区	xī dì sān qū	100
+西野森研究所	xī yě sēn yán jiū suǒ	100
+观雪温泉	guān xuě wēn quán	100
+觉醒神殿	jué xǐng shén diàn	100
+角鹿山道	jiǎo lù shān dào	100
+角鹿高岗	jiǎo lù gāo gǎng	100
+誓约之林	shì yuē zhī lín	100
+警犬训练所	jǐng quǎn xùn liàn suǒ	100
+让叶岛	ràng yè dǎo	100
+训练家之丘	xùn liàn jiā zhī qiū	100
+训练家之屋	xùn liàn jiā zhī wū	100
+训练家学校	xùn liàn jiā xué xiào	100
+试炼屋	shì liàn wū	100
+试炼沙洲	shì liàn shā zhōu	100
+试练的洞窟	shì liàn de dòng kū	100
+诞生之岛	dàn shēng zhī dǎo	100
+谱通餐馆	pǔ tōng cān guǎn	100
+豪诺豪诺度假地	háo nuò háo nuò dù jià dì	100
+豪诺豪诺海滩	háo nuò háo nuò hǎi tān	100
+贩卖部	fàn mài bù	100
+贰流餐馆	èr liú cān guǎn	100
+赏雪山	shǎng xuě shān	100
+赛固乐	sài gù lè	100
+赛罗斯镇	sài luó sī zhèn	100
+赤岩岛	chì yán dǎo	100
+赫拉克罗斯之森	hè lā kè luó sī zhī sēn	100
+起始之殿	qǐ shǐ zhī diàn	100
+起始海滩	qǐ shǐ hǎi tān	100
+起橇雪原	qǐ qiāo xuě yuán	100
+起舞山道	qǐ wǔ shān dào	100
+超值超市	chāo zhí chāo shì	100
+超值超市旧址	chāo zhí chāo shì jiù zhǐ	100
+超巨大陨石	chāo jù dà yǔn shí	100
+超能镇	chāo néng zhèn	100
+超音蝠之馆	chāo yīn fú zhī guǎn	100
+足下好友	zú xià hǎo yǒu	100
+路卡利欧的王国	lù kǎ lì ōu de wáng guó	100
+路尚汽车旅馆	lù shàng qì chē lǚ guǎn	100
+蹄铁草原	tí tiě cǎo yuán	100
+转移村	zhuǎn yí cūn	100
+辉克拉尼天文台	huī kè lā ní tiān wén tái	100
+辉克拉尼山	huī kè lā ní shān	100
+迅雷镇	xùn léi zhèn	100
+迎月战场	yíng yuè zhàn chǎng	100
+迎滨咖啡	yíng bīn kā fēi	100
+迎风林	yíng fēng lín	100
+进化山	jìn huà shān	100
+远古墓地	yuǎn gǔ mù dì	100
+远遥湖	yuǎn yáo hú	100
+连理镇	lián lǐ zhèn	100
+迷光森林	mí guāng sēn lín	100
+迷失塔	mí shī tǎ	100
+迷失山林	mí shī shān lín	100
+迷幻之森	mí huàn zhī sēn	100
+迷幻森林	mí huàn sēn lín	100
+迷幻洞窟	mí huàn dòng kū	100
+迷惑森林	mí huò sēn lín	100
+迷雾山	mí wù shān	100
+送神山	sòng shén shān	100
+送行之泉	sòng xíng zhī quán	100
+逆鳞湖	nì lín hú	100
+逊毕勒城	xùn bì lè chéng	100
+通海坡	tōng hǎi pō	100
+通海洞穴	tōng hǎi dòng xué	100
+通顶雪道	tōng dǐng xuě dào	100
+遗迹迷隧道	yí jì mí suì dào	100
+遥香市	yáo xiāng shì	100
+邦巴岛	bāng bā dǎo	100
+邻之镇	lín zhī zhèn	100
+邻近镇	lín jìn zhèn	100
+都城瀑布	dū chéng pù bù	100
+酷寒荒地	kù hán huāng dì	100
+酿光市	niàng guāng shì	100
+酿光道馆	niàng guāng dào guǎn	100
+野原市	yě yuán shì	100
+野生特区	yě shēng tè qū	100
+金刚后山	jīn gāng hòu shān	100
+金刚聚落	jīn gāng jù luò	100
+金属岛	jīn shǔ dǎo	100
+金色平野	jīn sè píng yě	100
+金轮镇	jīn lún zhèn	100
+金黄市	jīn huáng shì	100
+釜炎镇	fǔ yán zhèn	100
+钢之谷	gāng zhī gǔ	100
+钢铁岛	gāng tiě dǎo	100
+钻石矿国	zuàn shí kuàng guó	100
+铁炮山	tiě pào shān	100
+铁炮池	tiě pào chí	100
+铃兰岛	líng lán dǎo	100
+铃铛塔	líng dang tǎ	100
+铃音小道	líng yīn xiǎo dào	100
+银岩岛	yín yán dǎo	100
+银杏沙滩	yín xìng shā tān	100
+银河仓库	yín hé cāng kù	100
+银河百代大楼	yín hé bǎi dài dà lóu	100
+银河队基地	yín hé duì jī dì	100
+银河队总部	yín hé duì zǒng bù	100
+锅巴林道	guō bā lín dào	100
+锅底沙漠	guō dǐ shā mò	100
+锅锅好	guō guō hǎo	100
+锅陆岛	guō lù dǎo	100
+锈蚀组事务所	xiù shí zǔ shì wù suǒ	100
+锦汇道馆	jǐn huì dào guǎn	100
+锦汇镇	jǐn huì zhèn	100
+锦穴山道	jǐn xué shān dào	100
+锻炼平原	duàn liàn píng yuán	100
+长寿镇	cháng shòu zhèn	100
+长尾怪手山	cháng wěi guài shǒu shān	100
+闪焰队秘密基地	shǎn yàn duì mì mì jī dì	100
+闪耀洞窟	shǎn yào dòng kū	100
+阁道三小队基地	gé dào sān xiǎo duì jī dì	100
+阁道二小队基地	gé dào èr xiǎo duì jī dì	100
+阔星公司	kuò xīng gōng sī	100
+防空镇	fáng kōng zhèn	100
+阳光镇	yáng guāng zhèn	100
+阿佐特王国	ā zuǒ tè wáng guó	100
+阿卡拉岛	ā kǎ lā dǎo	100
+阿卡拉岛郊外	ā kǎ lā dǎo jiāo wài	100
+阿尔米亚地区	ā ěr mǐ yà dì qū	100
+阿尔萨斯自然公园	ā ěr sà sī zì rán gōng yuán	100
+阿罗拉地区	ā luó lā dì qū	100
+阿罗拉摄影俱乐部	ā luó lā shè yǐng jù lè bù	100
+阿罗拉电视	ā luó lā diàn shì	100
+阿芒的家	ā máng de jiā	100
+阿露福遗迹	ā lù fú yí jì	100
+陆之窟	lù zhī kū	100
+陌生人之家	mò shēng rén zhī jiā	100
+隆隆坡	lóng lóng pō	100
+隆隆山地	lóng lóng shān dì	100
+随意遗迹	suí yì yí jì	100
+随意镇	suí yì zhèn	100
+隐泉之路	yǐn quán zhī lù	100
+隐藏洞穴	yǐn cáng dòng xué	100
+集汇空地	jí huì kòng dì	100
+集而饰	jí ér shì	100
+雪中溪谷	xuě zhōng xī gǔ	100
+雪原基地	xuě yuán jī dì	100
+雪峰市	xuě fēng shì	100
+雪峰神殿	xuě fēng shén diàn	100
+雪崩坡	xuě bēng pō	100
+雪涛谷	xuě tāo gǔ	100
+雪花市	xuě huā shì	100
+雪花湿地	xuě huā shī dì	100
+零之大空洞	líng zhī dà kōng dòng	100
+零区研究所	líng qū yán jiū suǒ	100
+零区闸口	líng qū zhá kǒu	100
+雷土镇	léi tǔ zhèn	100
+雷文市	léi wén shì	100
+雷文镇	léi wén zhèn	100
+霓虹镇	ní hóng zhèn	100
+霜抹山	shuāng mǒ shān	100
+霜抹山道馆	shuāng mǒ shān dào guǎn	100
+青岩岛	qīng yán dǎo	100
+青海波市	qīng hǎi bō shì	100
+静水民宿	jìng shuǐ mín sù	100
+鞋踏实地	xié tà shí dì	100
+顶新鲜餐厅	dǐng xīn xiān cān tīng	100
+顿甲之谷	dùn jiǎ zhī gǔ	100
+风之大道	fēng zhī dà dào	100
+风之谷	fēng zhī gǔ	100
+风絮镇	fēng xù zhèn	100
+风绕镇	fēng rào zhèn	100
+风野自行车店	fēng yě zì xíng chē diàn	100
+风雪空洞	fēng xuě kōng dòng	100
+飘摇岛	piāo yáo dǎo	100
+飞云下水道	fēi yún xià shuǐ dào	100
+飞云市	fēi yún shì	100
+香草岛	xiāng cǎo dǎo	100
+香薰市	xiāng xūn shì	100
+马利埃图书馆	mǎ lì āi tú shū guǎn	100
+马利埃居民中心	mǎ lì āi jū mín zhōng xīn	100
+马利埃庭园	mǎ lì āi tíng yuán	100
+马利埃静市	mǎ lì āi jìng shì	100
+马利昂镇	mǎ lì áng zhèn	100
+马哈罗山路	mǎ hā luo shān lù	100
+马察市	mǎ chá shì	100
+马师傅武馆	mǎ shī fu wǔ guǎn	100
+马拉萨达连锁店	mǎ lā sà dá lián suǒ diàn	100
+驰风道	chí fēng dào	100
+骑士精神之馆	qí shì jīng shén zhī guǎn	100
+高岗基地	gāo gǎng jī dì	100
+鬼枯原	guǐ kū yuán	100
+鬼角峡谷	guǐ jiǎo xiá gǔ	100
+鬼齿洞	guǐ chǐ dòng	100
+魔之海域	mó zhī hǎi yù	100
+鲳鱼镇	chāng yú zhèn	100
+鸠羽港	jiū yǔ gǎng	100
+鹿子镇	lù zǐ zhèn	100
+鹿角镇	lù jiǎo zhèn	100
+黄色广场	huáng sè guǎng chǎng	100
+黄铁镇	huáng tiě zhèn	100
+黑云市	hēi yún shì	100
+黑暗市	hēi àn shì	100
+黑暗洞穴	hēi àn dòng xué	100
+黑曜原野	hēi yào yuán yě	100
+黑曜瀑布	hēi yào pù bù	100
+黑色市	hēi sè shì	100
+黑色摩天楼	hēi sè mó tiān lóu	100
+黑英雄的遗迹	hēi yīng xióng de yí jì	100
+黑金市	hēi jīn shì	100
+黑金炭坑	hēi jīn tàn kēng	100
+黑金炭坑博物馆	hēi jīn tàn kēng bó wù guǎn	100
+黑金遗迹	hēi jīn yí jì	100
+黑金闸口	hēi jīn zhá kǒu	100
+黑金隧道	hēi jīn suì dào	100
+黛貌屋	dài mào wū	100
+鼎极餐馆	dǐng jí cān guǎn	100
+龙之乡	lóng zhī xiāng	100
+龙之圣域	lóng zhī shèng yù	100
+龙卷风咖啡馆	lóng juǎn fēng kā fēi guǎn	100
+龙螺旋之塔	lóng luó xuán zhī tǎ	100
+28区	èr bā qū	60
+GinGin☆可爱	gingin kě ài	60
+GinGin☆女孩	gingin nǚ hái	60
+GinGin☆活泼	gingin huó pō	60
+GinGin☆漂亮	gingin piào liang	60
+倍达	bèi dá	60
+冲岛	chōng dǎo	60
+冻海	dòng hǎi	60
+冻石	dòng shí	60
+合能	hé néng	60
+后浦	hòu pǔ	60
+岩门	yán mén	60
+弃船	qì chuán	60
+恐洞	kǒng dòng	60
+旅馆Z	lǚ guǎn z	60
+晶火	jīng huǒ	60
+梦岛	mèng dǎo	60
+比努	bǐ nǔ	60
+沙手	shā shǒu	60
+洛祥	luò xiáng	60
+潮路	cháo lù	60
+炫风	xuàn fēng	60
+离泉	lí quán	60
+苔岩	tái yán	60
+铠岛	kǎi dǎo	60
+镜穴	jìng xué	60
+险林	xiǎn lín	60
+雅着	yǎ zhe	60
+青湖	qīng hú	60
+飨家	xiǎng jiā	60
+鬼山	guǐ shān	60
+魄镇	pò zhèn	60
+中央广场	zhōng yāng guǎng chǎng	45
+中心广场	zhōng xīn guǎng chǎng	45
+中药店	zhōng yào diàn	45
+名胜区	míng shèng qū	45
+学生食堂	xué shēng shí táng	45
+热带丛林	rè dài cóng lín	45
+磁浮列车	cí fú liè chē	45
+自然公园	zì rán gōng yuán	45
+购物广场	gòu wù guǎng chǎng	45
+黄岩岛	huáng yán dǎo	45
+南镇	nán zhèn	25
+原始森林	yuán shǐ sēn lín	25
+地下通道	dì xià tōng dào	25
+新岛	xīn dǎo	25
+杂货店	zá huò diàn	25
+照相馆	zhào xiàng guǎn	25
+瞭望塔	liào wàng tǎ	25
+自然保护区	zì rán bǎo hù qū	25
+训练场	xùn liàn chǎng	25
+逸品	yì pǐn	25
+地下城	dì xià chéng	18
+好莱坞	hǎo lái wù	18
+理发店	lǐ fà diàn	18
+塔顶	tǎ dǐng	15
+祠堂	cí táng	15
+连入	lián rù	15
+钟塔	zhōng tǎ	15
+龙穴	lóng xué	15
+别墅	bié shù	10
+水中	shuǐ zhōng	10
+沙漠	shā mò	10
+灯塔	dēng tǎ	10
+结晶	jié jīng	10
+高空	gāo kōng	10
+
+# 人物
+大木博士	dà mù bó shì	200
+希罗娜	xī luó nà	190
+竹兰	zhú lán	190
+以太基金会	yǐ tài jī jīn huì	110
+伊利马	yī lì mǎ	110
+伦多博士	lún duō bó shì	110
+克拉韦尔	kè lā wéi ěr	110
+全建磐	quán jiàn pán	110
+内木博士	nèi mù bó shì	110
+冰柱博士	bīng zhù bó shì	110
+南波博士	nán bō bó shì	110
+卡希丽	kǎ xī lì	110
+卡露妮	kǎ lù nī	110
+卡鲁穆	kǎ lǔ mù	110
+古兹马	gǔ zī mǎ	110
+古鲁夏	gǔ lǔ xià	110
+可尔妮	kě ěr nī	110
+吉尼亚	jí ní yà	110
+呐喊队	nà hǎn duì	110
+哈奇库	hā qí kù	110
+嘉德丽雅	jiā dé lì yǎ	110
+塞格博士	sāi gé bó shì	110
+多罗巴	duō luó bā	110
+天星队	tiān xīng duì	110
+奇巴纳	qí bā nà	110
+奈普鲁道馆	nài pǔ lǔ dào guǎn	110
+奥琳博士	ào lín bó shì	110
+姜荷博士	jiāng hé bó shì	110
+安馨儿	ān xīn ér	110
+富士博士	fù shì bó shì	110
+小枫与小南	xiǎo fēng yǔ xiǎo nán	110
+小田卷博士	xiǎo tián juǎn bó shì	110
+小菊儿	xiǎo jú ér	110
+山梨博士	shān lí bó shì	110
+巨木博士	jù mù bó shì	110
+巨蔓藤博士	jù màn téng bó shì	110
+巴吉尔	bā jí ěr	110
+布拉塔诺博士	bù lā tǎ nuò bó shì	110
+希特隆	xī tè lóng	110
+帕琦拉	pà qí lā	110
+席拉奴博士	xí lā nú bó shì	110
+库库伊博士	kù kù yī bó shì	110
+弗图博士	fú tú bó shì	110
+弗拉达利	fú lā dá lì	110
+成也·大木	chéng yě dà mù	110
+拉苯博士	lā běn bó shì	110
+提姆‧古德曼	tí mǔ gǔ dé màn	110
+提耶鲁诺	tí yé lǔ nuò	110
+新原教授	xīn yuán jiāo shòu	110
+方块博士	fāng kuài bó shì	110
+暮阴博士	mù yīn bó shì	110
+木兰博士	mù lán bó shì	110
+朵拉塞娜	duǒ lā sài nà	110
+柑橘运动场	gān jú yùn dòng chǎng	110
+柚子道馆	yòu zi dào guǎn	110
+查克洛	chá kè luò	110
+柳濑‧贝尔里慈	liǔ lài bèi ěr lǐ cí	110
+格拉吉欧	gé lā jí ōu	110
+榴柑道馆	liú gān dào guǎn	110
+樱木博士	yīng mù bó shì	110
+橙梦博士	chéng mèng bó shì	110
+欧尼奥	ōu ní ào	110
+水梧桐	shuǐ wú tóng	110
+水芥博士	shuǐ jiè bó shì	110
+波普菈	bō pǔ lā	110
+海洋队	hǎi yáng duì	110
+熔岩队	róng yán duì	110
+玛琪艾儿	mǎ qí ài ér	110
+琳恩博士	lín ēn bó shì	110
+皮欧尼	pí ōu ní	110
+研三博士	yán sān bó shì	110
+神和镇长老	shén hé zhèn zhǎng lǎo	110
+秀力博士	xiù lì bó shì	110
+秋叶原博士	qiū yè yuán bó shì	110
+空木博士	kōng mù bó shì	110
+等离子队	děng lí zǐ duì	110
+索妮亚	suǒ nī yà	110
+索蓝斯博士	suǒ lán sī bó shì	110
+红豆杉博士	hóng dòu shān bó shì	110
+红豆杉爸爸	hóng dòu shān bà ba	110
+维罗博士	wéi luó bó shì	110
+艾莉丝	ài lì sī	110
+芭内特博士	bā nèi tè bó shì	110
+茉蜜姬	mò mì jī	110
+荣格博士	róng gé bó shì	110
+莉莉艾	lì lì ài	110
+莎莉娜	shā lì nà	110
+菊老大	jú lǎo dà	110
+葛吉花	gé jí huā	110
+西子伊	xī zǐ yī	110
+西野森五世	xī yě sēn wǔ shì	110
+贝尔里慈先生	bèi ěr lǐ cí xiān shēng	110
+赛宝利	sài bǎo lì	110
+赤焰松	chì yàn sōng	110
+足迹博士	zú jì bó shì	110
+达克多	dá kè duō	110
+释吉博士	shì jí bó shì	110
+银河队	yín hé duì	110
+闪焰队	shǎn yàn duì	110
+阿克罗玛	ā kè luó mǎ	110
+阿塞萝拉	ā sài luó lā	110
+阿戴克	ā dài kè	110
+阿镜博士	ā jìng bó shì	110
+雏菊博士	chú jú bó shì	110
+霍米加	huò mǐ jiā	110
+露璃娜	lù lí nà	110
+露莎米奈	lù shā mǐ nài	110
+露西·莲步	lù xī lián bù	110
+马士德	mǎ shì dé	110
+马志士	mǎ zhì shì	110
+马玛内	mǎ mǎ nèi	110
+马睿因	mǎ ruì yīn	110
+骷髅队	kū lóu duì	110
+魁奇思	kuí qí sī	110
+P教授	p jiāo shòu	70
+东瓜	dōng guā	70
+丹帝	dān dì	70
+丹瑜	dān yú	70
+丽姿	lì zī	70
+乌栗	wū lì	70
+也慈	yě cí	70
+亚堤	yà dī	70
+亚莎	yà shā	70
+京刚	jīng gāng	70
+伯特	bó tè	70
+八朔	bā shuò	70
+共平	gòng píng	70
+共熙	gòng xī	70
+刚石	gāng shí	70
+创一	chuàng yī	70
+勇次	yǒng cì	70
+卡奇	kǎ qí	70
+卡芜	kǎ wú	70
+吉宪	jí xiàn	70
+哈乌	hā wū	70
+哲也	zhé yě	70
+坂木	bǎn mù	70
+塔霓	tǎ ní	70
+夏也	xià yě	70
+夏伯	xià bó	70
+夏卡	xià kǎ	70
+夏蓉	xià róng	70
+大吾	dà wú	70
+天桐	tiān tóng	70
+妮莫	nī mò	70
+娜姿	nà zī	70
+娜琪	nà qí	70
+婉龙	wǎn lóng	70
+寇恩	kòu ēn	70
+寇沙	kòu shā	70
+小丹	xiǎo dān	70
+小悠	xiǎo yōu	70
+小椿	xiǎo chūn	70
+小照	xiǎo zhào	70
+小菘	xiǎo sōng	70
+小进	xiǎo jìn	70
+小遥	xiǎo yáo	70
+小银	xiǎo yín	70
+小阳	xiǎo yáng	70
+小霓	xiǎo ní	70
+小驱	xiǎo qū	70
+希巴	xī bā	70
+弥叶	mí yè	70
+彩豆	cǎi dòu	70
+得抚	de fǔ	70
+志米	zhì mǐ	70
+悟松	wù sōng	70
+敦美	dūn měi	70
+斗也	dòu yě	70
+日向	rì xiàng	70
+明耀	míng yào	70
+杜娟	dù juān	70
+杜舍	dù shě	70
+杜若	dù ruò	70
+果塔	guǒ tǎ	70
+柳伯	liǔ bó	70
+步美	bù měi	70
+波琵	bō pí	70
+洛兹	luò zī	70
+派帕	pài pà	70
+海岱	hǎi dài	70
+源治	yuán zhì	70
+满充	mǎn chōng	70
+照欣	zhào xīn	70
+牌克	pái kè	70
+玛俐	mǎ lì	70
+玛奥	mǎ ào	70
+玛瓜	mǎ guā	70
+玛绣	mǎ xiù	70
+玳萝	dài luó	70
+琉丽	liú lì	70
+琵鲁	pí lǔ	70
+瑰芙	guī fú	70
+瓢太	piáo tài	70
+生彩	shēng cǎi	70
+电次	diàn cì	70
+真菰	zhēn gū	70
+福爷	fú yé	70
+科拿	kē ná	70
+紫竽	zǐ yú	70
+纳莉	nà lì	70
+美月	měi yuè	70
+美蓉	měi róng	70
+聂梓	niè zǐ	70
+莉佳	lì jiā	70
+莉普	lì pǔ	70
+莎娜	shā nà	70
+莫恩	mò ēn	70
+菊子	jú zi	70
+菊野	jú yě	70
+蓓琪	bèi qí	70
+藤树	téng shù	70
+赫普	hè pǔ	70
+辛俐	xīn lì	70
+连武	lián wǔ	70
+铁旋	tiě xuán	70
+阿响	ā xiǎng	70
+阿四	ā sì	70
+阿彻	ā chè	70
+阿李	ā lǐ	70
+阿杏	ā xìng	70
+阿柳	ā liǔ	70
+阿桔	ā jú	70
+阿渡	ā dù	70
+阿笔	ā bǐ	70
+阿蜜	ā mì	70
+阿速	ā sù	70
+阿驯	ā xùn	70
+阿齐	ā qí	70
+雁铠	yàn kǎi	70
+雷欧	léi ōu	70
+风露	fēng lù	70
+鸣依	míng yī	70
+黑连	hēi lián	70
+𨱍琊	láng yá	70
+梅丽莎	méi lì shā	45
+米可利	mǐ kě lì	45
+亚洛	yà luò	25
+仁美	rén měi	25
+克丽丝	kè lì sī	25
+克拉拉	kè lā lā	25
+奇树	qí shù	25
+小次郎	xiǎo cì láng	25
+小茜	xiǎo qiàn	25
+弗里德	fú lǐ dé	25
+斗子	dǒu zi	25
+明辉	míng huī	25
+松叶	sōng yè	25
+水莲	shuǐ lián	25
+波妮	bō nī	25
+珠贝	zhū bèi	25
+紫罗兰	zǐ luó lán	25
+艾岚	ài lán	25
+菜种	cài zhǒng	25
+赤日	chì rì	25
+赤松	chì sōng	25
+越橘	yuè jú	25
+阿义	ā yì	25
+火箭队	huǒ jiàn duì	18
+一树	yī shù	15
+哈拉	hā lā	15
+大叶	dà yè	15
+如初	rú chū	15
+小亮	xiǎo liàng	15
+小优	xiǎo yōu	15
+小刚	xiǎo gāng	15
+小春	xiǎo chūn	15
+小胜	xiǎo shèng	15
+小茂	xiǎo mào	15
+小霞	xiǎo xiá	15
+彼特	bǐ tè	15
+拉特	lā tè	15
+梧桐	wú tóng	15
+梨花	lí huā	15
+次郎	cì láng	15
+琴音	qín yīn	15
+白露	bái lù	15
+盖伊	gài yī	15
+碧蓝	bì lán	15
+芙蓉	fú róng	15
+芦荟	lú huì	15
+花月	huā yuè	15
+莱姆	lái mǔ	15
+赤红	chì hóng	15
+辉耀	huī yào	15
+阿修	ā xiū	15
+青木	qīng mù	15
+青绿	qīng lǜ	15
+风月	fēng yuè	15
+龙人	lóng rén	15
+千里	qiān lǐ	10
+南美	nán měi	10
+卢卡	lú kǎ	10
+叶子	yè zi	10
+威尔	wēi ěr	10
+小光	xiǎo guāng	10
+小智	xiǎo zhì	10
+小结	xiǎo jié	10
+小青	xiǎo qīng	10
+朋友	péng you	10
+武藏	wǔ cáng	10
+牡丹	mǔ dān	10
+茉莉	mò lì	10
+菲尔	fēi ěr	10
+
+# 术语与作品
+太晶化	tài jīng huà	200
+宝可梦	bǎo kě mèng	200
+极巨化	jí jù huà	200
+超极巨化	chāo jí jù huà	200
+ZA登峰战	za dēng fēng zhàn	120
+一般属性	yì bān shǔ xìng	120
+三打对战	sān dǎ duì zhàn	120
+个体值	gè tǐ zhí	120
+互斥宝可梦	hù chì bǎo kě mèng	120
+伊布家族	yī bù jiā zú	120
+优先度	yōu xiān dù	120
+传授招式	chuán shòu zhāo shì	120
+先制招式	xiān zhì zhāo shì	120
+全面对战	quán miàn duì zhàn	120
+冰属性	bīng shǔ xìng	120
+净化计	jìng huà jì	120
+初训家	chū xùn jiā	120
+制约比试	zhì yuē bǐ shì	120
+努力值	nǔ lì zhí	120
+华丽大赛	huá lì dà sài	120
+华丽大赛连锁招式	huá lì dà sài lián suǒ zhāo shì	120
+单打对战	dān dǎ duì zhàn	120
+原始回归	yuán shǐ huí guī	120
+友好度	yǒu hǎo dù	120
+双打对战	shuāng dǎ duì zhàn	120
+反转对战	fǎn zhuǎn duì zhàn	120
+发动时间	fā dòng shí jiān	120
+只身道	zhī shēn dào	120
+名侦探皮卡丘	míng zhēn tàn pí kǎ qiū	120
+图鉴导航	tú jiàn dǎo háng	120
+地区形态	dì qū xíng tài	120
+地区鸟	dì qū niǎo	120
+地面上的宝可梦	dì miàn shàng de bǎo kě mèng	120
+地面属性	dì miàn shǔ xìng	120
+埋伏相遇	mái fú xiāng yù	120
+城堡竞技场	chéng bǎo jìng jì chǎng	120
+基础点数	jī chǔ diǎn shù	120
+多人对战	duō rén duì zhàn	120
+大师球级	dà shī qiú jí	120
+天文台竞技场	tiān wén tái jìng jì chǎng	120
+天空对战	tiān kōng duì zhàn	120
+太晶团体战	tài jīng tuán tǐ zhàn	120
+太晶属性	tài jīng shǔ xìng	120
+太晶碎块	tài jīng suì kuài	120
+失控超级进化	shī kòng chāo jí jìn huà	120
+失控超级进化模拟君	shī kòng chāo jí jìn huà mó nǐ jūn	120
+奇迹发射器	qí jì fā shè qì	120
+奋斗等级	fèn dòu děng jí	120
+妖精属性	yāo jīng shǔ xìng	120
+娱乐戏院竞技场	yú lè xì yuàn jìng jì chǎng	120
+孵化周期	fū huà zhōu qī	120
+宝主宝可梦	bǎo zhǔ bǎo kě mèng	120
+宝可全能竞技赛	bǎo kě quán néng jìng jì sài	120
+宝可搜寻镜	bǎo kě sōu xún jìng	120
+宝可梦XY	bǎo kě mèng xy	120
+宝可梦不可思议迷宫	bǎo kě mèng bù kě sī yì mí gōng	120
+宝可梦中心	bǎo kě mèng zhōng xīn	120
+宝可梦传说ZA	bǎo kě mèng chuán shuō za	120
+宝可梦传说阿尔宙斯	bǎo kě mèng chuán shuō ā ěr zhòu sī	120
+宝可梦冠军	bǎo kě mèng guàn jūn	120
+宝可梦剑盾	bǎo kě mèng jiàn dùn	120
+宝可梦华丽大赛	bǎo kě mèng huá lì dà sài	120
+宝可梦华丽现场大赛	bǎo kě mèng huá lì xiàn chǎng dà sài	120
+宝可梦协调训练家	bǎo kě mèng xié tiáo xùn liàn jiā	120
+宝可梦培育	bǎo kě mèng péi yù	120
+宝可梦培育家	bǎo kě mèng péi yù jiā	120
+宝可梦大师	bǎo kě mèng dà shī	120
+宝可梦大集结	bǎo kě mèng dà jí jié	120
+宝可梦太阳月亮	bǎo kě mèng tài yáng yuè liàng	120
+宝可梦始源蓝宝石	bǎo kě mèng shǐ yuán lán bǎo shí	120
+宝可梦对战	bǎo kě mèng duì zhàn	120
+宝可梦心金魂银	bǎo kě mèng xīn jīn hún yín	120
+宝可梦明亮珍珠	bǎo kě mèng míng liàng zhēn zhū	120
+宝可梦晶灿钻石	bǎo kě mèng jīng càn zuàn shí	120
+宝可梦朱紫	bǎo kě mèng zhū zǐ	120
+宝可梦水晶	bǎo kě mèng shuǐ jīng	120
+宝可梦火红叶绿	bǎo kě mèng huǒ hóng yè lǜ	120
+宝可梦猎人	bǎo kě mèng liè rén	120
+宝可梦白金	bǎo kě mèng bái jīn	120
+宝可梦的蛋	bǎo kě mèng de dàn	120
+宝可梦究极之日	bǎo kě mèng jiū jí zhī rì	120
+宝可梦究极之月	bǎo kě mèng jiū jí zhī yuè	120
+宝可梦红宝石	bǎo kě mèng hóng bǎo shí	120
+宝可梦红绿	bǎo kě mèng hóng lǜ	120
+宝可梦终极红宝石	bǎo kě mèng zhōng jí hóng bǎo shí	120
+宝可梦绿宝石	bǎo kě mèng lǜ bǎo shí	120
+宝可梦蓝宝石	bǎo kě mèng lán bǎo shí	120
+宝可梦蛋	bǎo kě mèng dàn	120
+宝可梦表演家	bǎo kě mèng biǎo yǎn jiā	120
+宝可梦观察家	bǎo kě mèng guān chá jiā	120
+宝可梦训练家	bǎo kě mèng xùn liàn jiā	120
+宝可梦超级华丽大赛	bǎo kě mèng chāo jí huá lì dà sài	120
+宝可梦道馆	bǎo kě mèng dào guǎn	120
+宝可梦酒侍	bǎo kě mèng jiǔ shì	120
+宝可梦金银	bǎo kě mèng jīn yín	120
+宝可梦钻石珍珠	bǎo kě mèng zuàn shí zhēn zhū	120
+宝可梦随乐拍	bǎo kě mèng suí lè pāi	120
+宝可梦露营	bǎo kě mèng lù yíng	120
+宝可梦音乐剧	bǎo kě mèng yīn yuè jù	120
+宝可梦风格设计师	bǎo kě mèng fēng gé shè jì shī	120
+宝可梦黑2白2	bǎo kě mèng hēi èr bái èr	120
+宝可梦黑白	bǎo kě mèng hēi bái	120
+宝可病毒	bǎo kě bìng dú	120
+宝可骑行	bǎo kě qí xíng	120
+密阿雷计程车	mì ā léi jì chéng chē	120
+对战城堡	duì zhàn chéng bǎo	120
+对战宫殿	duì zhàn gōng diàn	120
+对战工厂	duì zhàn gōng chǎng	120
+对战巨蛋	duì zhàn jù dàn	120
+对战庄园	duì zhàn zhuāng yuán	120
+对战点数	duì zhàn diǎn shù	120
+对战竞技场	duì zhàn jìng jì chǎng	120
+对战管道	duì zhàn guǎn dào	120
+对战舞台	duì zhàn wǔ tái	120
+对战轮盘	duì zhàn lún pán	120
+对战金字塔	duì zhàn jīn zì tǎ	120
+封面宝可梦	fēng miàn bǎo kě mèng	120
+属性一致加成	shǔ xìng yí zhì jiā chéng	120
+属性相克	shǔ xìng xiāng kè	120
+属性相克表	shǔ xìng xiāng kè biǎo	120
+山羊速多乐	shān yáng sù duō lè	120
+岩石属性	yán shí shǔ xìng	120
+帕希欧塔	pà xī ōu tǎ	120
+幼年宝可梦	yòu nián bǎo kě mèng	120
+幽灵属性	yōu líng shǔ xìng	120
+异常状态	yì cháng zhuàng tài	120
+异色宝可梦	yì sè bǎo kě mèng	120
+形态变化	xíng tài biàn huà	120
+御三家	yù sān jiā	120
+性格修正	xìng gé xiū zhèng	120
+性格值	xìng gé zhí	120
+恶属性	è shǔ xìng	120
+战斗场所	zhàn dòu chǎng suǒ	120
+投掷精灵球	tóu zhì jīng líng qiú	120
+招式加强	zhāo shì jiā qiáng	120
+捕捉宝可梦	bǔ zhuō bǎo kě mèng	120
+捕获率	bǔ huò lǜ	120
+捕虫大赛	bǔ chóng dà sài	120
+搭档宝可梦	dā dàng bǎo kě mèng	120
+搭档招式	dā dàng zhāo shì	120
+放生宝可梦	fàng shēng bǎo kě mèng	120
+效果不好	xiào guǒ bù hǎo	120
+效果绝佳	xiào guǒ jué jiā	120
+无属性	wú shǔ xìng	120
+日落竞技场	rì luò jìng jì chǎng	120
+时空歪曲	shí kōng wāi qū	120
+星晶化	xīng jīng huà	120
+星晶属性	xīng jīng shǔ xìng	120
+晴天队	qíng tiān duì	120
+更换服装	gēng huàn fú zhuāng	120
+替换宝可梦	tì huàn bǎo kě mèng	120
+最初的伙伴	zuì chū de huǒ bàn	120
+本系加成	běn xì jiā chéng	120
+极巨团体战	jí jù tuán tǐ zhàn	120
+极巨招式	jí jù zhāo shì	120
+极限特训	jí xiàn tè xùn	120
+极限训练	jí xiàn xùn liàn	120
+格斗属性	gé dòu shǔ xìng	120
+梦天连战	mèng tiān lián zhàn	120
+梦特性	mèng tè xìng	120
+武将之力	wǔ jiàng zhī lì	120
+毒属性	dú shǔ xìng	120
+气场宝可梦	qì chǎng bǎo kě mèng	120
+水上竞技场	shuǐ shàng jìng jì chǎng	120
+水属性	shuǐ shǔ xìng	120
+水晶竞技场	shuǐ jīng jìng jì chǎng	120
+沙暴队	shā bào duì	120
+活动赠送	huó dòng zèng sòng	120
+湖泊竞技场	hú pō jìng jì chǎng	120
+火属性	huǒ shǔ xìng	120
+熔岩竞技场	róng yán jìng jì chǎng	120
+版本限定宝可梦	bǎn běn xiàn dìng bǎo kě mèng	120
+牵绊现象	qiān bàn xiàn xiàng	120
+牵绊进化	qiān bàn jìn huà	120
+现身相遇	xiàn shēn xiāng yù	120
+电属性	diàn shǔ xìng	120
+登入名人堂	dēng rù míng rén táng	120
+皇家对战	huáng jiā duì zhàn	120
+礼物宝可梦	lǐ wù bǎo kě mèng	120
+种族值	zhǒng zú zhí	120
+秘传学习器	mì chuán xué xí qì	120
+稀有宝可梦	xī yǒu bǎo kě mèng	120
+究极爆发	jiū jí bào fā	120
+究极空间跳跃骑行	jiū jí kōng jiān tiào yuè qí xíng	120
+空间队	kōng jiān duì	120
+第一世代	dì yī shì dài	120
+第七世代	dì qī shì dài	120
+第三世代	dì sān shì dài	120
+第九世代	dì jiǔ shì dài	120
+第二世代	dì èr shì dài	120
+第五世代	dì wǔ shì dài	120
+第八世代	dì bā shì dài	120
+第六世代	dì liù shì dài	120
+第十世代	dì shí shì dài	120
+第四世代	dì sì shì dài	120
+精灵宝可梦	jīng líng bǎo kě mèng	120
+精通招式	jīng tōng zhāo shì	120
+级别对战	jí bié duì zhàn	120
+群聚对战	qún jù duì zhàn	120
+能力变化	néng lì biàn huà	120
+脸颊上拥有电囊的宝可梦	liǎn jiá shàng yōng yǒu diàn náng de bǎo kě mèng	120
+草属性	cǎo shǔ xìng	120
+虫属性	chóng shǔ xìng	120
+蛋招式	dàn zhāo shì	120
+行动顺序	xíng dòng shùn xù	120
+街道竞技场	jiē dào jìng jì chǎng	120
+训练家	xùn liàn jiā	120
+训练家塔	xùn liàn jiā tǎ	120
+诸岛巡礼	zhū dǎo xún lǐ	120
+超极巨招式	chāo jí jù zhāo shì	120
+超能力属性	chāo néng lì shǔ xìng	120
+跨世代传送	kuà shì dài chuán sòng	120
+转盘对战	zhuàn pán duì zhàn	120
+轮盘对战	lún pán duì zhàn	120
+进化之石	jìn huà zhī shí	120
+进化石	jìn huà shí	120
+连接对战	lián jiē duì zhàn	120
+连线交换	lián xiàn jiāo huàn	120
+连续捕获	lián xù bǔ huò	120
+连胜道	lián shèng dào	120
+追加效果	zhuī jiā xiào guǒ	120
+通讯进化	tōng xùn jìn huà	120
+遗传招式	yí chuán zhāo shì	120
+邪恶组织	xié è zǔ zhī	120
+野外露营	yě wài lù yíng	120
+野生宝可梦	yě shēng bǎo kě mèng	120
+钢属性	gāng shǔ xìng	120
+闪光宝可梦	shǎn guāng bǎo kě mèng	120
+闯入对战	chuǎng rù duì zhàn	120
+闸门竞技场	zhá mén jìng jì chǎng	120
+阳光公园竞技场	yáng guāng gōng yuán jìng jì chǎng	120
+隐藏特性	yǐn cáng tè xìng	120
+隐藏相遇	yǐn cáng xiāng yù	120
+雨天队	yǔ tiān duì	120
+雪天队	xuě tiān duì	120
+霓光现象	ní guāng xiàn xiàng	120
+霸主宝可梦	bà zhǔ bǎo kě mèng	120
+顺风队	shùn fēng duì	120
+飞翔出租车	fēi xiáng chū zū chē	120
+飞行属性	fēi xíng shǔ xìng	120
+黑暗宝可梦	hēi àn bǎo kě mèng	120
+GO力量	go lì liàng	75
+准神	zhǔn shén	75
+星晶	xīng jīng	75
+蛋群	dàn qún	75
+击中要害	jī zhòng yào hài	45
+连锁遗传	lián suǒ yí chuán	45
+龙属性	lóng shǔ xìng	45
+亲密度	qīn mì dù	25
+口袋妖怪	kǒu dài yāo guài	25
+大量出现	dà liàng chū xiàn	25
+状态变化	zhuàng tài biàn huà	25
+神奇宝贝	shén qí bǎo bèi	25
+好感度	hǎo gǎn dù	18
+明信片	míng xìn piàn	18
+经验值	jīng yàn zhí	18
+超能力	chāo néng lì	18
+双打	shuāng dǎ	15
+垂钓	chuí diào	15
+奖章	jiǎng zhāng	15
+秘术	mì shù	15
+一般	yì bān	10
+个性	gè xìng	10
+伤害	shāng hài	10
+体能	tǐ néng	10
+分类	fēn lèi	10
+单打	dān dǎ	10
+合体	hé tǐ	10
+回合	huí hé	10
+地面	dì miàn	10
+天气	tiān qì	10
+头目	tóu mù	10
+妖精	yāo jīng	10
+季节	jì jié	10
+尺寸	chǐ cùn	10
+岩石	yán shí	10
+幽灵	yōu líng	10
+性别	xìng bié	10
+性格	xìng gé	10
+时间	shí jiān	10
+星期	xīng qī	10
+格斗	gé dòu	10
+状态	zhuàng tài	10
+现象	xiàn xiàng	10
+等级	děng jí	10
+能力	néng lì	10
+脚印	jiǎo yìn	10
+裁判	cái pàn	10
+要害	yào hài	10
+路线	lù xiàn	10
+进化	jìn huà	10
+退化	tuì huà	10
+逃走	táo zǒu	10
+道路	dào lù	10
+飞行	fēi xíng	10

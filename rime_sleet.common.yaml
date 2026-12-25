@@ -1,0 +1,613 @@
+# Rime common base configuration for rime_sleet family
+# encoding: utf-8
+#
+# Shared via Rime `__include` by:
+#   - rime_sleet.schema.yaml (全拼, lowercase triggers)
+#   - rime_sleet_flypy.schema.yaml (小鶴雙拼, uppercase triggers)
+#   - rime_sleet_dv_plain_ordered.schema.yaml (Dvorak 無調非亂序, uppercase triggers)
+#   - rime_sleet_dv_plain_shuffled.schema.yaml (Dvorak 無調亂序, uppercase triggers)
+#   - rime_sleet_dv_toned_ordered.schema.yaml (Dvorak 帶調非亂序, uppercase triggers)
+#   - rime_sleet_dv_toned_shuffled.schema.yaml (Dvorak 帶調亂序, uppercase triggers)
+
+# 开关
+# reset: 默认状态。注释掉后，切换窗口时不会重置到默认状态。
+# 需要被 default.yaml switcher/save_options 记忆的开关（ascii_punct, emoji, kaomoji, full_shape, search_single_char, only_cjk_filter, en_sort）不得设置 reset。
+switches:
+  - name: ascii_mode
+    states: [漢, Ａ]
+  - name: ascii_punct
+    states: [¥, $]
+  - options: [s, s2t, s2t_2, s2tw, s2jp]
+    states: [简, 繁, 䋣, 臺, 日]
+    reset: 1
+  - name: emoji
+    states: [💀, 😄]
+  - name: kaomoji
+    states: [(X_X), (・∀・)ノ]
+  - name: full_shape
+    states: [半角, 全角]
+  - name: search_single_char # super_lookup 的功能开关，辅码查词时是否单字优先
+    states: [正常, 单字]
+    abbrev: [词, 单]
+  - name: only_cjk_filter # U9: 默认关闭（大字集），开启后仅保留基本区 CJK（不影响 easy_en/jaroomaji.kana）
+    states: [大字集, 基本区]
+    abbrev: [大, 基]
+  - name: en_sort # U10: easy_en 候选排序开关
+    states: [個排, 序排]
+    abbrev: [個, 序]
+  - name: super_tips # U13: 超级提示开关（默认开启）
+    states: [提示关, 提示开]
+    abbrev: [关, 提]
+    reset: 1
+
+# 输入引擎公共组件
+engine_processors:
+  - lua_processor@*wanxiang.super_processor # U14: 退格限制、分词循环(')、重复限制、声调回退、KP小键盘/字母选词
+  - lua_processor@*select_character # 以词定字 ([ / ])
+  - lua_processor@*wanxiang.super_sequence*P # U12: 手动排序快捷键 (Ctrl+j/k/l/p)
+  - lua_processor@*wanxiang.super_tips # U13: 超级提示快打 (slash)
+  - ascii_composer
+  - recognizer
+  - key_binder
+  - speller
+  - punctuator
+  - selector
+  - navigator
+  - express_editor
+
+engine_segmentors:
+  - ascii_segmentor
+  - matcher
+  - abc_segmentor
+  - affix_segmentor@radical_lookup # 部件拆字自定义 tag
+  - affix_segmentor@cangjie_lookup # 倉頡 tag
+  - affix_segmentor@easy_en # 中英詞典 tag
+  - affix_segmentor@jaroomaji.kana # 仮名 tag
+  - affix_segmentor@add_user_dict # 自造詞 tag
+  - punct_segmentor
+  - fallback_segmentor
+
+engine_translators:
+  - punct_translator
+  - script_translator
+  - lua_translator@*date_translator # 时间、日期、星期
+  - lua_translator@*lunar # 农历
+  - table_translator@custom_phrase # 自定义短语
+  - table_translator@easy_en # 英文
+  - lua_translator@*onion.convert_english_filter*T # U10: 保证 ;/;;/;//;' 无词典命中时仍产出英文转换候选
+  - table_translator@jaroomaji.kana # 仮名
+  - lua_translator@*onion.convert_japan_filter*T # U10: 保证 I...// / II...// 产出五种日文格式
+  - table_translator@radical_lookup # 部件拆字反查
+  - table_translator@cangjie_lookup # 倉頡反査
+  - lua_translator@*unicode # Unicode
+  - lua_translator@*number_translator # 数字、金额大写
+  - lua_translator@*wanxiang.super_calculator # U16: 超级计算器（取代 calc_translator，保留 cC 触发）
+  - lua_translator@*force_gc # 暴力 GC
+  - script_translator@user_dict_set
+  - script_translator@add_user_dict
+
+# 滤镜（已移除 lua_filter@*corrector 与旧 lua_filter@*search）
+engine_filters_pinyin:
+  - reverse_lookup_filter@pinyin_reverse_lookup # 拼音反査滤镜
+  - reverse_lookup_filter@eng_chi_reverse_lookup # 英漢反査滤镜
+  - lua_filter@*onion.en_sort_filter # U10: easy_en 字母序排
+  - lua_filter@*onion.convert_english_filter # U10: easy_en 大小写后缀转换与补空（与 *T 去重）
+  - lua_filter@*onion.convert_japan_filter # U10: jaroomaji.kana 五种日文格式转换（与 *T 去重）
+  - lua_filter@*v_filter # U3: v/V 符号单字符优先（自动读取 punct 前缀）
+  - lua_filter@*pin_cand_filter # 置顶候选项（顺序要求：置顶候选项 > 长词优先 > Emoji > 简繁切换）
+  - lua_filter@*long_word_filter # 长词优先（顺序要求：长词优先 > Emoji）
+  - simplifier@emoji # 絵文字
+  - simplifier@kaomoji # 顏文字
+  - simplifier@s2t # 繁
+  - simplifier@s2t_2 # 䋣
+  - simplifier@s2tw # 臺
+  - simplifier@s2jp # 日
+  - lua_filter@*onion.charset_cjk # U9: 仅限 abc（不伤 easy_en/jaroomaji.kana），开关 only_cjk_filter
+  - lua_filter@*onion.mix_cf2_miss_filter # U9+U11: 清理 ᰼᰼ + 补齐标点缺失注释（已含 missing_mark_filter）
+  - lua_filter@*onion.punct_preedit_revise_filter # U11: tag punct，修正 ascii_punct 下 ；/：
+  - lua_filter@*wanxiang.super_lookup # U15: 放在 s2t 后以支持繁体/简体双匹配 + 拆字/仓颉/声调多源反查
+  - lua_filter@*wanxiang.super_comment # U13: 错音提示(cuoyin)、区块标注(扩A-J)、eng_chi 超长注释截断、常规不刷屏
+  - lua_filter@*wanxiang.super_sequence*F # U12: 手动排序滤镜（紧邻 uniquifier 之前）
+  - uniquifier # 去重
+
+# 双拼及 4 个 Dvorak 方案共享滤镜流水线（较全拼少 long_word_filter；辅码由各方案 wanxiang_lookup 区分）
+engine_filters_double_pinyin:
+  - reverse_lookup_filter@pinyin_reverse_lookup # 拼音反査滤镜
+  - reverse_lookup_filter@eng_chi_reverse_lookup # 英漢反査滤镜
+  - lua_filter@*onion.en_sort_filter # U10: easy_en 字母序排
+  - lua_filter@*onion.convert_english_filter # U10: easy_en 大小写后缀转换与补空（与 *T 去重）
+  - lua_filter@*onion.convert_japan_filter # U10: jaroomaji.kana 五种日文格式转换（与 *T 去重）
+  - lua_filter@*v_filter # U3: v/V 符号单字符优先（自动读取 punct 前缀）
+  - lua_filter@*pin_cand_filter # 置顶候选项（顺序要求：置顶候选项 > Emoji > 简繁切换）
+  - simplifier@emoji # 絵文字
+  - simplifier@kaomoji # 顏文字
+  - simplifier@s2t # 繁
+  - simplifier@s2t_2 # 䋣
+  - simplifier@s2tw # 臺
+  - simplifier@s2jp # 日
+  - lua_filter@*onion.charset_cjk # U9: 仅限 abc（不伤 easy_en/jaroomaji.kana），开关 only_cjk_filter
+  - lua_filter@*onion.mix_cf2_miss_filter # U9+U11: 清理 ᰼᰼ + 补齐标点缺失注释（已含 missing_mark_filter）
+  - lua_filter@*onion.punct_preedit_revise_filter # U11: tag punct，修正 ascii_punct 下 ；/：
+  - lua_filter@*wanxiang.super_lookup # U15: 放在 s2t 后以支持繁体/简体双匹配 + 拆字/仓颉/声调多源反查
+  - lua_filter@*wanxiang.super_comment # U13: 错音提示(cuoyin)、区块标注(扩A-J)、eng_chi 超长注释截断、常规不刷屏
+  - lua_filter@*wanxiang.super_sequence*F # U12: 手动排序滤镜（紧邻 uniquifier 之前）
+  - uniquifier # 去重
+
+# Lua 配置: 日期、时间、星期、ISO 8601、时间戳及中英文日期的触发关键字
+date_translator:
+  date: date # 日期： 2022-11-29
+  time: time # 时间： 18:13
+  week: week # 星期： 星期二
+  datetime: datetime # ISO 8601： 2022-11-29T18:13:11+08:00
+  timestamp: timestamp # 时间戳： 1669716794
+  datezh: datezh # 中文日期： 二〇二六年十二月二十五日 | 二零二六年十二月二十五日 | 2026年12月25日
+  dateen: dateen # 英文日期： 25 December 2026 | December 25, 2026
+
+# Lua 配置：农历的触发关键字与模板（基于 GB/T 33661-2017 + lua/lunar.db）
+lunar: lunar # 农历： 二〇二三年冬月二十 癸卯年（兔）冬月二十
+lunar_template: "{干支年}{生肖}年{俗称农历月}{农历日}"
+
+# Lua 配置：长词优先
+long_word_filter:
+  count: 2
+  idx: 4
+
+# Lua 配置：超级计算器（U16，取代 calc_translator，保留 cC 触发）
+calculator:
+  prefix: "cC"
+  tips: "计算器"
+
+# Lua 配置：全能按键处理器（U14）
+super_processor:
+  enable_backspace_limit: true
+  enable_seg_loop: true
+  enable_tone_fallback: true
+  enable_inline_tone: false # 仅后置反查(`7/`8/`9/`0)使用数字声调；常规键入 1-7 仍选词、8/9/0 直接上屏+输出数字
+  enable_letter_select: true
+  enable_quick_symbol: false # 避免劫持 i/ (easy_en) 与 a/
+  kp_number_mode: select
+  limit_repeated: "8,40"
+
+# Lua 配置：手动自由排序（U12）
+super_sequence:
+  db_name: "sequence"
+  up: "Control+j"
+  down: "Control+k"
+  reset: "Control+l"
+  pin: "Control+p"
+
+# Lua 配置：超级提示快打（U13a）
+super_tips:
+  tips_key: "slash" # 避免与中文逗号(,)冲突
+  files:
+    - lua/data/tips_show.txt
+  disabled_types: []
+
+# Lua 配置：超级注释与安全截断（U13b）
+super_comment:
+  max_comment_length: 60 # 根治 eng_chi 超长注释崩溃
+  max_comment_lines: 3
+  truncate_suffix: "…"
+  corrector_type: "〔comment〕"
+  enable_cuoyin: true
+  show_charset_label: true
+  clear_raw_comment: true
+  candidate_length: 2
+
+# Lua 配置：部件拆字 + 仓颉 + 声调多源反查（U15）
+wanxiang_lookup_pinyin: # rime_sleet 及 4 个 Dvorak 方案 __include 此项作为 wanxiang_lookup
+  tags: [abc, add_user_dict]
+  key: "`"
+  lookup: [radical_pinyin, cangjie5]
+  projection_schema: radical_pinyin
+  data_source: [db]
+  enable_tone: true
+  enable_direct: false
+
+wanxiang_lookup_flypy: # rime_sleet_flypy __include 此项作为 wanxiang_lookup
+  tags: [abc, add_user_dict]
+  key: "`"
+  lookup: [radical_pinyin, cangjie5]
+  projection_schema: radical_flypy
+  data_source: [db]
+  enable_tone: true
+  enable_direct: false
+
+# Lua 配置：Onion 滤镜显式 tag 范围（U9–U11）
+charset_cjk:
+  tags: [abc]
+
+mix_cf2_miss_filter:
+  tags: [abc, punct, radical_lookup, cangjie_lookup, add_user_dict]
+
+punct_preedit_revise_filter:
+  tags: [punct]
+
+en_sort_filter:
+  tags: [easy_en]
+  min_length: 3
+  show_mode_tip: true
+
+convert_english_filter:
+  tags: [easy_en]
+
+convert_japan_filter:
+  tags: [jaroomaji.kana]
+
+# 語灋模型（基於 scripts/benchmark_wanxiang.py 110 句三方案實測調優）
+# 調優結論：384MB 萬象模型高頻詞對數頻次偏高，基線 col=-10 / non=-20 會誘導切碎長詞並壓制專名；
+# 調整至 col=-18 / non=-10 / weak=-30 / rear=-15 / max=6（維持 min=3 保護二字詞頻）後，
+# 全拼/小鶴 Top1 準確率 70.9%→78.2%、Dvorak 帶調 83.6%→90.0%，專名 Top1 召回達 100.0%（三方案一致提升）。
+grammar:
+  language: wanxiang-lts-zh-hans
+  collocation_max_length: 6 # 命中的最长词组（实测 6 与 8 精度持平且减少长跨度开销）
+  collocation_min_length: 3 # 命中的最短词组，搭配词频健全的词库设为3避开2字高频词干扰
+  collocation_penalty: -18 # 默认-12；针对大语料万象模型调低以抑制多字词/专名被切碎
+  non_collocation_penalty: -10 # 默认-12；放宽未收录词惩罚，避免东方/MC/宝可梦/维基专名被压制
+  weak_collocation_penalty: -30 # 默认-24；弱搭配适度抑制
+  rear_penalty: -15 # 默认-18；句尾位置平衡惩罚
+
+# 主翻译器基座（已移除仅服务于 corrector.lua 的 spelling_hints / always_show_comments / ［...］ comment_format）
+translator:
+  dictionary: rime_sleet
+  contextual_suggestions: false # 实测对简/繁(s2t默认)连续输入无增益且增加繁体模式延迟
+  max_homophones: 5 # 实测 5 与 7 三方案精度完全一致，显著降低 P95 组合延迟
+  max_homographs: 5 # 实测 5 与 7 三方案精度完全一致，显著降低 P95 组合延迟
+  enable_user_dict: false # 关闭自动调频
+  enable_word_completion: true # 大于 4 音节的词条自动补全，librime > 1.11.2
+  initial_quality: 1.2 # 保持高于 user_dict_set(0) 且不影响 custom_phrase(99)/date/lunar/calculator
+
+# 自定义短语基座
+custom_phrase:
+  dictionary: ""
+  db_class: stabledb # 只读数据库，无法动态调频；设为 tabledb 可以动态调频
+  enable_completion: false # 补全提示
+  enable_sentence: false # 禁止造句
+  initial_quality: 99
+
+# 絵文字
+emoji:
+  option_name: emoji # 对应 switches 中的 name
+  opencc_config: emoji.json # 选择要加载的 OpenCC 配置
+  inherit_comment: false
+  tags: [abc] # 限制在对应 tag
+
+# 顏文字
+kaomoji:
+  option_name: kaomoji # 对应 switches 中的 name
+  opencc_config: kaomoji.json # 选择要加载的 OpenCC 配置
+  tips: none # 不附加原词提示注释，避免与 super_comment 刷屏冲突
+  inherit_comment: false
+  tags: [abc] # 限制在对应 tag
+
+# 简繁切换
+s2t:
+  option_name: s2t
+  opencc_config: S2SMTGTCL.json
+  tips: none
+  tags: [abc, number, gregorian_to_lunar, add_user_dict]
+
+s2t_2:
+  option_name: s2t_2
+  opencc_config: S2SMTGTC.json
+  tips: none
+  tags: [abc, number, gregorian_to_lunar, add_user_dict]
+
+s2tw:
+  option_name: s2tw
+  opencc_config: s2tw.json
+  tips: none
+  tags: [abc, number, gregorian_to_lunar, add_user_dict]
+
+s2jp:
+  option_name: s2jp
+  opencc_config: s2jp.json
+  tips: none
+  tags: [abc, number, gregorian_to_lunar, add_user_dict]
+
+# 反査拼音濾鏡
+pinyin_reverse_lookup:
+  tags: [radical_lookup, cangjie_lookup]
+  dictionary: rime_sleet
+  comment_format:
+    - xform/^/(/
+    - xform/$/)/
+
+# 英漢反査濾鏡
+eng_chi_reverse_lookup:
+  tags: [easy_en]
+  overwrite_comment: true
+  dictionary: eng_chi
+  comment_format:
+    - xform/@@/\n          /
+    - xform/@/ /
+
+# 读取自定义用户词典（保持 tabledb 与 add_user_dict 共享句柄，正常词条由主 translator(1.2) 覆盖不写入，仅 u+ 自造词由 user_dict_set 命中）
+user_dict_set:
+  dictionary: rime_sleet
+  initial_quality: 0
+  enable_completion: true
+  enable_sentence: false
+  spelling_hints: 0
+  enable_user_dict: true
+  user_dict: user.custom.dict
+  db_class: tabledb
+
+# 手动自造词（u+ 前缀写入 user.custom.dict.txt）
+add_user_dict:
+  tag: add_user_dict
+  dictionary: rime_sleet
+  initial_quality: -1
+  user_dict: user.custom.dict
+  db_class: tabledb
+  enable_completion: true
+  enable_sentence: true
+  enable_user_dict: true
+  prefix: "u+"
+  tips: "《自造》▶"
+
+# 从 default 继承快捷键
+key_binder:
+  import_preset: default
+  search: "`" # 辅码引导符，要添加到 speller/alphabet
+
+# 编辑器按键绑定
+editor:
+  bindings:
+    space: confirm # 空格键：上屏候选项
+    Return: commit_raw_input # 回车键：上屏原始输入
+    Control+Return: commit_script_text # Ctrl+回车键：上屏变换后输入（经过 preedit_format 转换的）
+    Control+Shift+Return: commit_comment # Ctrl+Shift+回车键：上屏 comment
+    BackSpace: revert # 退格键：向前删除（撤消上次输入）
+    Delete: delete # Delete 键：向后删除
+    Control+BackSpace: back_syllable # Ctrl+退格键：删除一个音节
+    Control+Delete: delete_candidate # Ctrl+Delete键：删除或降权候选项
+    Escape: cancel # Esc 键：取消输入
+
+# 公共 preedit_format 片段
+pinyin_preedit_format:
+  - xform/([jqxy])v/$1u/ # 显示为 ju qu xu yu
+  - xform/([nl])v/$1ü/ # 显示为 nü lü
+  - xform/([nl])ue/$1üe/ # 显示为 nüe lüe
+  - xform/(?<=[A-Z])\s(?=[A-Z])// # 消除大写字母之间的空格
+
+flypy_preedit_format:
+  - xform/(^|[ '])aa/$1a/
+  - xform/(^|[ '])ee/$1e/
+  - xform/(^|[ '])oo/$1o/
+  - xform/([bpmfdtnljqx])n/$1iao/
+  - xform/(\w)g/$1eng/
+  - xform/(\w)q/$1iu/
+  - xform/(\w)w/$1ei/
+  - xform/([dtnlgkhjqxyvuirzcs])r/$1uan/
+  - xform/(\w)t/$1ve/
+  - xform/(\w)y/$1un/
+  - xform/([dtnlgkhvuirzcs])o/$1uo/
+  - xform/(\w)p/$1ie/
+  - xform/([jqx])s/$1iong/
+  - xform/(\w)s/$1ong/
+  - xform/(\w)d/$1ai/
+  - xform/(\w)f/$1en/
+  - xform/(\w)h/$1ang/
+  - xform/(\w)j/$1an/
+  - xform/([gkhvuirzcs])k/$1uai/
+  - xform/(\w)k/$1ing/
+  - xform/([jqxnlb])l/$1iang/
+  - xform/(\w)l/$1uang/
+  - xform/(\w)z/$1ou/
+  - xform/([gkhvuirzcs])x/$1ua/
+  - xform/(\w)x/$1ia/
+  - xform/(\w)c/$1ao/
+  - xform/([dtgkhvuirzcs])v/$1ui/
+  - xform/(\w)b/$1in/
+  - xform/(\w)m/$1ian/
+  - xform/([aoe])\1(\w)/$1$2/
+  - "xform/(^|[ '])v/$1zh/"
+  - "xform/(^|[ '])i/$1ch/"
+  - "xform/(^|[ '])u/$1sh/"
+  - xform/([jqxy])v/$1u/
+  - xform/([nl])v/$1ü/
+  - xform/(?<=[A-Z])\s(?=[A-Z])// # 消除大写字母之间的空格
+
+dvorak_preedit_format:
+  - xform/(?<=[A-Z])\s(?=[A-Z])// # 消除大写字母之间的空格
+
+# 公共去声调 algebra 片段（适用于全拼、无调双拼及无调 Dvorak 方案）
+tone_strip_algebra:
+  - xlit/āáǎàōóǒòēéěèīíǐìūúǔùǖǘǚǜü/aaaaooooeeeeiiiiuuuuvvvvv/
+  - xform/ń|ň|ǹ/en/
+  - xform/ḿ|m̀/m/
+
+# 公共声调转数字 algebra 片段（适用于带调 Dvorak 方案：Unicode 声调 -> 1~5）
+# 注意：Boost.Regex 按字节匹配字符类，因此先将无调 ü -> v（不触碰 ǖǘǚǜ），避免 [a-zü] 多字节字符类歧义，
+# 并确保该规则位于轻声 ⑤ 之前，防止 lüè/nüè 被二次标调。
+tone_to_digit_algebra:
+  - xform/ü/v/
+  - xform/^([a-z]*)ā([a-z]*)$/$1a$2①/
+  - xform/^([a-z]*)á([a-z]*)$/$1a$2②/
+  - xform/^([a-z]*)ǎ([a-z]*)$/$1a$2③/
+  - xform/^([a-z]*)à([a-z]*)$/$1a$2④/
+  - xform/^([a-z]*)ō([a-z]*)$/$1o$2①/
+  - xform/^([a-z]*)ó([a-z]*)$/$1o$2②/
+  - xform/^([a-z]*)ǒ([a-z]*)$/$1o$2③/
+  - xform/^([a-z]*)ò([a-z]*)$/$1o$2④/
+  - xform/^([a-z]*)ē([a-z]*)$/$1e$2①/
+  - xform/^([a-z]*)é([a-z]*)$/$1e$2②/
+  - xform/^([a-z]*)ě([a-z]*)$/$1e$2③/
+  - xform/^([a-z]*)è([a-z]*)$/$1e$2④/
+  - xform/^([a-z]*)ī([a-z]*)$/$1i$2①/
+  - xform/^([a-z]*)í([a-z]*)$/$1i$2②/
+  - xform/^([a-z]*)ǐ([a-z]*)$/$1i$2③/
+  - xform/^([a-z]*)ì([a-z]*)$/$1i$2④/
+  - xform/^([a-z]*)ū([a-z]*)$/$1u$2①/
+  - xform/^([a-z]*)ú([a-z]*)$/$1u$2②/
+  - xform/^([a-z]*)ǔ([a-z]*)$/$1u$2③/
+  - xform/^([a-z]*)ù([a-z]*)$/$1u$2④/
+  - xform/^([a-z]*)ǖ([a-z]*)$/$1v$2①/
+  - xform/^([a-z]*)ǘ([a-z]*)$/$1v$2②/
+  - xform/^([a-z]*)ǚ([a-z]*)$/$1v$2③/
+  - xform/^([a-z]*)ǜ([a-z]*)$/$1v$2④/
+  - xform/^ń(g?)$/en$1②/
+  - xform/^ň(g?)$/en$1③/
+  - xform/^ǹ(g?)$/en$1④/
+  - xform/^ḿ$/m②/
+  - xform/^m̀$/m④/
+  - xform/^([a-z]+)$/$1⑤/ # 轻声 / 无调音节补 ⑤（仅纯小写，不影响单个大写 A..Z）
+  - xlit/①②③④⑤/12345/ # 占位符转数字，避免 Boost 正则 $15 组号歧义
+
+# 触发前缀预设 1：小写前缀（适用于全拼方案：v 符号、u 拆字、U 仓颉、i 英文、I 假名）
+preset_lowercase_triggers:
+  punctuator:
+    full_shape:
+      __include: default:/punctuator/full_shape
+    half_shape:
+      __include: default:/punctuator/half_shape
+    symbols:
+      __include: symbols_v:/symbols
+  radical_lookup:
+    tag: radical_lookup
+    dictionary: radical_pinyin
+    enable_user_dict: false
+    prefix: "u"
+    suffix: "'"
+    tips: "《拆字》▶"
+    closing_tips: "◀《拆字》"
+    preedit_format:
+      - xform/^/《拆字》▶ /
+      - 'xform/\\/ /'
+    comment_format:
+      - erase/^.*$//
+  cangjie_lookup:
+    tag: cangjie_lookup
+    dictionary: cangjie5
+    enable_completion: false
+    enable_user_dict: false
+    enable_sentence: false
+    prefix: "U"
+    suffix: "'"
+    tips: "《倉頡》▶"
+    closing_tips: "◀《倉頡》"
+    preedit_format:
+      - "xlit|abcdefghijklmnopqrstuvwxyz|日月金木水火土竹戈十大中一弓人心手口尸廿山女田難卜符|"
+      - xform/^/《倉頡》▶ /
+      - 'xform/\\/ /'
+  easy_en:
+    tag: easy_en
+    dictionary: easy_en_lower
+    enable_sentence: false
+    enable_completion: true
+    enable_user_dict: false
+    prefix: "i"
+    tips: "《Eng》▶"
+    closing_tips: "◀《Eng》"
+    preedit_format:
+      - xform/^/《Eng》▶ /
+      - 'xform/\\/ /'
+    comment_format:
+      - xform/.+//
+  jaroomaji.kana:
+    tag: jaroomaji.kana
+    dictionary: jaroomaji.kana
+    enable_sentence: true
+    enable_completion: false
+    enable_user_dict: false
+    prefix: "I"
+    tips: "《仮名》▶"
+    closing_tips: "◀《仮名》"
+    preedit_format:
+      - xform/^/《仮名》▶ /
+      - 'xform/\\/ /'
+    comment_format:
+      - xform/.+//
+  recognizer:
+    import_preset: default
+    patterns:
+      punct: "^v([0-9]|10|[A-Za-z]+)$" # 响应 symbols_v.yaml 的 symbols，用 'v' 替换 '/'
+      radical_lookup: "^u[a-z]+'?$" # 响应部件拆字的反查（允许末尾 ' 触发 closing_tips）
+      cangjie_lookup: "^U[a-z]+'?$" # 响应倉頡的反查（允许末尾 ' 触发 closing_tips）
+      unicode: "^U\\+[0-9a-fA-F]+$" # 响应 lua_translator@*unicode（支持大小写十六进制）
+      number: "^R[0-9]+[.]?[0-9]*$" # 响应 lua_translator@*number_translator，数字金额大写
+      calculator: "^cC.+" # 响应 lua_translator@*wanxiang.super_calculator，计算器
+      gregorian_to_lunar: "^N[0-9]{1,8}$" # 响应 lua_translator@*lunar，公历转农历
+      easy_en: "^i[a-z,./;'-]*$"
+      jaroomaji.kana: "^I[a-zA-Z,./;'-]*$"
+      add_user_dict: "^u\\+[A-Za-z]*$" # 自造詞
+
+# 触发前缀预设 2：大写前缀（适用于小鶴雙拼及后续 4 个 Dvorak 方案：V 符号、U 拆字、UU 仓颉、I 英文、II 假名）
+preset_uppercase_triggers:
+  punctuator:
+    full_shape:
+      __include: default:/punctuator/full_shape
+    half_shape:
+      __include: default:/punctuator/half_shape
+    symbols:
+      __include: symbols_caps_v:/symbols
+  radical_lookup:
+    tag: radical_lookup
+    dictionary: radical_pinyin
+    prism: radical_pinyin
+    enable_user_dict: false
+    prefix: "U"
+    suffix: "'"
+    tips: "《拆字》▶"
+    closing_tips: "◀《拆字》"
+    preedit_format:
+      - xform/^/《拆字》▶ /
+      - 'xform/\\/ /'
+    comment_format:
+      - erase/^.*$//
+  cangjie_lookup:
+    tag: cangjie_lookup
+    dictionary: cangjie5
+    enable_completion: false
+    enable_user_dict: false
+    enable_sentence: false
+    prefix: "UU"
+    suffix: "'"
+    tips: "《倉頡》▶"
+    closing_tips: "◀《倉頡》"
+    preedit_format:
+      - "xlit|abcdefghijklmnopqrstuvwxyz|日月金木水火土竹戈十大中一弓人心手口尸廿山女田難卜符|"
+      - xform/^/《倉頡》▶ /
+      - 'xform/\\/ /'
+  easy_en:
+    tag: easy_en
+    dictionary: easy_en_lower
+    enable_sentence: false
+    enable_completion: true
+    enable_user_dict: false
+    prefix: "I"
+    tips: "《Eng》▶"
+    closing_tips: "◀《Eng》"
+    preedit_format:
+      - xform/^/《Eng》▶ /
+      - 'xform/\\/ /'
+    comment_format:
+      - xform/.+//
+  jaroomaji.kana:
+    tag: jaroomaji.kana
+    dictionary: jaroomaji.kana
+    enable_sentence: true
+    enable_completion: false
+    enable_user_dict: false
+    prefix: "II"
+    tips: "《仮名》▶"
+    closing_tips: "◀《仮名》"
+    preedit_format:
+      - xform/^/《仮名》▶ /
+      - 'xform/\\/ /'
+    comment_format:
+      - xform/.+//
+  recognizer:
+    import_preset: default
+    patterns:
+      punct: "^V([0-9]|10|[A-Za-z]+)$" # 响应 symbols_caps_v.yaml 的 symbols，用大写 'V' 替换 '/'
+      radical_lookup: "^U[a-z]+'?$" # 响应部件拆字的反查（允许末尾 ' 触发 closing_tips）
+      cangjie_lookup: "^UU[a-z]+'?$" # 响应倉頡的反查（允许末尾 ' 触发 closing_tips）
+      unicode: "^U\\+[0-9a-fA-F]+$" # 响应 lua_translator@*unicode（支持大小写十六进制）
+      number: "^R[0-9]+[.]?[0-9]*$" # 响应 lua_translator@*number_translator，数字金额大写
+      calculator: "^cC.+" # 响应 lua_translator@*wanxiang.super_calculator，计算器
+      gregorian_to_lunar: "^N[0-9]{1,8}$" # 响应 lua_translator@*lunar，公历转农历
+      easy_en: "^I[a-z,./;'-]*$"
+      jaroomaji.kana: "^II[a-zA-Z,./;'-]*$"
+      add_user_dict: "^u\\+[A-Za-z]*$" # 自造詞

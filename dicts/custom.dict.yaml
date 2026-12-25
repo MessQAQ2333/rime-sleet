@@ -1,0 +1,45 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 根據個人日常使用積累的詞庫
+#
+# Created by MessQAQ2333
+#
+
+---
+name: custom
+version: "rolling"
+sort: by_weight
+...
+凍雨拼音	dòng yǔ pīn yīn	100
+含部分	hán bù fen	100
+更常用	gèng cháng yòng	100
+默秒全	mò miǎo quán	100
+二创角色	èr chuàng jué sè	100
+二创人物	èr chuàng rén wù	100
+二创内容	èr chuàng nèi róng	100
+破主意	pò zhú yi	100
+似了	sì le	100
+似人	sì rén	100
+疑似有点	yí sì yǒu diǎn	100
+唾弃憎恶	tuò qì zēng wù	100
+深居內陆	shēn jū nèi lù	100
+大嘘	dà xū	100
+望周知	wàng zhōu zhī	100
+完卖	wán mài	100
+完売	wán mài	200
+难评	nán píng	100
+急乐典孝绷	jí lè diǎn xiào bēng	100
+赢润麻摆寄	yíng rùn má bǎi jì	100
+动帧格	dòng zhēn gé	100
+镆䥺剑	mò yé jiàn	100
+擸㩑	là sa	100
+你按	nǐ àn	75
+在么	zài me	100
+玉兔毫	yù tù háo	100
+澈底	chè dǐ	50000
+倒楣	dǎo méi	20000
+大澈大悟	dà chè dà wù	1000
+是的	shì de	1000
+是吗	shì ma	1000
+按理来讲	àn lǐ lái jiǎng	1000

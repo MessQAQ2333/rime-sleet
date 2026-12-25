@@ -8,821 +8,198 @@ schema:
   version: "rolling"
   author:
     - Dvel
-    - MessTG2333
+    - MessQAQ2333
   description: |
     凍雨拼音·小鶴雙拼
-    https://github.com/NobodyHere-rrr/rime-sleet
+    https://github.com/MessQAQ2333/rime-sleet
   dependencies:
-    - radical_flypy # 拆字反査
+    - radical_pinyin # 部件拆字码表（供 super_lookup 共享）
+    - radical_flypy # 拆字反査（小鶴雙拼棱鏡）
     - cangjie5 # 倉頡反査
     - easy_en # English
     - eng_chi # 英漢反査
     - jaroomaji.kana # 仮名
 
-# 开关
-# reset: 默认状态。注释掉后，切换窗口时不会重置到默认状态。
-# states: 方案选单显示的名称。可以注释掉，仍可以通过快捷键切换。
-# abbrev: 默认的缩写取 states 的第一个字符，abbrev 可自定义一个字符
 switches:
-  - name: ascii_mode
-    states: [漢, Ａ]
-  - name: ascii_punct
-    states: [¥, $]
-    reset: 1
-  - options: [s, s2t, s2t_2, s2tw, s2jp]
-    states: [简, 繁, 䋣, 臺, 日]
-    reset: 1
-  - name: emoji
-    states: [💀, 😄]
-    reset: 1
-  #  - name: kaomoji
-  #    states: [(X_X), (・∀・)ノ]
-  #    reset: 1
-  - name: full_shape
-    states: [半角, 全角]
-  - name: search_single_char # search.lua 的功能开关，辅码查词时是否单字优先
-    states: [正常, 单字]
-    abbrev: [词, 单]
+  __include: rime_sleet.common:/switches
 
-# 输入引擎
 engine:
   processors:
-    - lua_processor@*select_character # 以词定字
-    - ascii_composer
-    - recognizer
-    - key_binder
-    - speller
-    - punctuator
-    - selector
-    - navigator
-    - express_editor
+    __include: rime_sleet.common:/engine_processors
   segmentors:
-    - ascii_segmentor
-    - matcher
-    - abc_segmentor
-    - affix_segmentor@radical_lookup # 部件拆字自定义 tag
-    - affix_segmentor@cangjie_lookup # 倉頡 tag
-    - affix_segmentor@easy_en # 中英詞典 tag
-    - affix_segmentor@jaroomaji.kana # 仮名 tag
-    - affix_segmentor@add_user_dict # 自造詞 tag
-    - punct_segmentor
-    - fallback_segmentor
+    __include: rime_sleet.common:/engine_segmentors
   translators:
-    - punct_translator
-    - script_translator
-    - lua_translator@*date_translator # 时间、日期、星期
-    - lua_translator@*lunar # 农历
-    - table_translator@custom_phrase # 自定义短语 custom_phrase_flypy.txt
-    - table_translator@easy_en # 英文
-    - table_translator@jaroomaji.kana # 仮名
-    - table_translator@radical_lookup # 部件拆字反查
-    - table_translator@cangjie_lookup # 倉頡反査
-    - lua_translator@*unicode # Unicode
-    - lua_translator@*number_translator # 数字、金额大写
-    - lua_translator@*calc_translator # 计算器
-    - lua_translator@*force_gc # 暴力 GC
-    - script_translator@user_dict_set
-    - script_translator@add_user_dict
+    __include: rime_sleet.common:/engine_translators
   filters:
-    - lua_filter@*corrector # 错音错字提示
-    - reverse_lookup_filter@pinyin_reverse_lookup # 拼音反査滤镜
-    - reverse_lookup_filter@eng_chi_reverse_lookup # 英漢反査滤镜
-    - lua_filter@*pin_cand_filter # 置顶候选项（顺序要求：置顶候选项 > Emoji > 简繁切换）
-    - simplifier@emoji # 絵文字
-    # - simplifier@kaomoji # 顏文字
-    - simplifier@s2t # 繁
-    - simplifier@s2t_2 # 䋣
-    - simplifier@s2tw # 臺
-    - simplifier@s2jp # 日
-    - lua_filter@*search@radical_flypy # 部件拆字辅码
-    - uniquifier # 去重
+    __include: rime_sleet.common:/engine_filters_double_pinyin
 
-# Lua 配置: 日期、时间、星期、ISO 8601、时间戳的触发关键字
 date_translator:
-  date: date # 日期： 2022-11-29
-  time: time # 时间： 18:13
-  week: week # 星期： 星期二
-  datetime: datetime # ISO 8601： 2022-11-29T18:13:11+08:00
-  timestamp: timestamp # 时间戳： 1669716794
+  __include: rime_sleet.common:/date_translator
 
-# Lua 配置：农历的触发关键字
-lunar: lunar # 农历： 二〇二三年冬月二十 癸卯年（兔）冬月二十
+lunar:
+  __include: rime_sleet.common:/lunar
 
-# Lua 配置: 置顶候选项
-# 注释太长了，请参考 pin_cand_filter.lua 开头的说明书。
+lunar_template:
+  __include: rime_sleet.common:/lunar_template
+
+calculator:
+  __include: rime_sleet.common:/calculator
+
+super_processor:
+  __include: rime_sleet.common:/super_processor
+
+super_sequence:
+  __include: rime_sleet.common:/super_sequence
+
+super_tips:
+  __include: rime_sleet.common:/super_tips
+
+super_comment:
+  __include: rime_sleet.common:/super_comment
+
+wanxiang_lookup:
+  __include: rime_sleet.common:/wanxiang_lookup_flypy
+
+charset_cjk:
+  __include: rime_sleet.common:/charset_cjk
+
+mix_cf2_miss_filter:
+  __include: rime_sleet.common:/mix_cf2_miss_filter
+
+punct_preedit_revise_filter:
+  __include: rime_sleet.common:/punct_preedit_revise_filter
+
+en_sort_filter:
+  __include: rime_sleet.common:/en_sort_filter
+
+convert_english_filter:
+  __include: rime_sleet.common:/convert_english_filter
+
+convert_japan_filter:
+  __include: rime_sleet.common:/convert_japan_filter
+
+# Lua 配置: 置顶候选项（参考 pin_cand_filter.lua 说明书）
 pin_cand_filter:
-  # 格式：编码<Tab>字词1<Space>字词2……
-  # ⚙️ 以下是个人习惯，仅供参考，推荐打补丁用自己的习惯覆盖。
-  - shi de	是的
-  # 单编码
-  # - q	去 千
-  # - w	我 万 往
-  # - e	呃
-  # - r	让 人
-  # - t	他 她 它 祂
-  # - y	与 于
-  # - o	哦
-  # - p	片 篇
-  # - a	啊
-  # - s	是 时 使 式
-  # - d	的 地 得
-  # - f	发 放 分
-  # - g	个 各
-  # - h	和 或
-  # - j	及 将 即 既 继
-  # - k	可
-  # - l	了 啦 喽 嘞
-  # - z	在 再 自
-  # - x	想 像 向
-  # - c	才 从
-  # - b	吧 把 呗 百
-  # - n	那 哪 拿 呐
-  # - m	吗 嘛 呣 呒
-  # - hm	后面 # 置顶一个来覆盖 custom_phrase.txt 噷(hm)
-  # # 常用单字
-  # - qing	请
-  # - qu	去
-  # - wo	我
-  # - wei	为
-  # - er	而 儿 二
-  # - en	嗯
-  # - rang	让
-  # - ta	他 她 它 祂
-  # - tai	太
-  # - tong	同
-  # - yu	与 于
-  # - you	有 又 由
-  # - yao	要
-  # - ye	也
-  # - shi	是 时 使 式
-  # - suo	所
-  # - shang	上
-  # - shuo	说
-  # - de	的 地 得
-  # - dan	但
-  # - dou	都
-  # - dao	到 倒
-  # - dian	点
-  # - dang	当
-  # - dui	对
-  # - fa	发
-  # - ge	个 各
-  # - gang	刚
-  # - he	和
-  # - huo	或
-  # - hui	会
-  # - hai	还
-  # - hao	好
-  # - ji	及 即 既
-  # - jiu	就
-  # - jiang	将
-  # - ke	可
-  # - kan	看
-  # - kai	开
-  # - le	了
-  # - la	啦 拉
-  # - lai	来
-  # - li	里
-  # - zai	在 再
-  # - zhi	只
-  # - zhe	这 着
-  # - zhen	真
-  # - zui	最
-  # - zheng	正
-  # - zuo	做 坐 左
-  # - ze	则
-  # - xiang	想 像 向
-  # - xian	先
-  # - xia	下
-  # - xing	行
-  # - cai	才
-  # - cong	从
-  # - chu	出
-  # - ba	把 吧
-  # - bu	不
-  # - bing	并
-  # - bei	被
-  # - bie	别
-  # - bi	比
-  # - bing	并
-  # - na	那 哪 拿 呐
-  # - ni	你
-  # - ma	吗 嘛 妈
-  # - mei	没
-  # - mai	买 卖
-  # - reng	仍 扔
-  # # ta、na
-  # - ta men	他们 她们 它们
-  # - tm	他们 她们 它们
-  # - ta de	他的 她的 它的
-  # - td	他的 她的 它的
-  # - ta men de	他们的 她们的 它们的
-  # - na er	那儿 哪儿
-  # - na ge	那个 哪个
-  # - ng	那个 哪个 拿个
-  # - na xie	那些 哪些
-  # - na li	那里 哪里
-  # - na bian	那边 哪边
-  # - na bian er	那边儿 哪边儿
-  # - na wei	那位 哪位
-  # # 简码
-  # - zh	这
-  # - dd	等等
-  # - dddd	等等等等
-  # - gg	刚刚
-  # - cgg	才刚刚
-  # - zd	知道
-  # - bzd	不知道
-  # - ww	往往
-  # - hh	哈哈
-  # - kk	看看
-  # - cc	常常
-  # - xx	想想 想象
-  # - yw	因为
-  # - sm	什么
-  # - wsm	为什么
-  # - sbs	是不是
-  # - msm	没什么
-  # - smd	什么的
-  # - sms	什么是
-  # - sma	什么啊
+  - "shi de\t是的"
 
-# 語灋模型
 grammar:
-  language: zh-hans-t-huayu-v7-bgw
-#  language: wanxiang-lts-zh-hans
-#  collocation_max_length: 8 #命中的最长词组
-#  collocation_min_length: 3 #命中的最短词组，搭配词频健全的词库时候应当最小值设为3避开2字高频词
-#  collocation_penalty: -10 #默认-12 对常见搭配词组施加的惩罚值。较高的负值会降低这些搭配被选中的概率，防止过于频繁地出现某些固定搭配。
-#  non_collocation_penalty: -20 #默认-12 对非搭配词组施加的惩罚值。较高的负值会降低非搭配词组被选中的概率，避免不合逻辑或不常见的词组组合。
-#  weak_collocation_penalty: -35 #默认-24 对弱搭配词组施加的惩罚值。保持默认值通常是为了有效过滤掉不太常见但仍然合理的词组组合。
-#  rear_penalty: -12 #默认-18 对词组中后续词语的位置施加的惩罚值。较高的负值会降低某些词语在句子后部出现的概率，防止句子结构不自然。
+  __include: rime_sleet.common:/grammar
 
-# 主翻译器，拼音
 translator:
-  dictionary: rime_sleet
-  contextual_suggestions: false
-  max_homophones: 7
-  max_homographs: 7
-  enable_user_dict: false # 是否开启自动调频
-  enable_word_completion: true # 大于 4 音节的词条自动补全，librime > 1.11.2
-  prism: rime_sleet_flypy # 多方案共用一个词库时，为避免冲突，需要用 prism 指定一个名字。
-  spelling_hints: 8 # corrector.lua ：为了让错音错字提示的 Lua 同时适配全拼双拼，将拼音显示在 comment 中
-  always_show_comments: true # corrector.lua ：Rime 默认在 preedit 等于 comment 时取消显示 comment，这里强制一直显示，供 corrector.lua 做判断用。
-  initial_quality: 1.2
-  comment_format: # 标记拼音注释，供 corrector.lua 做判断用
-    - xform/^/［/
-    - xform/$/］/
-  preedit_format: # preedit_format 影响到输入框的显示和“Shift+回车”上屏的字符
-    - xform/(^|[ '])aa/$1a/
-    - xform/(^|[ '])ee/$1e/
-    - xform/(^|[ '])oo/$1o/
-    - xform/([bpmfdtnljqx])n/$1iao/
-    - xform/(\w)g/$1eng/
-    - xform/(\w)q/$1iu/
-    - xform/(\w)w/$1ei/
-    - xform/([dtnlgkhjqxyvuirzcs])r/$1uan/
-    - xform/(\w)t/$1ve/
-    - xform/(\w)y/$1un/
-    - xform/([dtnlgkhvuirzcs])o/$1uo/
-    - xform/(\w)p/$1ie/
-    - xform/([jqx])s/$1iong/
-    - xform/(\w)s/$1ong/
-    - xform/(\w)d/$1ai/
-    - xform/(\w)f/$1en/
-    - xform/(\w)h/$1ang/
-    - xform/(\w)j/$1an/
-    - xform/([gkhvuirzcs])k/$1uai/
-    - xform/(\w)k/$1ing/
-    - xform/([jqxnlb])l/$1iang/
-    - xform/(\w)l/$1uang/
-    - xform/(\w)z/$1ou/
-    - xform/([gkhvuirzcs])x/$1ua/
-    - xform/(\w)x/$1ia/
-    - xform/(\w)c/$1ao/
-    - xform/([dtgkhvuirzcs])v/$1ui/
-    - xform/(\w)b/$1in/
-    - xform/(\w)m/$1ian/
-    - xform/([aoe])\1(\w)/$1$2/
-    - "xform/(^|[ '])v/$1zh/"
-    - "xform/(^|[ '])i/$1ch/"
-    - "xform/(^|[ '])u/$1sh/"
-    - xform/([jqxy])v/$1u/
-    - xform/([nl])v/$1ü/
-    # - xform/ü/v/  # ü 显示为 v
-    - xform/(?<=[A-Z])\s(?=[A-Z])// # 消除大写字母之间的空格
+  __include: rime_sleet.common:/translator
+  prism: rime_sleet_flypy
+  preedit_format:
+    __include: rime_sleet.common:/flypy_preedit_format
 
-# 自定义短语：custom_phrase_flypy.txt
 custom_phrase:
-  dictionary: ""
-  user_dict: custom_phrase_flypy # 可以修改这里，改成自己的 txt 文件
-  db_class: stabledb # 只读数据库，无法动态调频；设为 tabledb 可以动态调频
-  enable_completion: false # 补全提示
-  enable_sentence: false # 禁止造句
-  initial_quality: 99
+  __include: rime_sleet.common:/custom_phrase
+  user_dict: custom_phrase_flypy
 
-# 絵文字
 emoji:
-  option_name: emoji # 对应 switches 中的 name
-  opencc_config: emoji.json # 选择要加载的 OpenCC 配置
-  inherit_comment: false # 在 corrector.lua 及反查中，emoji 的 comment 显示为空
-  tags: [abc] # 限制在对应 tag
-# 顏文字
-# kaomoji:
-#   option_name: kaomoji # 对应 switches 中的 name
-#   opencc_config: kaomoji.json # 选择要加载的 OpenCC 配置
-#   inherit_comment: false
-#   tags: [abc] # 限制在对应 tag
+  __include: rime_sleet.common:/emoji
 
-# 简繁切换
+kaomoji:
+  __include: rime_sleet.common:/kaomoji
+
 s2t:
-  option_name: s2t # 对应 switches 中的 name
-  opencc_config: S2SMTGTCL.json # s2t.json | s2hk.json | s2tw.json | s2twp.json （Rime 内置配置，在程序目录可找到）
-  tips: none # 转换提示: all 都显示 | char 仅单字显示 | none 不显示。
-  tags: [abc, number, gregorian_to_lunar, add_user_dict] # 限制在对应 tag，不对其他如反查的内容做简繁转换
+  __include: rime_sleet.common:/s2t
+
 s2t_2:
-  option_name: s2t_2 # 对应 switches 中的 name
-  opencc_config: S2SMTGTC.json # s2t.json | s2hk.json | s2tw.json | s2twp.json （Rime 内置配置，在程序目录可找到）
-  tips: none # 转换提示: all 都显示 | char 仅单字显示 | none 不显示。
-  tags: [abc, number, gregorian_to_lunar, add_user_dict] # 限制在对应 tag，不对其他如反查的内容做简繁转换
+  __include: rime_sleet.common:/s2t_2
+
 s2tw:
-  option_name: s2tw # 对应 switches 中的 name
-  opencc_config: s2tw.json # s2t.json | s2hk.json | s2tw.json | s2twp.json （Rime 内置配置，在程序目录可找到）
-  tips: none # 转换提示: all 都显示 | char 仅单字显示 | none 不显示。
-  tags: [abc, number, gregorian_to_lunar, add_user_dict] # 限制在对应 tag，不对其他如反查的内容做简繁转换
+  __include: rime_sleet.common:/s2tw
+
 s2jp:
-  option_name: s2jp # 对应 switches 中的 name
-  opencc_config: s2jp.json # s2t.json | s2hk.json | s2tw.json | s2twp.json （Rime 内置配置，在程序目录可找到）
-  tips: none # 转换提示: all 都显示 | char 仅单字显示 | none 不显示。
-  tags: [abc, number, gregorian_to_lunar, add_user_dict] # 限制在对应 tag，不对其他如反查的内容做简繁转换
+  __include: rime_sleet.common:/s2jp
 
-# 标点符号
-# punctuator 下面有三个子项：
-#   full_shape 全角标点映射
-#   half_shape 半角标点映射
-#   symbols    Rime 的预设配置是以 '/' 前缀开头输出一系列字符，自定义的 symbols_v.yaml 修改成了 'v' 开头。
 punctuator:
-  full_shape:
-    __include: default:/punctuator/full_shape # 从 default.yaml 导入配置
-  half_shape:
-    __include: default:/punctuator/half_shape # 从 default.yaml 导入配置
-  symbols:
-    __include: symbols_caps_v:/symbols # 从 symbols_v.yaml 导入配置
+  __include: rime_sleet.common:/preset_uppercase_triggers/punctuator
 
-# 部件拆字反查
 radical_lookup:
-  tag: radical_lookup
-  dictionary: radical_flypy
-  enable_user_dict: false
-  prefix: "U"
-  suffix: "'"
-  tips: "《拆字》▶"
-  closing_tips: "◀《拆字》"
+  __include: rime_sleet.common:/preset_uppercase_triggers/radical_lookup
+  prism: radical_flypy
   preedit_format:
-    - xform/^/《拆字》▶ /
-    - 'xform/\\/ /'
-    - xform/(^|[ '])aa/$1a/
-    - xform/(^|[ '])ee/$1e/
-    - xform/(^|[ '])oo/$1o/
-    - xform/([bpmfdtnljqx])n/$1iao/
-    - xform/(\w)g/$1eng/
-    - xform/(\w)q/$1iu/
-    - xform/(\w)w/$1ei/
-    - xform/([dtnlgkhjqxyvuirzcs])r/$1uan/
-    - xform/(\w)t/$1ve/
-    - xform/(\w)y/$1un/
-    - xform/([dtnlgkhvuirzcs])o/$1uo/
-    - xform/(\w)p/$1ie/
-    - xform/([jqx])s/$1iong/
-    - xform/(\w)s/$1ong/
-    - xform/(\w)d/$1ai/
-    - xform/(\w)f/$1en/
-    - xform/(\w)h/$1ang/
-    - xform/(\w)j/$1an/
-    - xform/([gkhvuirzcs])k/$1uai/
-    - xform/(\w)k/$1ing/
-    - xform/([jqxnlb])l/$1iang/
-    - xform/(\w)l/$1uang/
-    - xform/(\w)z/$1ou/
-    - xform/([gkhvuirzcs])x/$1ua/
-    - xform/(\w)x/$1ia/
-    - xform/(\w)c/$1ao/
-    - xform/([dtgkhvuirzcs])v/$1ui/
-    - xform/(\w)b/$1in/
-    - xform/(\w)m/$1ian/
-    - xform/([aoe])\1(\w)/$1$2/
-    - "xform/(^|[ '])v/$1zh/"
-    - "xform/(^|[ '])i/$1ch/"
-    - "xform/(^|[ '])u/$1sh/"
-    - xform/([jqxy])v/$1u/
-    - xform/([nl])v/$1ü/
-    # - xform/ü/v/  # ü 显示为 v
-  comment_format:
-    - erase/^.*$//
-# 倉頡反査
-cangjie_lookup:
-  tag: cangjie_lookup
-  dictionary: cangjie5
-  # enable_charset_filter: false
-  enable_completion: false
-  enable_user_dict: false
-  enable_sentence: false
-  prefix: "UU"
-  suffix: "'"
-  tips: "《倉頡》▶"
-  closing_tips: "◀《倉頡》"
-  preedit_format:
-    - "xlit|abcdefghijklmnopqrstuvwxyz|日月金木水火土竹戈十大中一弓人心手口尸廿山女田難卜符|"
-    - xform/^/《倉頡》▶ /
-    - 'xform/\\/ /'
-# 反査拼音濾鏡
-pinyin_reverse_lookup:
-  tags: [radical_lookup, cangjie_lookup]
-  dictionary: rime_sleet
-  comment_format: # 自定义 comment，例如在左右加上括号
-    - xform/^/(/
-    - xform/$/)/
+    __include: rime_sleet.common:/flypy_preedit_format
+    __append:
+      - xform/^/《拆字》▶ /
+      - 'xform/\\/ /'
 
-# 其它語言
-# 英語
+cangjie_lookup:
+  __include: rime_sleet.common:/preset_uppercase_triggers/cangjie_lookup
+
+pinyin_reverse_lookup:
+  __include: rime_sleet.common:/pinyin_reverse_lookup
+
 easy_en:
-  tag: easy_en
-  dictionary: easy_en_lower #easy_en_super
-  enable_sentence: false
-  enable_completion: true
-  # sentence_over_completion: false
-  enable_user_dict: false
-  # strict_spelling: false
-  # spelling_hints: 2
-  # initial_quality: 1000
-  prefix: "I"
-  tips: "《Eng》▶"
-  closing_tips: "◀《Eng》"
-  preedit_format:
-    - xform/^/《Eng》▶ /
-    # - xform/》;/》; /
-    # - xform|》[/]|》/ |
-    # - xform|》'|》' |
-    - 'xform/\\/ /'
-  comment_format:
-    - xform/.+// #刪除尚未輸入完整碼之提示 ~abc
-  #   # - xform|[~a-z;/.'-]+||
-  #   - xform/@@/\n          /
-  #   - xform/@/ /
-# 仮名
+  __include: rime_sleet.common:/preset_uppercase_triggers/easy_en
+
 jaroomaji.kana:
-  tag: jaroomaji.kana
-  dictionary: jaroomaji.kana
-  enable_sentence: true
-  enable_completion: false
-  enable_user_dict: false
-  prefix: "II"
-  tips: "《仮名》▶"
-  closing_tips: "◀《仮名》"
-  preedit_format:
-    - xform/^/《仮名》▶ /
-    # - xform/》;/》; /
-    # - xform|》[/]|》/ |
-    # - xform|》'|》' |
-    - 'xform/\\/ /'
-  comment_format:
-    - xform/.+// #刪除尚未輸入完整碼之提示 ~abc
-  #   # - xform|[~a-z;/.'-]+||
-  #   - xform/@@/\n          /
-  #   - xform/@/ /
+  __include: rime_sleet.common:/preset_uppercase_triggers/jaroomaji.kana
 
 eng_chi_reverse_lookup:
-  tags: [easy_en]
-  overwrite_comment: true
-  dictionary: eng_chi
-  comment_format:
-    - xform/@@/\n          /
-    - xform/@/ /
-# 防崩潰 (不過對于hamster來說還是太長了)
-#    # - xform/^(﹝.+﹞)?\[[^@]+\]/$1/
-#    - xform/^(﹙.+﹚)?\[[^[]+\]/$1/
-#    - xform/([a-zA-Z0-9])@([a-zA-Z0-9])/$1 $2/
-#    - xform/@@/ /
-#    - xform/@//
-# - xform/^([^﹝])/ $1/
-#    - xform/^([^﹙])/ $1/
-#    - xform/^((?:[\0-\x7F\xC2-\xFD][\x80-\xBF]*){30})(?:[\0-\x7F\xC2-\xFD][\x80-\xBF]*)+$/$1 ……《略》/
+  __include: rime_sleet.common:/eng_chi_reverse_lookup
 
 user_dict_set:
-  dictionary: rime_sleet
-  initial_quality: 0
-  enable_completion: true
-  enable_sentence: false
-  ##  默认为不超过 2 个字的候选项显示输入码；将 2 改为 0 可关闭编码提示，
-  ##  改为 1 则是只显示单字的输入码，依此类推。
-  spelling_hints: 1
-  enable_user_dict: true # 是否开启自动调频
-  user_dict: user.custom.dict
-  db_class: tabledb
+  __include: rime_sleet.common:/user_dict_set
   prism: rime_sleet_flypy
   preedit_format:
-    - xform/(^|[ '])aa/$1a/
-    - xform/(^|[ '])ee/$1e/
-    - xform/(^|[ '])oo/$1o/
-    - xform/([bpmfdtnljqx])n/$1iao/
-    - xform/(\w)g/$1eng/
-    - xform/(\w)q/$1iu/
-    - xform/(\w)w/$1ei/
-    - xform/([dtnlgkhjqxyvuirzcs])r/$1uan/
-    - xform/(\w)t/$1ve/
-    - xform/(\w)y/$1un/
-    - xform/([dtnlgkhvuirzcs])o/$1uo/
-    - xform/(\w)p/$1ie/
-    - xform/([jqx])s/$1iong/
-    - xform/(\w)s/$1ong/
-    - xform/(\w)d/$1ai/
-    - xform/(\w)f/$1en/
-    - xform/(\w)h/$1ang/
-    - xform/(\w)j/$1an/
-    - xform/([gkhvuirzcs])k/$1uai/
-    - xform/(\w)k/$1ing/
-    - xform/([jqxnlb])l/$1iang/
-    - xform/(\w)l/$1uang/
-    - xform/(\w)z/$1ou/
-    - xform/([gkhvuirzcs])x/$1ua/
-    - xform/(\w)x/$1ia/
-    - xform/(\w)c/$1ao/
-    - xform/([dtgkhvuirzcs])v/$1ui/
-    - xform/(\w)b/$1in/
-    - xform/(\w)m/$1ian/
-    - xform/([aoe])\1(\w)/$1$2/
-    - "xform/(^|[ '])v/$1zh/"
-    - "xform/(^|[ '])i/$1ch/"
-    - "xform/(^|[ '])u/$1sh/"
-    - xform/([jqxy])v/$1u/
-    - xform/([nl])v/$1ü/
-    # - xform/ü/v/  # ü 显示为 v
-    - xform/(?<=[A-Z])\s(?=[A-Z])// # 消除大写字母之间的空格
+    __include: rime_sleet.common:/flypy_preedit_format
 
-# 自定义词典加词
 add_user_dict:
-  tag: add_user_dict
-  dictionary: rime_sleet
-  initial_quality: -1
-  user_dict: user.custom.dict
-  # ↓ 用户词典格式，tabledb（文本） 或 userdb （二进制）。
-  db_class: tabledb
+  __include: rime_sleet.common:/add_user_dict
   prism: rime_sleet_flypy
-  enable_completion: true
-  enable_encoder: true # 是否开启自动造词〔仅 table_translator 有效〕
-  enable_sentence: true #  是否开启自动造句
-  enable_user_dict: true # 是否开启用户词典
-  encode_commit_history: false # 是否对已上屛词自动成词〔仅 table_translator 有效〕
-  prefix: "u+"
-  tips: "《自造》▶"
   preedit_format:
-    - xform/^/《自造》▶ /
-    - 'xform/\\/ /'
-    - xform/(^|[ '])aa/$1a/
-    - xform/(^|[ '])ee/$1e/
-    - xform/(^|[ '])oo/$1o/
-    - xform/([bpmfdtnljqx])n/$1iao/
-    - xform/(\w)g/$1eng/
-    - xform/(\w)q/$1iu/
-    - xform/(\w)w/$1ei/
-    - xform/([dtnlgkhjqxyvuirzcs])r/$1uan/
-    - xform/(\w)t/$1ve/
-    - xform/(\w)y/$1un/
-    - xform/([dtnlgkhvuirzcs])o/$1uo/
-    - xform/(\w)p/$1ie/
-    - xform/([jqx])s/$1iong/
-    - xform/(\w)s/$1ong/
-    - xform/(\w)d/$1ai/
-    - xform/(\w)f/$1en/
-    - xform/(\w)h/$1ang/
-    - xform/(\w)j/$1an/
-    - xform/([gkhvuirzcs])k/$1uai/
-    - xform/(\w)k/$1ing/
-    - xform/([jqxnlb])l/$1iang/
-    - xform/(\w)l/$1uang/
-    - xform/(\w)z/$1ou/
-    - xform/([gkhvuirzcs])x/$1ua/
-    - xform/(\w)x/$1ia/
-    - xform/(\w)c/$1ao/
-    - xform/([dtgkhvuirzcs])v/$1ui/
-    - xform/(\w)b/$1in/
-    - xform/(\w)m/$1ian/
-    - xform/([aoe])\1(\w)/$1$2/
-    - "xform/(^|[ '])v/$1zh/"
-    - "xform/(^|[ '])i/$1ch/"
-    - "xform/(^|[ '])u/$1sh/"
-    - xform/([jqxy])v/$1u/
-    - xform/([nl])v/$1ü/
-    # - xform/ü/v/  # ü 显示为 v
-    - xform/(?<=[A-Z])\s(?=[A-Z])// # 消除大写字母之间的空格
+    __include: rime_sleet.common:/flypy_preedit_format
+    __append:
+      - xform/^/《自造》▶ /
+      - 'xform/\\/ /'
 
-# 处理符合特定规则的输入码，如网址、反查
 recognizer:
-  import_preset: default # 从 default.yaml 继承通用的
-  patterns: # 再增加方案专有的：
-    punct: "^V([0-9]|10|[A-Za-z]+)$" # 响应 symbols_v.yaml 的 symbols，用 'v' 替换 '/'
-    radical_lookup: "^U[a-z]+$" # 响应部件拆字的反查，触发前缀与 radical_lookup/prefix 匹配
-    cangjie_lookup: "^UU[a-z]+$" # 响应倉頡的反查，触发前缀与 cangjie_lookup/prefix 匹配
-    unicode: "^U\\+[a-f0-9]+" # 腳本現在衹會匹配 "U+" 開頭的字符串
-    number: "^R[0-9]+[.]?[0-9]*" # 脚本将自动获取第 2 个字符 R 作为触发前缀，响应 lua_translator@*number_translator，数字金额大写
-    calculator: "^cC.+" # 响应 lua_translator@*calc_translator，计算器。前缀设定项 calculator/prefix
-    gregorian_to_lunar: "^N[0-9]{1,8}" # 脚本将自动获取第 2 个字符 N 作为触发前缀，响应 lua_translator@*lunar，公历转农历，输入 N20240115 得到「二〇二三年腊月初五」
-    easy_en: "^I[a-z,./;'-]*$"
-    jaroomaji.kana: "^II[a-zA-Z,./;'-]*$"
-    add_user_dict: "^u\\+[A-Za-z]*$" # 造詞
+  __include: rime_sleet.common:/preset_uppercase_triggers/recognizer
 
-# 从 default 继承快捷键
 key_binder:
-  import_preset: default # 从 default.yaml 继承通用的
-  search: "`" # 辅码引导符，要添加到 speller/alphabet
-  # bindings:             # 也可以再增加方案专有的快捷键
+  __include: rime_sleet.common:/key_binder
 
 editor:
-  bindings:
-    space: confirm # 空格键：上屏候选项
-    Return: commit_raw_input # 回车键：上屏原始输入
-    Control+Return: commit_script_text # Ctrl+回车键：上屏变换后输入（经过 preedit_format 转换的）
-    Control+Shift+Return: commit_comment # Ctrl+Shift+回车键：上屏 comment
-    BackSpace: revert # 退格键：向前删除（撤消上次输入）
-    Delete: delete # Delete 键：向后删除
-    Control+BackSpace: back_syllable # Ctrl+退格键：删除一个音节
-    Control+Delete: delete_candidate # Ctrl+Delete键：删除或降权候选项
-    Escape: cancel # Esc 键：取消输入
+  __include: rime_sleet.common:/editor
 
-# 拼写设定
+# 拼写设定（小鶴雙拼：先去声调再按标准小鹤规则折算，无废码与漏折）
 speller:
-  # 如果不想让什么标点直接上屏，可以加在 alphabet，或者编辑标点符号为两个及以上的映射
-  alphabet: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA`+
-  # initials 定义仅作为始码的按键，排除 ` 让单个的 ` 可以直接上屏
+  alphabet: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA7890`+
   initials: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA
-  delimiter: " '" # 第一位<空格>是拼音之间的分隔符；第二位<'>表示可以手动输入单引号来分割拼音。
+  delimiter: " '"
   algebra:
-    # 霚凇
-    # - erase/^xx$/
-    # - derive/^([jqxy])u$/$1v/
-    # - derive/^([aoe])([ioun])$/$1$1$2/
-    # - xform/^([aoe])(ng)?$/$1$1$2/
-    # - xform/iu$/Ⓠ/
-    # - xform/(.)ei$/$1Ⓦ/
-    # - xform/uan$/Ⓡ/
-    # - xform/[uv]e$/Ⓣ/
-    # - xform/un$/Ⓨ/
-    # - xform/^sh/Ⓤ/
-    # - xform/^ch/Ⓘ/
-    # - xform/^zh/Ⓥ/
-    # - xform/uo$/Ⓞ/
-    # - xform/ie$/Ⓟ/
-    # - xform/(.)i?ong$/$1Ⓢ/
-    # - xform/ing$|uai$/Ⓚ/
-    # - xform/(.)ai$/$1Ⓓ/
-    # - xform/(.)en$/$1Ⓕ/
-    # - xform/(.)eng$/$1Ⓖ/
-    # - xform/[iu]ang$/Ⓛ/
-    # - xform/(.)ang$/$1Ⓗ/
-    # - xform/ian$/Ⓜ/
-    # - xform/(.)an$/$1Ⓙ/
-    # - xform/(.)ou$/$1Ⓩ/
-    # - xform/[iu]a$/Ⓧ/
-    # - xform/iao$/Ⓝ/
-    # - xform/(.)ao$/$1Ⓒ/
-    # - xform/ui$/Ⓥ/
-    # - xform/in$/Ⓑ/
-    # - xlit/ⓆⓌⓇⓉⓎⓊⒾⓄⓅⓈⒹⒻⒼⒽⒿⓀⓁⓏⓍⒸⓋⒷⓃⓂ/qwrtyuiopsdfghjklzxcvbnm/
-    # - abbrev/^(.).+$/$1/  # 首字母简拼，开启后会导致 3 个字母时 kj'x 变成 k'jx 的问题
-    # 萬象 Pro
-    # - erase/^xx$/
-    # - xform/^([a-z]+)(;.*)$/$1④$2/
-    # - xform/^(.*)ā(.*)(;.*)$/$1a$2①$3/
-    # - xform/^(.*)á(.*)(;.*)$/$1a$2②$3/
-    # - xform/^(.*)ǎ(.*)(;.*)$/$1a$2③$3/
-    # - xform/^(.*)à(.*)(;.*)$/$1a$2④$3/
-    # - xform/^(.*)ō(.*)(;.*)$/$1o$2①$3/
-    # - xform/^(.*)ó(.*)(;.*)$/$1o$2②$3/
-    # - xform/^(.*)ǒ(.*)(;.*)$/$1o$2③$3/
-    # - xform/^(.*)ò(.*)(;.*)$/$1o$2④$3/
-    # - xform/^(.*)ē(.*)(;.*)$/$1e$2①$3/
-    # - xform/^(.*)é(.*)(;.*)$/$1e$2②$3/
-    # - xform/^(.*)ě(.*)(;.*)$/$1e$2③$3/
-    # - xform/^(.*)è(.*)(;.*)$/$1e$2④$3/
-    # - xform/^(.*)ī(.*)(;.*)$/$1i$2①$3/
-    # - xform/^(.*)í(.*)(;.*)$/$1i$2②$3/
-    # - xform/^(.*)ǐ(.*)(;.*)$/$1i$2③$3/
-    # - xform/^(.*)ì(.*)(;.*)$/$1i$2④$3/
-    # - xform/^(.*)ū(.*)(;.*)$/$1u$2①$3/
-    # - xform/^(.*)ú(.*)(;.*)$/$1u$2②$3/
-    # - xform/^(.*)ǔ(.*)(;.*)$/$1u$2③$3/
-    # - xform/^(.*)ù(.*)(;.*)$/$1u$2④$3/
-    # - xform/^(.*)ǖ(.*)(;.*)$/$1v$2①$3/
-    # - xform/^(.*)ǘ(.*)(;.*)$/$1v$2②$3/
-    # - xform/^(.*)ǚ(.*)(;.*)$/$1v$2③$3/
-    # - xform/^(.*)ǜ(.*)(;.*)$/$1v$2④$3/
-    # - xform/^(.*)ü(.*)$/$1v$2/
-    # - xform/^(.*)ń(.*)(;.*)$/$1n$2②$3/
-    # - xform/^(.*)ň(.*)(;.*)$/$1n$2③$3/
-    # - xform/^(.*)ǹ(.*)(;.*)$/$1n$2④$3/
-    # - xform/^(.*)ḿ(.*)(;.*)$/$1m$2②$3/
-    # - xform/^(.*)m̀(.*)(;.*)$/$1m$2④$3/
-    # - xlit/①②③④/7890
-    # - derive/^ng(\d)(;.*)$/eng$1$2/
-    # - xform/^n(\d)(;.*)/en$1$2/
-    # - xform/^m(\d)(;.*)/me$1$2/
-    # - derive/^([jqxy])u(\d)(;.*)$/$1v$2$3/
-    # - derive/^([aoe])([ioun])(\d)(;.*)$/$1$1$2$3$4/
-    # - xform/^([aoe])(ng)?(\d)(;.*)$/$1$1$2$3$4/
-    # - xform/iu(\d)(;.*)/Ⓠ$1$2/
-    # - xform/uan(\d)(;.*)/Ⓡ$1$2/
-    # - xform/[uv]e(\d)(;.*)/Ⓣ$1$2/
-    # - xform/un(\d)(;.*)/Ⓨ$1$2/
-    # - xform/uo(\d)(;.*)/Ⓞ$1$2/
-    # - xform/ie(\d)(;.*)/Ⓟ$1$2/
-    # - xform/i?ong(\d)(;.*)/Ⓢ$1$2/
-    # - xform/ing(\d)(;.*)/Ⓚ$1$2/
-    # - xform/uai(\d)(;.*)/Ⓚ$1$2/
-    # - xform/eng(\d)(;.*)/Ⓖ$1$2/
-    # - xform/[iu]ang(\d)(;.*)/Ⓛ$1$2/
-    # - xform/ang(\d)(;.*)/Ⓗ$1$2/
-    # - xform/ian(\d)(;.*)/Ⓜ$1$2/
-    # - xform/iao(\d)(;.*)/Ⓝ$1$2/
-    # - xform/[iu]a(\d)(;.*)/Ⓧ$1$2/
-    # - xform/ui(\d)(;.*)/Ⓥ$1$2/
-    # - xform/in(\d)(;.*)/Ⓑ$1$2/
-    # - xform/(.+)ai(\d)(;.*)/$1Ⓓ$2$3/
-    # - xform/(.+)an(\d)(;.*)/$1Ⓙ$2$3/
-    # - xform/(.+)ao(\d)(;.*)/$1Ⓒ$2$3/
-    # - xform/(.+)en(\d)(;.*)/$1Ⓕ$2$3/
-    # - xform/(.+)ei(\d)(;.*)/$1Ⓦ$2$3/
-    # - xform/(.+)ou(\d)(;.*)/$1Ⓩ$2$3/
-    # - xform/^sh/Ⓤ/
-    # - xform/^ch/Ⓘ/
-    # - xform/^zh/Ⓥ/
-    # - xlit/ⓆⓌⓇⓉⓎⓊⒾⓄⓅⓈⒹⒻⒼⒽⒿⓀⓁⓏⓍⒸⓋⒷⓃⓂ/qwrtyuiopsdfghjklzxcvbnm/
-    # 萬象 (能用, 但不知道爲什麼能用)
-    - xform/^([a-z]+)$/$1④/
-    - xform/^(.*)ā(.*)$/$1a$2①/
-    - xform/^(.*)á(.*)$/$1a$2②/
-    - xform/^(.*)ǎ(.*)$/$1a$2③/
-    - xform/^(.*)à(.*)$/$1a$2④/
-    - xform/^(.*)ō(.*)$/$1o$2①/
-    - xform/^(.*)ó(.*)$/$1o$2②/
-    - xform/^(.*)ǒ(.*)$/$1o$2③/
-    - xform/^(.*)ò(.*)$/$1o$2④/
-    - xform/^(.*)ē(.*)$/$1e$2①/
-    - xform/^(.*)é(.*)$/$1e$2②/
-    - xform/^(.*)ě(.*)$/$1e$2③/
-    - xform/^(.*)è(.*)$/$1e$2④/
-    - xform/^(.*)ī(.*)$/$1i$2①/
-    - xform/^(.*)í(.*)$/$1i$2②/
-    - xform/^(.*)ǐ(.*)$/$1i$2③/
-    - xform/^(.*)ì(.*)$/$1i$2④/
-    - xform/^(.*)ū(.*)$/$1u$2①/
-    - xform/^(.*)ú(.*)$/$1u$2②/
-    - xform/^(.*)ǔ(.*)$/$1u$2③/
-    - xform/^(.*)ù(.*)$/$1u$2④/
-    - xform/^(.*)ǖ(.*)$/$1v$2①/
-    - xform/^(.*)ǘ(.*)$/$1v$2②/
-    - xform/^(.*)ǚ(.*)$/$1v$2③/
-    - xform/^(.*)ǜ(.*)$/$1v$2④/
-    - xform/^(.*)ü(.*)$/$1v$2/
-    - xform/^(.*)ń(.*)$/$1n$2②/
-    - xform/^(.*)ň(.*)$/$1n$2③/
-    - xform/^(.*)ǹ(.*)$/$1n$2④/
-    - xform/^(.*)ḿ(.*)(;.*)$/$1m$2②$3/
-    - xform/^(.*)m̀(.*)(;.*)$/$1m$2④$3/
-    - xlit/①②③④/7890
-    - derive/^ng(\d)$/eng$1/
-    - xform/^n(\d)/en$1/
-    - xform/^m(\d)(;.*)/me$1$2/
-    - derive/^([jqxy])u(\d)$/$1v$2/
-    - derive/^([aoe])([ioun])(\d)$/$1$1$2$3/
-    - xform/^([aoe])(ng)?(\d)$/$1$1$2$3/
-    - xform/iu(\d)$/Ⓠ$1/
-    - xform/(.)ei(\d)$/$1Ⓦ$2/
-    - xform/uan(\d)$/Ⓡ$1/
-    - xform/[uv]e(\d)$/Ⓣ$1/
-    - xform/un(\d)$/Ⓨ$1/
-    - xform/^sh/Ⓤ/
-    - xform/^ch/Ⓘ/
-    - xform/^zh/Ⓥ/
-    - xform/uo(\d)$/Ⓞ$1/
-    - xform/ie(\d)$/Ⓟ$1/
-    - xform/(.)i?ong(\d)$/$1Ⓢ$2/
-    - xform/ing(\d)$/Ⓚ$1/
-    - xform/uai(\d)$/Ⓚ$1/
-    - xform/(.)ai(\d)$/$1Ⓓ$2/
-    - xform/(.)eng(\d)$/$1Ⓖ$2/
-    - xform/(.)en(\d)$/$1Ⓕ$2/
-    - xform/[iu]ang(\d)$/Ⓛ$1/
-    - xform/(.)ang(\d)$/$1Ⓗ$2/
-    - xform/ian(\d)$/Ⓜ$1/
-    - xform/(.)an(\d)$/$1Ⓙ$2/
-    - xform/(.)ou(\d)$/$1Ⓩ$2/
-    - xform/[iu]a(\d)$/Ⓧ$1/
-    - xform/iao(\d)$/Ⓝ$1/
-    - xform/(.)ao(\d)$/$1Ⓒ$2/
-    - xform/ui(\d)$/Ⓥ$1/
-    - xform/in(\d)$/Ⓑ$1/
-    - xlit/ⓆⓌⓇⓉⓎⓊⒾⓄⓅⓈⒹⒻⒼⒽⒿⓀⓁⓏⓍⒸⓋⒷⓃⓂ/qwrtyuiopsdfghjklzxcvbnm/
-    - xform/^(aj|ac|ad|ew|ef|oz)(\d?)$//
-    - derive/^(..)(\d)$/$1/
-    - derive/^(.).+(\d)$/$1$2/
-    #- abbrev/^([a-z]).+$/$1/   #简拼
+    __include: rime_sleet.common:/tone_strip_algebra
+    __append:
+      - erase/^xx$/
+      - xform/^([jqxy])v/$1u/
+      - derive/^([jqxy])u$/$1v/
+      - derive/^([aoe])([ioun])$/$1$1$2/
+      - xform/^([aoe])(ng)?$/$1$1$2/
+      - xform/iu$/Ⓠ/
+      - xform/(.)ei$/$1Ⓦ/
+      - xform/uan$/Ⓡ/
+      - xform/[uv]e$/Ⓣ/
+      - xform/un$/Ⓨ/
+      - xform/^sh/Ⓤ/
+      - xform/^ch/Ⓘ/
+      - xform/^zh/Ⓥ/
+      - xform/uo$/Ⓞ/
+      - xform/ie$/Ⓟ/
+      - xform/(.)i?ong$/$1Ⓢ/
+      - xform/ing$|uai$/Ⓚ/
+      - xform/(.)ai$/$1Ⓓ/
+      - xform/(.)en$/$1Ⓕ/
+      - xform/(.)eng$/$1Ⓖ/
+      - xform/[iu]ang$/Ⓛ/
+      - xform/(.)ang$/$1Ⓗ/
+      - xform/ian$/Ⓜ/
+      - xform/(.)an$/$1Ⓙ/
+      - xform/(.)ou$/$1Ⓩ/
+      - xform/[iu]a$/Ⓧ/
+      - xform/iao$/Ⓝ/
+      - xform/(.)ao$/$1Ⓒ/
+      - xform/ui$/Ⓥ/
+      - xform/in$/Ⓑ/
+      - xlit/ⓆⓌⓇⓉⓎⓊⒾⓄⓅⓈⒹⒻⒼⒽⒿⓀⓁⓏⓍⒸⓋⒷⓃⓂ/qwrtyuiopsdfghjklzxcvbnm/

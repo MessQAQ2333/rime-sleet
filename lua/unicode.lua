@@ -19,17 +19,25 @@ local function unicode(input, seg, env)
     -- local ucodestr = input:match(env.unicode_keyword .. "(%x+)")
     local ucodestr = input:match("U%+(%x+)")
     if ucodestr and #ucodestr > 1 then
+        local trimmed = ucodestr:gsub("^0+", "")
         local code = tonumber(ucodestr, 16)
-        if code > 0x10FFFF then
+        if #trimmed > 6 or not code or code < 0 or code > 0x10FFFF then
            yield(Candidate("unicode", seg.start, seg._end, "数值超限！", ""))
+           return
+        end
+        if code >= 0xD800 and code <= 0xDFFF then
+           yield(Candidate("unicode", seg.start, seg._end, "无效码点（代理区）", string.format("U+%x", code)))
            return
         end
         local text = utf8.char(code)
         yield(Candidate("unicode", seg.start, seg._end, text, string.format("U+%x", code)))
         if code < 0x10000 then
            for i = 0, 15 do
-               local text = utf8.char(code * 16 + i)
-                yield(Candidate("unicode", seg.start, seg._end, text, string.format("U+%x~%x", code, i)))
+               local sub_code = code * 16 + i
+               if sub_code <= 0x10FFFF and not (sub_code >= 0xD800 and sub_code <= 0xDFFF) then
+                   local sub_text = utf8.char(sub_code)
+                   yield(Candidate("unicode", seg.start, seg._end, sub_text, string.format("U+%x~%x", code, i)))
+               end
            end
         end
     end

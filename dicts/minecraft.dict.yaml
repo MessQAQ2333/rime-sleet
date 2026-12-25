@@ -1,0 +1,2127 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# Minecraft Simplified Chinese dictionary scraped from zh.minecraft.wiki
+#
+# Author: MessQAQ2333
+# Source: https://zh.minecraft.wiki/api.php (variant=zh-cn)
+# Tone-annotated: Unicode diacritics via scripts/tone_annotator.py
+
+---
+name: minecraft
+version: "2026.12.25"
+sort: by_weight
+...
+
+# 方块
+命令方块	mìng lìng fāng kuài	200
+潜影盒	qián yǐng hé	200
+红石中继器	hóng shí zhōng jì qì	200
+红石比较器	hóng shí bǐ jiào qì	200
+附魔台	fù mó tái	200
+下界传送门	xià jiè chuán sòng mén	180
+下界合金块	xià jiè hé jīn kuài	180
+下界疣	xià jiè yóu	180
+切石机	qiē shí jī	180
+刷怪笼	shuā guài lóng	180
+哭泣的黑曜石	kū qì de hēi yào shí	180
+幽匿催发体	yōu nì cuī fā tǐ	180
+幽匿尖啸体	yōu nì jiān xiào tǐ	180
+幽匿感测体	yōu nì gǎn cè tǐ	180
+末地传送门	mò dì chuán sòng mén	180
+末影箱	mò yǐng xiāng	180
+校频幽匿感测体	jiào pín yōu nì gǎn cè tǐ	180
+潮涌核心	cháo yǒng hé xīn	180
+灵魂沙	líng hún shā	180
+红石块	hóng shí kuài	180
+红石火把	hóng shí huǒ bǎ	180
+红石粉	hóng shí fěn	180
+试炼刷怪笼	shì liàn shuā guài lóng	180
+远古残骸	yuǎn gǔ cán hái	180
+酿造台	niàng zào tái	180
+重生锚	chóng shēng máo	180
+锻造台	duàn zào tái	180
+黏液块	nián yè kuài	180
+侦测器	zhēn cè qì	160
+凋灵玫瑰	diāo líng méi gui	160
+制图台	zhì tú tái	160
+制箭台	zhì jiàn tái	160
+基岩	jī yán	160
+堆肥桶	duī féi tǒng	160
+末地折跃门	mò dì zhé yuè mén	160
+灵魂土	líng hún tǔ	160
+炼药锅	liàn yào guō	160
+烟熏炉	yān xūn lú	160
+红石灯	hóng shí dēng	160
+黑曜石	hēi yào shí	160
+发射器	fā shè qì	150
+工作台	gōng zuò tái	150
+投掷器	tóu zhì qì	150
+上锁的箱子	shàng suǒ de xiāng zi	130
+下界反应核	xià jiè fǎn yìng hé	130
+下界岩	xià jiè yán	130
+下界木板	xià jiè mù bǎn	130
+下界疣块	xià jiè yóu kuài	130
+下界石英矿石	xià jiè shí yīng kuàng shí	130
+下界砖台阶	xià jiè zhuān tái jiē	130
+下界砖块	xià jiè zhuān kuài	130
+下界砖墙	xià jiè zhuān qiáng	130
+下界砖栅栏	xià jiè zhuān zhà lan	130
+下界砖楼梯	xià jiè zhuān lóu tī	130
+下界苗	xià jiè miáo	130
+下界金矿石	xià jiè jīn kuàng shí	130
+不祥宝库	bù xiáng bǎo kù	130
+不祥旗帜	bù xiáng qí zhì	130
+不祥试炼刷怪笼	bù xiáng shì liàn shuā guài lóng	130
+丛林原木	cóng lín yuán mù	130
+丛林木	cóng lín mù	130
+丛林木头	cóng lín mù tou	130
+丛林木木板	cóng lín mù mù bǎn	130
+丛林木板	cóng lín mù bǎn	130
+丛林树	cóng lín shù	130
+丛林树叶	cóng lín shù yè	130
+丛林树苗	cóng lín shù miáo	130
+主世界木板	zhǔ shì jiè mù bǎn	130
+云杉原木	yún shān yuán mù	130
+云杉木	yún shān mù	130
+云杉木板	yún shān mù bǎn	130
+云杉树叶	yún shān shù yè	130
+云杉树苗	yún shān shù miáo	130
+仙人掌花	xiān rén zhǎng huā	130
+传送门底座	chuán sòng mén dǐ zuò	130
+倒下的树木	dào xià de shù mù	130
+僵尸的头	jiāng shī de tóu	130
+允许和拒绝方块	yǔn xǔ hé jù jué fāng kuài	130
+元素构造器	yuán sù gòu zào qì	130
+光源方块	guāng yuán fāng kuài	130
+凋灵骷髅头颅	diāo líng kū lóu tóu lú	130
+凝灰岩台阶	níng huī yán tái jiē	130
+凝灰岩墙	níng huī yán qiáng	130
+凝灰岩楼梯	níng huī yán lóu tī	130
+凝灰岩砖	níng huī yán zhuān	130
+凝灰岩砖台阶	níng huī yán zhuān tái jiē	130
+凝灰岩砖墙	níng huī yán zhuān qiáng	130
+凝灰岩砖楼梯	níng huī yán zhuān lóu tī	130
+切制砂岩	qiē zhì shā yán	130
+切制砂岩台阶	qiē zhì shā yán tái jiē	130
+切制红砂岩	qiē zhì hóng shā yán	130
+切制红砂岩台阶	qiē zhì hóng shā yán tái jiē	130
+切制铜台阶	qiē zhì tóng tái jiē	130
+切制铜块	qiē zhì tóng kuài	130
+切制铜楼梯	qiē zhì tóng lóu tī	130
+刷怪笼矿车	shuā guài lóng kuàng chē	130
+剧毒土径	jù dú tǔ jìng	130
+剧毒耕地	jù dú gēng dì	130
+加热块	jiā rè kuài	130
+动力铁轨	dòng lì tiě guǐ	130
+化合物创建器	huà hé wù chuàng jiàn qì	130
+南瓜种子	nán guā zhǒng zi	130
+压力板	yā lì bǎn	130
+去皮原木	qù pí yuán mù	130
+去皮木头	qù pí mù tou	130
+去皮竹块	qù pí zhú kuài	130
+发光地衣	fā guāng dì yī	130
+发光浆果	fā guāng jiāng guǒ	130
+发光的黑曜石	fā guāng de hēi yào shí	130
+可疑的沙子	kě yí de shā zi	130
+可疑的沙砾	kě yí de shā lì	130
+史上最炫楼梯	shǐ shàng zuì xuàn lóu tī	130
+品红色潜影盒	pǐn hóng sè qián yǐng hé	130
+啡色界伏盒	fēi sè jiè fú hé	130
+嗅探兽蛋	xiù tàn shòu dàn	130
+嘎枝之心	gā zhī zhī xīn	130
+圆石台阶	yuán shí tái jiē	130
+圆石墙	yuán shí qiáng	130
+圆石楼梯	yuán shí lóu tī	130
+垂泪藤	chuí lèi téng	130
+外露的铜块	wài lù de tóng kuài	130
+大型垂滴叶	dà xíng chuí dī yè	130
+大型蕨	dà xíng jué	130
+失水恶魂	shī shuǐ è hún	130
+失活的珊瑚	shī huó de shān hú	130
+失活的珊瑚块	shī huó de shān hú kuài	130
+失活的珊瑚扇	shī huó de shān hú shàn	130
+孢子花	bāo zǐ huā	130
+安山岩	ān shān yán	130
+安山岩台阶	ān shān yán tái jiē	130
+安山岩墙	ān shān yán qiáng	130
+安山岩楼梯	ān shān yán lóu tī	130
+客户端请求占位符方块	kè hù duān qǐng qiú zhàn wèi fú fāng kuài	130
+小型垂滴叶	xiǎo xíng chuí dī yè	130
+小麦种子	xiǎo mài zhǒng zi	130
+层孔菇	céng kǒng gū	130
+岩浆块	yán jiāng kuài	130
+带釉陶瓦	dài yòu táo wǎ	130
+干海带块	gān hǎi dài kuài	130
+干草捆	gān cǎo kǔn	130
+平滑玄武岩	píng huá xuán wǔ yán	130
+平滑石头	píng huá shí tou	130
+平滑石头台阶	píng huá shí tou tái jiē	130
+平滑石砖	píng huá shí zhuān	130
+平滑石英台阶	píng huá shí yīng tái jiē	130
+平滑石英块	píng huá shí yīng kuài	130
+平滑石英楼梯	píng huá shí yīng lóu tī	130
+平滑砂岩	píng huá shā yán	130
+平滑砂岩台阶	píng huá shā yán tái jiē	130
+平滑砂岩楼梯	píng huá shā yán lóu tī	130
+平滑紫珀块	píng huá zǐ pò kuài	130
+平滑红砂岩	píng huá hóng shā yán	130
+平滑红砂岩台阶	píng huá hóng shā yán tái jiē	130
+平滑红砂岩楼梯	píng huá hóng shā yán lóu tī	130
+幽匿块	yōu nì kuài	130
+幽匿脉络	yōu nì mài luò	130
+开花嘅杜鹃树叶	kāi huā kǎi dù juān shù yè	130
+开花的杜鹃树叶	kāi huā de dù juān shù yè	130
+强化深板岩	qiáng huà shēn bǎn yán	130
+强化玻璃	qiáng huà bō li	130
+强化玻璃板	qiáng huà bō li bǎn	130
+强壮根茎	qiáng zhuàng gēn jīng	130
+彩色火把	cǎi sè huǒ bǎ	130
+微光之门	wēi guāng zhī mén	130
+悬挂式告示牌	xuán guà shì gào shì pái	130
+扭曲蕈木材	niǔ qū xùn mù cái	130
+扭曲蕈柄	niǔ qū xùn bǐng	130
+拼图方块	pīn tú fāng kuài	130
+探测铁轨	tàn cè tiě guǐ	130
+放置方块	fàng zhì fāng kuài	130
+数据更新方块	shù jù gēng xīn fāng kuài	130
+斑驳嘅铜块	bān bó kǎi tóng kuài	130
+斑驳的铜块	bān bó de tóng kuài	130
+方块物品	fāng kuài wù pǐn	130
+方解石台阶	fāng jiě shí tái jiē	130
+方解石墙	fāng jiě shí qiáng	130
+方解石柱	fāng jiě shí zhù	130
+方解石楼梯	fāng jiě shí lóu tī	130
+无缝石头台阶	wú fèng shí tou tái jiē	130
+无限书盒	wú xiàn shū hé	130
+无限水源	wú xiàn shuǐ yuán	130
+无限熔岩源	wú xiàn róng yán yuán	130
+暗海晶石	àn hǎi jīng shí	130
+暗海晶石台阶	àn hǎi jīng shí tái jiē	130
+暗海晶石楼梯	àn hǎi jīng shí lóu tī	130
+木压力板	mù yā lì bǎn	130
+木台阶	mù tái jiē	130
+木按钮	mù àn niǔ	130
+木栅栏	mù zhà lán	130
+木楼梯	mù lóu tī	130
+木活板门	mù huó bǎn mén	130
+未知方块	wèi zhī fāng kuài	130
+末地传送门框架	mò dì chuán sòng mén kuàng jià	130
+末地烛	mò dì zhú	130
+末地石	mò dì shí	130
+末地石砖	mò dì shí zhuān	130
+末地石砖台阶	mò dì shí zhuān tái jiē	130
+末地石砖墙	mò dì shí zhuān qiáng	130
+末地石砖楼梯	mò dì shí zhuān lóu tī	130
+朱砂台阶	zhū shā tái jiē	130
+朱砂墙	zhū shā qiáng	130
+朱砂楼梯	zhū shā lóu tī	130
+朱砂砖	zhū shā zhuān	130
+朱砂砖台阶	zhū shā zhuān tái jiē	130
+朱砂砖墙	zhū shā zhuān qiáng	130
+朱砂砖楼梯	zhū shā zhuān lóu tī	130
+杉木原木	shā mù yuán mù	130
+杉木木材	shā mù mù cái	130
+杉木材	shān mù cái	130
+杉树原木	shān shù yuán mù	130
+杉树木头	shān shù mù tou	130
+杉树树叶	shān shù shù yè	130
+杉树树苗	shān shù shù miáo	130
+材料分解器	cái liào fēn jiě qì	130
+杜鹃树	dù juān shù	130
+杜鹃树叶	dù juān shù yè	130
+杜鹃花丛	dù juān huā cóng	130
+杜鹃花叶	dù juān huā yè	130
+杜鹃花树叶	dù juān huā shù yè	130
+条形木头	tiáo xíng mù tou	130
+杨木原木	yáng mù yuán mù	130
+杨木木板	yáng mù mù bǎn	130
+杨树树叶	yáng shù shù yè	130
+杨树树苗	yáng shù shù miáo	130
+枯叶堆	kū yè duī	130
+枯萎的灌木	kū wěi de guàn mù	130
+染色强化玻璃	rǎn sè qiáng huà bō li	130
+染色强化玻璃板	rǎn sè qiáng huà bō li bǎn	130
+染色潜影盒	rǎn sè qián yǐng hé	130
+染色玻璃	rǎn sè bō li	130
+染色玻璃板	rǎn sè bō li bǎn	130
+染色陶瓦	rǎn sè táo wǎ	130
+栅栏门	zhà lan mén	130
+树脂团	shù zhī tuán	130
+树脂块	shù zhī kuài	130
+树脂矿石	shù zhī kuàng shí	130
+树脂砖台阶	shù zhī zhuān tái jiē	130
+树脂砖块	shù zhī zhuān kuài	130
+树脂砖墙	shù zhī zhuān qiáng	130
+树脂砖楼梯	shù zhī zhuān lóu tī	130
+桦树原木	huà shù yuán mù	130
+桦树叶	huà shù yè	130
+桦树木头	huà shù mù tou	130
+桦树树叶	huà shù shù yè	130
+桦树树苗	huà shù shù miáo	130
+桦树苗	huà shù miáo	130
+棕色潜影盒	zōng sè qián yǐng hé	130
+棕色界伏盒	zōng sè jiè fú hé	130
+棕色界伏蚌盒	zōng sè jiè fú bèng hé	130
+棕色蘑菇	zōng sè mó gu	130
+樱花原木	yīng huā yuán mù	130
+樱花木	yīng huā mù	130
+樱花木板	yīng huā mù bǎn	130
+樱花树原木	yīng huā shù yuán mù	130
+樱花树叶	yīng huā shù yè	130
+樱花树木头	yīng huā shù mù tou	130
+樱花树苗	yīng huā shù miáo	130
+橙色杨树树叶	chéng sè yáng shù shù yè	130
+橙色潜影盒	chéng sè qián yǐng hé	130
+橙色界伏盒	chéng sè jiè fú hé	130
+橙色界伏蚌盒	chéng sè jiè fú bèng hé	130
+橡木原木	xiàng mù yuán mù	130
+橡木木材	xiàng mù mù cái	130
+橡木木板	xiàng mù mù bǎn	130
+橡木材	xiàng mù cái	130
+橡木板	xiàng mù bǎn	130
+橡树原木	xiàng shù yuán mù	130
+橡树叶	xiàng shù yè	130
+橡树木头	xiàng shù mù tou	130
+橡树树叶	xiàng shù shù yè	130
+橡树树苗	xiàng shù shù miáo	130
+橡树苗	xiàng shù miáo	130
+毒马铃薯	dú mǎ líng shǔ	130
+气泡柱	qì pào zhù	130
+氧化嘅铜块	yǎng huà kǎi tóng kuài	130
+氧化的铜块	yǎng huà de tóng kuài	130
+水下火把	shuǐ xià huǒ bǎ	130
+沉重核心	chén zhòng hé xīn	130
+沾泥的红树根	zhān ní de hóng shù gēn	130
+泥砖台阶	ní zhuān tái jiē	130
+泥砖墙	ní zhuān qiáng	130
+泥砖楼梯	ní zhuān lóu tī	130
+活板门	huó bǎn mén	130
+浅色橡树原木	qiǎn sè xiàng shù yuán mù	130
+浅色橡树木头	qiǎn sè xiàng shù mù tou	130
+浅色橡树木板	qiǎn sè xiàng shù mù bǎn	130
+浅色橡树树叶	qiǎn sè xiàng shù shù yè	130
+浅色橡树树苗	qiǎn sè xiàng shù shù miáo	130
+测试实例方块	cè shì shí lì fāng kuài	130
+测试方块	cè shì fāng kuài	130
+浮冰砖	fú bīng zhuān	130
+浮冰砖台阶	fú bīng zhuān tái jiē	130
+浮冰砖墙	fú bīng zhuān qiáng	130
+浮冰砖楼梯	fú bīng zhuān lóu tī	130
+海晶灯	hǎi jīng dēng	130
+海晶石	hǎi jīng shí	130
+海晶石台阶	hǎi jīng shí tái jiē	130
+海晶石墙	hǎi jīng shí qiáng	130
+海晶石楼梯	hǎi jīng shí lóu tī	130
+海晶石砖	hǎi jīng shí zhuān	130
+海晶石砖台阶	hǎi jīng shí zhuān tái jiē	130
+海晶石砖楼梯	hǎi jīng shí zhuān lóu tī	130
+海泡菜	hǎi pào cài	130
+海龟蛋	hǎi guī dàn	130
+涂蜡嘅斑驳铜块	tú là kǎi bān bó tóng kuài	130
+涂蜡嘅氧化铜块	tú là kǎi yǎng huà tóng kuài	130
+涂蜡嘅铜块	tú là kǎi tóng kuài	130
+涂蜡嘅锈蚀铜块	tú là kǎi xiù shí tóng kuài	130
+涂蜡的铜块	tú là de tóng kuài	130
+涂蜡铜块	tú là tóng kuài	130
+涂蜡铜方块	tú là tóng fāng kuài	130
+淡灰色潜影盒	dàn huī sè qián yǐng hé	130
+淡蓝色潜影盒	dàn lán sè qián yǐng hé	130
+淡黄绿色潜影贝盒	dàn huáng lǜ sè qián yǐng bèi hé	130
+深层矿石	shēn céng kuàng shí	130
+深板岩	shēn bǎn yán	130
+深板岩圆石	shēn bǎn yán yuán shí	130
+深板岩圆石台阶	shēn bǎn yán yuán shí tái jiē	130
+深板岩圆石墙	shēn bǎn yán yuán shí qiáng	130
+深板岩圆石楼梯	shēn bǎn yán yuán shí lóu tī	130
+深板岩瓦	shēn bǎn yán wǎ	130
+深板岩瓦台阶	shēn bǎn yán wǎ tái jiē	130
+深板岩瓦墙	shēn bǎn yán wǎ qiáng	130
+深板岩瓦楼梯	shēn bǎn yán wǎ lóu tī	130
+深板岩矿	shēn bǎn yán kuàng	130
+深板岩砖	shēn bǎn yán zhuān	130
+深板岩砖台阶	shēn bǎn yán zhuān tái jiē	130
+深板岩砖墙	shēn bǎn yán zhuān qiáng	130
+深板岩砖楼梯	shēn bǎn yán zhuān lóu tī	130
+深色橡木	shēn sè xiàng mù	130
+深色橡木原木	shēn sè xiàng mù yuán mù	130
+深色橡木木板	shēn sè xiàng mù mù bǎn	130
+深色橡木板	shēn sè xiàng mù bǎn	130
+深色橡树	shēn sè xiàng shù	130
+深色橡树原木	shēn sè xiàng shù yuán mù	130
+深色橡树叶	shēn sè xiàng shù yè	130
+深色橡树树叶	shēn sè xiàng shù shù yè	130
+深色橡树树苗	shēn sè xiàng shù shù miáo	130
+深色橡树苗	shēn sè xiàng shù miáo	130
+混凝土台阶	hùn níng tǔ tái jiē	130
+混凝土楼梯	hùn níng tǔ lóu tī	130
+混凝土粉末	hùn níng tǔ fěn mò	130
+滴水石块	dī shuǐ shí kuài	130
+滴水石锥	dī shuǐ shí zhuī	130
+漏斗矿车	lòu dǒu kuàng chē	130
+潜匿之贝箱子	qián nì zhī bèi xiāng zi	130
+潜影箱	qián yǐng xiāng	130
+激活铁轨	jī huó tiě guǐ	130
+火把花	huǒ bǎ huā	130
+火把花种子	huǒ bǎ huā zhǒng zi	130
+灰色潜影盒	huī sè qián yǐng hé	130
+灰色界伏盒	huī sè jiè fú hé	130
+灰色界伏蚌盒	huī sè jiè fú bèng hé	130
+灵魂火	líng hún huǒ	130
+灵魂火把	líng hún huǒ bǎ	130
+灵魂灯笼	líng hún dēng lóng	130
+灵魂营火	líng hún yíng huǒ	130
+烈性硫黄	liè xìng liú huáng	130
+煤炭块	méi tàn kuài	130
+煤矿石	méi kuàng shí	130
+物品展示框	wù pǐn zhǎn shì kuàng	130
+猪灵的头	zhū líng de tóu	130
+玩家的头	wán jiā de tóu	130
+玫瑰丛	méi gui cóng	130
+珊瑚块	shān hú kuài	130
+珊瑚扇	shān hú shàn	130
+琥珀块	hǔ pò kuài	130
+瓶子草	píng zǐ cǎo	130
+瓶子草荚果	píng zǐ cǎo jiá guǒ	130
+甜浆果	tián jiāng guǒ	130
+甜菜根	tián cài gēn	130
+甜菜种子	tián cài zhǒng zi	130
+生物头颅	shēng wù tóu lú	130
+生物奖杯	shēng wù jiǎng bēi	130
+界伏盒	jiè fú hé	130
+界伏蚌盒	jiè fú bèng hé	130
+瘦弱根茎	shòu ruò gēn jīng	130
+白杨原木	bái yáng yuán mù	130
+白杨木板	bái yáng mù bǎn	130
+白杨树原木	bái yáng shù yuán mù	130
+白杨树叶	bái yáng shù yè	130
+白桦原木	bái huà yuán mù	130
+白桦木	bái huà mù	130
+白桦木木板	bái huà mù mù bǎn	130
+白桦木板	bái huà mù bǎn	130
+白桦树叶	bái huà shù yè	130
+白桦树苗	bái huà shù miáo	130
+白色潜影盒	bái sè qián yǐng hé	130
+白色界伏盒	bái sè jiè fú hé	130
+白色界伏蚌盒	bái sè jiè fú bèng hé	130
+盛开的杜鹃树叶	shèng kāi de dù juān shù yè	130
+盛开的杜鹃花丛	shèng kāi de dù juān huā cóng	130
+盛开的杜鹃花树叶	shèng kāi de dù juān huā shù yè	130
+相思木原木	xiāng sī mù yuán mù	130
+相思木木材	xiāng sī mù mù cái	130
+相思木材	xiāng sī mù cái	130
+相思树原木	xiāng sī shù yuán mù	130
+相思树叶	xiāng sī shù yè	130
+相思树木头	xiāng sī shù mù tou	130
+眼眸花	yǎn móu huā	130
+矮枯草丛	ǎi kū cǎo cóng	130
+矮草丛	ǎi cǎo cóng	130
+石化橡木台阶	shí huà xiàng mù tái jiē	130
+石头压力板	shí tou yā lì bǎn	130
+石头台阶	shí tou tái jiē	130
+石头按钮	shí tou àn niǔ	130
+石头楼梯	shí tou lóu tī	130
+石砖台阶	shí zhuān tái jiē	130
+石砖墙	shí zhuān qiáng	130
+石砖楼梯	shí zhuān lóu tī	130
+石英台阶	shí yīng tái jiē	130
+石英块	shí yīng kuài	130
+石英柱	shí yīng zhù	130
+石英楼梯	shí yīng lóu tī	130
+石英砖	shí yīng zhuān	130
+矿境传送方块	kuàng jìng chuán sòng fāng kuài	130
+矿境合成台	kuàng jìng hé chéng tái	130
+矿境回访器	kuàng jìng huí fǎng qì	130
+矿物分布	kuàng wù fēn bù	130
+矿物生成	kuàng wù shēng chéng	130
+矿石分布	kuàng shí fēn bù	130
+矿石生成	kuàng shí shēng chéng	130
+砂岩台阶	shā yán tái jiē	130
+砂岩墙	shā yán qiáng	130
+砂岩楼梯	shā yán lóu tī	130
+破碎的铁砧	pò suì de tiě zhēn	130
+硫黄台阶	liú huáng tái jiē	130
+硫黄墙	liú huáng qiáng	130
+硫黄尖锥	liú huáng jiān zhuī	130
+硫黄楼梯	liú huáng lóu tī	130
+硫黄砖	liú huáng zhuān	130
+硫黄砖台阶	liú huáng zhuān tái jiē	130
+硫黄砖墙	liú huáng zhuān qiáng	130
+硫黄砖楼梯	liú huáng zhuān lóu tī	130
+磨制凝灰岩	mó zhì níng huī yán	130
+磨制凝灰岩台阶	mó zhì níng huī yán tái jiē	130
+磨制凝灰岩墙	mó zhì níng huī yán qiáng	130
+磨制凝灰岩楼梯	mó zhì níng huī yán lóu tī	130
+磨制安山岩	mó zhì ān shān yán	130
+磨制安山岩台阶	mó zhì ān shān yán tái jiē	130
+磨制安山岩楼梯	mó zhì ān shān yán lóu tī	130
+磨制方解石	mó zhì fāng jiě shí	130
+磨制方解石台阶	mó zhì fāng jiě shí tái jiē	130
+磨制方解石墙	mó zhì fāng jiě shí qiáng	130
+磨制方解石楼梯	mó zhì fāng jiě shí lóu tī	130
+磨制方解石砖	mó zhì fāng jiě shí zhuān	130
+磨制方解石砖台阶	mó zhì fāng jiě shí zhuān tái jiē	130
+磨制方解石砖墙	mó zhì fāng jiě shí zhuān qiáng	130
+磨制方解石砖楼梯	mó zhì fāng jiě shí zhuān lóu tī	130
+磨制朱砂	mó zhì zhū shā	130
+磨制朱砂台阶	mó zhì zhū shā tái jiē	130
+磨制朱砂墙	mó zhì zhū shā qiáng	130
+磨制朱砂楼梯	mó zhì zhū shā lóu tī	130
+磨制深板岩	mó zhì shēn bǎn yán	130
+磨制深板岩台阶	mó zhì shēn bǎn yán tái jiē	130
+磨制深板岩墙	mó zhì shēn bǎn yán qiáng	130
+磨制深板岩楼梯	mó zhì shēn bǎn yán lóu tī	130
+磨制玄武岩	mó zhì xuán wǔ yán	130
+磨制硫黄	mó zhì liú huáng	130
+磨制硫黄台阶	mó zhì liú huáng tái jiē	130
+磨制硫黄墙	mó zhì liú huáng qiáng	130
+磨制硫黄楼梯	mó zhì liú huáng lóu tī	130
+磨制花岗岩	mó zhì huā gāng yán	130
+磨制花岗岩台阶	mó zhì huā gāng yán tái jiē	130
+磨制花岗岩楼梯	mó zhì huā gāng yán lóu tī	130
+磨制闪长岩	mó zhì shǎn cháng yán	130
+磨制闪长岩台阶	mó zhì shǎn cháng yán tái jiē	130
+磨制闪长岩楼梯	mó zhì shǎn cháng yán lóu tī	130
+磨制黑石	mó zhì hēi shí	130
+磨制黑石压力板	mó zhì hēi shí yā lì bǎn	130
+磨制黑石台阶	mó zhì hēi shí tái jiē	130
+磨制黑石墙	mó zhì hēi shí qiáng	130
+磨制黑石按钮	mó zhì hēi shí àn niǔ	130
+磨制黑石楼梯	mó zhì hēi shí lóu tī	130
+磨制黑石砖	mó zhì hēi shí zhuān	130
+磨制黑石砖台阶	mó zhì hēi shí zhuān tái jiē	130
+磨制黑石砖墙	mó zhì hēi shí zhuān qiáng	130
+磨制黑石砖楼梯	mó zhì hēi shí zhuān lóu tī	130
+移动的活塞	yí dòng de huó sāi	130
+竹马赛克	zhú mǎ sài kè	130
+竹马赛克台阶	zhú mǎ sài kè tái jiē	130
+竹马赛克楼梯	zhú mǎ sài kè lóu tī	130
+粉红色潜影盒	fěn hóng sè qián yǐng hé	130
+粉红色花簇	fěn hóng sè huā cù	130
+粗金块	cū jīn kuài	130
+粗铁块	cū tiě kuài	130
+粗铜块	cū tóng kuài	130
+紫水晶块	zǐ shuǐ jīng kuài	130
+紫水晶母岩	zǐ shuǐ jīng mǔ yán	130
+紫水晶簇	zǐ shuǐ jīng cù	130
+紫珀台阶	zǐ pò tái jiē	130
+紫珀块	zǐ pò kuài	130
+紫珀柱	zǐ pò zhù	130
+紫珀楼梯	zǐ pò lóu tī	130
+紫色潜影盒	zǐ sè qián yǐng hé	130
+紫色界伏盒	zǐ sè jiè fú hé	130
+紫色界伏蚌盒	zǐ sè jiè fú bèng hé	130
+紫颂树	zǐ sòng shù	130
+紫颂植株	zǐ sòng zhí zhū	130
+紫颂花	zǐ sòng huā	130
+红树原木	hóng shù yuán mù	130
+红树木	hóng shù mù	130
+红树木原木	hóng shù mù yuán mù	130
+红树木头	hóng shù mù tou	130
+红树木木材	hóng shù mù mù cái	130
+红树木木板	hóng shù mù mù bǎn	130
+红树木板	hóng shù mù bǎn	130
+红树木树叶	hóng shù mù shù yè	130
+红树林原木	hóng shù lín yuán mù	130
+红树林树叶	hóng shù lín shù yè	130
+红树树叶	hóng shù shù yè	130
+红树根	hóng shù gēn	130
+红树胎生苗	hóng shù tāi shēng miáo	130
+红灌木	hóng guàn mù	130
+红石矿石	hóng shí kuàng shí	130
+红砂岩	hóng shā yán	130
+红砂岩台阶	hóng shā yán tái jiē	130
+红砂岩墙	hóng shā yán qiáng	130
+红砂岩楼梯	hóng shā yán lóu tī	130
+红砖台阶	hóng zhuān tái jiē	130
+红砖块	hóng zhuān kuài	130
+红砖墙	hóng zhuān qiáng	130
+红砖楼梯	hóng zhuān lóu tī	130
+红色下界砖块	hóng sè xià jiè zhuān kuài	130
+红色下界砖墙	hóng sè xià jiè zhuān qiáng	130
+红色杨树树叶	hóng sè yáng shù shù yè	130
+红色潜影盒	hóng sè qián yǐng hé	130
+红色潜影贝盒	hóng sè qián yǐng bèi hé	130
+红色蘑菇	hóng sè mó gu	130
+绊线钩	bàn xiàn gōu	130
+绒球葱	róng qiú cōng	130
+结构方块	jié gòu fāng kuài	130
+结构空位	jié gòu kòng wèi	130
+绯红木板	fēi hóng mù bǎn	130
+绯红菌	fēi hóng jūn	130
+绯红菌岩	fēi hóng jūn yán	130
+绯红菌柄	fēi hóng jūn bǐng	130
+绯红菌核	fēi hóng jūn hé	130
+绯红菌碇	fēi hóng jūn dìng	130
+绯红菌索	fēi hóng jūn suǒ	130
+维度控制器	wéi dù kòng zhì qì	130
+绿宝石块	lǜ bǎo shí kuài	130
+绿宝石矿石	lǜ bǎo shí kuàng shí	130
+绿色潜影盒	lǜ sè qián yǐng hé	130
+绿色潜影贝盒	lǜ sè qián yǐng bèi hé	130
+缠怨藤	chán yuàn téng	130
+缠根泥土	chán gēn ní tǔ	130
+羊毛台阶	yáng máo tái jiē	130
+羊毛楼梯	yáng máo lóu tī	130
+腐败的薯皮草方块	fǔ bài de shǔ pí cǎo fāng kuài	130
+花岗岩台阶	huā gāng yán tái jiē	130
+花岗岩墙	huā gǎng yán qiáng	130
+花岗岩楼梯	huā gāng yán lóu tī	130
+苍白垂须	cāng bái chuí xū	130
+苍白橡木	cāng bái xiàng mù	130
+苍白橡木原木	cāng bái xiàng mù yuán mù	130
+苍白橡木木头	cāng bái xiàng mù mù tou	130
+苍白橡木木板	cāng bái xiàng mù mù bǎn	130
+苍白橡树	cāng bái xiàng shù	130
+苍白橡树原木	cāng bái xiàng shù yuán mù	130
+苍白橡树树叶	cāng bái xiàng shù shù yè	130
+苍白橡树树苗	cāng bái xiàng shù shù miáo	130
+苍白苔藓块	cāng bái tái xiǎn kuài	130
+苍白覆地苔藓	cāng bái fù de tái xiǎn	130
+苔石台阶	tái shí tái jiē	130
+苔石墙	tái shí qiáng	130
+苔石楼梯	tái shí lóu tī	130
+苔石砖	tái shí zhuān	130
+苔石砖台阶	tái shí zhuān tái jiē	130
+苔石砖墙	tái shí zhuān qiáng	130
+苔石砖楼梯	tái shí zhuān lóu tī	130
+苔藓块	tái xiǎn kuài	130
+苦力怕的头	kǔ lì pà de tóu	130
+草方块	cǎo fāng kuài	130
+草灌木	cǎo guàn mù	130
+菌光体	jūn guāng tǐ	130
+萤火虫灌木丛	yíng huǒ chóng guàn mù cóng	130
+蓝色潜影盒	lán sè qián yǐng hé	130
+蓝色潜影贝盒	lán sè qián yǐng bèi hé	130
+蓝花美耳草	lán huā měi ěr cǎo	130
+薯皮草方块	shǔ pí cǎo fāng kuài	130
+蘑菇方块	mó gu fāng kuài	130
+虫蚀方块	chóng shí fāng kuài	130
+蛙明灯	wā míng dēng	130
+蜂蜜块	fēng mì kuài	130
+蜜脾块	mì pí kuài	130
+裂纹下界砖块	liè wén xià jiè zhuān kuài	130
+裂纹深板岩瓦	liè wén shēn bǎn yán wǎ	130
+裂纹深板岩砖	liè wén shēn bǎn yán zhuān	130
+裂纹石砖	liè wén shí zhuān	130
+裂纹磨制黑石砖	liè wén mó zhì hēi shí zhuān	130
+西瓜种子	xī guā zhǒng zi	130
+覆地苔藓	fù de tái xiǎn	130
+诡异木板	guǐ yì mù bǎn	130
+诡异疣块	guǐ yì yóu kuài	130
+诡异菌	guǐ yì jūn	130
+诡异菌丝	guǐ yì jūn sī	130
+诡异菌岩	guǐ yì jūn yán	130
+诡异菌柄	guǐ yì jūn bǐng	130
+诡异菌核	guǐ yì jūn hé	130
+诡异菌碇	guǐ yì jūn dìng	130
+诡异菌索	guǐ yì jūn suǒ	130
+轻质测重压力板	qīng zhì cè zhòng yā lì bǎn	130
+运输矿车	yùn shū kuàng chē	130
+遮光玻璃	zhē guāng bō li	130
+重质测重压力板	zhòng zhì cè zhòng yā lì bǎn	130
+野花簇	yě huā cù	130
+金合欢原木	jīn hé huān yuán mù	130
+金合欢木	jīn hé huān mù	130
+金合欢木板	jīn hé huān mù bǎn	130
+金合欢树叶	jīn hé huān shù yè	130
+金合欢树苗	jīn hé huān shù miáo	130
+金箱子	jīn xiāng zi	130
+金蒲公英	jīn pú gōng yīng	130
+钻石块	zuàn shí kuài	130
+钻石矿石	zuàn shí kuàng shí	130
+铁活板门	tiě huó bǎn mén	130
+铁陷阱	tiě xiàn jǐng	130
+铜傀儡像	tóng kuǐ lěi xiàng	130
+铜方块	tóng fāng kuài	130
+铜枝叶	tóng zhī yè	130
+铜栏杆	tóng lán gān	130
+铜格栅	tóng gé zhà	130
+铜水槽	tóng shuǐ cáo	130
+铜活板门	tóng huó bǎn mén	130
+铜火把	tóng huǒ bǎ	130
+铜灯笼	tóng dēng lóng	130
+铜箱子	tóng xiāng zi	130
+铜陷阱	tóng xiàn jǐng	130
+锈蚀嘅铜块	xiù shí kǎi tóng kuài	130
+锈蚀的涂蜡铜块	xiù shí de tú là tóng kuài	130
+锈蚀的铜块	xiù shí de tóng kuài	130
+镐方块	gǎo fāng kuài	130
+镶金黑石	xiāng jīn hēi shí	130
+闪长岩台阶	shǎn cháng yán tái jiē	130
+闪长岩墙	shǎn cháng yán qiáng	130
+闪长岩楼梯	shǎn cháng yán lóu tī	130
+阳光探测器	yáng guāng tàn cè qì	130
+阴沉石	yīn chén shí	130
+陷阱箱	xiàn jǐng xiāng	130
+隐形基岩	yǐn xíng jī yán	130
+雕刻南瓜	diāo kè nán guā	130
+雕纹下界砖块	diāo wén xià jiè zhuān kuài	130
+雕纹书架	diāo wén shū jià	130
+雕纹凝灰岩	diāo wén níng huī yán	130
+雕纹凝灰岩砖	diāo wén níng huī yán zhuān	130
+雕纹朱砂	diāo wén zhū shā	130
+雕纹树脂砖块	diāo wén shù zhī zhuān kuài	130
+雕纹浮冰	diāo wén fú bīng	130
+雕纹深板岩	diāo wén shēn bǎn yán	130
+雕纹灵魂页岩	diāo wén líng hún yè yán	130
+雕纹石砖	diāo wén shí zhuān	130
+雕纹石英块	diāo wén shí yīng kuài	130
+雕纹砂岩	diāo wén shā yán	130
+雕纹硫黄	diāo wén liú huáng	130
+雕纹磨制黑石	diāo wén mó zhì hēi shí	130
+雕纹紫珀块	diāo wén zǐ pò kuài	130
+雕纹红砂岩	diāo wén hóng shā yán	130
+雕纹铜块	diāo wén tóng kuài	130
+雪砖台阶	xuě zhuān tái jiē	130
+雪砖墙	xuě zhuān qiáng	130
+雪砖楼梯	xuě zhuān lóu tī	130
+青绿色潜影贝盒	qīng lǜ sè qián yǐng bèi hé	130
+青色潜影盒	qīng sè qián yǐng hé	130
+青色界伏盒	qīng sè jiè fú hé	130
+青金石块	qīng jīn shí kuài	130
+青金石矿石	qīng jīn shí kuàng shí	130
+音符盒	yīn fú hé	130
+饰纹陶罐	shì wén táo guàn	130
+马铃圆石	mǎ líng yuán shí	130
+马铃圆石台阶	mǎ líng yuán shí tái jiē	130
+马铃圆石墙	mǎ líng yuán shí qiáng	130
+马铃圆石楼梯	mǎ líng yuán shí lóu tī	130
+马铃石	mǎ líng shí	130
+马铃石台阶	mǎ líng shí tái jiē	130
+马铃石墙	mǎ líng shí qiáng	130
+马铃石楼梯	mǎ líng shí lóu tī	130
+马铃砂	mǎ líng shā	130
+马铃红石矿石	mǎ líng hóng shí kuàng shí	130
+马铃金矿石	mǎ líng jīn kuàng shí	130
+马铃铁矿石	mǎ líng tiě kuàng shí	130
+马铃铜矿石	mǎ líng tóng kuàng shí	130
+马铃青金石矿石	mǎ líng qīng jīn shí kuàng shí	130
+骷髅头颅	kū lóu tóu lú	130
+高枯草丛	gāo kū cǎo cóng	130
+高草丛	gāo cǎo cóng	130
+麦秆床	mài gǎn chuáng	130
+黄绿色潜影盒	huáng lǜ sè qián yǐng hé	130
+黄色杨树树叶	huáng sè yáng shù shù yè	130
+黄色潜影盒	huáng sè qián yǐng hé	130
+黄色潜影贝盒	huáng sè qián yǐng bèi hé	130
+黑橡木原木	hēi xiàng mù yuán mù	130
+黑橡木木材	hēi xiàng mù mù cái	130
+黑橡木材	hēi xiàng mù cái	130
+黑橡树原木	hēi xiàng shù yuán mù	130
+黑橡树叶	hēi xiàng shù yè	130
+黑橡树木头	hēi xiàng shù mù tou	130
+黑石台阶	hēi shí tái jiē	130
+黑石墙	hēi shí qiáng	130
+黑石楼梯	hēi shí lóu tī	130
+黑色潜影盒	hēi sè qián yǐng hé	130
+黑色界伏盒	hēi sè jiè fú hé	130
+黑色界伏蚌盒	hēi sè jiè fú bèng hé	130
+TNT矿车	tnt kuàng chē	90
+土径	tǔ jìng	90
+垂根	chuí gēn	90
+水下TNT	shuǐ xià tnt	90
+泥砖	ní zhuān	90
+滨菊	bīn jú	90
+砂土	shā tǔ	90
+竹块	zhú kuài	90
+红沙	hóng shā	90
+细雪	xì xuě	90
+脆冰	cuì bīng	90
+苔石	tái shí	90
+荧石	yíng shí	90
+菌柄	jūn bǐng	90
+菌核	jūn hé	90
+菌椗	jūn dìng	90
+蕈柄	xùn bǐng	90
+铜块	tóng kuài	90
+铜灯	tóng dēng	90
+铜链	tóng liàn	90
+铜门	tóng mén	90
+陶瓦	táo wǎ	90
+雪块	xuě kuài	90
+雪砖	xuě zhuān	90
+骨块	gǔ kuài	90
+凝灰岩	níng huī yán	40
+剩余物	shèng yú wù	40
+南瓜灯	nán guā dēng	40
+展示架	zhǎn shì jià	40
+有色玻璃	yǒu sè bō li	40
+灰化土	huī huà tǔ	40
+白杨木	bái yáng mù	40
+矢车菊	shǐ chē jú	40
+菌丝体	jūn sī tǐ	40
+金合欢树	jīn hé huān shù	40
+金矿石	jīn kuàng shí	40
+铜矿石	tóng kuàng shí	40
+闪长岩	shǎn cháng yán	40
+青蛙卵	qīng wā luǎn	40
+压缩空气	yā suō kōng qì	20
+可可豆	kě kě dòu	20
+告示牌	gào shì pái	20
+唱片机	chàng piàn jī	20
+实验台	shí yàn tái	20
+收纳袋	shōu nà dài	20
+方解石	fāng jiě shí	20
+樱花树	yīng huā shù	20
+沙岩	shā yán	20
+泥坯	ní pī	20
+灌木丛	guàn mù cóng	20
+玄武岩	xuán wǔ yán	20
+玻璃板	bō li bǎn	20
+砂轮	shā lún	20
+硫黄	liú huáng	20
+竹材	zhú cái	20
+竹板	zhú bǎn	20
+紫晶	zǐ jīng	20
+红树	hóng shù	20
+织布机	zhī bù jī	20
+脚手架	jiǎo shǒu jià	20
+花岗岩	huā gāng yán	20
+蓝冰	lán bīng	20
+虞美人	yú měi rén	20
+蜂箱	fēng xiāng	20
+蜘蛛网	zhī zhū wǎng	20
+运输船	yùn shū chuán	20
+避雷针	bì léi zhēn	20
+铁栏杆	tiě lán gān	20
+铁矿石	tiě kuàng shí	20
+霜冰	shuāng bīng	20
+仙人掌	xiān rén zhǎng	15
+合成器	hé chéng qì	15
+向日葵	xiàng rì kuí	15
+摄像机	shè xiàng jī	15
+混凝土	hùn níng tǔ	15
+胡萝卜	hú luó bo	15
+蒲公英	pú gōng yīng	15
+郁金香	yù jīn xiāng	15
+马铃薯	mǎ líng shǔ	15
+云杉	yún shān	12
+信标	xìn biāo	12
+光标	guāng biāo	12
+兰花	lán huā	12
+冰晶	bīng jīng	12
+冰锥	bīng zhuī	12
+圆石	yuán shí	12
+宝库	bǎo kù	12
+拉杆	lā gǎn	12
+木桶	mù tǒng	12
+木门	mù mén	12
+朱砂	zhū shā	12
+杨木	yáng mù	12
+标靶	biāo bǎ	12
+树皮	shù pí	12
+树苗	shù miáo	12
+桦木	huà mù	12
+橡树	xiàng shù	12
+沙石	shā shí	12
+沙砾	shā lì	12
+泥巴	ní ba	12
+浮冰	fú bīng	12
+海草	hǎi cǎo	12
+灯笼	dēng lóng	12
+熔岩	róng yán	12
+熔炉	róng lú	12
+白桦	bái huà	12
+睡莲	shuì lián	12
+石砖	shí zhuān	12
+砂岩	shā yán	12
+磁石	cí shí	12
+营火	yíng huǒ	12
+藤蔓	téng màn	12
+蜂巢	fēng cháo	12
+讲台	jiǎng tái	12
+金块	jīn kuài	12
+铁块	tiě kuài	12
+铁砧	tiě zhēn	12
+铁轨	tiě guǐ	12
+铁链	tiě liàn	12
+铁门	tiě mén	12
+铃兰	líng lán	12
+高炉	gāo lú	12
+黏土	nián tǔ	12
+龙蛋	lóng dàn	12
+龙首	lóng shǒu	12
+丁香	dīng xiāng	8
+书架	shū jià	8
+元素	yuán sù	8
+南瓜	nán guā	8
+原木	yuán mù	8
+台阶	tái jiē	8
+叶子	yè zi	8
+地毯	dì tǎn	8
+大脑	dà nǎo	8
+天空	tiān kōng	8
+小麦	xiǎo mài	8
+屏障	píng zhàng	8
+按钮	àn niǔ	8
+旗帜	qí zhì	8
+木头	mù tou	8
+木材	mù cái	8
+木板	mù bǎn	8
+栅栏	zhà lan	8
+树叶	shù yè	8
+树木	shù mù	8
+梯子	tī zi	8
+楼梯	lóu tī	8
+橡木	xiàng mù	8
+沙子	shā zi	8
+泥土	ní tǔ	8
+活塞	huó sāi	8
+海带	hǎi dài	8
+海绵	hǎi mián	8
+液体	yè tǐ	8
+漏斗	lòu dǒu	8
+火把	huǒ bǎ	8
+牡丹	mǔ dān	8
+玻璃	bō li	8
+珊瑚	shān hú	8
+甘蔗	gān zhè	8
+石头	shí tou	8
+矿石	kuàng shí	8
+空气	kōng qì	8
+竹子	zhú zi	8
+箱子	xiāng zi	8
+羊毛	yáng máo	8
+耕地	gēng dì	8
+芝士	zhī shì	8
+花盆	huā pén	8
+蛋糕	dàn gāo	8
+蜡烛	là zhú	8
+西瓜	xī guā	8
+边界	biān jiè	8
+黑板	hēi bǎn	8
+黑石	hēi shí	8
+齿轮	chǐ lún	8
+
+# 物品
+下界合金镐	xià jiè hé jīn gǎo	200
+不死图腾	bù sǐ tú téng	200
+末影之眼	mò yǐng zhī yǎn	200
+末影珍珠	mò yǐng zhēn zhū	200
+下界之星	xià jiè zhī xīng	180
+下界合金剑	xià jiè hé jīn jiàn	180
+下界合金斧	xià jiè hé jīn fǔ	180
+下界合金碎片	xià jiè hé jīn suì piàn	180
+下界合金锄	xià jiè hé jīn chú	180
+下界合金锭	xià jiè hé jīn dìng	180
+下界合金锹	xià jiè hé jīn qiāo	180
+刷怪蛋	shuā guài dàn	180
+恶魂之泪	è hún zhī lèi	180
+烈焰棒	liè yàn bàng	180
+紫颂果	zǐ sòng guǒ	180
+钻石剑	zuàn shí jiàn	180
+钻石镐	zuàn shí gǎo	180
+附魔书	fù mó shū	180
+附魔金苹果	fù mó jīn píng guǒ	180
+鞘翅	qiào chì	180
+三叉戟	sān chā jǐ	160
+潜影壳	qián yǐng ké	160
+重锤	zhòng chuí	160
+监守者刷怪蛋	jiān shǒu zhě shuā guài dàn	140
+Mojang徽标旗帜图案	mojang huī biāo qí zhì tú àn	130
+Mojang新徽标	mojang xīn huī biāo	130
+NPC刷怪蛋	npc shuā guài dàn	130
+一个极妙之物	yí gè jí miào zhī wù	130
+一叉戟	yì chā jǐ	130
+三色旗	sān sè qí	130
+下界合金升级	xià jiè hé jīn shēng jí	130
+下界合金斧头	xià jiè hé jīn fǔ tóu	130
+下界合金锄头	xià jiè hé jīn chú tou	130
+下界合金马铠	xià jiè hé jīn mǎ kǎi	130
+下界石英	xià jiè shí yīng	130
+下界砖	xià jiè zhuān	130
+不祥之瓶	bù xiáng zhī píng	130
+不祥试炼钥匙	bù xiáng shì liàn yào shi	130
+丛林木船	cóng lín mù chuán	130
+丛林木运输船	cóng lín mù yùn shū chuán	130
+丛林船	cóng lín chuán	130
+举臂纹样陶片	jǔ bì wén yàng táo piàn	130
+乌贼刷怪蛋	wū zéi shuā guài dàn	130
+书与笔	shū yǔ bǐ	130
+云杉木船	yún shān mù chuán	130
+云杉木运输船	yún shān mù yùn shū chuán	130
+代理机器人刷怪蛋	dài lǐ jī qì rén shuā guài dàn	130
+伏守者生怪蛋	fú shǒu zhě shēng guài dàn	130
+位移魔杖	wèi yí mó zhàng	130
+佳酿纹样陶片	jiā niàng wén yàng táo piàn	130
+僵尸刷怪蛋	jiāng shī shuā guài dàn	130
+僵尸村民刷怪蛋	jiāng shī cūn mín shuā guài dàn	130
+僵尸猪人刷怪蛋	jiāng shī zhū rén shuā guài dàn	130
+僵尸猪灵刷怪蛋	jiāng shī zhū líng shuā guài dàn	130
+僵尸疣猪兽刷怪蛋	jiāng shī yóu zhū shòu shuā guài dàn	130
+僵尸马刷怪蛋	jiāng shī mǎ shuā guài dàn	130
+僵尸鹦鹉螺刷怪蛋	jiāng shī yīng wǔ luó shuā guài dàn	130
+光灵箭	guāng líng jiàn	130
+兔子刷怪蛋	tù zi shuā guài dàn	130
+兔子生怪蛋	tù zi shēng guài dàn	130
+兔子皮	tù zi pí	130
+兔子脚	tù zi jiǎo	130
+兔肉煲	tù ròu bāo	130
+冻尸刷怪蛋	dòng shī shuā guài dàn	130
+凋灵刷怪蛋	diāo líng shuā guài dàn	130
+凋灵骷髅刷怪蛋	diāo líng kū lóu shuā guài dàn	130
+凋零怪生怪蛋	diāo líng guài shēng guài dàn	130
+出口之眼	chū kǒu zhī yǎn	130
+利刃纹样陶片	lì rèn wén yàng táo piàn	130
+刮削纹样陶片	guā xiāo wén yàng táo piàn	130
+动力矿车	dòng lì kuàng chē	130
+劫掠兽刷怪蛋	jié lüè shòu shuā guài dàn	130
+北极熊刷怪蛋	běi jí xióng shuā guài dàn	130
+南瓜派	nán guā pài	130
+卫道士刷怪蛋	wèi dào shì shuā guài dàn	130
+危机纹样陶片	wēi jī wén yàng táo piàn	130
+发光乌贼刷怪蛋	fā guāng wū zéi shuā guài dàn	130
+发光鱿鱼刷怪蛋	fā guāng yóu yú shuā guài dàn	130
+发酵蛛眼	fā jiào zhū yǎn	130
+史莱姆刷怪蛋	shǐ lái mǔ shuā guài dàn	130
+向导盔甲纹饰	xiàng dǎo kuī jiǎ wén shì	130
+命令方块矿车	mìng lìng fāng kuài kuàng chē	130
+命名牌	mìng míng pái	130
+品红色染料	pǐn hóng sè rǎn liào	130
+哞菇刷怪蛋	mōu gū shuā guài dàn	130
+哞菇生怪蛋	mōu gū shēng guài dàn	130
+哨兵盔甲纹饰	shào bīng kuī jiǎ wén shì	130
+唤魔者刷怪蛋	huàn mó zhě shuā guài dàn	130
+唱片残片	chàng piān cán piàn	130
+商贩羊驼刷怪蛋	shāng fàn yáng tuó shuā guài dàn	130
+善念恶魂刷怪蛋	shàn niàn è hún shuā guài dàn	130
+喷溅药水	pēn jiàn yào shuǐ	130
+嗅探兽刷怪蛋	xiù tàn shòu shuā guài dàn	130
+嗅探纹样陶片	xiù tàn wén yàng táo piàn	130
+嘎枝刷怪蛋	gā zhī shuā guài dàn	130
+嘎枝生怪蛋	gā zhī shēng guài dàn	130
+回响碎片	huí xiǎng suì piàn	130
+地球旗帜图案	dì qiú qí zhì tú àn	130
+垂钓纹样陶片	chuí diào wén yàng táo piàn	130
+塑造盔甲纹饰	sù zào kuī jiǎ wén shì	130
+墨西哥钝口螈刷怪蛋	mò xī gē dùn kǒu yuán shuā guài dàn	130
+复制秘技	fù zhì mì jì	130
+夜魅生怪蛋	yè mèi shēng guài dàn	130
+头颅盾徽旗帜图案	tóu lú dùn huī qí zhì tú àn	130
+头颅纹样陶片	tóu lú wén yàng táo piàn	130
+女巫刷怪蛋	nǚ wū shuā guài dàn	130
+女巫生怪蛋	nǚ wū shēng guài dàn	130
+守卫者刷怪蛋	shǒu wèi zhě shuā guài dàn	130
+实体之瓶	shí tǐ zhī píng	130
+实景视野	shí jǐng shì yě	130
+富饶纹样陶片	fù ráo wén yàng táo piàn	130
+尖塔盔甲纹饰	jiān tǎ kuī jiǎ wén shì	130
+尸壳刷怪蛋	shī ké shuā guài dàn	130
+山羊刷怪蛋	shān yáng shuā guài dàn	130
+山羊生怪蛋	shān yáng shēng guài dàn	130
+山羊角	shān yáng jiǎo	130
+岩浆史莱姆刷怪蛋	yán jiāng shǐ lái mǔ shuā guài dàn	130
+岩浆怪刷怪蛋	yán jiāng guài shuā guài dàn	130
+岩浆膏	yán jiāng gāo	130
+带宝箱的的竹筏	dài bǎo xiāng dí dí zhú fá	130
+带宝箱的竹筏	dài bǎo xiāng de zhú fá	130
+带箱子的丛林木船	dài xiāng zi de cóng lín mù chuán	130
+带箱子的云杉木船	dài xiāng zi de yún shān mù chuán	130
+带箱子的桦木船	dài xiāng zi de huà mù chuán	130
+带箱子的橡木船	dài xiāng zi de xiàng mù chuán	130
+带箱子的深色橡木船	dài xiāng zi de shēn sè xiàng mù chuán	130
+带箱子的红树木船	dài xiāng zi de hóng shù mù chuán	130
+带箱子的船	dài xiāng zi de chuán	130
+带箱子的苍白橡木船	dài xiāng zi de cāng bái xiàng mù chuán	130
+带箱子的金合欢木船	dài xiāng zi de jīn hé huān mù chuán	130
+干枯刷怪蛋	gān kū shuā guài dàn	130
+干海带	gàn hǎi dài	130
+幻翼刷怪蛋	huàn yì shuā guài dàn	130
+幻翼膜	huàn yì mó	130
+幽静盔甲纹饰	yōu jìng kuī jiǎ wén shì	130
+弓箭纹样陶片	gōng jiàn wén yàng táo piàn	130
+循声守卫刷怪蛋	xún shēng shǒu wèi shuā guài dàn	130
+微光钥匙	wēi guāng yào shi	130
+微风刷怪蛋	wēi fēng shuā guài dàn	130
+心碎纹样陶片	xīn suì wén yàng táo piàn	130
+快乐恶魂刷怪蛋	kuài lè è hún shuā guài dàn	130
+恶魂刷怪蛋	è hún shuā guài dàn	130
+恼鬼刷怪蛋	nǎo guǐ shuā guài dàn	130
+恼鬼盔甲纹饰	nǎo guǐ kuī jiǎ wén shì	130
+悦灵刷怪蛋	yuè líng shuā guài dàn	130
+悲恸纹样陶片	bēi tòng wén yàng táo piàn	130
+挚友纹样陶片	zhì yǒu wén yàng táo piàn	130
+掠夺者刷怪蛋	lüè duó zhě shuā guài dàn	130
+探险家地图	tàn xiǎn jiā dì tú	130
+探险纹样陶片	tàn xiǎn wén yàng táo piàn	130
+旋风人刷怪蛋	xuàn fēng rén shuā guài dàn	130
+旋风旗帜图案	xuàn fēng qí zhì tú àn	130
+旋风棒	xuàn fēng bàng	130
+旋风纹样陶片	xuàn fēng wén yàng táo piàn	130
+旋风魔杖	xuàn fēng mó zhàng	130
+旗帜图案	qí zhì tú àn	130
+智能体刷怪蛋	zhì néng tǐ shuā guài dàn	130
+暗树生物刷怪蛋	àn shù shēng wù shuā guài dàn	130
+暴击箭	bào jī jiàn	130
+更长的线	gèng cháng de xiàn	130
+末地水晶	mò dì shuǐ jīng	130
+末影人刷怪蛋	mò yǐng rén shuā guài dàn	130
+末影螨刷怪蛋	mò yǐng mǎn shuā guài dàn	130
+末影龙刷怪蛋	mò yǐng lóng shuā guài dàn	130
+杉木船	shān mù chuán	130
+村民刷怪蛋	cūn mín shuā guài dàn	130
+村民生怪蛋	cūn mín shēng guài dàn	130
+杨木船	yáng mù chuán	130
+杨木运输船	yáng mù yùn shū chuán	130
+树脂砖	shù zhī zhuān	130
+树荫纹样陶片	shù yīn wén yàng táo piàn	130
+棕色染料	zōng sè rǎn liào	130
+樱花木船	yīng huā mù chuán	130
+樱花木运输船	yīng huā mù yùn shū chuán	130
+橙色染料	chéng sè rǎn liào	130
+橡木船	xiàng mù chuán	130
+橡木运输船	xiàng mù yùn shū chuán	130
+毒光束	dú guāng shù	130
+毒树脂	dú shù zhī	130
+沙丘盔甲纹饰	shā qiū kuī jiǎ wén shì	130
+河豚刷怪蛋	hé tún shuā guài dàn	130
+河豚桶	hé tún tǒng	130
+河豚生怪蛋	hé tún shēng guài dàn	130
+沼骸刷怪蛋	zhǎo hái shuā guài dàn	130
+沼骸生怪蛋	zhǎo hái shēng guài dàn	130
+波纹边旗帜图案	bō wén biān qí zhì tú àn	130
+洞穴蜘蛛刷怪蛋	dòng xué zhī zhū shuā guài dàn	130
+洞穴蜘蛛生怪蛋	dòng xué zhī zhū shēng guài dàn	130
+流浪商人刷怪蛋	liú làng shāng rén shuā guài dàn	130
+流浪商人生怪蛋	liú làng shāng rén shēng guài dàn	130
+流浪者刷怪蛋	liú làng zhě shuā guài dàn	130
+流髑生怪蛋	liú dú shēng guài dàn	130
+浅色橡木船	qiǎn sè xiàng mù chuán	130
+海岸盔甲纹饰	hǎi àn kuī jiǎ wén shì	130
+海晶砂粒	hǎi jīng shā lì	130
+海晶碎片	hǎi jīng suì piàn	130
+海豚刷怪蛋	hǎi tún shuā guài dàn	130
+海豚生怪蛋	hǎi tún shēng guài dàn	130
+海龟刷怪蛋	hǎi guī shuā guài dàn	130
+海龟壳	hǎi guī ké	130
+海龟鳞甲	hǎi guī lín jiǎ	130
+涡流旗帜图案	wō liú qí zhì tú àn	130
+涡流盔甲纹饰	wō liú kuī jiǎ wén shì	130
+涡流纹样陶片	wō liú wén yàng táo piàn	130
+淡灰色染料	dàn huī sè rǎn liào	130
+淡蓝色染料	dàn lán sè rǎn liào	130
+深色橡木船	shēn sè xiàng mù chuán	130
+深色橡木运输船	shēn sè xiàng mù yùn shū chuán	130
+溺尸刷怪蛋	nì shī shuā guài dàn	130
+滞留药水	zhì liú yào shuǐ	130
+潜影贝刷怪蛋	qián yǐng bèi shuā guài dàn	130
+潮汐盔甲纹饰	cháo xī kuī jiǎ wén shì	130
+火焰弹	huǒ yàn dàn	130
+火焰魔杖	huǒ yàn mó zhàng	130
+灰色染料	huī sè rǎn liào	130
+炽足兽刷怪蛋	chì zú shòu shuā guài dàn	130
+烈焰人刷怪蛋	liè yàn rén shuā guài dàn	130
+烈焰使者生怪蛋	liè yàn shǐ zhě shēng guài dàn	130
+烈焰粉	liè yàn fěn	130
+烈焰纹样陶片	liè yàn wén yàng táo piàn	130
+烟火之星	yān huǒ zhī xīng	130
+烟花棒	yān huā bàng	130
+烟花火箭	yān huā huǒ jiàn	130
+烤马铃薯	kǎo mǎ líng shǔ	130
+烫手洋芋	tàng shǒu yáng yù	130
+热带鱼刷怪蛋	rè dài yú shuā guài dàn	130
+热带鱼桶	rè dài yú tǒng	130
+焦骸刷怪蛋	jiāo hái shuā guài dàn	130
+熊猫刷怪蛋	xióng māo shuā guài dàn	130
+熔岩桶	róng yán tǒng	130
+熟兔肉	shú tù ròu	130
+熟猪排	shú zhū pái	130
+熟羊肉	shú yáng ròu	130
+熟鲑鱼	shú guī yú	130
+熟鳕鱼	shú xuě yú	130
+熟鸡肉	shú jī ròu	130
+爆裂紫颂果	bào liè zǐ sòng guǒ	130
+爱心纹样陶片	ài xīn wén yàng táo piàn	130
+牛刷怪蛋	niú shuā guài dàn	130
+牛生怪蛋	niú shēng guài dàn	130
+牧民盔甲纹饰	mù mín kuī jiǎ wén shì	130
+特务刷怪蛋	tè wù shuā guài dàn	130
+犰狳刷怪蛋	qiú yú shuā guài dàn	130
+犰狳生怪蛋	qiú yú shēng guài dàn	130
+犰狳鳞甲	qiú yú lín jiǎ	130
+狐狸刷怪蛋	hú li shuā guài dàn	130
+狐狸生怪蛋	hú li shēng guài dàn	130
+狼刷怪蛋	láng shuā guài dàn	130
+狼嚎纹样陶片	láng háo wén yàng táo piàn	130
+狼生怪蛋	láng shēng guài dàn	130
+猪刷怪蛋	zhū shuā guài dàn	130
+猪灵刷怪蛋	zhū líng shuā guài dàn	130
+猪灵蛮兵刷怪蛋	zhū líng mán bīng shuā guài dàn	130
+猪灵野兽刷怪蛋	zhū líng yě shòu shuā guài dàn	130
+猪鼻旗帜图案	zhū bí qí zhì tú àn	130
+猪鼻盔甲纹饰	zhū bí kuī jiǎ wén shì	130
+猫刷怪蛋	māo shuā guài dàn	130
+猫咪刷怪蛋	māo mī shuā guài dàn	130
+珍宝纹样陶片	zhēn bǎo wén yàng táo piàn	130
+琥珀宝石	hǔ pò bǎo shí	130
+生兔肉	shēng tù ròu	130
+生怪蛋	shēng guài dàn	130
+生牛肉	shēng niú ròu	130
+生物蛋	shēng wù dàn	130
+生猪排	shēng zhū pái	130
+生羊肉	shēng yáng ròu	130
+生鲑鱼	shēng guī yú	130
+生鳕鱼	shēng xuě yú	130
+生鸡肉	shēng jī ròu	130
+界伏蚌生怪蛋	jiè fú bèng shēng guài dàn	130
+疣猪兽刷怪蛋	yóu zhū shòu shuā guài dàn	130
+白桦木船	bái huà mù chuán	130
+白桦木运输船	bái huà mù yùn shū chuán	130
+白色染料	bái sè rǎn liào	130
+皮革马铠	pí gé mǎ kǎi	130
+皮马铠	pí mǎ kǎi	130
+监守盔甲纹饰	jiān shǒu kuī jiǎ wén shì	130
+盔甲架	kuī jiǎ jià	130
+相思木船	xiāng sī mù chuán	130
+相片簿	xiàng piān bù	130
+眼眸盔甲纹饰	yǎn móu kuī jiǎ wén shì	130
+知识之书	zhī shi zhī shū	130
+知识之薯	zhī shi zhī shǔ	130
+矿境原料	kuàng jìng yuán liào	130
+砖纹旗帜图案	zhuān wén qí zhì tú àn	130
+硫方怪刷怪蛋	liú fāng guài shuā guài dàn	130
+硫方怪桶	liú fāng guài tǒng	130
+硫磺立方怪生怪蛋	liú huáng lì fāng guài shēng guài dàn	130
+箱子筏	xiāng zi fá	130
+箱子筏竹筏	xiāng zi fá zhú fá	130
+粉红色染料	fěn hóng sè rǎn liào	130
+紫水晶碎片	zǐ shuǐ jīng suì piàn	130
+紫色染料	zǐ sè rǎn liào	130
+红树木船	hóng shù mù chuán	130
+红树木运输船	hóng shù mù yùn shū chuán	130
+红树林船	hóng shù lín chuán	130
+红色染料	hóng sè rǎn liào	130
+细雪桶	xì xuě tǒng	130
+维克丝刷怪蛋	wéi kè sī shuā guài dàn	130
+绵羊刷怪蛋	mián yáng shuā guài dàn	130
+绿色染料	lǜ sè rǎn liào	130
+羊刷怪蛋	yáng shuā guài dàn	130
+羊驼刷怪蛋	yáng tuó shuā guài dàn	130
+美西螈刷怪蛋	měi xī yuán shuā guài dàn	130
+美西螈桶	měi xī yuán tǒng	130
+肋骨盔甲纹饰	lèi gǔ kuī jiǎ wén shì	130
+胡萝卜钓竿	hú luó bo diào gān	130
+花朵盾徽旗帜图案	huā duǒ dùn huī qí zhì tú àn	130
+苍白橡木船	cāng bái xiàng mù chuán	130
+苍白橡木运输船	cāng bái xiàng mù yùn shū chuán	130
+苍白橡树运输船	cāng bái xiàng shù yùn shū chuán	130
+苦力怕刷怪蛋	kǔ lì pà shuā guài dàn	130
+苦力怕生怪蛋	kǔ lì pà shēng guài dàn	130
+苦力怕盾徽旗帜图案	kǔ lì pà dùn huī qí zhì tú àn	130
+荒野盔甲纹饰	huāng yě kuī jiǎ wén shì	130
+荧光墨囊	yíng guāng mò náng	130
+荧光鱿鱼刷怪蛋	yíng guāng yóu yú shuā guài dàn	130
+荧石粉	yíng shí fěn	130
+蓝色染料	lán sè rǎn liào	130
+蘑菇煲	mó gu bāo	130
+蜘蛛刷怪蛋	zhī zhū shuā guài dàn	130
+蜘蛛生怪蛋	zhī zhū shēng guài dàn	130
+蜘蛛眼	zhī zhū yǎn	130
+蜜蜂刷怪蛋	mì fēng shuā guài dàn	130
+蜜蜂生怪蛋	mì fēng shēng guài dàn	130
+蝌蚪刷怪蛋	kē dǒu shuā guài dàn	130
+蝌蚪桶	kē dǒu tǒng	130
+蝌蚪生怪蛋	kē dǒu shēng guài dàn	130
+蝙蝠刷怪蛋	biān fú shuā guài dàn	130
+蝙蝠生怪蛋	biān fú shēng guài dàn	130
+蠹虫刷怪蛋	dù chóng shuā guài dàn	130
+行商羊驼刷怪蛋	xíng shāng yáng tuó shuā guài dàn	130
+西瓜片	xī guā piàn	130
+试炼钥匙	shì liàn yào shi	130
+诡异菌钓竿	guǐ yì jūn diào gān	130
+调试棒	tiáo shì bàng	130
+谜之炖菜	mí zhī dùn cài	130
+豹猫刷怪蛋	bào māo shuā guài dàn	130
+超级肥料	chāo jí féi liào	130
+运输竹筏	yùn shū zhú fá	130
+远古守卫者刷怪蛋	yuǎn gǔ shǒu wèi zhě shuā guài dàn	130
+迷途骷髅刷怪蛋	mí tú kū lóu shuā guài dàn	130
+追溯指针	zhuī sù zhǐ zhēn	130
+采矿纹样陶片	cǎi kuàng wén yàng táo piàn	130
+金合欢木船	jīn hé huān mù chuán	130
+金合欢木运输船	jīn hé huān mù yùn shū chuán	130
+金胡萝卜	jīn hú luó bo	130
+金马铠	jīn mǎ kǎi	130
+钝口螈刷怪蛋	dùn kǒu yuán shuā guài dàn	130
+钻石斧	zuàn shí fǔ	130
+钻石锄	zuàn shí chú	130
+钻石锹	zuàn shí qiāo	130
+钻石马铠	zuàn shí mǎ kǎi	130
+铁傀儡刷怪蛋	tiě kuǐ lěi shuā guài dàn	130
+铁马铠	tiě mǎ kǎi	130
+铜傀儡刷怪蛋	tóng kuǐ lěi shuā guài dàn	130
+铜制号角	tóng zhì hào jiǎo	130
+铜十字镐	tóng shí zì gǎo	130
+铜马铠	tóng mǎ kǎi	130
+镶铆盔甲纹饰	xiāng mǎo kuī jiǎ wén shì	130
+闪烁的西瓜片	shǎn shuò de xī guā piàn	130
+阿莱刷怪蛋	ā lái shuā guài dàn	130
+附箱子的丛林船	fù xiāng zi de cóng lín chuán	130
+附箱子的木筏	fù xiāng zi de mù fá	130
+附箱子的杉木船	fù xiāng zi de shān mù chuán	130
+附箱子的樱花木船	fù xiāng zi de yīng huā mù chuán	130
+附箱子的橡木船	fù xiāng zi de xiàng mù chuán	130
+附箱子的浅色橡木船	fù xiāng zi de qiǎn sè xiàng mù chuán	130
+附箱子的白桦木船	fù xiāng zi de bái huà mù chuán	130
+附箱子的相思木船	fù xiāng zi de xiāng sī mù chuán	130
+附箱子的竹筏	fù xiāng zi de zhú fá	130
+附箱子的红树林船	fù xiāng zi de hóng shù lín chuán	130
+附箱子的船	fù xiāng zi de chuán	130
+附箱子的苍白橡木船	fù xiāng zi de cāng bái xiàng mù chuán	130
+附箱子的黑橡木船	fù xiāng zi de hēi xiàng mù chuán	130
+附魔之瓶	fù mó zhī píng	130
+雇主盔甲纹饰	gù zhǔ kuī jiǎ wén shì	130
+雪人生怪蛋	xuě rén shēng guài dàn	130
+雪傀儡刷怪蛋	xuě kuǐ lěi shuā guài dàn	130
+青色染料	qīng sè rǎn liào	130
+青蛙刷怪蛋	qīng wā shuā guài dàn	130
+青蛙生怪蛋	qīng wā shēng guài dàn	130
+音乐唱片	yīn yuè chàng piàn	130
+马刷怪蛋	mǎ shuā guài dàn	130
+驴刷怪蛋	lǘ shuā guài dàn	130
+骆驼刷怪蛋	luò tuó shuā guài dàn	130
+骆驼尸壳刷怪蛋	luò tuó shī ké shuā guài dàn	130
+骡刷怪蛋	luó shuā guài dàn	130
+骷髅刷怪蛋	kū lóu shuā guài dàn	130
+骷髅马刷怪蛋	kū lóu mǎ shuā guài dàn	130
+鱿鱼刷怪蛋	yóu yú shuā guài dàn	130
+鲑鱼刷怪蛋	guī yú shuā guài dàn	130
+鲑鱼桶	guī yú tǒng	130
+鳕鱼刷怪蛋	xuě yú shuā guài dàn	130
+鳕鱼桶	xuě yú tǒng	130
+鸡刷怪蛋	jī shuā guài dàn	130
+鸡泡鱼刷怪蛋	jī pào yú shuā guài dàn	130
+鹦鹉刷怪蛋	yīng wǔ shuā guài dàn	130
+鹦鹉螺刷怪蛋	yīng wǔ luó shuā guài dàn	130
+鹦鹉螺壳	yīng wǔ luó ké	130
+鹦鹉螺铠	yīng wǔ luó kǎi	130
+麦捆纹样陶片	mài kǔn wén yàng táo piàn	130
+黄绿色染料	huáng lǜ sè rǎn liào	130
+黄色染料	huáng sè rǎn liào	130
+黄金剑	huáng jīn jiàn	130
+黄金斧	huáng jīn fǔ	130
+黄金锄	huáng jīn chú	130
+黄金锹	huáng jīn qiāo	130
+黄金镐	huáng jīn gǎo	130
+黄金马铠	huáng jīn mǎ kǎi	130
+黏土球	nián tǔ qiú	130
+黏液球	nián yè qiú	130
+黑曜石船	hēi yào shí chuán	130
+黑橡木船	hēi xiàng mù chuán	130
+黑色染料	hēi sè rǎn liào	130
+墨囊	mò náng	90
+奶桶	nǎi tǒng	90
+木斧	mù fǔ	90
+木锄	mù chú	90
+木锹	mù qiāo	90
+木镐	mù gǎo	90
+狼铠	láng kǎi	90
+石剑	shí jiàn	90
+石锄	shí chú	90
+石锹	shí qiāo	90
+石镐	shí gǎo	90
+箱船	xiāng chuán	90
+粗金	cū jīn	90
+粗铁	cū tiě	90
+粗铜	cū tóng	90
+药箭	yào jiàn	90
+薯饼	shǔ bǐng	90
+蜜脾	mì pí	90
+金斧	jīn fǔ	90
+金粒	jīn lì	90
+金锄	jīn chú	90
+金锹	jīn qiāo	90
+金镐	jīn gǎo	90
+铁斧	tiě fǔ	90
+铁粒	tiě lì	90
+铁锄	tiě chú	90
+铜剑	tóng jiàn	90
+铜斧	tóng fǔ	90
+铜粒	tóng lì	90
+铜锄	tóng chú	90
+铜锭	tóng dìng	90
+铜锹	tóng qiāo	90
+铜镐	tóng gǎo	90
+镐子	gǎo zǐ	90
+陶片	táo piàn	90
+风弹	fēng dàn	90
+马铠	mǎ kǎi	90
+龙息	lóng xī	90
+十字镐	shí zì gǎo	40
+甜菜汤	tián cài tāng	40
+电子脚镣	diàn zǐ jiǎo liào	40
+蜂蜜瓶	fēng mì píng	40
+打火石	dǎ huǒ shí	20
+拴绳	shuān shéng	20
+挽具	wǎn jù	20
+海洋之心	hǎi yáng zhī xīn	20
+热带鱼	rè dài yú	20
+玻璃瓶	bō li píng	20
+石斧	shí fǔ	20
+绿宝石	lǜ bǎo shí	20
+金剑	jīn jiàn	20
+金苹果	jīn píng guǒ	20
+钓鱼竿	diào yú gān	20
+铁镐	tiě gǎo	20
+青金石	qīng jīn shí	20
+化合物	huà hé wù	15
+指南针	zhǐ nán zhēn	15
+智能手表	zhì néng shǒu biǎo	15
+望远镜	wàng yuǎn jìng	15
+木剑	mù jiàn	12
+木棍	mù gùn	12
+木炭	mù tàn	12
+染料	rǎn liào	12
+法棍	fǎ gùn	12
+燧石	suì shí	12
+矿车	kuàng chē	12
+竹筏	zhú fá	12
+箭矢	jiàn shǐ	12
+红砖	hóng zhuān	12
+腐肉	fǔ ròu	12
+金锭	jīn dìng	12
+铁剑	tiě jiàn	12
+铁桶	tiě tǒng	12
+铁锭	tiě dìng	12
+铁锹	tiě qiāo	12
+铲子	chǎn zi	12
+锄头	chú tou	12
+马鞍	mǎ ān	12
+骨粉	gǔ fěn	12
+冰球	bīng qiú	8
+击打	jī dǎ	8
+刷子	shuā zi	8
+剪刀	jiǎn dāo	8
+去皮	qù pí	8
+合成	hé chéng	8
+唱片	chàng piān	8
+地图	dì tú	8
+坐垫	zuò diàn	8
+墓碑	mù bēi	8
+小船	xiǎo chuán	8
+工具	gōng jù	8
+建造	jiàn zào	8
+成书	chéng shū	8
+斧头	fǔ tóu	8
+斧子	fǔ zi	8
+时钟	shí zhōng	8
+曲奇	qū qí	8
+标签	biāo qiān	8
+武器	wǔ qì	8
+气球	qì qiú	8
+水桶	shuǐ tǒng	8
+河豚	hé tún	8
+火药	huǒ yào	8
+煤炭	méi tàn	8
+照片	zhào piān	8
+牛排	niú pái	8
+皮革	pí gé	8
+盔甲	kuī jiǎ	8
+盾牌	dùn pái	8
+羽毛	yǔ máo	8
+脚印	jiǎo yìn	8
+苹果	píng guǒ	8
+药水	yào shuǐ	8
+药物	yào wù	8
+跟随	gēn suí	8
+钻石	zuàn shí	8
+雪球	xuě qiú	8
+面包	miàn bāo	8
+食物	shí wù	8
+骨头	gǔ tou	8
+高亮	gāo liàng	8
+鸡蛋	jī dàn	8
+
+# 生物与实体
+凋灵骷髅	diāo líng kū lóu	200
+末影人	mò yǐng rén	200
+末影龙	mò yǐng lóng	200
+苦力怕	kǔ lì pà	200
+僵尸猪灵	jiāng shī zhū líng	180
+凋灵	diāo líng	180
+劫掠兽	jié lüè shòu	180
+嗅探兽	xiù tàn shòu	180
+嘎枝	gā zhī	180
+尸壳	shī ké	180
+恼鬼	nǎo guǐ	180
+悦灵	yuè líng	180
+旋风人	xuàn fēng rén	180
+沼骸	zhǎo hái	180
+溺尸	nì shī	180
+潜影贝	qián yǐng bèi	180
+炽足兽	chì zú shòu	180
+烈焰人	liè yàn rén	180
+猪灵	zhū líng	180
+猪灵蛮兵	zhū líng mán bīng	180
+疣猪兽	yóu zhū shòu	180
+监守者	jiān shǒu zhě	180
+远古守卫者	yuǎn gǔ shǒu wèi zhě	180
+铁傀儡	tiě kuǐ lěi	180
+雪傀儡	xuě kuǐ lěi	180
+恶魂	è hún	160
+末影螨	mò yǐng mǎn	160
+流浪商人	liú làng shāng rén	160
+美西螈	měi xī yuán	160
+蠹虫	dù chóng	160
+行商羊驼	xíng shāng yáng tuó	160
+下落的方块	xià luò de fāng kuài	140
+不祥之物生成器	bù xiáng zhī wù shēng chéng qì	140
+亡灵生物	wáng líng shēng wù	140
+交互实体	jiāo hù shí tǐ	140
+僵尸村民	jiāng shī cūn mín	140
+僵尸疣猪兽	jiāng shī yóu zhū shòu	140
+僵尸马	jiāng shī mǎ	140
+僵尸鹦鹉螺	jiāng shī yīng wǔ luó	140
+凋灵之首	diāo líng zhī shǒu	140
+制图师	zhì tú shī	140
+制箭师	zhì jiàn shī	140
+区域效果云	qū yù xiào guǒ yún	140
+发光鱿鱼	fā guāng yóu yú	140
+合成产物	hé chéng chǎn wù	140
+唤魔者	huàn mó zhě	140
+唤魔者尖牙	huàn mó zhě jiān yá	140
+宠物北极熊	chǒng wù běi jí xióng	140
+宠物史莱姆	chǒng wù shǐ lái mǔ	140
+宠物哞菇	chǒng wù mōu gū	140
+宠物海龟	chǒng wù hǎi guī	140
+宠物牛	chǒng wù niú	140
+宠物犰狳	chǒng wù qiú yú	140
+宠物狐狸	chǒng wù hú li	140
+宠物狼	chǒng wù láng	140
+宠物美西螈	chǒng wù měi xī yuán	140
+宠物苦力怕	chǒng wù kǔ lì pà	140
+宠物蜜蜂	chǒng wù mì fēng	140
+宠物青蛙	chǒng wù qīng wā	140
+宠物鸡	chǒng wù jī	140
+小火球	xiǎo huǒ qiú	140
+展示实体	zhǎn shì shí tǐ	140
+岩浆怪	yán jiāng guài	140
+工具匠	gōng jù jiàng	140
+幻术师	huàn shù shī	140
+弹射物	dàn shè wù	140
+微笑的苦力怕	wēi xiào de kǔ lì pà	140
+快乐恶魂	kuài lè è hún	140
+愤怒恶魂	fèn nù è hún	140
+技术迷苦力怕	jì shù mí kǔ lì pà	140
+拴绳结	shuān shéng jié	140
+智能体	zhì néng tǐ	140
+月球牛	yuè qiú niú	140
+末影龙火球	mò yǐng lóng huǒ qiú	140
+武器匠	wǔ qì jiàng	140
+毒鳍台阶	dú qí tái jiē	140
+洞穴蜘蛛	dòng xué zhī zhū	140
+活化方块	huó huà fāng kuài	140
+活化方块命令	huó huà fāng kuài mìng lìng	140
+流浪者	liú làng zhě	140
+潜影弹	qián yǐng dàn	140
+灾厄村民	zāi è cūn mín	140
+爱心傀儡	ài xīn kuǐ lěi	140
+玩家模型	wán jiā mó xíng	140
+瘟疫鲸台阶	wēn yì jīng tái jiē	140
+盔甲匠	kuī jiǎ jiàng	140
+硫方怪	liú fāng guài	140
+粉红凋灵	fěn hóng diāo líng	140
+红石虫	hóng shí chóng	140
+经验球	jīng yàn qiú	140
+羊驼唾沫	yáng tuó tuò mò	140
+聊天气泡	liáo tiān qì pào	140
+节肢生物	jié zhī shēng wù	140
+蜘蛛骑士	zhī zhū qí shì	140
+远古守卫者幽灵	yuǎn gǔ shǒu wèi zhě yōu líng	140
+铜傀儡	tóng kuǐ lěi	140
+闪电束	shǎn diàn shù	140
+骆驼尸壳	luò tuó shī ké	140
+骷髅马	kū lóu mǎ	140
+鸡骑士	jī qí shì	140
+冻尸	dòng shī	110
+哞菇	mōu gū	110
+幻翼	huàn yì	110
+焦骸	jiāo hái	110
+光线追踪	guāng xiàn zhuī zōng	20
+卫道士	wèi dào shì	20
+史莱姆	shǐ lái mǔ	20
+图书管理员	tú shū guǎn lǐ yuán	20
+守卫者	shǒu wèi zhě	20
+建造者	jiàn zào zhě	20
+掠夺者	lüè duó zhě	20
+水生生物	shuǐ shēng shēng wù	20
+牧羊人	mù yáng rén	20
+萤火虫	yíng huǒ chóng	20
+豹猫	bào māo	20
+鹦鹉螺	yīng wǔ luó	20
+北极熊	běi jí xióng	15
+渔夫	yú fū	12
+犰狳	qiú yú	12
+皮匠	pí jiàng	12
+石匠	shí jiàng	12
+绵羊	mián yáng	12
+羊驼	yáng tuó	12
+蝌蚪	kē dǒu	12
+骑乘	qí chéng	12
+鲑鱼	guī yú	12
+鳕鱼	xuě yú	12
+僵尸	jiāng shī	8
+兔子	tù zi	8
+农民	nóng mín	8
+动物	dòng wù	8
+女巫	nǚ wū	8
+屠夫	tú fū	8
+山羊	shān yáng	8
+巨人	jù rén	8
+村民	cūn mín	8
+标记	biāo jì	8
+海豚	hǎi tún	8
+海龟	hǎi guī	8
+火球	huǒ qiú	8
+熊猫	xióng māo	8
+牧师	mù shī	8
+狐狸	hú li	8
+玩家	wán jiā	8
+蜘蛛	zhī zhū	8
+蜜蜂	mì fēng	8
+蝙蝠	biān fú	8
+青蛙	qīng wā	8
+骆驼	luò tuó	8
+骷髅	kū lóu	8
+鱿鱼	yóu yú	8
+鹦鹉	yīng wǔ	8
+
+# 维度
+主世界	zhǔ shì jiè	160
+末地	mò dì	150
+下界	xià jiè	120
+
+# 生物群系
+深暗之域	shēn àn zhī yù	180
+生物群系	shēng wù qún xì	180
+繁茂洞穴	fán mào dòng xué	180
+蘑菇岛	mó gu dǎo	180
+灵魂沙峡谷	líng hún shā xiá gǔ	160
+玄武岩三角洲	xuán wǔ yán sān jiǎo zhōu	160
+绯红森林	fēi hóng sēn lín	160
+诡异森林	guǐ yì sēn lín	160
+下界荒地	xià jiè huāng dì	140
+丛林丘陵	cóng lín qiū líng	140
+丛林变种	cóng lín biàn zhǒng	140
+丛林边缘变种	cóng lín biān yuán biàn zhǒng	140
+冰冻深海	bīng dòng shēn hǎi	140
+冰刺之地	bīng cì zhī dì	140
+冰原沙漠	bīng yuán shā mò	140
+冰封山峰	bīng fēng shān fēng	140
+冰封洞穴	bīng fēng dòng xué	140
+冷水海洋	lěng shuǐ hǎi yáng	140
+冷水深海	lěng shuǐ shēn hǎi	140
+原始云杉针叶林	yuán shǐ yún shān zhēn yè lín	140
+原始松木针叶林	yuán shǐ sōng mù zhēn yè lín	140
+原始桦木森林	yuán shǐ huà mù sēn lín	140
+向日葵平原	xiàng rì kuí píng yuán	140
+季节性森林	jì jié xìng sēn lín	140
+尖峭山峰	jiān qiào shān fēng	140
+山地边缘	shān dì biān yuán	140
+巨型云杉针叶林丘陵	jù xíng yún shān zhēn yè lín qiū líng	140
+巨型针叶林丘陵	jù xíng zhēn yè lín qiū líng	140
+恶地高原	è dì gāo yuán	140
+恶地高原变种	è dì gāo yuán biàn zhǒng	140
+斑驳森林	bān bó sēn lín	140
+暖水海洋	nuǎn shuǐ hǎi yáng	140
+暖水深海	nuǎn shuǐ shēn hǎi	140
+末地内陆	mò dì nèi lù	140
+末地小型岛屿	mò dì xiǎo xíng dǎo yǔ	140
+末地荒地	mò dì huāng dì	140
+末地高地	mò dì gāo dì	140
+桦木森林	huà mù sēn lín	140
+桦木森林丘陵	huà mù sēn lín qiū líng	140
+樱花树林	yīng huā shù lín	140
+沙漠丘陵	shā mò qiū líng	140
+沙漠湖泊	shā mò hú pō	140
+沼泽丘陵	zhǎo zé qiū líng	140
+温水海洋	wēn shuǐ hǎi yáng	140
+温水深海	wēn shuǐ shēn hǎi	140
+灌木丛地	guàn mù cóng de	140
+热带草原	rè dài cǎo yuán	140
+热带高原	rè dài gāo yuán	140
+疏林恶地	shū lín è dì	140
+破碎的热带高原	pò suì de rè dài gāo yuán	140
+硫黄洞穴	liú huáng dòng xué	140
+积雪山坡	jī xuě shān pō	140
+积雪沙滩	jī xuě shā tān	140
+积雪的针叶林丘陵	jī xuě de zhēn yè lín qiū líng	140
+积雪的针叶林山地	jī xuě de zhēn yè lín shān dì	140
+积雪针叶林	jī xuě zhēn yè lín	140
+稀疏丛林	xī shū cóng lín	140
+竹林丘陵	zhú lín qiū líng	140
+繁花森林	fán huā sēn lín	140
+繁茂的丘陵	fán mào de qiū líng	140
+繁茂的恶地高原变种	fán mào de è dì gāo yuán biàn zhǒng	140
+红树林沼泽	hóng shù lín zhǎo zé	140
+腐败区	fǔ bài qū	140
+苍白之园	cāng bái zhī yuán	140
+蘑菇岛岸	mó gu dǎo àn	140
+裸岩山峰	luǒ yán shān fēng	140
+针叶林丘陵	zhēn yè lín qiū líng	140
+针叶林山地	zhēn yè lín shān dì	140
+风蚀恶地	fēng shí è dì	140
+风袭丘陵	fēng xí qiū líng	140
+风袭森林	fēng xí sēn lín	140
+风袭沙砾丘陵	fēng xí shā lì qiū líng	140
+风袭热带草原	fēng xí rè dài cǎo yuán	140
+高大桦木丘陵	gāo dà huà mù qiū líng	140
+黑森林丘陵	hēi sēn lín qiū líng	140
+冻河	dòng hé	110
+冻洋	dòng yáng	110
+恶地	è dì	110
+石岸	shí àn	110
+雪林	xuě lín	110
+冻原	dòng yuán	20
+植物园	zhí wù yuán	20
+针叶林	zhēn yè lín	20
+黑森林	hēi sēn lín	20
+废土	fèi tǔ	12
+溶洞	róng dòng	12
+竹林	zhú lín	12
+草甸	cǎo diān	12
+雪原	xuě yuán	12
+丛林	cóng lín	8
+山地	shān dì	8
+平原	píng yuán	8
+形状	xíng zhuàng	8
+森林	sēn lín	8
+沙滩	shā tān	8
+沙漠	shā mò	8
+河流	hé liú	8
+沼泽	zhǎo zé	8
+海洋	hǎi yáng	8
+深海	shēn hǎi	8
+田野	tián yě	8
+虚空	xū kōng	8
+雨林	yǔ lín	8
+雪山	xuě shān	8
+
+# 魔咒与附魔
+经验修补	jīng yàn xiū bǔ	200
+亡灵杀手	wáng líng shā shǒu	180
+冰霜行者	bīng shuāng xíng zhě	180
+摔落缓冲	shuāi luò huǎn chōng	180
+横扫之刃	héng sǎo zhī rèn	180
+水下速掘	shuǐ xià sù jué	180
+消失诅咒	xiāo shī zǔ zhòu	180
+深海探索者	shēn hǎi tàn suǒ zhě	180
+火焰附加	huǒ yàn fù jiā	180
+灵魂疾行	líng hún jí xíng	180
+精准采集	jīng zhǔn cǎi jí	180
+绑定诅咒	bǎng dìng zǔ zhòu	180
+节肢杀手	jié zhī shā shǒu	180
+迅捷潜行	xùn jié qián xíng	180
+弹射物保护	dàn shè wù bǎo hù	160
+时运	shí yùn	160
+火焰保护	huǒ yàn bǎo hù	160
+爆炸保护	bào zhà bǎo hù	160
+多重射击	duō chóng shè jī	140
+快速装填	kuài sù zhuāng tián	140
+水下呼吸	shuǐ xià hū xī	140
+海之眷顾	hǎi zhī juàn gù	140
+引雷	yǐn léi	110
+火矢	huǒ shǐ	110
+祛魔	qū mó	110
+风爆	fēng bào	110
+饵钓	ěr diào	110
+劈裂	pī liè	12
+激流	jī liú	12
+破甲	pò jiǎ	12
+突进	tū jìn	12
+保护	bǎo hù	8
+冲击	chōng jī	8
+击退	jī tuì	8
+力量	lì liàng	8
+忠诚	zhōng chéng	8
+抢夺	qiǎng duó	8
+效率	xiào lǜ	8
+无限	wú xiàn	8
+穿刺	chuān cì	8
+穿透	chuān tòu	8
+耐久	nài jiǔ	8
+致密	zhì mì	8
+荆棘	jīng jí	8
+锋利	fēng lì	8
+附魔	fù mó	8
+魔咒	mó zhòu	8
+
+# 状态效果
+不祥之兆	bù xiáng zhī zhào	180
+伤害吸收	shāng hài xī shōu	130
+抗性提升	kàng xìng tí shēng	130
+挖掘疲劳	wā jué pí láo	130
+村庄英雄	cūn zhuāng yīng xióng	130
+海豚的恩惠	hǎi tún de ēn huì	130
+潮涌能量	cháo yǒng néng liàng	130
+状态效果	zhuàng tài xiào guǒ	130
+生命恢复	shēng mìng huī fù	130
+生命提升	shēng mìng tí shēng	130
+瞬间伤害	shùn jiān shāng hài	130
+瞬间治疗	shùn jiān zhì liáo	130
+瞬间的爱	shùn jiān de ài	130
+袭击之兆	xí jī zhī zhào	130
+试炼之兆	shì liàn zhī zhào	130
+跳跃提升	tiào yuè tí shēng	130
+非常滑	fēi cháng huá	130
+鹦鹉螺之息	yīng wǔ luó zhī xī	130
+抗火	kàng huǒ	90
+渗浆	shèn jiāng	90
+盘丝	pán sī	90
+蓄风	xù fēng	90
+缓降	huǎn jiàng	20
+反胃	fǎn wèi	12
+夜视	yè shì	12
+急迫	jí pò	12
+胶着	jiāo zhuó	12
+霉运	méi yùn	12
+飘浮	piāo fú	12
+中毒	zhòng dú	8
+冰冻	bīng dòng	8
+凋零	diāo líng	8
+发光	fā guāng	8
+失明	shī míng	8
+寄生	jì shēng	8
+幸运	xìng yùn	8
+缓慢	huǎn màn	8
+虚弱	xū ruò	8
+迅捷	xùn jié	8
+隐身	yǐn shēn	8
+饥饿	jī è	8
+饱和	bǎo hé	8
+黑暗	hēi àn	8
+
+# 药水
+伤害药水	shāng hài yào shuǐ	130
+再生药水	zài shēng yào shuǐ	130
+冰冻药水	bīng dòng yào shuǐ	130
+剧毒药水	jù dú yào shuǐ	130
+力量药水	lì liàng yào shuǐ	130
+夜视药水	yè shì yào shuǐ	130
+平凡的药水	píng fán de yào shuǐ	130
+幸运药水	xìng yùn yào shuǐ	130
+抗火药水	kàng huǒ yào shuǐ	130
+水肺药水	shuǐ fèi yào shuǐ	130
+治疗药水	zhì liáo yào shuǐ	130
+浓稠的药水	nóng chóu de yào shuǐ	130
+渗浆药水	shèn jiāng yào shuǐ	130
+盘丝药水	pán sī yào shuǐ	130
+神龟药水	shén guī yào shuǐ	130
+粗制的药水	cū zhì de yào shuǐ	130
+缓降药水	huǎn jiàng yào shuǐ	130
+药水效果	yào shuǐ xiào guǒ	130
+药水酿造	yào shuǐ niàng zào	130
+蓄风药水	xù fēng yào shuǐ	130
+虚弱药水	xū ruò yào shuǐ	130
+虫蚀药水	chóng shí yào shuǐ	130
+衰变药水	shuāi biàn yào shuǐ	130
+跳跃药水	tiào yuè yào shuǐ	130
+迅捷药水	xùn jié yào shuǐ	130
+还原药水	huán yuán yào shuǐ	130
+迟缓药水	chí huǎn yào shuǐ	130
+隐身药水	yǐn shēn yào shuǐ	130
+水瓶	shuǐ píng	12
+
+# 结构
+下界要塞	xià jiè yào sài	180
+丛林神庙	cóng lín shén miào	180
+古代城市	gǔ dài chéng shì	180
+堡垒遗迹	bǎo lěi yí jì	180
+掠夺者前哨站	lüè duó zhě qián shào zhàn	180
+末地城	mò dì chéng	180
+林地府邸	lín dì fǔ dǐ	180
+沙漠神殿	shā mò shén diàn	180
+海底神殿	hǎi dǐ shén diàn	180
+试炼密室	shì liàn mì shì	180
+下界化石	xià jiè huà shí	140
+冰冻顶层	bīng dòng dǐng céng	140
+冰裂隙	bīng liè xì	140
+冰锥簇	bīng zhuī cù	140
+初始平台	chū shǐ píng tái	140
+刷怪房	shuā guài fáng	140
+古迹废墟	gǔ jì fèi xū	140
+地形特征	dì xíng tè zhēng	140
+埋藏的宝藏	mái cáng de bǎo zàng	140
+填充层	tián chōng céng	140
+多叶黏土层	duō yè nián tǔ céng	140
+大型冰锥	dà xíng bīng zhuī	140
+奖励箱	jiǎng lì xiāng	140
+巨型绯红菌	jù xíng fēi hóng jūn	140
+巨型蘑菇	jù xíng mó gu	140
+巨型诡异菌	jù xíng guǐ yì jūn	140
+幽匿斑块	yōu nì bān kuài	140
+废弃传送门	fèi qì chuán sòng mén	140
+废弃矿井	fèi qì kuàng jǐng	140
+方块堆	fāng kuài duī	140
+末地平台	mò dì píng tái	140
+末地浮岛	mò dì fú dǎo	140
+末地祭坛	mò dì jì tán	140
+末地船	mò dì chuán	140
+水下岩浆块	shuǐ xià yán jiāng kuài	140
+沙漠水井	shā mò shuǐ jǐng	140
+沼泽小屋	zhǎo zé xiǎo wū	140
+洞穴藤蔓	dòng xué téng màn	140
+海底废墟	hǎi dǐ fèi xū	140
+滴水石	dī shuǐ shí	140
+熔岩湖	róng yán hú	140
+玄武岩柱	xuán wǔ yán zhù	140
+玄武岩石柱林	xuán wǔ yán shí zhù lín	140
+生成结构	shēng chéng jié gòu	140
+生苔的巨石	shēng tái de jù shí	140
+硫黄池	liú huáng chí	140
+硫黄涌泉	liú huáng yǒng quán	140
+紫晶洞	zǐ jīng dòng	140
+红砖块金字塔	hóng zhuān kuài jīn zì tǎ	140
+荧石堆	yíng shí duī	140
+薯饼水井	shǔ bǐng shuǐ jǐng	140
+虚空平台	xū kōng píng tái	140
+边境之地	biān jìng zhī dì	140
+远古城市	yuǎn gǔ chéng shì	140
+随机斑块	suí jī bān kuài	140
+黏土团簇	nián tǔ tuán cù	140
+黑曜石墙	hēi yào shí qiáng	140
+黑曜石柱	hēi yào shí zhù	140
+冰刺	bīng cì	110
+团簇	tuán cù	110
+雪层	xuě céng	110
+雪屋	xuě wū	110
+三角洲	sān jiǎo zhōu	20
+珊瑚礁	shān hú jiāo	20
+角斗场	jué dòu chǎng	20
+地物	dì wù	12
+沉船	chén chuán	12
+涌泉	yǒng quán	12
+矿脉	kuàng mài	12
+农田	nóng tián	8
+冰山	bīng shān	8
+化石	huà shí	8
+圆盘	yuán pán	8
+峡谷	xiá gǔ	8
+村庄	cūn zhuāng	8
+洞穴	dòng xué	8
+要塞	yào sài	8
+
+# 进度与成就
+下一世代	xià yí shì dài	60
+与火共舞	yǔ huǒ gòng wǔ	60
+与蜂共舞	yǔ fēng gòng wǔ	60
+为什么会变成这样呢	wèi shén me huì biàn chéng zhè yàng ne	60
+举巢搬迁	jǔ cháo bān qiān	60
+你需要来点薄荷糖	nǐ xū yào lái diǎn bò he táng	60
+信标工程师	xìn biāo gōng chéng shī	60
+僵尸科医生	jiāng shī kē yī shēng	60
+凋零山庄	diāo líng shān zhuāng	60
+劲弩手	jìn nǔ shǒu	60
+勇往直下	yǒng wǎng zhí xià	60
+华丽一剪	huá lì yì jiǎn	60
+友谊的治愈力	yǒu yì de zhì yù lì	60
+合成器合成合成器	hé chéng qì hé chéng hé chéng qì	60
+呱呱队出动	gū gū duì chū dòng	60
+在游戏尽头的城市	zài yóu xì jǐn tóu de chéng shì	60
+天涯共此石	tiān yá gòng cǐ shí	60
+天空即为极限	tiān kōng jí wéi jí xiàn	60
+天赐良击	tiān cì liáng jī	60
+它蔓延了	tā màn yán le	60
+官方实例	guān fāng shí lì	60
+宝经磨炼	bǎo jīng mó liàn	60
+小小嗅探兽	xiǎo xiǎo xiù tàn shòu	60
+带信标回家	dài xìn biāo huí jiā	60
+开荒垦地	kāi huāng kěn dì	60
+怪味蛋	guài wèi dàn	60
+怪物猎人	guài wù liè rén	60
+惊悚恐怖骷髅头	jīng sǒng kǒng bù kū lóu tóu	60
+我从哪儿来	wǒ cóng nǎ er lái	60
+战术性钓鱼	zhàn shù xìng diào yú	60
+战猪	zhàn zhū	60
+扣下悬刀	kòu xià xuán dāo	60
+找到一个好朋友	zhǎo dào yí gè hǎo péng you	60
+招募援兵	zhāo mù yuán bīng	60
+探古寻源	tàn gǔ xún yuán	60
+探索的时光	tàn suǒ de shí guāng	60
+播种往事	bō zhòng wǎng shì	60
+整装上阵	zhěng zhuāng shàng zhèn	60
+旧貌锻新颜	jiù mào duàn xīn yán	60
+星际商人	xīng jì shāng rén	60
+曲速泡	qǔ sù pào	60
+最萌捕食者	zuì méng bǔ shí zhě	60
+本地酿造厂	běn dì niàng zào chǎng	60
+来硬的	lái yìng de	60
+正中靶心	zhèng zhòng bǎ xīn	60
+残骸裹身	cán hái guǒ shēn	60
+永恒的伙伴	yǒng héng de huǒ bàn	60
+温暖如家	wēn nuǎn rú jiā	60
+潜行100级	qián xíng 100 jí	60
+热门景点	rè mén jǐng diǎn	60
+狂乱的鸡尾酒	kuáng luàn de jī wěi jiǔ	60
+狙击手的对决	jū jī shǒu de duì jué	60
+现在谁才是掠夺者	xiàn zài shéi cái shì lüè duó zhě	60
+珍藏密敛	zhēn cáng mì liǎn	60
+甜蜜的梦	tián mì de mèng	60
+生日快乐歌	shēng rì kuài lè gē	60
+生物串串香	shēng wù chuàn chuàn xiāng	60
+画船添足	huà chuán tiān zú	60
+百猫全书	bǎi māo quán shū	60
+瞄准目标	miáo zhǔn mù biāo	60
+移心接木	yí xīn jiē mù	60
+精修细补	jīng xiū xì bǔ	60
+终极奉献	zhōng jí fèng xiàn	60
+羊帆起航	yáng fān qǐ háng	60
+群狼聚首	qún láng jù shǒu	60
+脆弱的同盟	cuì ruò de tóng méng	60
+腥味十足的生意	xīng wèi shí zú de shēng yi	60
+自我放逐	zì wǒ fàng zhú	60
+获得升级	huò dé shēng jí	60
+蚪到桶里来	dǒu dào tǒng lǐ lái	60
+补水保湿	bǔ shuǐ bǎo shī	60
+见鬼去吧	jiàn guǐ qù ba	60
+解放末地	jiě fàng mò dì	60
+谁在切洋葱	shéi zài qiè yáng cōng	60
+资深怪物猎人	zī shēn guài wù liè rén	60
+超越生死	chāo yuè shēng sǐ	60
+轻功雪上飘	qīng gōng xuě shàng piāo	60
+还掷其身	hái zhì qí shēn	60
+还要啥火箭啊	hái yào shá huǒ jiàn a	60
+这上面的风景不错	zhè shàng miàn de fēng jǐng bú cuò	60
+这不是铁镐么	zhèi bú shì tiě gǎo me	60
+这不是鳞甲么	zhèi bú shì lín jiǎ me	60
+远程折跃	yuǎn chéng zhé yuè	60
+逆风翻盘	nì fēng fān pán	60
+那是气球吗	nà shì qì qiú ma	60
+那是飞机吗	nà shì fēi jī ma	60
+那是鸟吗	nà shì niǎo ma	60
+钻石护体	zuàn shí hù tǐ	60
+铜光焕发	tóng guāng huàn fā	60
+锚没有九条命	máo méi yǒu jiǔ tiáo mìng	60
+阴森的要塞	yīn sēn de yào sài	60
+附魔师	fù mó shī	60
+隔墙有眼	gé qiáng yǒu yǎn	60
+魔女审判	mó nǚ shěn pàn	60
+冰桶挑战	bīng tǒng tiǎo zhàn	40
+匠心独具	jiàng xīn dú jù	40
+完好如初	wán hǎo rú chū	40
+电涌保护器	diàn yǒng bǎo hù qì	40
+相映生辉	xiāng yìng shēng huī	40
+胶着状态	jiāo zhuó zhuàng tài	40
+一箭双雕	yí jiàn shuāng diāo	20
+上天入地	shàng tiān rù dì	20
+光辉岁月	guāng huī suì yuè	20
+均衡饮食	jūn héng yǐn shí	20
+成双成对	chéng shuāng chéng duì	20
+抖包袱	dǒu bāo fú	20
+涂蜡	tú là	20
+深藏不露	shēn cáng bú lòu	20
+热腾腾的	rè téng téng de	20
+知识就是力量	zhī shi jiù shì lì liàng	20
+石器时代	shí qì shí dài	20
+脱蜡	tuō là	20
+金光闪闪	jīn guāng shǎn shǎn	20
+音乐之声	yīn yuè zhī shēng	20
+眼前一亮	yǎn qián yí liàng	15
+结束了	jié shù le	15
+坏了	huài le	8
+字幕	zì mù	8
+成交	chéng jiāo	8
+
+# 红石与机制命令
+红石电路	hóng shí diàn lù	180
+传输电路	chuán shū diàn lù	120
+出生点	chū shēng diǎn	120
+出生点区块	chū shēng diǎn qū kuài	120
+区块加载	qū kuài jiā zài	120
+命令上下文	mìng lìng shàng xià wén	120
+基岩版开发者命令	jī yán bǎn kāi fā zhě mìng lìng	120
+弱充能	ruò chōng néng	120
+强充能	qiáng chōng néng	120
+循环型命令方块	xún huán xíng mìng lìng fāng kuài	120
+战利品表	zhàn lì pǐn biǎo	120
+方块更新	fāng kuài gēng xīn	120
+杂项电路	zá xiàng diàn lù	120
+权限等级	quán xiàn děng jí	120
+游戏刻	yóu xì kè	120
+生物生成	shēng wù shēng chéng	120
+目标选择器	mù biāo xuǎn zé qì	120
+红石刻	hóng shí kè	120
+脉冲型命令方块	mài chōng xíng mìng lìng fāng kuài	120
+脉冲电路	mài chōng diàn lù	120
+行为包	xíng wéi bāo	120
+记分板	jì fēn bǎn	120
+记忆电路	jì yì diàn lù	120
+连锁型命令方块	lián suǒ xíng mìng lìng fāng kuài	120
+铁砧机制	tiě zhēn jī zhì	120
+随机刻	suí jī kè	120
+预算更新	yù suàn gēng xīn	120
+参数类型	cān shù lèi xíng	40
+时钟电路	shí zhōng diàn lù	40
+以物易物	yǐ wù yì wù	20
+资源包	zī yuán bāo	20
+逻辑电路	luó ji diàn lù	20
+数据包	shù jù bāo	15
+游戏规则	yóu xì guī zé	15
+交易	jiāo yì	8
+亮度	liàng dù	8
+爆炸	bào zhà	8
+
+# 版本与更新
+我的世界	wǒ de shì jiè	200
+Java版	java bǎn	180
+基岩版	jī yán bǎn	180
+村庄与掠夺	cūn zhuāng yǔ lüè duó	180
+棘巧试炼	jí qiǎo shì liàn	180
+洞穴与山崖	dòng xué yǔ shān yá	180
+苍园觉醒	cāng yuán jué xǐng	180
+下界更新	xià jiè gēng xīn	160
+水域更新	shuǐ yù gēng xīn	160
+荒野更新	huāng yě gēng xīn	160
+足迹与故事	zú jì yǔ gù shi	160
+万圣节更新	wàn shèng jié gēng xīn	120
+中国版	zhōng guó bǎn	120
+主世界更新	zhǔ shì jiè gēng xīn	120
+云更新	yún gēng xīn	120
+冒险更新	mào xiǎn gēng xīn	120
+冒险模式	mào xiǎn mó shì	120
+创造模式	chuàng zào mó shì	120
+勇气之袋	yǒng qì zhī dài	120
+化学更新	huà xué gēng xīn	120
+原主机版	yuán zhǔ jī bǎn	120
+友好更新	yǒu hǎo gēng xīn	120
+和平模式	hé píng mó shì	120
+嗡嗡蜂群	wēng wēng fēng qún	120
+多彩世界更新	duō cǎi shì jiè gēng xīn	120
+奔赴荒野	bēn fù huāng yě	120
+山羊更新	shān yáng gēng xīn	120
+巨型生物群系	jù xíng shēng wù qún xì	120
+战斗更新	zhàn dòu gēng xīn	120
+探索更新	tàn suǒ gēng xīn	120
+探险更新	tàn xiǎn gēng xīn	120
+握手游欢	wò shǒu yóu huān	120
+携带版	xié dài bǎn	120
+改变世界的更新	gǎi biàn shì jiè de gēng xīn	120
+放大化	fàng dà huà	120
+教育版	jiào yù bǎn	120
+旁观模式	páng guān mó shì	120
+春季更新	chūn jì gēng xīn	120
+末影更新	mò yǐng gēng xīn	120
+极限模式	jí xiàn mó shì	120
+犰甲狼兵	qiú jiǎ láng bīng	120
+独乐不如众乐更新	dú lè bù rú zhòng lè gēng xīn	120
+生存模式	shēng cún mó shì	120
+秘密更新	mì mì gēng xīn	120
+红石更新	hóng shí gēng xīn	120
+纹理更新	wén lǐ gēng xīn	120
+缤纷更新	bīn fēn gēng xīn	120
+群骑纷争	qún qí fēn zhēng	120
+至深寒意	zhì shēn hán yì	120
+营地与社团	yíng dì yǔ shè tuán	120
+蝙蝠与陶罐	biān fú yǔ táo guàn	120
+调试模式	tiáo shì mó shì	120
+超平坦	chāo píng tǎn	120
+追逐云端	zhuī zhú yún duān	120
+追逐天空	zhuī zhú tiān kōng	120
+霜炙更新	shuāng zhì gēng xīn	120
+马匹更新	mǎ pǐ gēng xīn	120
+骇人更新	hài rén gēng xīn	120
+Boss更新	boss gēng xīn	80
+小鬼当家	xiǎo guǐ dāng jiā	40
+铜器时代	tóng qì shí dài	40
+春意盎然	chūn yì àng rán	20
