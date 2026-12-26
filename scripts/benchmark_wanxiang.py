@@ -21,7 +21,7 @@ Supports:
   - Multi-schema evaluation across:
       * rime_sleet (full pinyin)
       * rime_sleet_flypy (Xiaohe double pinyin)
-      * rime_sleet_dv_toned_ordered (Dvorak toned ordered double pinyin)
+      * rime_sleet_shizhai (Dvorak Eight Views 05: 凍雨·八景詩齋（帶調）)
   - Both Simplified (`s=1, s2t=0`) and Traditional (`s2t=1`, SMTGTCL) modes.
 """
 
@@ -56,7 +56,7 @@ DEFAULT_SHARED_DIR = Path("/usr/share/rime-data")
 SUPPORTED_SCHEMAS = (
     "rime_sleet",
     "rime_sleet_flypy",
-    "rime_sleet_dv_toned_ordered",
+    "rime_sleet_shizhai",
 )
 
 CATEGORIES = (
@@ -694,7 +694,7 @@ CONTEXTUAL_PAIRS: Tuple[ContextualPair, ...] = (
 
 
 # ============================================================================
-# Exact Schema Encoders (Quanpin, Flypy, Dvorak Toned Ordered)
+# Exact Schema Encoders (Quanpin, Flypy, Eight Views 05 詩齋 Dvorak Toned Ordered)
 # ============================================================================
 
 _TONE_STRIP_TABLE = str.maketrans(
@@ -798,8 +798,8 @@ def syllable_to_flypy(syllable: str) -> str:
 
 
 def load_dv_toned_map(rime_dir: Path) -> Dict[str, str]:
-    """Parse exact syllable->2-key mapping from rime_sleet_dv_toned_ordered.schema.yaml."""
-    schema_path = rime_dir / "rime_sleet_dv_toned_ordered.schema.yaml"
+    """Parse exact syllable->2-key mapping from rime_sleet_shizhai.schema.yaml."""
+    schema_path = rime_dir / "rime_sleet_shizhai.schema.yaml"
     with open(schema_path, "r", encoding="utf-8") as f:
         data = yaml.safe_load(f)
     rules = data["speller"]["algebra"]["__append"]
@@ -851,7 +851,7 @@ def encode_for_schema(pinyin_toned: str, schema_id: str, dv_map: Dict[str, str])
         return "".join(parts)
     if schema_id == "rime_sleet_flypy":
         return "".join(syllable_to_flypy(syl) for syl, _ in syls)
-    if schema_id == "rime_sleet_dv_toned_ordered":
+    if schema_id == "rime_sleet_shizhai":
         return "".join(syllable_to_dv_toned(syl, dv_map) for syl, _ in syls)
     raise ValueError(f"Unsupported schema_id: {schema_id}")
 
@@ -1796,7 +1796,7 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
     p.add_argument(
         "--schemas",
         default="rime_sleet",
-        help="Comma-separated schema IDs (default: rime_sleet; or all: rime_sleet,rime_sleet_flypy,rime_sleet_dv_toned_ordered)",
+        help="Comma-separated schema IDs (default: rime_sleet; or all: rime_sleet,rime_sleet_flypy,rime_sleet_shizhai)",
     )
     p.add_argument(
         "--preset",

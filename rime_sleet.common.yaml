@@ -4,10 +4,15 @@
 # Shared via Rime `__include` by:
 #   - rime_sleet.schema.yaml (全拼, lowercase triggers)
 #   - rime_sleet_flypy.schema.yaml (小鶴雙拼, uppercase triggers)
-#   - rime_sleet_dv_plain_ordered.schema.yaml (Dvorak 無調非亂序, uppercase triggers)
-#   - rime_sleet_dv_plain_shuffled.schema.yaml (Dvorak 無調亂序, uppercase triggers)
-#   - rime_sleet_dv_toned_ordered.schema.yaml (Dvorak 帶調非亂序, uppercase triggers)
-#   - rime_sleet_dv_toned_shuffled.schema.yaml (Dvorak 帶調亂序, uppercase triggers)
+#   - Dvorak 八景雙拼（Eight Views，uppercase triggers；預設啟用有零聲母鍵 4 套，無零聲母鍵 4 套預設註解按需啟用）:
+#       01 rime_sleet_hetu.schema.yaml     (八景河圖: 無調 / 非亂序 / 有零聲母鍵, 預設啟用)
+#       02 rime_sleet_suhe.schema.yaml     (八景素荷: 無調 / 非亂序 / 無零聲母鍵, 預設註解)
+#       03 rime_sleet_xinghui.schema.yaml  (八景星輝: 無調 / 亂序 / 有零聲母鍵, 預設啟用)
+#       04 rime_sleet_yedu.schema.yaml     (八景野渡: 無調 / 亂序 / 無零聲母鍵, 預設註解)
+#       05 rime_sleet_shizhai.schema.yaml  (八景詩齋 (龍): 帶調 / 非亂序 / 有零聲母鍵, 預設啟用)
+#       06 rime_sleet_shane.schema.yaml    (八景山阿 (龍): 帶調 / 非亂序 / 無零聲母鍵, 預設註解)
+#       07 rime_sleet_meixue.schema.yaml   (八景梅雪 (龍): 帶調 / 亂序 / 有零聲母鍵, 預設啟用)
+#       08 rime_sleet_chenxia.schema.yaml  (八景晨霞 (龍): 帶調 / 亂序 / 無零聲母鍵, 預設註解)
 
 # 开关
 # reset: 默认状态。注释掉后，切换窗口时不会重置到默认状态。
@@ -23,7 +28,7 @@ switches:
   - name: emoji
     states: [💀, 😄]
   - name: kaomoji
-    states: [(X_X), (・∀・)ノ]
+    states: [(X‸X), (・∀・)ノ]
   - name: full_shape
     states: [半角, 全角]
   - name: search_single_char # super_lookup 的功能开关，辅码查词时是否单字优先
@@ -110,7 +115,7 @@ engine_filters_pinyin:
   - lua_filter@*wanxiang.super_sequence*F # U12: 手动排序滤镜（紧邻 uniquifier 之前）
   - uniquifier # 去重
 
-# 双拼及 4 个 Dvorak 方案共享滤镜流水线（较全拼少 long_word_filter；辅码由各方案 wanxiang_lookup 区分）
+# 双拼及 8 个 Dvorak 八景双拼方案共享滤镜流水线（较全拼少 long_word_filter；辅码由各方案 wanxiang_lookup 区分）
 engine_filters_double_pinyin:
   - reverse_lookup_filter@pinyin_reverse_lookup # 拼音反査滤镜
   - reverse_lookup_filter@eng_chi_reverse_lookup # 英漢反査滤镜
@@ -179,8 +184,11 @@ super_sequence:
 # Lua 配置：超级提示快打（U13a）
 super_tips:
   tips_key: "slash" # 避免与中文逗号(,)冲突
+  cycle_key: "Control+slash" # 多条超级提示（如表情/颜文字共存）向后轮换
+  prev_key: "Control+Shift+slash" # 多条超级提示向前轮换
   files:
     - lua/data/tips_show.txt
+    - lua/data/tips_kaomoji.txt
   disabled_types: []
 
 # Lua 配置：超级注释与安全截断（U13b）
@@ -195,7 +203,7 @@ super_comment:
   candidate_length: 2
 
 # Lua 配置：部件拆字 + 仓颉 + 声调多源反查（U15）
-wanxiang_lookup_pinyin: # rime_sleet 及 4 个 Dvorak 方案 __include 此项作为 wanxiang_lookup
+wanxiang_lookup_pinyin: # rime_sleet 及 8 个 Dvorak 八景方案 __include 此项作为 wanxiang_lookup
   tags: [abc, add_user_dict]
   key: "`"
   lookup: [radical_pinyin, cangjie5]
@@ -254,6 +262,7 @@ translator:
   max_homophones: 5 # 实测 5 与 7 三方案精度完全一致，显著降低 P95 组合延迟
   max_homographs: 5 # 实测 5 与 7 三方案精度完全一致，显著降低 P95 组合延迟
   enable_user_dict: false # 关闭自动调频
+  enable_completion: true # 启用末尾不完整音节补全（配合双拼严格两键分词：hll -> hl'l / xtxil -> xt'xi'l）
   enable_word_completion: true # 大于 4 音节的词条自动补全，librime > 1.11.2
   initial_quality: 1.2 # 保持高于 user_dict_set(0) 且不影响 custom_phrase(99)/date/lunar/calculator
 
@@ -533,7 +542,7 @@ preset_lowercase_triggers:
       jaroomaji.kana: "^I[a-zA-Z,./;'-]*$"
       add_user_dict: "^u\\+[A-Za-z]*$" # 自造詞
 
-# 触发前缀预设 2：大写前缀（适用于小鶴雙拼及后续 4 个 Dvorak 方案：V 符号、U 拆字、UU 仓颉、I 英文、II 假名）
+# 触发前缀预设 2：大写前缀（适用于小鶴雙拼及 8 个 Dvorak 八景方案：V 符号、U 拆字、UU 仓颉、I 英文、II 假名）
 preset_uppercase_triggers:
   punctuator:
     full_shape:

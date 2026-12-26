@@ -4,15 +4,18 @@
 -- 配置示例：
 -- super_tips:
 --   tips_key: "slash"
+--   cycle_key: "Control+slash"
+--   prev_key: "Control+Shift+slash"
 --   disabled_types: []
 --   files:
 --     - lua/data/tips_show.txt
+--     - lua/data/tips_kaomoji.txt
 
 local wanxiang = require("wanxiang/wanxiang")
 local userdb = require("wanxiang/userdb")
 
 local DB_NAME = "build/tips"
-local DB_FORMAT_VERSION = "2"
+local DB_FORMAT_VERSION = "3"
 
 local DEFAULT_PRESET = "lua/data/tips_show.txt"
 local DEFAULT_USER = "lua/data/tips_user.txt"
@@ -67,12 +70,21 @@ local function generate_files_signature(paths)
     return table.concat(parts, "|")
 end
 
+local function split_tip(value)
+    local first, last = value:find("：", 1, true)
+    local ascii = value:find(":", 1, true)
+    if ascii and (not first or ascii < first) then first, last = ascii, ascii end
+    if first then return value:sub(1, first - 1), value:sub(last + 1) end
+end
+
 local function is_disabled(value, disabled_types)
-    local tip_type = value:match("^(..-):") or value:match("^(..-)：")
+    -- Use the first separator; kaomoji payloads can themselves contain colons.
+    local tip_type = split_tip(value)
     return tip_type and disabled_types[tip_type] == true or false
 end
 
 local function load_data_from_files(files, db, disabled_types)
+    local values, seen, keys = {}, {}, {}
     for _, file_path in ipairs(files) do
         local file, close = wanxiang.load_file_with_fallback(file_path, "r")
 
@@ -87,9 +99,13 @@ local function load_data_from_files(files, db, disabled_types)
                     if key:sub(-1) == "\r" then key = key:sub(1, -2) end
 
                     if key ~= "" and not is_disabled(value, disabled_types) then
-                        if not db:update(key, value) then
-                            close()
-                            return false
+                        if not values[key] then
+                            values[key], seen[key] = {}, {}
+                            keys[#keys + 1] = key
+                        end
+                        if not seen[key][value] then
+                            seen[key][value] = true
+                            values[key][#values[key] + 1] = value
                         end
                     end
                 end
@@ -99,6 +115,11 @@ local function load_data_from_files(files, db, disabled_types)
         end
     end
 
+    for _, key in ipairs(keys) do
+        if not db:update(key, table.concat(values[key], "\n")) then
+            return false
+        end
+    end
     return true
 end
 
@@ -196,50 +217,83 @@ local function get_tip(env, key1, key2)
 
     if key1 and key1 ~= "" then
         local value = fetch_tip(db, key1)
-        if value then return value end
+        if value then return value, key1 end
     end
 
     if key2 and key2 ~= "" and key2 ~= key1 then
-        return fetch_tip(db, key2)
+        local value = fetch_tip(db, key2)
+        if value then return value, key2 end
     end
 
     return nil
 end
 
-local function update_tips_prompt(context, env)
-    env.current_tip = nil
+local function clear_current_tips(env)
+    env.current_tips_key = nil
+    env.current_tips = nil
+    env.current_tip_idx = nil
+    env.current_tips_candidate = nil
+    env.current_tips_selection = nil
+end
 
-    if not context:get_option("super_tips") then return end
-    if not context.input or context.input == "" or context.input:find("^›") then
+local function show_tip(segment, env)
+    local tips = env.current_tips
+    local idx = env.current_tip_idx
+    local counter = #tips > 1 and (" " .. idx .. "/" .. #tips) or ""
+    segment.prompt = "〔" .. tips[idx] .. counter .. "〕"
+    env.last_prompt = segment.prompt
+end
+
+local function update_tips_prompt(context, env)
+    local segment = context.composition:back()
+    if not context:get_option("super_tips")
+        or not context.input or context.input == "" or context.input:find("^›")
+        or wanxiang.is_special_mode(context)
+    then
+        clear_current_tips(env)
+        if segment and segment.prompt == env.last_prompt then segment.prompt = "" end
+        env.last_prompt = ""
         return
     end
     -- 特殊模式（easy_en / jaroomaji.kana / radical_lookup / cangjie_lookup / calculator / punct 等）不覆写原 prompt
-    if wanxiang.is_special_mode(context) then
+    if not segment then
+        clear_current_tips(env)
         return
     end
-
-    local segment = context.composition:back()
-    if not segment then return end
 
     local candidate = context:get_selected_candidate()
     local cand_text = candidate and candidate.text or nil
     local genuine = candidate and candidate.get_genuine and candidate:get_genuine() or nil
     local genuine_text = genuine and genuine.text or nil
 
+    local value, matched_key
     if segment.selected_index < env.engine.schema.page_size then
-        env.current_tip = get_tip(env, context.input, cand_text)
-        if not env.current_tip and genuine_text and genuine_text ~= cand_text then
-            env.current_tip = get_tip(env, genuine_text, nil)
+        value, matched_key = get_tip(env, context.input, cand_text)
+        if not value and genuine_text and genuine_text ~= cand_text then
+            value, matched_key = get_tip(env, genuine_text, nil)
         end
     else
-        env.current_tip = get_tip(env, cand_text, genuine_text)
+        value, matched_key = get_tip(env, cand_text, genuine_text)
     end
 
-    if env.current_tip then
-        segment.prompt = "〔" .. env.current_tip .. "〕"
-        env.last_prompt = segment.prompt
-    elseif segment.prompt ~= "" and segment.prompt == env.last_prompt then
-        segment.prompt = ""
+    if value then
+        local tips = {}
+        for tip in value:gmatch("[^\n]+") do tips[#tips + 1] = tip end
+        if matched_key ~= env.current_tips_key
+            or cand_text ~= env.current_tips_candidate
+            or segment.selected_index ~= env.current_tips_selection
+        then
+            env.current_tip_idx = 1
+        end
+        env.current_tips_key = matched_key
+        env.current_tips = tips
+        env.current_tips_candidate = cand_text
+        env.current_tips_selection = segment.selected_index
+        env.current_tip_idx = math.max(1, math.min(env.current_tip_idx or 1, #tips))
+        show_tip(segment, env)
+    else
+        clear_current_tips(env)
+        if segment.prompt == env.last_prompt then segment.prompt = "" end
         env.last_prompt = ""
     end
 end
@@ -249,7 +303,10 @@ local P = {}
 function P.init(env)
     local config = env.engine.schema.config
     env.tips_db = init_database(config)
-    env.tips_key = config:get_string("super_tips/tips_key") or "slash"
+    -- Rime canonicalizes modifier order (e.g. Shift+Control+slash).
+    env.tips_key = KeyEvent(config:get_string("super_tips/tips_key") or "slash"):repr()
+    env.cycle_key = KeyEvent(config:get_string("super_tips/cycle_key") or "Control+slash"):repr()
+    env.prev_key = KeyEvent(config:get_string("super_tips/prev_key") or "Control+Shift+slash"):repr()
     env.last_prompt = env.last_prompt or ""
 
     env.tips_update_connection =
@@ -264,9 +321,11 @@ function P.fini(env)
         env.tips_update_connection = nil
     end
 
-    env.current_tip = nil
+    clear_current_tips(env)
     env.last_prompt = nil
     env.tips_key = nil
+    env.cycle_key = nil
+    env.prev_key = nil
 
     release_database(env)
 end
@@ -280,17 +339,33 @@ function P.func(key, env)
     local context = env.engine.context
 
     if not context:get_option("super_tips")
-        or not env.tips_key
-        or env.tips_key ~= key:repr()
         or wanxiang.is_special_mode(context)
-        or not env.current_tip
-        or env.current_tip == ""
     then
         return noop
     end
 
-    local text = env.current_tip:match("：%s*(.-)%s*$")
-        or env.current_tip:match(":%s*(.-)%s*$")
+    local repr = key:repr()
+    if repr ~= env.tips_key and repr ~= env.cycle_key and repr ~= env.prev_key then
+        return noop
+    end
+    update_tips_prompt(context, env)
+    local tips = env.current_tips
+    local segment = context.composition:back()
+    if not tips or not segment then return noop end
+
+    if repr == env.cycle_key or repr == env.prev_key then
+        if #tips < 2 then return noop end
+        local step = repr == env.cycle_key and 1 or -1
+        env.current_tip_idx = (env.current_tip_idx - 1 + step) % #tips + 1
+        show_tip(segment, env)
+        -- Notify the engine without clearing/retranslating the selected composition.
+        context.caret_pos = context.caret_pos
+        return wanxiang.RIME_PROCESS_RESULTS.kAccepted
+    end
+
+    local value = tips[env.current_tip_idx]
+    local _, text = split_tip(value)
+    -- Current presets have no separator padding; 空格 deliberately has a space payload.
 
     if not text or text == "" then
         return noop

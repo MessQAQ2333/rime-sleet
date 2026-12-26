@@ -1,0 +1,811 @@
+# Rime schema
+# encoding: utf-8
+
+# 方案说明
+schema:
+  schema_id: rime_sleet_shizhai
+  name: 凍雨拼音·八景詩齋 (龍)
+  version: "rolling"
+  author:
+    - Dvel
+    - MessQAQ2333
+  description: |
+    凍雨拼音·八景詩齋 (帶調/非亂序/有零聲母)
+    https://github.com/MessQAQ2333/rime-sleet
+  dependencies:
+    - radical_pinyin # 拆字反査（全拼拆字，避免小鶴鍵位衝突）
+    - cangjie5 # 倉頡反査
+    - easy_en # English
+    - eng_chi # 英漢反査
+    - jaroomaji.kana # 仮名
+
+switches:
+  __include: rime_sleet.common:/switches
+
+engine:
+  processors:
+    __include: rime_sleet.common:/engine_processors
+  segmentors:
+    __include: rime_sleet.common:/engine_segmentors
+  translators:
+    __include: rime_sleet.common:/engine_translators
+  filters:
+    __include: rime_sleet.common:/engine_filters_double_pinyin
+
+date_translator:
+  __include: rime_sleet.common:/date_translator
+
+lunar:
+  __include: rime_sleet.common:/lunar
+
+lunar_template:
+  __include: rime_sleet.common:/lunar_template
+
+calculator:
+  __include: rime_sleet.common:/calculator
+
+super_processor:
+  __include: rime_sleet.common:/super_processor
+
+super_sequence:
+  __include: rime_sleet.common:/super_sequence
+
+super_tips:
+  __include: rime_sleet.common:/super_tips
+
+super_comment:
+  __include: rime_sleet.common:/super_comment
+
+wanxiang_lookup:
+  __include: rime_sleet.common:/wanxiang_lookup_pinyin
+
+charset_cjk:
+  __include: rime_sleet.common:/charset_cjk
+
+mix_cf2_miss_filter:
+  __include: rime_sleet.common:/mix_cf2_miss_filter
+
+punct_preedit_revise_filter:
+  __include: rime_sleet.common:/punct_preedit_revise_filter
+
+en_sort_filter:
+  __include: rime_sleet.common:/en_sort_filter
+
+convert_english_filter:
+  __include: rime_sleet.common:/convert_english_filter
+
+convert_japan_filter:
+  __include: rime_sleet.common:/convert_japan_filter
+
+# Lua 配置: 置顶候选项（Dvorak 原始兩鍵預編輯；按需自填兩鍵規則）
+pin_cand_filter: []
+
+grammar:
+  __include: rime_sleet.common:/grammar
+
+translator:
+  __include: rime_sleet.common:/translator
+  prism: rime_sleet_shizhai
+  preedit_format:
+    __include: rime_sleet.common:/dvorak_preedit_format
+
+custom_phrase:
+  __include: rime_sleet.common:/custom_phrase
+  user_dict: custom_phrase_dvorak
+
+emoji:
+  __include: rime_sleet.common:/emoji
+
+kaomoji:
+  __include: rime_sleet.common:/kaomoji
+
+s2t:
+  __include: rime_sleet.common:/s2t
+
+s2t_2:
+  __include: rime_sleet.common:/s2t_2
+
+s2tw:
+  __include: rime_sleet.common:/s2tw
+
+s2jp:
+  __include: rime_sleet.common:/s2jp
+
+punctuator:
+  __include: rime_sleet.common:/preset_uppercase_triggers/punctuator
+
+radical_lookup:
+  __include: rime_sleet.common:/preset_uppercase_triggers/radical_lookup
+
+cangjie_lookup:
+  __include: rime_sleet.common:/preset_uppercase_triggers/cangjie_lookup
+
+pinyin_reverse_lookup:
+  __include: rime_sleet.common:/pinyin_reverse_lookup
+
+easy_en:
+  __include: rime_sleet.common:/preset_uppercase_triggers/easy_en
+
+jaroomaji.kana:
+  __include: rime_sleet.common:/preset_uppercase_triggers/jaroomaji.kana
+
+eng_chi_reverse_lookup:
+  __include: rime_sleet.common:/eng_chi_reverse_lookup
+
+user_dict_set:
+  __include: rime_sleet.common:/user_dict_set
+  prism: rime_sleet_shizhai
+  preedit_format:
+    __include: rime_sleet.common:/dvorak_preedit_format
+
+add_user_dict:
+  __include: rime_sleet.common:/add_user_dict
+  prism: rime_sleet_shizhai
+  preedit_format:
+    __include: rime_sleet.common:/dvorak_preedit_format
+    __append:
+      - xform/^/《自造》▶ /
+      - 'xform/\\/ /'
+
+recognizer:
+  __include: rime_sleet.common:/preset_uppercase_triggers/recognizer
+
+key_binder:
+  __include: rime_sleet.common:/key_binder
+
+editor:
+  __include: rime_sleet.common:/editor
+
+# 拼写设定（Dvorak 八景雙拼 05 詩齋（帶調·非亂序·有零聲母鍵）：先將 Unicode 聲調轉為 1~5，保護單個大寫字母 A..Z，再依佈局折算為兩鍵）
+speller:
+  alphabet: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA7890`+
+  initials: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA
+  delimiter: " '"
+  algebra:
+    __include: rime_sleet.common:/tone_to_digit_algebra
+    __append:
+      # 保护单个大写字母 A..Z（纯 ASCII 正则，兼容 Boost.Regex 按字节匹配，防止被 Dvorak 规则及 xlit 误转为小写 a..z）
+      - "erase/@/"
+      - "erase/^[A-Z]{2,}$/"
+      - "xform/^([A-Z])$/@$1/"
+      - "xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/ⒶⒷⒸⒹⒺⒻⒼⒽⒾⒿⓀⓁⓂⓃⓄⓅⓆⓇⓈⓉⓊⓋⓌⓍⓎⓏ/"
+      - "xform/^r5$/er5/"
+      - "xform/0$/5/"
+      - "xform/^eh/e/"
+      - "xform/^lvan/luan/"
+      - "xform/^([nl])ue/$1ve/"
+      - "xform/^([jqxy])v/$1u/"
+      - "xform/^(shai5|shan5|she2|shei2|shi3|shuai3|shun4)$/AA/"
+      - "xform/^(sha5|shu1)$/AB/"
+      - "xform/^(shao4|sheng1|shou5|shun3)$/AC/"
+      - "xform/^(shuan3|shuang2|shuo1)$/AD/"
+      - "xform/^(sha1|she5|shei5|shuai2|shuang3|shuo4)$/AE/"
+      - "xform/^(shang1|shao2)$/AF/"
+      - "xform/^(shang4|shua2)$/AG/"
+      - "xform/^(shen3|shi2|shuai4|shuang5|shui5|shun5|shuo5)$/AH/"
+      - "xform/^(shan2|she1|shen5|sheng5|shou1)$/AI/"
+      - "xform/^(shai4|sheng4|shuai5|shuan5|shui2|shun2)$/AJ/"
+      - "xform/^(shen4|sheng2|shua3|shuo3)$/AK/"
+      - "xform/^(shai3|shen1|sheng3|shuan2)$/AL/"
+      - "xform/^(shang2|shuang4|shui3)$/AM/"
+      - "xform/^(sha3|shao1|shi1)$/AN/"
+      - "xform/^(sha4|shi5|shu4|shua4)$/AO/"
+      - "xform/^(shao3|shei3|shou2)$/AP/"
+      - "xform/^(shan3|shui4)$/AQ/"
+      - "xform/^(sha2|she4|shua1)$/AR/"
+      - "xform/^(shan1|she3|shuan1)$/AS/"
+      - "xform/^(shai1|shang5|shei1|shi4)$/AT/"
+      - "xform/^(shai2|shen2|shu5|shuai1|shuo2)$/AU/"
+      - "xform/^(shang3|shao5|shou3|shua5|shui1)$/AV/"
+      - "xform/^(shan4)$/AW/"
+      - "xform/^(shu2|shuang1)$/AX/"
+      - "xform/^(shei4|shou4|shun1)$/AY/"
+      - "xform/^(shu3|shuan4)$/AZ/"
+      - "xform/^(bai5|ban5|bei2|bi3|bian5)$/BA/"
+      - "xform/^(ba5|bie5|bu1)$/BB/"
+      - "xform/^(bao4|beng1|bie4|bin5)$/BC/"
+      - "xform/^(biang3|bo2)$/BD/"
+      - "xform/^(ba1|bei5|bin1|bo3)$/BE/"
+      - "xform/^(bang1|bao2|bin4)$/BF/"
+      - "xform/^(bang4|biao1|bin2)$/BG/"
+      - "xform/^(ben3|bi2)$/BH/"
+      - "xform/^(ban2|ben5|beng5|bian1)$/BI/"
+      - "xform/^(bai4|beng4|biang4|bie2)$/BJ/"
+      - "xform/^(ben4|beng2|bian3|bing1)$/BK/"
+      - "xform/^(bai3|ben1|beng3|bin3)$/BL/"
+      - "xform/^(bang2|biang2|biao4|bo1)$/BM/"
+      - "xform/^(ba3|bao1|bi1)$/BN/"
+      - "xform/^(ba4|bi5|biao2|bu4)$/BO/"
+      - "xform/^(bao3|bei3)$/BP/"
+      - "xform/^(ban3|bian2|bie1)$/BQ/"
+      - "xform/^(ba2|biao3|bing3|bo4)$/BR/"
+      - "xform/^(ban1|bing2)$/BS/"
+      - "xform/^(bai1|bang5|bei1|bi4|bing5)$/BT/"
+      - "xform/^(bai2|ben2|biang5|bie3|bu5)$/BU/"
+      - "xform/^(bang3|bao5|bian4)$/BV/"
+      - "xform/^(ban4)$/BW/"
+      - "xform/^(bing4|bo5|bu2)$/BX/"
+      - "xform/^(bei4|biao5)$/BY/"
+      - "xform/^(biang1|bu3)$/BZ/"
+      - "xform/^(cai5|can5|ce2|cei2|ci3|cun4)$/CA/"
+      - "xform/^(ca5|cu1)$/CB/"
+      - "xform/^(cao4|ceng1|cou5|cun3)$/CC/"
+      - "xform/^(cuan3|cuo1)$/CD/"
+      - "xform/^(ca1|ce5|cei5|cuo4)$/CE/"
+      - "xform/^(cang1|cao2)$/CF/"
+      - "xform/^(cang4|cong1)$/CG/"
+      - "xform/^(cen3|ci2|cui5|cun5|cuo5)$/CH/"
+      - "xform/^(can2|ce1|cen5|ceng5|cou1)$/CI/"
+      - "xform/^(cai4|ceng4|cuan5|cui2|cun2)$/CJ/"
+      - "xform/^(cen4|ceng2|cuo3)$/CK/"
+      - "xform/^(cai3|cen1|ceng3|cuan2)$/CL/"
+      - "xform/^(cang2|cui3)$/CM/"
+      - "xform/^(ca3|cao1|ci1|cong2)$/CN/"
+      - "xform/^(ca4|ci5|cu4)$/CO/"
+      - "xform/^(cao3|cei3|cong5|cou2)$/CP/"
+      - "xform/^(can3|cui4)$/CQ/"
+      - "xform/^(ca2|ce4)$/CR/"
+      - "xform/^(can1|ce3|cuan1)$/CS/"
+      - "xform/^(cai1|cang5|cei1|ci4)$/CT/"
+      - "xform/^(cai2|cen2|cong4|cu5|cuo2)$/CU/"
+      - "xform/^(cang3|cao5|cou3|cui1)$/CV/"
+      - "xform/^(can4)$/CW/"
+      - "xform/^(cu2)$/CX/"
+      - "xform/^(cei4|cong3|cou4|cun1)$/CY/"
+      - "xform/^(cu3|cuan4)$/CZ/"
+      - "xform/^(dai5|dan5|de2|dei2|di3|dian5|dun4)$/DA/"
+      - "xform/^(da5|die5|diu4|du1)$/DB/"
+      - "xform/^(dao4|deng1|dia4|die4|din5|dou5|dun3)$/DC/"
+      - "xform/^(dia1|diu5|duan3|duo1)$/DD/"
+      - "xform/^(da1|de5|dei5|din1|duo4)$/DE/"
+      - "xform/^(dang1|dao2|dia5|din4|diu2)$/DF/"
+      - "xform/^(dang4|diao1|din2|dong1)$/DG/"
+      - "xform/^(den3|di2|dui5|dun5|duo5)$/DH/"
+      - "xform/^(dan2|de1|den5|deng5|dian1|dou1)$/DI/"
+      - "xform/^(dai4|deng4|die2|duan5|dui2|dun2)$/DJ/"
+      - "xform/^(den4|deng2|dian3|ding1|duo3)$/DK/"
+      - "xform/^(dai3|den1|deng3|din3|duan2)$/DL/"
+      - "xform/^(dang2|diao4|dui3)$/DM/"
+      - "xform/^(da3|dao1|di1|dia2|dong2)$/DN/"
+      - "xform/^(da4|di5|diao2|du4)$/DO/"
+      - "xform/^(dao3|dei3|dong5|dou2)$/DP/"
+      - "xform/^(dan3|dian2|die1|dui4)$/DQ/"
+      - "xform/^(da2|de4|diao3|ding3)$/DR/"
+      - "xform/^(dan1|de3|ding2|diu3|duan1)$/DS/"
+      - "xform/^(dai1|dang5|dei1|di4|dia3|ding5)$/DT/"
+      - "xform/^(dai2|den2|die3|dong4|du5|duo2)$/DU/"
+      - "xform/^(dang3|dao5|dian4|dou3|dui1)$/DV/"
+      - "xform/^(dan4)$/DW/"
+      - "xform/^(ding4|du2)$/DX/"
+      - "xform/^(dei4|diao5|diu1|dong3|dou4|dun1)$/DY/"
+      - "xform/^(du3|duan4)$/DZ/"
+      - "xform/^(chai5|chan5|che2|chi3|chuai3|chun4)$/EA/"
+      - "xform/^(cha5|chu1)$/EB/"
+      - "xform/^(chao4|cheng1|chou5|chun3)$/EC/"
+      - "xform/^(chuan3|chuang2|chuo1)$/ED/"
+      - "xform/^(cha1|che5|chuai2|chuang3|chuo4)$/EE/"
+      - "xform/^(chang1|chao2)$/EF/"
+      - "xform/^(chang4|chong1|chua2)$/EG/"
+      - "xform/^(chen3|chi2|chuai4|chuang5|chui5|chun5|chuo5)$/EH/"
+      - "xform/^(chan2|che1|chen5|cheng5|chou1)$/EI/"
+      - "xform/^(chai4|cheng4|chuai5|chuan5|chui2|chun2)$/EJ/"
+      - "xform/^(chen4|cheng2|chua3|chuo3)$/EK/"
+      - "xform/^(chai3|chen1|cheng3|chuan2)$/EL/"
+      - "xform/^(chang2|chuang4|chui3)$/EM/"
+      - "xform/^(cha3|chao1|chi1|chong2)$/EN/"
+      - "xform/^(cha4|chi5|chu4|chua4)$/EO/"
+      - "xform/^(chao3|chong5|chou2)$/EP/"
+      - "xform/^(chan3|chui4)$/EQ/"
+      - "xform/^(cha2|che4|chua1)$/ER/"
+      - "xform/^(chan1|che3|chuan1)$/ES/"
+      - "xform/^(chai1|chang5|chi4)$/ET/"
+      - "xform/^(chai2|chen2|chong4|chu5|chuai1|chuo2)$/EU/"
+      - "xform/^(chang3|chao5|chou3|chua5|chui1)$/EV/"
+      - "xform/^(chan4)$/EW/"
+      - "xform/^(chu2|chuang1)$/EX/"
+      - "xform/^(chong3|chou4|chun1)$/EY/"
+      - "xform/^(chu3|chuan4)$/EZ/"
+      - "xform/^(fan5|fei2)$/FA/"
+      - "xform/^(fa5|fu1)$/FB/"
+      - "xform/^(feng1|fou5)$/FC/"
+      - "xform/^(fo2)$/FD/"
+      - "xform/^(fa1|fei5|fo3)$/FE/"
+      - "xform/^(fang1)$/FF/"
+      - "xform/^(fang4|fiao1)$/FG/"
+      - "xform/^(fen3)$/FH/"
+      - "xform/^(fan2|fen5|feng5|fou1)$/FI/"
+      - "xform/^(feng4)$/FJ/"
+      - "xform/^(fen4|feng2)$/FK/"
+      - "xform/^(fen1|feng3)$/FL/"
+      - "xform/^(fang2|fiao4|fo1)$/FM/"
+      - "xform/^(fa3)$/FN/"
+      - "xform/^(fa4|fiao2|fu4)$/FO/"
+      - "xform/^(fei3|fou2)$/FP/"
+      - "xform/^(fan3)$/FQ/"
+      - "xform/^(fa2|fiao3|fo4)$/FR/"
+      - "xform/^(fan1)$/FS/"
+      - "xform/^(fang5|fei1)$/FT/"
+      - "xform/^(fen2|fu5)$/FU/"
+      - "xform/^(fang3|fou3)$/FV/"
+      - "xform/^(fan4)$/FW/"
+      - "xform/^(fo5|fu2)$/FX/"
+      - "xform/^(fei4|fiao5|fou4)$/FY/"
+      - "xform/^(fu3)$/FZ/"
+      - "xform/^(gai5|gan5|ge2|gei2|guai3|gun4)$/GA/"
+      - "xform/^(ga5|gu1)$/GB/"
+      - "xform/^(gao4|geng1|gou5|gun3)$/GC/"
+      - "xform/^(guan3|guang2|guo1)$/GD/"
+      - "xform/^(ga1|ge5|gei5|guai2|guang3|guo4)$/GE/"
+      - "xform/^(gang1|gao2)$/GF/"
+      - "xform/^(gang4|gong1|gua2)$/GG/"
+      - "xform/^(gen3|guai4|guang5|gui5|gun5|guo5)$/GH/"
+      - "xform/^(gan2|ge1|gen5|geng5|gou1)$/GI/"
+      - "xform/^(gai4|geng4|guai5|guan5|gui2|gun2)$/GJ/"
+      - "xform/^(gen4|geng2|gua3|guo3)$/GK/"
+      - "xform/^(gai3|gen1|geng3|guan2)$/GL/"
+      - "xform/^(gang2|guang4|gui3)$/GM/"
+      - "xform/^(ga3|gao1|gong2)$/GN/"
+      - "xform/^(ga4|gu4|gua4)$/GO/"
+      - "xform/^(gao3|gei3|gong5|gou2)$/GP/"
+      - "xform/^(gan3|gui4)$/GQ/"
+      - "xform/^(ga2|ge4|gua1)$/GR/"
+      - "xform/^(gan1|ge3|guan1)$/GS/"
+      - "xform/^(gai1|gang5|gei1)$/GT/"
+      - "xform/^(gai2|gen2|gong4|gu5|guai1|guo2)$/GU/"
+      - "xform/^(gang3|gao5|gou3|gua5|gui1)$/GV/"
+      - "xform/^(gan4)$/GW/"
+      - "xform/^(gu2|guang1)$/GX/"
+      - "xform/^(gei4|gong3|gou4|gun1)$/GY/"
+      - "xform/^(gu3|guan4)$/GZ/"
+      - "xform/^(hai5|han5|he2|hei2|huai3|hun4)$/HA/"
+      - "xform/^(ha5|hu1)$/HB/"
+      - "xform/^(hao4|heng1|hou5|hun3)$/HC/"
+      - "xform/^(huan3|huang2|huo1)$/HD/"
+      - "xform/^(ha1|he5|hei5|huai2|huang3|huo4)$/HE/"
+      - "xform/^(hang1|hao2)$/HF/"
+      - "xform/^(hang4|hong1|hua2)$/HG/"
+      - "xform/^(hen3|huai4|huang5|hui5|hun5|huo5)$/HH/"
+      - "xform/^(han2|he1|hen5|heng5|hou1)$/HI/"
+      - "xform/^(hai4|heng4|huai5|huan5|hui2|hun2)$/HJ/"
+      - "xform/^(hen4|heng2|hua3|huo3)$/HK/"
+      - "xform/^(hai3|hen1|heng3|huan2)$/HL/"
+      - "xform/^(hang2|huang4|hui3)$/HM/"
+      - "xform/^(ha3|hao1|hong2)$/HN/"
+      - "xform/^(ha4|hu4|hua4)$/HO/"
+      - "xform/^(hao3|hei3|hong5|hou2)$/HP/"
+      - "xform/^(han3|hui4)$/HQ/"
+      - "xform/^(ha2|he4|hua1)$/HR/"
+      - "xform/^(han1|he3|huan1)$/HS/"
+      - "xform/^(hai1|hang5|hei1)$/HT/"
+      - "xform/^(hai2|hen2|hong4|hu5|huai1|huo2)$/HU/"
+      - "xform/^(hang3|hao5|hou3|hua5|hui1)$/HV/"
+      - "xform/^(han4)$/HW/"
+      - "xform/^(hu2|huang1)$/HX/"
+      - "xform/^(hei4|hong3|hou4|hun1)$/HY/"
+      - "xform/^(hu3|huan4)$/HZ/"
+      - "xform/^(ji3|jian5|jun4)$/JA/"
+      - "xform/^(jie5|jiu4|ju3)$/JB/"
+      - "xform/^(jia4|jie4|jin5|ju5|jun3)$/JC/"
+      - "xform/^(jia1|jiang3|jiu5|juan3|jue4)$/JD/"
+      - "xform/^(jin1)$/JE/"
+      - "xform/^(jia5|jin4|jiu2)$/JF/"
+      - "xform/^(jiao1|jin2)$/JG/"
+      - "xform/^(ji2|jun5)$/JH/"
+      - "xform/^(jian1)$/JI/"
+      - "xform/^(jiang4|jie2|juan5|jun2)$/JJ/"
+      - "xform/^(jian3|jing1)$/JK/"
+      - "xform/^(jin3|jiong1|juan2)$/JL/"
+      - "xform/^(jiang2|jiao4|jiong5)$/JM/"
+      - "xform/^(ji1|jia2|jiong3|jue3)$/JN/"
+      - "xform/^(ji5|jiao2|ju2|jue2)$/JO/"
+      - "xform/^(ju1)$/JP/"
+      - "xform/^(jian2|jie1|jue5)$/JQ/"
+      - "xform/^(jiao3|jing3|jiong4)$/JR/"
+      - "xform/^(jing2|jiu3|juan1)$/JS/"
+      - "xform/^(ji4|jia3|jing5|jiong2|jue1)$/JT/"
+      - "xform/^(jiang5|jie3)$/JU/"
+      - "xform/^(jian4)$/JV/"
+      - "xform/^(ju4)$/JW/"
+      - "xform/^(jing4)$/JX/"
+      - "xform/^(jiao5|jiu1|jun1)$/JY/"
+      - "xform/^(jiang1|juan4)$/JZ/"
+      - "xform/^(kai5|kan5|ke2|kei2|kuai3|kun4)$/KA/"
+      - "xform/^(ka5|ku1)$/KB/"
+      - "xform/^(kao4|keng1|kou5|kun3)$/KC/"
+      - "xform/^(kuan3|kuang2|kuo1)$/KD/"
+      - "xform/^(ka1|ke5|kei5|kuai2|kuang3|kuo4)$/KE/"
+      - "xform/^(kang1|kao2)$/KF/"
+      - "xform/^(kang4|kong1|kua2)$/KG/"
+      - "xform/^(ken3|kuai4|kuang5|kui5|kun5|kuo5)$/KH/"
+      - "xform/^(kan2|ke1|ken5|keng5|kou1)$/KI/"
+      - "xform/^(kai4|keng4|kuai5|kuan5|kui2|kun2)$/KJ/"
+      - "xform/^(ken4|keng2|kua3|kuo3)$/KK/"
+      - "xform/^(kai3|ken1|keng3|kuan2)$/KL/"
+      - "xform/^(kang2|kuang4|kui3)$/KM/"
+      - "xform/^(ka3|kao1|kong2)$/KN/"
+      - "xform/^(ka4|ku4|kua4)$/KO/"
+      - "xform/^(kao3|kei3|kong5|kou2)$/KP/"
+      - "xform/^(kan3|kui4)$/KQ/"
+      - "xform/^(ka2|ke4|kua1)$/KR/"
+      - "xform/^(kan1|ke3|kuan1)$/KS/"
+      - "xform/^(kai1|kang5|kei1)$/KT/"
+      - "xform/^(kai2|ken2|kong4|ku5|kuai1|kuo2)$/KU/"
+      - "xform/^(kang3|kao5|kou3|kua5|kui1)$/KV/"
+      - "xform/^(kan4)$/KW/"
+      - "xform/^(ku2|kuang1)$/KX/"
+      - "xform/^(kei4|kong3|kou4|kun1)$/KY/"
+      - "xform/^(ku3|kuan4)$/KZ/"
+      - "xform/^(lai5|lan5|le2|lei2|li3|lian5|lun4)$/LA/"
+      - "xform/^(la5|lie5|liu4|lu1|lv3)$/LB/"
+      - "xform/^(lao4|leng1|lia4|lie4|lin5|lou5|lun3|lv5)$/LC/"
+      - "xform/^(lia1|liang3|liu5|lo2|luan3|luo1|lve4)$/LD/"
+      - "xform/^(la1|le5|lei5|lin1|lo3|luo4)$/LE/"
+      - "xform/^(lang1|lao2|lia5|lin4|liu2)$/LF/"
+      - "xform/^(lang4|liao1|lin2|long1)$/LG/"
+      - "xform/^(li2|lun5|luo5)$/LH/"
+      - "xform/^(lan2|le1|leng5|lian1|lou1)$/LI/"
+      - "xform/^(lai4|leng4|liang4|lie2|luan5|lun2)$/LJ/"
+      - "xform/^(leng2|lian3|ling1|luo3)$/LK/"
+      - "xform/^(lai3|leng3|lin3|luan2)$/LL/"
+      - "xform/^(lang2|liang2|liao4|lo1)$/LM/"
+      - "xform/^(la3|lao1|li1|lia2|long2|lve3)$/LN/"
+      - "xform/^(la4|li5|liao2|lu4|lv2|lve2)$/LO/"
+      - "xform/^(lao3|lei3|long5|lou2|lv1)$/LP/"
+      - "xform/^(lan3|lian2|lie1|lve5)$/LQ/"
+      - "xform/^(la2|le4|liao3|ling3|lo4)$/LR/"
+      - "xform/^(lan1|le3|ling2|liu3|luan1)$/LS/"
+      - "xform/^(lai1|lang5|lei1|li4|lia3|ling5|lve1)$/LT/"
+      - "xform/^(lai2|liang5|lie3|long4|lu5|luo2)$/LU/"
+      - "xform/^(lang3|lao5|lian4|lou3)$/LV/"
+      - "xform/^(lan4|lv4)$/LW/"
+      - "xform/^(ling4|lo5|lu2)$/LX/"
+      - "xform/^(lei4|liao5|liu1|long3|lou4|lun1)$/LY/"
+      - "xform/^(liang1|lu3|luan4)$/LZ/"
+      - "xform/^(mai5|man5|me2|mei2|mi3|mian5)$/MA/"
+      - "xform/^(ma5|mie5|miu4|mu1)$/MB/"
+      - "xform/^(mao4|meng1|mie4|min5|mou5)$/MC/"
+      - "xform/^(miu5|mo2)$/MD/"
+      - "xform/^(ma1|me5|mei5|min1|mo3)$/ME/"
+      - "xform/^(mang1|mao2|min4|miu2)$/MF/"
+      - "xform/^(mang4|miao1|min2)$/MG/"
+      - "xform/^(men3|mi2)$/MH/"
+      - "xform/^(man2|me1|men5|meng5|mian1|mou1)$/MI/"
+      - "xform/^(mai4|meng4|mie2)$/MJ/"
+      - "xform/^(men4|meng2|mian3|ming1)$/MK/"
+      - "xform/^(mai3|men1|meng3|min3)$/ML/"
+      - "xform/^(mang2|miao4|mo1)$/MM/"
+      - "xform/^(ma3|mao1|mi1)$/MN/"
+      - "xform/^(ma4|mi5|miao2|mu4)$/MO/"
+      - "xform/^(mao3|mei3|mou2)$/MP/"
+      - "xform/^(man3|mian2|mie1)$/MQ/"
+      - "xform/^(ma2|me4|miao3|ming3|mo4)$/MR/"
+      - "xform/^(man1|me3|ming2|miu3)$/MS/"
+      - "xform/^(mai1|mang5|mei1|mi4|ming5)$/MT/"
+      - "xform/^(mai2|men2|mie3|mu5)$/MU/"
+      - "xform/^(mang3|mao5|mian4|mou3)$/MV/"
+      - "xform/^(man4)$/MW/"
+      - "xform/^(ming4|mo5|mu2)$/MX/"
+      - "xform/^(mei4|miao5|miu1|mou4)$/MY/"
+      - "xform/^(mu3)$/MZ/"
+      - "xform/^(nai5|nan5|ne2|nei2|ni3|nian5|nun4)$/NA/"
+      - "xform/^(na5|nie5|niu4|nu1|nv3)$/NB/"
+      - "xform/^(nao4|neng1|nia4|nie4|nin5|nou5|nun3|nv5)$/NC/"
+      - "xform/^(nia1|niang3|niu5|nuan3|nuo1|nve4)$/ND/"
+      - "xform/^(na1|ne5|nei5|nin1|nuo4)$/NE/"
+      - "xform/^(nang1|nao2|nia5|nin4|niu2)$/NF/"
+      - "xform/^(nang4|niao1|nin2|nong1)$/NG/"
+      - "xform/^(nen3|ni2|nun5|nuo5)$/NH/"
+      - "xform/^(nan2|ne1|nen5|neng5|nian1|nou1)$/NI/"
+      - "xform/^(nai4|neng4|niang4|nie2|nuan5|nun2)$/NJ/"
+      - "xform/^(nen4|neng2|nian3|ning1|nuo3)$/NK/"
+      - "xform/^(nai3|nen1|neng3|nin3|nuan2)$/NL/"
+      - "xform/^(nang2|niang2|niao4)$/NM/"
+      - "xform/^(na3|nao1|ni1|nia2|nong2|nve3)$/NN/"
+      - "xform/^(na4|ni5|niao2|nu4|nv2|nve2)$/NO/"
+      - "xform/^(nao3|nei3|nong5|nou2|nv1)$/NP/"
+      - "xform/^(nan3|nian2|nie1|nve5)$/NQ/"
+      - "xform/^(na2|ne4|niao3|ning3)$/NR/"
+      - "xform/^(nan1|ne3|ning2|niu3|nuan1)$/NS/"
+      - "xform/^(nai1|nang5|nei1|ni4|nia3|ning5|nve1)$/NT/"
+      - "xform/^(nai2|nen2|niang5|nie3|nong4|nu5|nuo2)$/NU/"
+      - "xform/^(nang3|nao5|nian4|nou3)$/NV/"
+      - "xform/^(nan4|nv4)$/NW/"
+      - "xform/^(ning4|nu2)$/NX/"
+      - "xform/^(nei4|niao5|niu1|nong3|nou4|nun1)$/NY/"
+      - "xform/^(niang1|nu3|nuan4)$/NZ/"
+      - "xform/^(zhai5|zhan5|zhe2|zhei2|zhi3|zhuai3|zhun4)$/OA/"
+      - "xform/^(zha5|zhu1)$/OB/"
+      - "xform/^(zhao4|zheng1|zhou5|zhun3)$/OC/"
+      - "xform/^(zhuan3|zhuang2|zhuo1)$/OD/"
+      - "xform/^(zha1|zhe5|zhei5|zhuai2|zhuang3|zhuo4)$/OE/"
+      - "xform/^(zhang1|zhao2)$/OF/"
+      - "xform/^(zhang4|zhong1|zhua2)$/OG/"
+      - "xform/^(zhen3|zhi2|zhuai4|zhuang5|zhui5|zhun5|zhuo5)$/OH/"
+      - "xform/^(zhan2|zhe1|zhen5|zheng5|zhou1)$/OI/"
+      - "xform/^(zhai4|zheng4|zhuai5|zhuan5|zhui2|zhun2)$/OJ/"
+      - "xform/^(zhen4|zheng2|zhua3|zhuo3)$/OK/"
+      - "xform/^(zhai3|zhen1|zheng3|zhuan2)$/OL/"
+      - "xform/^(zhang2|zhuang4|zhui3)$/OM/"
+      - "xform/^(zha3|zhao1|zhi1|zhong2)$/ON/"
+      - "xform/^(zha4|zhi5|zhu4|zhua4)$/OO/"
+      - "xform/^(zhao3|zhei3|zhong5|zhou2)$/OP/"
+      - "xform/^(zhan3|zhui4)$/OQ/"
+      - "xform/^(zha2|zhe4|zhua1)$/OR/"
+      - "xform/^(zhan1|zhe3|zhuan1)$/OS/"
+      - "xform/^(zhai1|zhang5|zhei1|zhi4)$/OT/"
+      - "xform/^(zhai2|zhen2|zhong4|zhu5|zhuai1|zhuo2)$/OU/"
+      - "xform/^(zhang3|zhao5|zhou3|zhua5|zhui1)$/OV/"
+      - "xform/^(zhan4)$/OW/"
+      - "xform/^(zhu2|zhuang1)$/OX/"
+      - "xform/^(zhei4|zhong3|zhou4|zhun1)$/OY/"
+      - "xform/^(zhu3|zhuan4)$/OZ/"
+      - "xform/^(pai5|pan5|pei2|pi3|pian5)$/PA/"
+      - "xform/^(pa5|pie5|pu1)$/PB/"
+      - "xform/^(pao4|peng1|pia4|pie4|pin5|pou5)$/PC/"
+      - "xform/^(pia1|po2)$/PD/"
+      - "xform/^(pa1|pei5|pin1|po3)$/PE/"
+      - "xform/^(pang1|pao2|pia5|pin4)$/PF/"
+      - "xform/^(pang4|piao1|pin2)$/PG/"
+      - "xform/^(pen3|pi2)$/PH/"
+      - "xform/^(pan2|pen5|peng5|pian1|pou1)$/PI/"
+      - "xform/^(pai4|peng4|pie2)$/PJ/"
+      - "xform/^(pen4|peng2|pian3|ping1)$/PK/"
+      - "xform/^(pai3|pen1|peng3|pin3)$/PL/"
+      - "xform/^(pang2|piao4|po1)$/PM/"
+      - "xform/^(pa3|pao1|pi1|pia2)$/PN/"
+      - "xform/^(pa4|pi5|piao2|pu4)$/PO/"
+      - "xform/^(pao3|pei3|pou2)$/PP/"
+      - "xform/^(pan3|pian2|pie1)$/PQ/"
+      - "xform/^(pa2|piao3|ping3|po4)$/PR/"
+      - "xform/^(pan1|ping2)$/PS/"
+      - "xform/^(pai1|pang5|pei1|pi4|pia3|ping5)$/PT/"
+      - "xform/^(pai2|pen2|pie3|pu5)$/PU/"
+      - "xform/^(pang3|pao5|pian4|pou3)$/PV/"
+      - "xform/^(pan4)$/PW/"
+      - "xform/^(ping4|po5|pu2)$/PX/"
+      - "xform/^(pei4|piao5|pou4)$/PY/"
+      - "xform/^(pu3)$/PZ/"
+      - "xform/^(qi3|qian5|qun4)$/QA/"
+      - "xform/^(qie5|qiu4|qu3)$/QB/"
+      - "xform/^(qia4|qie4|qin5|qu5|qun3)$/QC/"
+      - "xform/^(qia1|qiang3|qiu5|quan3|que4)$/QD/"
+      - "xform/^(qin1)$/QE/"
+      - "xform/^(qia5|qin4|qiu2)$/QF/"
+      - "xform/^(qiao1|qin2)$/QG/"
+      - "xform/^(qi2|qun5)$/QH/"
+      - "xform/^(qian1)$/QI/"
+      - "xform/^(qiang4|qie2|quan5|qun2)$/QJ/"
+      - "xform/^(qian3|qing1)$/QK/"
+      - "xform/^(qin3|qiong1|quan2)$/QL/"
+      - "xform/^(qiang2|qiao4|qiong5)$/QM/"
+      - "xform/^(qi1|qia2|qiong3|que3)$/QN/"
+      - "xform/^(qi5|qiao2|qu2|que2)$/QO/"
+      - "xform/^(qu1)$/QP/"
+      - "xform/^(qian2|qie1|que5)$/QQ/"
+      - "xform/^(qiao3|qing3|qiong4)$/QR/"
+      - "xform/^(qing2|qiu3|quan1)$/QS/"
+      - "xform/^(qi4|qia3|qing5|qiong2|que1)$/QT/"
+      - "xform/^(qiang5|qie3)$/QU/"
+      - "xform/^(qian4)$/QV/"
+      - "xform/^(qu4)$/QW/"
+      - "xform/^(qing4)$/QX/"
+      - "xform/^(qiao5|qiu1|qun1)$/QY/"
+      - "xform/^(qiang1|quan4)$/QZ/"
+      - "xform/^(ran5|re2|ri3|run4)$/RA/"
+      - "xform/^(ru1)$/RB/"
+      - "xform/^(rao4|reng1|rou5|run3)$/RC/"
+      - "xform/^(ruan3|ruo1)$/RD/"
+      - "xform/^(re5|ruo4)$/RE/"
+      - "xform/^(rang1|rao2)$/RF/"
+      - "xform/^(rang4|rong1|rua2)$/RG/"
+      - "xform/^(ren3|ri2|rui5|run5|ruo5)$/RH/"
+      - "xform/^(ran2|re1|ren5|reng5|rou1)$/RI/"
+      - "xform/^(reng4|ruan5|rui2|run2)$/RJ/"
+      - "xform/^(ren4|reng2|rua3|ruo3)$/RK/"
+      - "xform/^(ren1|reng3|ruan2)$/RL/"
+      - "xform/^(rang2|rui3)$/RM/"
+      - "xform/^(rao1|ri1|rong2)$/RN/"
+      - "xform/^(ri5|ru4|rua4)$/RO/"
+      - "xform/^(rao3|rong5|rou2)$/RP/"
+      - "xform/^(ran3|rui4)$/RQ/"
+      - "xform/^(re4|rua1)$/RR/"
+      - "xform/^(ran1|re3|ruan1)$/RS/"
+      - "xform/^(rang5|ri4)$/RT/"
+      - "xform/^(ren2|rong4|ru5|ruo2)$/RU/"
+      - "xform/^(rang3|rao5|rou3|rua5|rui1)$/RV/"
+      - "xform/^(ran4)$/RW/"
+      - "xform/^(ru2)$/RX/"
+      - "xform/^(rong3|rou4|run1)$/RY/"
+      - "xform/^(ru3|ruan4)$/RZ/"
+      - "xform/^(sai5|san5|se2|sei2|si3|sun4)$/SA/"
+      - "xform/^(sa5|su1)$/SB/"
+      - "xform/^(sao4|seng1|sou5|sun3)$/SC/"
+      - "xform/^(suan3|suo1)$/SD/"
+      - "xform/^(sa1|se5|sei5|suo4)$/SE/"
+      - "xform/^(sang1|sao2)$/SF/"
+      - "xform/^(sang4|song1)$/SG/"
+      - "xform/^(sen3|si2|sui5|sun5|suo5)$/SH/"
+      - "xform/^(san2|se1|sen5|seng5|sou1)$/SI/"
+      - "xform/^(sai4|seng4|suan5|sui2|sun2)$/SJ/"
+      - "xform/^(sen4|seng2|suo3)$/SK/"
+      - "xform/^(sai3|sen1|seng3|suan2)$/SL/"
+      - "xform/^(sang2|sui3)$/SM/"
+      - "xform/^(sa3|sao1|si1|song2)$/SN/"
+      - "xform/^(sa4|si5|su4)$/SO/"
+      - "xform/^(sao3|sei3|song5|sou2)$/SP/"
+      - "xform/^(san3|sui4)$/SQ/"
+      - "xform/^(sa2|se4)$/SR/"
+      - "xform/^(san1|se3|suan1)$/SS/"
+      - "xform/^(sai1|sang5|sei1|si4)$/ST/"
+      - "xform/^(sai2|sen2|song4|su5|suo2)$/SU/"
+      - "xform/^(sang3|sao5|sou3|sui1)$/SV/"
+      - "xform/^(san4)$/SW/"
+      - "xform/^(su2)$/SX/"
+      - "xform/^(sei4|song3|sou4|sun1)$/SY/"
+      - "xform/^(su3|suan4)$/SZ/"
+      - "xform/^(tai5|tan5|te2|tei2|ti3|tian5|tun4)$/TA/"
+      - "xform/^(ta5|tie5|tu1)$/TB/"
+      - "xform/^(tao4|teng1|tie4|tou5|tun3)$/TC/"
+      - "xform/^(tuan3|tuo1)$/TD/"
+      - "xform/^(ta1|te5|tei5|tuo4)$/TE/"
+      - "xform/^(tang1|tao2)$/TF/"
+      - "xform/^(tang4|tiao1|tong1)$/TG/"
+      - "xform/^(ti2|tui5|tun5|tuo5)$/TH/"
+      - "xform/^(tan2|te1|teng5|tian1|tou1)$/TI/"
+      - "xform/^(tai4|teng4|tie2|tuan5|tui2|tun2)$/TJ/"
+      - "xform/^(teng2|tian3|ting1|tuo3)$/TK/"
+      - "xform/^(tai3|teng3|tuan2)$/TL/"
+      - "xform/^(tang2|tiao4|tui3)$/TM/"
+      - "xform/^(ta3|tao1|ti1|tong2)$/TN/"
+      - "xform/^(ta4|ti5|tiao2|tu4)$/TO/"
+      - "xform/^(tao3|tei3|tong5|tou2)$/TP/"
+      - "xform/^(tan3|tian2|tie1|tui4)$/TQ/"
+      - "xform/^(ta2|te4|tiao3|ting3)$/TR/"
+      - "xform/^(tan1|te3|ting2|tuan1)$/TS/"
+      - "xform/^(tai1|tang5|tei1|ti4|ting5)$/TT/"
+      - "xform/^(tai2|tie3|tong4|tu5|tuo2)$/TU/"
+      - "xform/^(tang3|tao5|tian4|tou3|tui1)$/TV/"
+      - "xform/^(tan4)$/TW/"
+      - "xform/^(ting4|tu2)$/TX/"
+      - "xform/^(tei4|tiao5|tong3|tou4|tun1)$/TY/"
+      - "xform/^(tu3|tuan4)$/TZ/"
+      - "xform/^(ai5|an5|e2|ei2)$/UA/"
+      - "xform/^(a5)$/UB/"
+      - "xform/^(ao4|eng1|ou5)$/UC/"
+      - "xform/^(o2)$/UD/"
+      - "xform/^(a1|e5|ei5|o3)$/UE/"
+      - "xform/^(ang1|ao2)$/UF/"
+      - "xform/^(ang4)$/UG/"
+      - "xform/^(en3|er3)$/UH/"
+      - "xform/^(an2|e1|en5|eng5|ou1)$/UI/"
+      - "xform/^(ai4|eng4)$/UJ/"
+      - "xform/^(en4|eng2)$/UK/"
+      - "xform/^(ai3|en1|eng3)$/UL/"
+      - "xform/^(ang2|o1)$/UM/"
+      - "xform/^(a3|ao1|er2)$/UN/"
+      - "xform/^(a4|er4)$/UO/"
+      - "xform/^(ao3|ei3|ou2)$/UP/"
+      - "xform/^(an3)$/UQ/"
+      - "xform/^(a2|e4|er1|o4)$/UR/"
+      - "xform/^(an1|e3)$/US/"
+      - "xform/^(ai1|ang5|ei1)$/UT/"
+      - "xform/^(ai2|en2)$/UU/"
+      - "xform/^(ang3|ao5|ou3)$/UV/"
+      - "xform/^(an4)$/UW/"
+      - "xform/^(o5)$/UX/"
+      - "xform/^(ei4|ou4)$/UY/"
+      - "xform/^(er5)$/UZ/"
+      - "xform/^(wai5|wan5|wei2)$/WA/"
+      - "xform/^(wa5|wu1)$/WB/"
+      - "xform/^(weng1)$/WC/"
+      - "xform/^(wo2)$/WD/"
+      - "xform/^(wa1|wei5|wo3)$/WE/"
+      - "xform/^(wang1)$/WF/"
+      - "xform/^(wang4)$/WG/"
+      - "xform/^(wen3)$/WH/"
+      - "xform/^(wan2|wen5|weng5)$/WI/"
+      - "xform/^(wai4|weng4)$/WJ/"
+      - "xform/^(wen4|weng2)$/WK/"
+      - "xform/^(wai3|wen1|weng3)$/WL/"
+      - "xform/^(wang2|wo1)$/WM/"
+      - "xform/^(wa3)$/WN/"
+      - "xform/^(wa4|wu4)$/WO/"
+      - "xform/^(wei3)$/WP/"
+      - "xform/^(wan3)$/WQ/"
+      - "xform/^(wa2|wo4)$/WR/"
+      - "xform/^(wan1)$/WS/"
+      - "xform/^(wai1|wang5|wei1)$/WT/"
+      - "xform/^(wai2|wen2|wu5)$/WU/"
+      - "xform/^(wang3)$/WV/"
+      - "xform/^(wan4)$/WW/"
+      - "xform/^(wo5|wu2)$/WX/"
+      - "xform/^(wei4)$/WY/"
+      - "xform/^(wu3)$/WZ/"
+      - "xform/^(xi3|xian5|xun4)$/XA/"
+      - "xform/^(xie5|xiu4|xu3)$/XB/"
+      - "xform/^(xia4|xie4|xin5|xu5|xun3)$/XC/"
+      - "xform/^(xia1|xiang3|xiu5|xuan3|xue4)$/XD/"
+      - "xform/^(xin1)$/XE/"
+      - "xform/^(xia5|xin4|xiu2)$/XF/"
+      - "xform/^(xiao1|xin2)$/XG/"
+      - "xform/^(xi2|xun5)$/XH/"
+      - "xform/^(xian1)$/XI/"
+      - "xform/^(xiang4|xie2|xuan5|xun2)$/XJ/"
+      - "xform/^(xian3|xing1)$/XK/"
+      - "xform/^(xin3|xiong1|xuan2)$/XL/"
+      - "xform/^(xiang2|xiao4|xiong5)$/XM/"
+      - "xform/^(xi1|xia2|xiong3|xue3)$/XN/"
+      - "xform/^(xi5|xiao2|xu2|xue2)$/XO/"
+      - "xform/^(xu1)$/XP/"
+      - "xform/^(xian2|xie1|xue5)$/XQ/"
+      - "xform/^(xiao3|xing3|xiong4)$/XR/"
+      - "xform/^(xing2|xiu3|xuan1)$/XS/"
+      - "xform/^(xi4|xia3|xing5|xiong2|xue1)$/XT/"
+      - "xform/^(xiang5|xie3)$/XU/"
+      - "xform/^(xian4)$/XV/"
+      - "xform/^(xu4)$/XW/"
+      - "xform/^(xing4)$/XX/"
+      - "xform/^(xiao5|xiu1|xun1)$/XY/"
+      - "xform/^(xiang1|xuan4)$/XZ/"
+      - "xform/^(yai5|yan5|ye2|yi3|yun4)$/YA/"
+      - "xform/^(ya5|yu3)$/YB/"
+      - "xform/^(yao4|yin5|you5|yu5|yun3)$/YC/"
+      - "xform/^(yo2|yuan3|yue4)$/YD/"
+      - "xform/^(ya1|ye5|yin1|yo3)$/YE/"
+      - "xform/^(yang1|yao2|yin4)$/YF/"
+      - "xform/^(yang4|yin2|yong1)$/YG/"
+      - "xform/^(yi2|yun5)$/YH/"
+      - "xform/^(yan2|ye1|you1)$/YI/"
+      - "xform/^(yai4|yuan5|yun2)$/YJ/"
+      - "xform/^(ying1)$/YK/"
+      - "xform/^(yai3|yin3|yuan2)$/YL/"
+      - "xform/^(yang2|yo1)$/YM/"
+      - "xform/^(ya3|yao1|yi1|yong2|yue3)$/YN/"
+      - "xform/^(ya4|yi5|yu2|yue2)$/YO/"
+      - "xform/^(yao3|yong5|you2|yu1)$/YP/"
+      - "xform/^(yan3|yue5)$/YQ/"
+      - "xform/^(ya2|ye4|ying3|yo4)$/YR/"
+      - "xform/^(yan1|ye3|ying2|yuan1)$/YS/"
+      - "xform/^(yai1|yang5|yi4|ying5|yue1)$/YT/"
+      - "xform/^(yai2|yong4)$/YU/"
+      - "xform/^(yang3|yao5|you3)$/YV/"
+      - "xform/^(yan4|yu4)$/YW/"
+      - "xform/^(ying4|yo5)$/YX/"
+      - "xform/^(yong3|you4|yun1)$/YY/"
+      - "xform/^(yuan4)$/YZ/"
+      - "xform/^(zai5|zan5|ze2|zei2|zi3|zun4)$/ZA/"
+      - "xform/^(za5|zu1)$/ZB/"
+      - "xform/^(zao4|zeng1|zou5|zun3)$/ZC/"
+      - "xform/^(zuan3|zuo1)$/ZD/"
+      - "xform/^(za1|ze5|zei5|zuo4)$/ZE/"
+      - "xform/^(zang1|zao2)$/ZF/"
+      - "xform/^(zang4|zong1)$/ZG/"
+      - "xform/^(zen3|zi2|zui5|zun5|zuo5)$/ZH/"
+      - "xform/^(zan2|ze1|zen5|zeng5|zou1)$/ZI/"
+      - "xform/^(zai4|zeng4|zuan5|zui2|zun2)$/ZJ/"
+      - "xform/^(zen4|zeng2|zuo3)$/ZK/"
+      - "xform/^(zai3|zen1|zeng3|zuan2)$/ZL/"
+      - "xform/^(zang2|zui3)$/ZM/"
+      - "xform/^(za3|zao1|zi1|zong2)$/ZN/"
+      - "xform/^(za4|zi5|zu4)$/ZO/"
+      - "xform/^(zao3|zei3|zong5|zou2)$/ZP/"
+      - "xform/^(zan3|zui4)$/ZQ/"
+      - "xform/^(za2|ze4)$/ZR/"
+      - "xform/^(zan1|ze3|zuan1)$/ZS/"
+      - "xform/^(zai1|zang5|zei1|zi4)$/ZT/"
+      - "xform/^(zai2|zen2|zong4|zu5|zuo2)$/ZU/"
+      - "xform/^(zang3|zao5|zou3|zui1)$/ZV/"
+      - "xform/^(zan4)$/ZW/"
+      - "xform/^(zu2)$/ZX/"
+      - "xform/^(zei4|zong3|zou4|zun1)$/ZY/"
+      - "xform/^(zu3|zuan4)$/ZZ/"
+      # 清除未匹配音节与非法大写组合（纯 ASCII 正则），仅保留两键 Dvorak 码（转小写）及单个大写字母 A..Z
+      - "erase/^[^@].*[^A-Z].*$/"
+      - "erase/^[^@A-Z]/"
+      - "erase/^$|^[A-Z]$|^[A-Z]{3,}$/"
+      - "xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/abcdefghijklmnopqrstuvwxyz/"
+      - "xform/^@//"
+      - "xlit/ⒶⒷⒸⒹⒺⒻⒼⒽⒾⒿⓀⓁⓂⓃⓄⓅⓆⓇⓈⓉⓊⓋⓌⓍⓎⓏ/ABCDEFGHIJKLMNOPQRSTUVWXYZ/"
+      # 严格两键双拼分词：仅在显式输入分词符 ' 时启用单字母简拼（如 a'ba / a'b），
+      # 常规无 ' 连续输入由原生 enable_completion 负责末尾单字母补全（杜绝 1+2 歧义）
+      - "abbrev/^([a-z])[a-z]$/$1'/"

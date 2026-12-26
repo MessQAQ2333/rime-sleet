@@ -9,10 +9,11 @@ Sources integrated (all covered by `--all`, each toggleable via modular CLI flag
     3. `--gram`                    : amzxyz/RIME-LMDG LTS grammar model
                                      (`wanxiang-lts-zh-hans.gram`)
     4. `--wanxiang-dicts`          : amzxyz/rime-wanxiang-data (`dicts/`: duoyin, cuoyin, shici;
-                                     fallback amzxyz/rime-wanxiang `base-dicts.zip`)
+                                     fallback amzxyz/rime-wanxiang `base-dicts.zip`; auto-cleans
+                                     non-pronunciation entries from `cuoyin.dict.yaml`)
     5. `--zhwiki`                  : felixonmars/fcitx5-pinyin-zhwiki latest release
-                                     (`zhwiki`, `zhwikisource`, `zhwiktionary`; `.dict.yaml`
-                                     or `.dict` via `libime_pinyindict`, tone-annotated)
+                                     (`zhwiki`, `zhwiktionary`; `.dict.yaml` or `.dict` via
+                                     `libime_pinyindict`, tone-annotated)
     6. `--moe`                     : suiginko/moetype latest release (`dicts/moe.dict.yaml`,
                                      CRLF->LF, ü->v, weight fix, tone-annotated)
     7. `--cangjie`                 : Fitzgerald-Porthmouth-Koenigsegg/Cangjie5_Integration
@@ -29,8 +30,11 @@ Sources integrated (all covered by `--all`, each toggleable via modular CLI flag
    11. `--tone-local`              : Tone-annotate local custom dicts (`custom`, `touhou`,
                                      `minecraft`, `pokemon`, or arbitrary `--local-files`)
    12. `--kaomoji`                 : aoguai/rime_kaomoji_dict (`data/*.txt` -> OpenCC
-                                     `opencc/kaomoji.txt` + `opencc/kaomoji.json`, U+2002
+                                     `opencc/kaomoji.txt` + `opencc/kaomoji.json` + `lua/data/tips_kaomoji.txt`, U+2002
                                      En Space sanitized, original keyword kept #1)
+   13. `--clean-cuoyin`            : Remove non-pronunciation entries from `dicts/cuoyin.dict.yaml`
+                                     via `scripts/cuoyin_cleaner.py` (also runs automatically in
+                                     `--wanxiang-dicts` and `--all`)
 
 Opt-in MediaWiki dictionary scrapers (intentionally separate from fast `--all`):
    - `--scrape-touhou`             : THBWiki scraper (`scripts/scrape_touhou.py`)
@@ -77,9 +81,14 @@ from cangjie_cleaner import (
     clean_and_write_cangjie_raw,
     clean_cangjie_file,
 )
+from cuoyin_cleaner import (
+    clean_cuoyin_file,
+    clean_cuoyin_lines,
+)
 from kaomoji_opencc import (
     CONVERTER_VERSION as KAOMOJI_CONVERTER_VERSION,
     build_kaomoji_opencc,
+    build_kaomoji_tips,
     load_sources_from_dir as load_kaomoji_sources_from_dir,
     write_kaomoji_opencc,
 )
@@ -215,10 +224,10 @@ CUOYIN_MISREAD_TONE_FALLBACK: dict[tuple[str, str], str] = {
     ("档", "dang"): "dǎng",
 }
 
-# felixonmars/fcitx5-pinyin-zhwiki (zhwikisource stays commented out in rime_sleet.dict.yaml!)
+# felixonmars/fcitx5-pinyin-zhwiki
 ZHWIKI_REPO = "felixonmars/fcitx5-pinyin-zhwiki"
 ZHWIKI_RELEASE_API = f"https://api.github.com/repos/{ZHWIKI_REPO}/releases/latest"
-ZHWIKI_TARGETS: list[str] = ["zhwiki", "zhwikisource", "zhwiktionary"]
+ZHWIKI_TARGETS: list[str] = ["zhwiki", "zhwiktionary"]
 
 # suiginko/moetype
 MOETYPE_REPO = "suiginko/moetype"
@@ -715,6 +724,7 @@ def normalize_dict_header(
         l for l in preamble
         if not l.startswith("# Upstream:")
         and not l.startswith("# Tone-annotated:")
+        and not l.startswith("# Cleaned:")
     ]
     if not any("encoding:" in l for l in new_preamble[:5]):
         new_preamble = ["# Rime dictionary", "# encoding: utf-8"] + new_preamble
@@ -1066,7 +1076,8 @@ def update_wanxiang_dicts(
                 skip, reason = should_skip_blob_update(
                     dest, prev, remote_sha, force=force, api_unavailable=(listing is None)
                 )
-                if skip and file_is_already_toned(dest):
+                cuoyin_clean_ok = (fname != "cuoyin.dict.yaml") or bool(prev.get("cuoyin_cleaned"))
+                if skip and file_is_already_toned(dest) and cuoyin_clean_ok:
                     LOG.info("[skip] dicts/%s is up to date (%s)", fname, reason)
                     summary[fname] = {"status": "up_to_date", "blob_sha": remote_sha or prev.get("blob_sha")}
                     continue
@@ -1122,6 +1133,18 @@ def update_wanxiang_dicts(
                     sanitize_existing_tones=True,
                 )
 
+                # Clean non-pronunciation entries from cuoyin.dict.yaml automatically
+                cuoyin_clean_stats = None
+                if fname == "cuoyin.dict.yaml":
+                    cleaned_full, cuoyin_clean_stats = clean_cuoyin_lines(
+                        header_lines + clean_body,
+                        has_yaml_header=True,
+                        add_cleaned_header_comment=True,
+                    )
+                    sep_c = cleaned_full.index("...")
+                    header_lines = cleaned_full[: sep_c + 1]
+                    clean_body = cleaned_full[sep_c + 1 :]
+
                 # Annotate any untoned entries (especially cuoyin.dict.yaml)
                 needs_tone = any(
                     ("\t" in l and not l.startswith("#") and not has_tone_mark(l.split("\t")[1]))
@@ -1152,7 +1175,7 @@ def update_wanxiang_dicts(
                 st_written = dest.stat()
                 elapsed = time.monotonic() - t0
 
-                wx_state[fname] = {
+                wx_entry_state: dict[str, Any] = {
                     "source": f"{WANXIANG_DATA_REPO}/dicts/{fname}",
                     "blob_sha": remote_sha,
                     "etag": etag,
@@ -1161,6 +1184,10 @@ def update_wanxiang_dicts(
                     "mtime_ns": st_written.st_mtime_ns,
                     "updated_at": utc_now_iso(),
                 }
+                if cuoyin_clean_stats is not None:
+                    wx_entry_state["cuoyin_cleaned"] = True
+                    wx_entry_state["cuoyin_removed"] = cuoyin_clean_stats.removed
+                wx_state[fname] = wx_entry_state
                 entries = sum(1 for l in clean_body if l.strip() and not l.strip().startswith("#") and "\t" in l)
                 info: dict[str, Any] = {
                     "status": "updated",
@@ -1171,15 +1198,19 @@ def update_wanxiang_dicts(
                     "cuoyin_toned_extra": cuoyin_extra,
                     "elapsed_s": round(elapsed, 2),
                 }
+                if cuoyin_clean_stats is not None:
+                    info["cuoyin_removed"] = cuoyin_clean_stats.removed
+                    info["cuoyin_removed_by_category"] = dict(cuoyin_clean_stats.removed_by_category)
                 if ann_stats is not None:
                     info["annotated_untoned"] = ann_stats.exact_phrase_hits + ann_stats.dp_phrase_hits + ann_stats.char_hits
                 LOG.info(
-                    "[updated] dicts/%s (%d entries, %.1fs, san=%s, cuoyin_extra=%d)",
+                    "[updated] dicts/%s (%d entries, %.1fs, san=%s, cuoyin_extra=%d, cuoyin_removed=%s)",
                     fname,
                     entries,
                     elapsed,
                     san_counts,
                     cuoyin_extra,
+                    cuoyin_clean_stats.removed if cuoyin_clean_stats is not None else 0,
                 )
                 summary[fname] = info
     finally:
@@ -1189,6 +1220,81 @@ def update_wanxiang_dicts(
             base_zip_tmp.unlink(missing_ok=True)
 
     return summary
+
+
+def run_clean_cuoyin(
+    rime_dir: Path,
+    state: dict[str, Any],
+    *,
+    dry_run: bool = False,
+) -> dict[str, Any]:
+    """Clean non-pronunciation entries from local `dicts/cuoyin.dict.yaml` (works offline)."""
+    dest = rime_dir / "dicts" / "cuoyin.dict.yaml"
+    if not dest.exists():
+        LOG.warning("dicts/cuoyin.dict.yaml not found; skipping --clean-cuoyin")
+        return {"status": "missing"}
+
+    before_bytes = dest.read_bytes()
+    stats = clean_cuoyin_file(dest, dry_run=dry_run)
+
+    if dry_run:
+        status = "would_clean" if stats.removed > 0 else "up_to_date"
+        LOG.info(
+            "[dry-run] dicts/cuoyin.dict.yaml: %d -> %d entries (would remove %d: %s)",
+            stats.total_before,
+            stats.total_after,
+            stats.removed,
+            dict(stats.removed_by_category),
+        )
+        return {
+            "status": status,
+            "before": stats.total_before,
+            "after": stats.total_after,
+            "removed": stats.removed,
+            "kept_by_category": dict(stats.kept_by_category),
+            "removed_by_category": dict(stats.removed_by_category),
+            "removed_words": [e.text for e in stats.removed_entries],
+        }
+
+    after_bytes = dest.read_bytes()
+    changed = after_bytes != before_bytes
+    st = dest.stat()
+    now_iso = utc_now_iso()
+    state["cuoyin_clean"] = {
+        "before": stats.total_before,
+        "after": stats.total_after,
+        "removed": stats.removed,
+        "removed_by_category": dict(stats.removed_by_category),
+        "size": st.st_size,
+        "mtime_ns": st.st_mtime_ns,
+        "updated_at": now_iso,
+    }
+    wx_cuoyin = state.get("wanxiang_dicts", {}).get("cuoyin.dict.yaml")
+    if isinstance(wx_cuoyin, dict):
+        wx_cuoyin["cuoyin_cleaned"] = True
+        wx_cuoyin["size"] = st.st_size
+        wx_cuoyin["mtime_ns"] = st.st_mtime_ns
+        if stats.removed > 0:
+            wx_cuoyin["cuoyin_removed"] = stats.removed
+
+    status = "cleaned" if (changed or stats.removed > 0) else "up_to_date"
+    LOG.info(
+        "[%s] dicts/cuoyin.dict.yaml: %d -> %d entries (removed %d: %s)",
+        status,
+        stats.total_before,
+        stats.total_after,
+        stats.removed,
+        dict(stats.removed_by_category),
+    )
+    return {
+        "status": status,
+        "before": stats.total_before,
+        "after": stats.total_after,
+        "removed": stats.removed,
+        "kept_by_category": dict(stats.kept_by_category),
+        "removed_by_category": dict(stats.removed_by_category),
+        "removed_words": [e.text for e in stats.removed_entries],
+    }
 
 
 # ---------------------------------------------------------------------------
@@ -1648,7 +1754,7 @@ def update_zhwiki_dicts(
     force: bool = False,
     offline: bool = False,
 ) -> dict[str, dict[str, Any]]:
-    """Sync zhwiki, zhwikisource, zhwiktionary from felixonmars/fcitx5-pinyin-zhwiki latest release."""
+    """Sync zhwiki, zhwiktionary from felixonmars/fcitx5-pinyin-zhwiki latest release."""
     dicts_dir = rime_dir / "dicts"
     zw_state = state.setdefault("zhwiki_dicts", {})
     summary: dict[str, dict[str, Any]] = {}
@@ -2780,23 +2886,29 @@ def _kaomoji_fingerprint(file_shas: dict[str, str]) -> str:
 def _kaomoji_outputs_match_state(
     txt_path: Path,
     json_path: Path,
+    tips_path: Path,
     prev: dict[str, Any],
 ) -> bool:
-    if not (txt_path.exists() and json_path.exists()):
+    if (prev.get("converter_version") != KAOMOJI_CONVERTER_VERSION
+            or not (txt_path.exists() and json_path.exists() and tips_path.exists())):
         return False
     st_txt = txt_path.stat()
     st_json = json_path.stat()
+    st_tips = tips_path.stat()
     if (
         prev.get("txt_size") == st_txt.st_size
         and prev.get("txt_mtime_ns") == st_txt.st_mtime_ns
         and prev.get("json_size") == st_json.st_size
         and prev.get("json_mtime_ns") == st_json.st_mtime_ns
+        and prev.get("tips_size") == st_tips.st_size
+        and prev.get("tips_mtime_ns") == st_tips.st_mtime_ns
     ):
         return True
-    if prev.get("txt_sha256") and prev.get("json_sha256"):
+    if prev.get("txt_sha256") and prev.get("json_sha256") and prev.get("tips_sha256"):
         return (
             sha256_file(txt_path) == prev["txt_sha256"]
             and sha256_file(json_path) == prev["json_sha256"]
+            and sha256_file(tips_path) == prev["tips_sha256"]
         )
     return False
 
@@ -2810,16 +2922,25 @@ def update_kaomoji_opencc(
     force: bool = False,
     offline: bool = False,
 ) -> dict[str, Any]:
-    """Conditionally sync aoguai/rime_kaomoji_dict data/*.txt -> opencc/kaomoji.{txt,json}."""
+    """Conditionally sync OpenCC kaomoji files and lua/data/tips_kaomoji.txt."""
     opencc_dir = rime_dir / "opencc"
     txt_path = opencc_dir / "kaomoji.txt"
     json_path = opencc_dir / "kaomoji.json"
+    tips_path = rime_dir / "lua/data/tips_kaomoji.txt"
     cache_dir = SCRIPT_DIR / ".cache" / "kaomoji"
     prev = state.get("kaomoji", {})
 
     if offline:
         sources = load_kaomoji_sources_from_dir(cache_dir) if cache_dir.is_dir() else {}
         if not sources:
+            if txt_path.exists():
+                tips_bytes = build_kaomoji_tips(txt_path.read_text(encoding="utf-8")).encode("utf-8")
+                same = not force and tips_path.exists() and tips_path.read_bytes() == tips_bytes
+                status = "up_to_date" if same else "would_update" if dry_run else "updated"
+                if not same and not dry_run:
+                    atomic_write_bytes(tips_path, tips_bytes)
+                LOG.info("[%s] lua/data/tips_kaomoji.txt from existing opencc/kaomoji.txt", status)
+                return {"status": status, "mode": "existing_opencc", "tips": tips_bytes.count(b"\n")}
             LOG.warning("Skipping --kaomoji in --offline mode (no cached data under %s)", cache_dir)
             return {
                 "status": "offline_skipped",
@@ -2829,16 +2950,19 @@ def update_kaomoji_opencc(
         kaomoji_txt, kaomoji_json, stats = build_kaomoji_opencc(sources)
         txt_bytes = kaomoji_txt.encode("utf-8")
         json_bytes = kaomoji_json.encode("utf-8")
+        tips_bytes = build_kaomoji_tips(kaomoji_txt).encode("utf-8")
         already_same = (
             not force
             and txt_path.exists()
             and json_path.exists()
             and txt_path.read_bytes() == txt_bytes
             and json_path.read_bytes() == json_bytes
+            and tips_path.exists()
+            and tips_path.read_bytes() == tips_bytes
         )
         if already_same:
             LOG.info(
-                "[skip] opencc/kaomoji.{txt,json} is up to date (offline cache: %d keywords, %d kaomoji)",
+                "[skip] opencc/kaomoji.{txt,json} + lua/data/tips_kaomoji.txt is up to date (offline cache: %d keywords, %d kaomoji)",
                 stats.unique_keywords,
                 stats.total_kaomoji,
             )
@@ -2851,7 +2975,7 @@ def update_kaomoji_opencc(
             }
         if dry_run:
             LOG.info(
-                "[dry-run] Would rebuild opencc/kaomoji.{txt,json} from offline cache (%d keywords, %d kaomoji)",
+                "[dry-run] Would rebuild opencc/kaomoji.{txt,json} + lua/data/tips_kaomoji.txt from offline cache (%d keywords, %d kaomoji)",
                 stats.unique_keywords,
                 stats.total_kaomoji,
             )
@@ -2887,10 +3011,13 @@ def update_kaomoji_opencc(
             "json_size": st_json.st_size,
             "json_mtime_ns": st_json.st_mtime_ns,
             "json_sha256": sha256_file(json_path),
+            "tips_size": tips_path.stat().st_size,
+            "tips_mtime_ns": tips_path.stat().st_mtime_ns,
+            "tips_sha256": sha256_file(tips_path),
             "updated_at": utc_now_iso(),
         }
         LOG.info(
-            "[updated] opencc/kaomoji.{txt,json} from offline cache (%d keywords, %d kaomoji, %.2fs)",
+            "[updated] opencc/kaomoji.{txt,json} + lua/data/tips_kaomoji.txt from offline cache (%d keywords, %d kaomoji, %.2fs)",
             stats.unique_keywords,
             stats.total_kaomoji,
             elapsed,
@@ -2927,10 +3054,10 @@ def update_kaomoji_opencc(
     }
     remote_fp = _kaomoji_fingerprint(remote_shas) if remote_shas else None
 
-    if not force and _kaomoji_outputs_match_state(txt_path, json_path, prev):
+    if not force and _kaomoji_outputs_match_state(txt_path, json_path, tips_path, prev):
         if remote_fp and prev.get("fingerprint") == remote_fp:
             LOG.info(
-                "[skip] opencc/kaomoji.{txt,json} is up to date (fingerprint %s, %s keywords, %s kaomoji)",
+                "[skip] opencc/kaomoji.{txt,json} + lua/data/tips_kaomoji.txt is up to date (fingerprint %s, %s keywords, %s kaomoji)",
                 remote_fp[:12],
                 prev.get("keywords", "?"),
                 prev.get("total_kaomoji", "?"),
@@ -2944,7 +3071,7 @@ def update_kaomoji_opencc(
             }
         if remote_fp is None and api_unavailable and prev.get("fingerprint"):
             LOG.info(
-                "[skip] opencc/kaomoji.{txt,json} is up to date (API rate-limited; local fingerprint %s unchanged)",
+                "[skip] opencc/kaomoji.{txt,json} + lua/data/tips_kaomoji.txt is up to date (API rate-limited; local fingerprint %s unchanged)",
                 str(prev["fingerprint"])[:12],
             )
             return {
@@ -2958,7 +3085,7 @@ def update_kaomoji_opencc(
     target_files = sorted(remote_meta.keys()) if remote_meta else list(KAOMOJI_FALLBACK_FILES)
     if dry_run:
         LOG.info(
-            "[dry-run] Would sync %d files from %s/data -> opencc/kaomoji.{txt,json} (remote fp=%s, local fp=%s)",
+            "[dry-run] Would sync %d files from %s/data -> opencc/kaomoji.{txt,json} + lua/data/tips_kaomoji.txt (remote fp=%s, local fp=%s)",
             len(target_files),
             KAOMOJI_REPO,
             (remote_fp or "unknown")[:12],
@@ -3016,10 +3143,13 @@ def update_kaomoji_opencc(
         "json_size": st_json.st_size,
         "json_mtime_ns": st_json.st_mtime_ns,
         "json_sha256": json_sha,
+        "tips_size": tips_path.stat().st_size,
+        "tips_mtime_ns": tips_path.stat().st_mtime_ns,
+        "tips_sha256": sha256_file(tips_path),
         "updated_at": utc_now_iso(),
     }
     LOG.info(
-        "[updated] opencc/kaomoji.{txt,json} (%d keywords, %d kaomoji, %d unique, %d with U+2002, %.2fs)",
+        "[updated] opencc/kaomoji.{txt,json} + lua/data/tips_kaomoji.txt (%d keywords, %d kaomoji, %d unique, %d with U+2002, %.2fs)",
         stats.unique_keywords,
         stats.total_kaomoji,
         stats.unique_kaomoji,
@@ -3089,15 +3219,17 @@ def build_parser() -> argparse.ArgumentParser:
         prog="update_rime.py",
         description=(
             "Update ALL external rime_sleet dictionaries (rime-frost core & cell, Wanxiang "
-            "duoyin/cuoyin/shici & grammar model, zhwiki/zhwikisource/zhwiktionary, moetype, "
+            "duoyin/cuoyin/shici & grammar model, zhwiki/zhwiktionary, moetype, "
             "Cangjie5_Integration, mirtlecn/rime-radical-pinyin, Onion_Rime_Files English/space, "
-            "jaroomaji kana), annotate Unicode tones, and blacklist-clean cangjie5."
+            "jaroomaji kana), annotate Unicode tones, clean cuoyin non-pronunciation entries, "
+            "and blacklist-clean cangjie5."
         ),
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=(
             "Examples:\n"
             "  ./scripts/update_rime.py --all\n"
             "  ./scripts/update_rime.py --all --dry-run\n"
+            "  ./scripts/update_rime.py --clean-cuoyin --dry-run\n"
             "  ./scripts/update_rime.py --cell --radical --onion-dicts --jaroomaji\n"
             "  ./scripts/update_rime.py --wanxiang-dicts --zhwiki --moe --cangjie\n"
             "  ./scripts/update_rime.py --tone-local --local-files custom touhou --offline\n"
@@ -3108,7 +3240,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument(
         "--all",
         action="store_true",
-        help="Run ALL external dictionary syncs, local tone annotation, Cangjie5 update+clean, and grammar model sync",
+        help="Run ALL external dictionary syncs, cuoyin cleaning, local tone annotation, Cangjie5 update+clean, and grammar model sync",
     )
     p.add_argument(
         "--frost",
@@ -3125,12 +3257,17 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument(
         "--wanxiang-dicts",
         action="store_true",
-        help="Sync duoyin, cuoyin, shici from amzxyz/rime-wanxiang-data (clean headers, 100%% toned)",
+        help="Sync duoyin, cuoyin, shici from amzxyz/rime-wanxiang-data (clean headers, cuoyin cleaned, 100%% toned)",
+    )
+    p.add_argument(
+        "--clean-cuoyin",
+        action="store_true",
+        help="Clean non-pronunciation entries from dicts/cuoyin.dict.yaml via scripts/cuoyin_cleaner.py (auto-runs in --wanxiang-dicts and --all)",
     )
     p.add_argument(
         "--zhwiki",
         action="store_true",
-        help="Sync zhwiki, zhwikisource, zhwiktionary from felixonmars/fcitx5-pinyin-zhwiki latest release + tone-annotate",
+        help="Sync zhwiki, zhwiktionary from felixonmars/fcitx5-pinyin-zhwiki latest release + tone-annotate",
     )
     p.add_argument(
         "--moe",
@@ -3155,7 +3292,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument(
         "--kaomoji",
         action="store_true",
-        help="Sync aoguai/rime_kaomoji_dict and generate opencc/kaomoji.{txt,json} (U+2002 sanitized)",
+        help="Sync aoguai/rime_kaomoji_dict and generate opencc/kaomoji.{txt,json} + lua/data/tips_kaomoji.txt (U+2002 sanitized)",
     )
     p.add_argument(
         "--gram",
@@ -3264,6 +3401,7 @@ def main(argv: Optional[list[str]] = None) -> int:
 
     if args.all:
         args.wanxiang_dicts = True
+        args.clean_cuoyin = True
         args.frost = True
         args.cell = True
         args.zhwiki = True
@@ -3283,6 +3421,7 @@ def main(argv: Optional[list[str]] = None) -> int:
 
     if not any([
         args.wanxiang_dicts,
+        args.clean_cuoyin,
         args.frost,
         args.cell,
         args.zhwiki,
@@ -3347,6 +3486,14 @@ def main(argv: Optional[list[str]] = None) -> int:
             v.get("status") == "updated" for v in results["wanxiang_dicts"].values()
         ):
             annotator._loaded = False
+
+    if args.clean_cuoyin:
+        results["clean_cuoyin"] = run_clean_cuoyin(
+            rime_dir,
+            state,
+            dry_run=args.dry_run,
+        )
+        _checkpoint()
 
     if args.frost:
         results["frost"] = update_frost_dicts(

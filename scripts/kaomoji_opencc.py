@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Convert upstream aoguai/rime_kaomoji_dict data into OpenCC kaomoji.txt & kaomoji.json.
+"""Convert upstream aoguai/rime_kaomoji_dict data into OpenCC files and super_tips data.
 
 Pure Python standard library (0 external pip dependencies).
 
@@ -10,6 +10,9 @@ Output files (under opencc/):
     - kaomoji.txt  : UTF-8 (no BOM), LF, `<keyword>\\t<keyword> <kaomoji1> <kaomoji2> ...`
                      Always preserves `<keyword>` first so original Chinese text stays #1.
     - kaomoji.json : OpenCC configuration matching opencc/emoji.json conventions.
+
+Additional output: lua/data/tips_kaomoji.txt uses the same ranked values, excludes the
+keyword itself, and restores U+2002 to ASCII spaces in each 顏文字 payload.
 
 Sanitization & Quality Guarantees:
     1. HTML entities decoded via `html.unescape()` (fixes `&lt;`, `&gt;`, `&amp;`, `&nbsp;`
@@ -54,7 +57,7 @@ from pathlib import Path
 from typing import Iterable, Mapping, Optional
 
 # Bump when converter rules change so update_rime.py regenerates even if upstream SHAs match.
-CONVERTER_VERSION = "1"
+CONVERTER_VERSION = "2"
 
 EN_SPACE = "\u2002"
 DELETE_MARKER = "᰼᰼"
@@ -1089,6 +1092,8 @@ def validate_opencc_tsv(tsv_text: str) -> None:
 
 
 def _atomic_write_utf8(path: Path, text: str) -> None:
+    if path.exists() and path.read_bytes() == text.encode("utf-8"):
+        return
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_name(path.name + ".tmp")
     try:
@@ -1100,21 +1105,43 @@ def _atomic_write_utf8(path: Path, text: str) -> None:
         raise
 
 
+def build_kaomoji_tips(kaomoji_txt: str) -> str:
+    """Reuse the curated OpenCC order, excluding self and restoring payload spaces."""
+    validate_opencc_tsv(kaomoji_txt)
+    lines: list[str] = []
+    for line in kaomoji_txt.split("\n"):
+        if not line:
+            continue
+        key, values = line.split("\t")
+        seen: set[str] = set()
+        for token in values.split(" "):
+            if token == key:
+                continue
+            payload = CONTROL_CHARS_RE.sub("", token.replace(EN_SPACE, " "))
+            if payload and payload not in seen:
+                seen.add(payload)
+                lines.append(f"顏文字：{payload}\t{key}")
+    return "\n".join(lines) + "\n"
+
+
 def write_kaomoji_opencc(
     sources: Mapping[str, str],
     opencc_dir: Path,
     *,
     max_per_key: int = 6,
     dry_run: bool = False,
+    tips_path: Optional[Path] = None,
 ) -> tuple[str, str, KaomojiBuildStats]:
-    """Build, strictly validate, and atomically write opencc/kaomoji.txt & opencc/kaomoji.json."""
+    """Build and write OpenCC files plus the matching super_tips data file."""
     kaomoji_txt, kaomoji_json, stats = build_kaomoji_opencc(sources, max_per_key=max_per_key)
     validate_opencc_tsv(kaomoji_txt)
     json.loads(kaomoji_json)  # sanity check valid JSON
+    tips = build_kaomoji_tips(kaomoji_txt)
 
     if not dry_run:
         _atomic_write_utf8(opencc_dir / "kaomoji.txt", kaomoji_txt)
         _atomic_write_utf8(opencc_dir / "kaomoji.json", kaomoji_json)
+        _atomic_write_utf8(tips_path or opencc_dir.parent / "lua/data/tips_kaomoji.txt", tips)
     return kaomoji_txt, kaomoji_json, stats
 
 
@@ -1162,12 +1189,41 @@ def _self_test() -> None:
     cfg = json.loads(js)
     assert cfg["segmentation"]["dict"]["file"] == "kaomoji.txt"
     assert st.unique_keywords == len(parsed)
+    tips = build_kaomoji_tips(txt)
+    expected = [
+        f"顏文字：{emo.replace(EN_SPACE, ' ')}\t{key}"
+        for key, values in parsed.items() for emo in values[1:]
+    ]
+    assert tips == "\n".join(expected) + "\n"
+    assert "顏文字：( ´ー`)\t无语\n" in tips
+    assert EN_SPACE not in tips and "\r" not in tips and "\ufeff" not in tips
+    assert len(tips.split("\n")) - 1 == st.total_kaomoji
+    assert all(line.count("\t") == 1 for line in tips.rstrip("\n").split("\n"))
+    assert build_kaomoji_tips(txt) == tips
+    assert build_kaomoji_tips("测试\t测试 (＠_＠;) (＠_＠;)? [不懂]\n") == (
+        "顏文字：(＠_＠;)\t测试\n顏文字：(＠_＠;)? [不懂]\t测试\n"
+    )
+    import tempfile
+    with tempfile.TemporaryDirectory(prefix="kaomoji-self-test-") as tmp_dir:
+        root = Path(tmp_dir)
+        write_kaomoji_opencc(sample_sources, root / "opencc", dry_run=True)
+        assert not list(root.iterdir())
+        write_kaomoji_opencc(sample_sources, root / "opencc")
+        assert (root / "lua/data/tips_kaomoji.txt").read_bytes() == tips.encode("utf-8")
 
 
 def main(argv: Optional[list[str]] = None) -> int:
     parser = argparse.ArgumentParser(
         prog="kaomoji_opencc.py",
-        description="Convert aoguai/rime_kaomoji_dict data/*.txt into OpenCC kaomoji.txt & kaomoji.json.",
+        description="Convert local kaomoji data into OpenCC files and lua/data/tips_kaomoji.txt.",
+    )
+    parser.add_argument(
+        "--tips-path", type=Path,
+        help="Output tips file (default: <opencc-dir>/../lua/data/tips_kaomoji.txt)",
+    )
+    parser.add_argument(
+        "--offline", action="store_true",
+        help="Use local cache or existing OpenCC data (this converter never uses the network)",
     )
     parser.add_argument(
         "--data-dir",
@@ -1203,19 +1259,26 @@ def main(argv: Optional[list[str]] = None) -> int:
         print("kaomoji_opencc self-test PASSED")
         return 0
 
-    if not args.data_dir:
-        parser.error("--data-dir is required unless --self-test is specified")
-
-    sources = load_sources_from_dir(args.data_dir)
+    data_dir = args.data_dir or Path(__file__).resolve().parent / ".cache/kaomoji"
+    sources = load_sources_from_dir(data_dir)
     if not sources:
-        print(f"ERROR: no *.txt files found under {args.data_dir}", file=sys.stderr)
-        return 1
+        txt_path = args.opencc_dir / "kaomoji.txt"
+        if args.data_dir or not txt_path.exists():
+            parser.error(f"no cached sources or existing OpenCC data under {data_dir}")
+        tips = build_kaomoji_tips(txt_path.read_text(encoding="utf-8"))
+        if not args.dry_run:
+            _atomic_write_utf8(
+                args.tips_path or args.opencc_dir.parent / "lua/data/tips_kaomoji.txt", tips,
+            )
+        print(json.dumps({"mode": "existing_opencc", "tips": tips.count("\n")}, indent=2))
+        return 0
 
     _, _, stats = write_kaomoji_opencc(
         sources,
         args.opencc_dir,
         max_per_key=args.max_per_key,
         dry_run=args.dry_run,
+        tips_path=args.tips_path,
     )
     print(json.dumps(stats.__dict__, indent=2, ensure_ascii=False))
     return 0

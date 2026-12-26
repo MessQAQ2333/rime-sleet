@@ -2,21 +2,27 @@
 # encoding: utf-8
 
 # 要比共享目录的同名文件的 config_version 大才可以生效
-config_version: "2024-02-05"
+config_version: "2026-12-25"
 
 # 方案列表
 schema_list:
   # 可以直接删除或注释不需要的方案，对应的 *.schema.yaml 方案文件也可以直接删除
   - schema: rime_sleet # 凍雨拼音
   - schema: rime_sleet_flypy # 凍雨拼音·小鶴雙拼
-  - schema: rime_sleet_dv_plain_ordered # 凍雨拼音·Dvorak 無調非亂序
-  - schema: rime_sleet_dv_plain_shuffled # 凍雨拼音·Dvorak 無調亂序
-  - schema: rime_sleet_dv_toned_ordered # 凍雨拼音·Dvorak 帶調非亂序
-  - schema: rime_sleet_dv_toned_shuffled # 凍雨拼音·Dvorak 帶調亂序
+  # 八景雙拼 · Dvorak Eight Views（預設啟用 4 套有零聲母方案）
+  - schema: rime_sleet_hetu # 凍雨拼音·八景河圖（無調·非亂序·有零聲母）
+  - schema: rime_sleet_xinghui # 凍雨拼音·八景星輝（無調·亂序·有零聲母）
+  - schema: rime_sleet_shizhai # 凍雨拼音·八景詩齋（帶調·非亂序·有零聲母）
+  - schema: rime_sleet_meixue # 凍雨拼音·八景梅雪（帶調·亂序·有零聲母）
+  # 八景雙拼 · 無零聲母版本（預設註解停用，按需取消註解並重新部署啟用）
+  # - schema: rime_sleet_suhe # 凍雨拼音·八景素荷（無調·非亂序·無零聲母）
+  # - schema: rime_sleet_yedu # 凍雨拼音·八景野渡（無調·亂序·無零聲母）
+  # - schema: rime_sleet_shane # 凍雨拼音·八景山阿（帶調·非亂序·無零聲母）
+  # - schema: rime_sleet_chenxia # 凍雨拼音·八景晨霞（帶調·亂序·無零聲母）
 
 # 菜单
 menu:
-  page_size: 7 # 候选词个数
+  page_size: 6 # 候选词个数
   # alternative_select_labels: [ ①, ②, ③, ④, ⑤, ⑥, ⑦, ⑧, ⑨, ⑩ ]  # 修改候选项标签
   # alternative_select_keys: ASDFGHJKL  # 如编码字符占用数字键，则需另设选字键（注意在雾凇中，大写字母也作为编码了）
 

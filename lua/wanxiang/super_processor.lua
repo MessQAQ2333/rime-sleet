@@ -1,6 +1,6 @@
 -- 全能按键处理器（改编自 amzxyz/rime_wanxiang lua/wanxiang/super_processor.lua）
 -- 整合：KP小键盘、字母选词、超强分词循环(')、重复限制、退格限制、声调回退、可选符号快打
--- 兼容 rime_sleet（全拼）、rime_sleet_flypy（小鹤双拼）及 4 个 Dvorak 双拼方案与 Lua 5.5.1。
+-- 兼容 rime_sleet（全拼）、rime_sleet_flypy（小鹤双拼）及 8 个 Dvorak 八景双拼方案与 Lua 5.5.1。
 --
 -- 用法：在 engine/processors 列表首位添加 - lua_processor@*wanxiang.super_processor
 

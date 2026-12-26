@@ -164,7 +164,7 @@ key_binder:
 editor:
   __include: rime_sleet.common:/editor
 
-# 拼写设定（小鶴雙拼：先去声调再按标准小鹤规则折算，无废码与漏折）
+# 拼写设定（小鶴雙拼：先去声调，清除非拼音单/双字母与非法折算，严格两键分词，仅显式 ' 启用首字母简拼）
 speller:
   alphabet: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA7890`+
   initials: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA
@@ -173,33 +173,50 @@ speller:
     __include: rime_sleet.common:/tone_strip_algebra
     __append:
       - erase/^xx$/
+      # 清除词库混入的非拼音单/双字母 token（如 in→b、ui→v、ch→i、b..z），保留有效单字母韵母 a/e/o 与大写 A..Z
+      - erase/^[bcdfghijklmnpqrstuvwxyz]$/
+      - erase/^(?!(?:ai|an|ao|eh|ei|en|er|ou|ba|bi|bo|bu|ca|ce|ci|cu|da|de|di|du|fa|fe|fo|fu|ga|ge|gu|ha|he|hu|ji|ju|ka|ke|ku|la|le|li|lo|lu|lv|ma|me|mi|mo|mu|na|ne|ni|nu|nv|pa|pi|po|pu|pv|qi|qu|re|ri|ru|sa|se|si|su|ta|te|ti|tu|wa|wo|wu|xi|xu|ya|ye|yi|yo|yu|za|ze|zi|zu)$)[a-z]{2}$/
+      - xform/^eh$/e/
+      - xform/^lvan$/luan/
       - xform/^([jqxy])v/$1u/
       - derive/^([jqxy])u$/$1v/
       - derive/^([aoe])([ioun])$/$1$1$2/
       - xform/^([aoe])(ng)?$/$1$1$2/
-      - xform/iu$/Ⓠ/
-      - xform/(.)ei$/$1Ⓦ/
-      - xform/uan$/Ⓡ/
-      - xform/[uv]e$/Ⓣ/
-      - xform/un$/Ⓨ/
-      - xform/^sh/Ⓤ/
-      - xform/^ch/Ⓘ/
-      - xform/^zh/Ⓥ/
-      - xform/uo$/Ⓞ/
-      - xform/ie$/Ⓟ/
-      - xform/(.)i?ong$/$1Ⓢ/
-      - xform/ing$|uai$/Ⓚ/
-      - xform/(.)ai$/$1Ⓓ/
-      - xform/(.)en$/$1Ⓕ/
-      - xform/(.)eng$/$1Ⓖ/
-      - xform/[iu]ang$/Ⓛ/
-      - xform/(.)ang$/$1Ⓗ/
-      - xform/ian$/Ⓜ/
-      - xform/(.)an$/$1Ⓙ/
-      - xform/(.)ou$/$1Ⓩ/
-      - xform/[iu]a$/Ⓧ/
-      - xform/iao$/Ⓝ/
-      - xform/(.)ao$/$1Ⓒ/
-      - xform/ui$/Ⓥ/
-      - xform/in$/Ⓑ/
+      # 先在纯 ASCII 声母下折算所有韵母（避免 Boost.Regex 字节匹配多字节占位符及裸韵母塌缩为单字母）
+      - xform/^([a-z]+)iong$/$1Ⓢ/
+      - xform/^([a-z]+)ong$/$1Ⓢ/
+      - xform/^([a-z]+)iang$/$1Ⓛ/
+      - xform/^([a-z]+)uang$/$1Ⓛ/
+      - xform/^([a-z]+)ang$/$1Ⓗ/
+      - xform/^([a-z]+)eng$/$1Ⓖ/
+      - xform/^([bpmdtnljqxy])ing$/$1Ⓚ/
+      - xform/^([a-z]+)uai$/$1Ⓚ/
+      - xform/^([dtnlgkhjqxyrzcs]|zh|ch|sh)uan$/$1Ⓡ/
+      - xform/^([a-z]+)ian$/$1Ⓜ/
+      - xform/^([a-z]+)iao$/$1Ⓝ/
+      - xform/^([a-z]+)iu$/$1Ⓠ/
+      - xform/^([a-z]+)ei$/$1Ⓦ/
+      - xform/^([a-z]+)[uv]e$/$1Ⓣ/
+      - xform/^([a-z]+)un$/$1Ⓨ/
+      - xform/^([a-z]+)uo$/$1Ⓞ/
+      - xform/^([a-z]+)ie$/$1Ⓟ/
+      - xform/^([a-z]+)ai$/$1Ⓓ/
+      - xform/^([a-z]+)en$/$1Ⓕ/
+      - xform/^([a-z]+)an$/$1Ⓙ/
+      - xform/^([a-z]+)ou$/$1Ⓩ/
+      - xform/^([a-z]+)[iu]a$/$1Ⓧ/
+      - xform/^([a-z]+)ao$/$1Ⓒ/
+      - xform/^([a-z]+)ui$/$1Ⓥ/
+      - xform/^([bpmdtnljqxy])in$/$1Ⓑ/
+      - xform/^sh([aeiouv]|[^a-z].*)$/Ⓤ$1/
+      - xform/^ch([aeiouv]|[^a-z].*)$/Ⓘ$1/
+      - xform/^zh([aeiouv]|[^a-z].*)$/Ⓥ$1/
       - xlit/ⓆⓌⓇⓉⓎⓊⒾⓄⓅⓈⒹⒻⒼⒽⒿⓀⓁⓏⓍⒸⓋⒷⓃⓂ/qwrtyuiopsdfghjklzxcvbnm/
+      # 仅保留两键小写小鹤码及单个大写字母 A..Z，彻底杜绝单字母精确码劫持与英文残码
+      - erase/^[a-z]{3,}$/
+      - erase/^[a-z]$/
+      - erase/^[A-Z]{2,}$/
+      - erase/[^A-Za-z]/
+      # 严格两键双拼分词：仅在显式输入分词符 ' 时启用单字母简拼（如 h'll / x'x），
+      # 常规无 ' 连续输入由原生 enable_completion 负责末尾单字母补全（hll 仅切为 hl'l，杜绝 1+2 歧义）
+      - "abbrev/^([a-z])[a-z]$/$1'/"

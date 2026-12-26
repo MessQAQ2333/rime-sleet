@@ -2,6 +2,7 @@
 # encoding: utf-8
 # Upstream: https://github.com/amzxyz/rime-wanxiang-data/blob/wanxiang/dicts/cuoyin.dict.yaml (sha: 591876187b7e)
 # Tone-annotated: Unicode diacritics via scripts/update_rime.py
+# Cleaned: non-pronunciation entries removed via scripts/cuoyin_cleaner.py
 #https://github.com/amzxyz/rime-wanxiang-data
 #错音错字对照表
 ---
@@ -14,18 +15,6 @@ columns:
   - weight
   - comment
 ...
-株木琅玛	zhū mù láng mǎ	205	有声
-衾何以堪	qīn hé yǐ kān	43	小说
-墨明棋妙	mò míng qí miào	13032	乐队
-压力山大	yā lì shān dà	5312	网络语
-鸭梨山大	yā lí shān dà	5342	网络语
-麻麻赖赖	má má lài lài	16	网络语
-绝代双椒	jué dài shuāng jiāo	858	网络语
-毁人不倦	huǐ rén bú juàn	146	歌曲名
-佛教胜地	fó jiào shèng dì	67	佛教(圣)地
-杉杉来吃	shān shān lái chī	1091	书名
-食话食说	shí huà shí shuō	259	节目
-零零总总	líng líng zǒng zǒng	6	林林总总
 弃如敝履	qì rú bì lǚ	486	弃如敝屣(xǐ)
 毛坯房	máo pēi fáng	440	毛坯(pī)房
 不着痕迹	bù zháo hén jì	100	不着(zhuó)痕迹
@@ -128,7 +117,6 @@ columns:
 馄饨	hún dùn	8209	hún tun
 角色	jiǎo sè	686	jué sè
 结扎	jié zhā	130	jié zā
-钜惠	jù huì	1033	(巨)惠
 主角	zhǔ jiǎo	1195	zhǔ jué
 女主角	nǚ zhǔ jiǎo	200	女主角(jué)
 埋怨	mái yuàn	439	mán yuàn

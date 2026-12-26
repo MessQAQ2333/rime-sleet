@@ -347,7 +347,7 @@ def _tokenize_han_and_digits(word: str) -> list[tuple[str, str]]:
 def _tokenize_han_and_single_ascii(word: str) -> list[tuple[str, str]]:
     """Split text into ('han', ch) and individual ('ascii', ch.lower()) tokens.
 
-    Handles zhwiki/zhwikisource entries where ASCII acronyms are spelled out letter by
+    Handles zhwiki/zhwiktionary entries where ASCII acronyms are spelled out letter by
     letter (e.g. `A-LINE广播电台 -> A L I N E guang bo dian tai`).
     """
     tokens: list[tuple[str, str]] = []

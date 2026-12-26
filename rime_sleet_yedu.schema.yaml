@@ -1,0 +1,605 @@
+# Rime schema
+# encoding: utf-8
+
+# 方案说明
+schema:
+  schema_id: rime_sleet_yedu
+  name: 凍雨拼音·八景野渡
+  version: "rolling"
+  author:
+    - Dvel
+    - MessQAQ2333
+  description: |
+    凍雨拼音·八景野渡 (無調/亂序/無零聲母)
+    https://github.com/MessQAQ2333/rime-sleet
+  dependencies:
+    - radical_pinyin # 拆字反査（全拼拆字，避免小鶴鍵位衝突）
+    - cangjie5 # 倉頡反査
+    - easy_en # English
+    - eng_chi # 英漢反査
+    - jaroomaji.kana # 仮名
+
+switches:
+  __include: rime_sleet.common:/switches
+
+engine:
+  processors:
+    __include: rime_sleet.common:/engine_processors
+  segmentors:
+    __include: rime_sleet.common:/engine_segmentors
+  translators:
+    __include: rime_sleet.common:/engine_translators
+  filters:
+    __include: rime_sleet.common:/engine_filters_double_pinyin
+
+date_translator:
+  __include: rime_sleet.common:/date_translator
+
+lunar:
+  __include: rime_sleet.common:/lunar
+
+lunar_template:
+  __include: rime_sleet.common:/lunar_template
+
+calculator:
+  __include: rime_sleet.common:/calculator
+
+super_processor:
+  __include: rime_sleet.common:/super_processor
+
+super_sequence:
+  __include: rime_sleet.common:/super_sequence
+
+super_tips:
+  __include: rime_sleet.common:/super_tips
+
+super_comment:
+  __include: rime_sleet.common:/super_comment
+
+wanxiang_lookup:
+  __include: rime_sleet.common:/wanxiang_lookup_pinyin
+
+charset_cjk:
+  __include: rime_sleet.common:/charset_cjk
+
+mix_cf2_miss_filter:
+  __include: rime_sleet.common:/mix_cf2_miss_filter
+
+punct_preedit_revise_filter:
+  __include: rime_sleet.common:/punct_preedit_revise_filter
+
+en_sort_filter:
+  __include: rime_sleet.common:/en_sort_filter
+
+convert_english_filter:
+  __include: rime_sleet.common:/convert_english_filter
+
+convert_japan_filter:
+  __include: rime_sleet.common:/convert_japan_filter
+
+# Lua 配置: 置顶候选项（Dvorak 原始兩鍵預編輯；按需自填兩鍵規則）
+pin_cand_filter: []
+
+grammar:
+  __include: rime_sleet.common:/grammar
+
+translator:
+  __include: rime_sleet.common:/translator
+  prism: rime_sleet_yedu
+  preedit_format:
+    __include: rime_sleet.common:/dvorak_preedit_format
+
+custom_phrase:
+  __include: rime_sleet.common:/custom_phrase
+  user_dict: custom_phrase_dvorak
+
+emoji:
+  __include: rime_sleet.common:/emoji
+
+kaomoji:
+  __include: rime_sleet.common:/kaomoji
+
+s2t:
+  __include: rime_sleet.common:/s2t
+
+s2t_2:
+  __include: rime_sleet.common:/s2t_2
+
+s2tw:
+  __include: rime_sleet.common:/s2tw
+
+s2jp:
+  __include: rime_sleet.common:/s2jp
+
+punctuator:
+  __include: rime_sleet.common:/preset_uppercase_triggers/punctuator
+
+radical_lookup:
+  __include: rime_sleet.common:/preset_uppercase_triggers/radical_lookup
+
+cangjie_lookup:
+  __include: rime_sleet.common:/preset_uppercase_triggers/cangjie_lookup
+
+pinyin_reverse_lookup:
+  __include: rime_sleet.common:/pinyin_reverse_lookup
+
+easy_en:
+  __include: rime_sleet.common:/preset_uppercase_triggers/easy_en
+
+jaroomaji.kana:
+  __include: rime_sleet.common:/preset_uppercase_triggers/jaroomaji.kana
+
+eng_chi_reverse_lookup:
+  __include: rime_sleet.common:/eng_chi_reverse_lookup
+
+user_dict_set:
+  __include: rime_sleet.common:/user_dict_set
+  prism: rime_sleet_yedu
+  preedit_format:
+    __include: rime_sleet.common:/dvorak_preedit_format
+
+add_user_dict:
+  __include: rime_sleet.common:/add_user_dict
+  prism: rime_sleet_yedu
+  preedit_format:
+    __include: rime_sleet.common:/dvorak_preedit_format
+    __append:
+      - xform/^/《自造》▶ /
+      - 'xform/\\/ /'
+
+recognizer:
+  __include: rime_sleet.common:/preset_uppercase_triggers/recognizer
+
+key_binder:
+  __include: rime_sleet.common:/key_binder
+
+editor:
+  __include: rime_sleet.common:/editor
+
+# 拼写设定（Dvorak 八景雙拼 04 野渡（無調·亂序·無零聲母鍵）：先去聲調，保護單個大寫字母 A..Z，再依佈局折算為兩鍵）
+speller:
+  alphabet: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA7890`+
+  initials: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA
+  delimiter: " '"
+  algebra:
+    __include: rime_sleet.common:/tone_strip_algebra
+    __append:
+      # 保护单个大写字母 A..Z（纯 ASCII 正则，兼容 Boost.Regex 按字节匹配，防止被 Dvorak 规则及 xlit 误转为小写 a..z）
+      - "erase/@/"
+      - "erase/^[A-Z]{2,}$/"
+      - "xform/^([A-Z])$/@$1/"
+      - "xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/ⒶⒷⒸⒹⒺⒻⒼⒽⒾⒿⓀⓁⓂⓃⓄⓅⓆⓇⓈⓉⓊⓋⓌⓍⓎⓏ/"
+      - "xform/^eh/e/"
+      - "xform/^lvan/luan/"
+      - "xform/^([nl])ue/$1ve/"
+      - "xform/^([jqxy])v/$1u/"
+      - "xform/^(a)$/AA/"
+      - "xform/^(ai)$/AI/"
+      - "xform/^(an)$/AN/"
+      - "xform/^(ao)$/AO/"
+      - "xform/^(ang)$/AP/"
+      - "xform/^(ku)$/BA/"
+      - "xform/^(kun)$/BB/"
+      - "xform/^(kua)$/BC/"
+      - "xform/^(kong)$/BD/"
+      - "xform/^(kuan)$/BG/"
+      - "xform/^(kui)$/BH/"
+      - "xform/^(ken)$/BI/"
+      - "xform/^(kan)$/BJ/"
+      - "xform/^(kou)$/BK/"
+      - "xform/^(ka)$/BN/"
+      - "xform/^(ke)$/BO/"
+      - "xform/^(kang)$/BP/"
+      - "xform/^(kai)$/BQ/"
+      - "xform/^(kuai)$/BR/"
+      - "xform/^(keng)$/BS/"
+      - "xform/^(kuang)$/BT/"
+      - "xform/^(kuo)$/BU/"
+      - "xform/^(kei)$/BX/"
+      - "xform/^(kao)$/BY/"
+      - "xform/^(hu)$/CA/"
+      - "xform/^(hun)$/CB/"
+      - "xform/^(hua)$/CC/"
+      - "xform/^(hong)$/CD/"
+      - "xform/^(huan)$/CG/"
+      - "xform/^(hui)$/CH/"
+      - "xform/^(hen)$/CI/"
+      - "xform/^(han)$/CJ/"
+      - "xform/^(hou)$/CK/"
+      - "xform/^(ha)$/CN/"
+      - "xform/^(he)$/CO/"
+      - "xform/^(hang)$/CP/"
+      - "xform/^(hai)$/CQ/"
+      - "xform/^(huai)$/CR/"
+      - "xform/^(heng)$/CS/"
+      - "xform/^(huang)$/CT/"
+      - "xform/^(huo)$/CU/"
+      - "xform/^(hei)$/CX/"
+      - "xform/^(hao)$/CY/"
+      - "xform/^(lu)$/DA/"
+      - "xform/^(lun)$/DB/"
+      - "xform/^(ling)$/DC/"
+      - "xform/^(long)$/DD/"
+      - "xform/^(li)$/DE/"
+      - "xform/^(lin)$/DF/"
+      - "xform/^(luan)$/DG/"
+      - "xform/^(liang)$/DH/"
+      - "xform/^(lo)$/DI/"
+      - "xform/^(lan)$/DJ/"
+      - "xform/^(lou)$/DK/"
+      - "xform/^(liao)$/DL/"
+      - "xform/^(lve)$/DM/"
+      - "xform/^(la)$/DN/"
+      - "xform/^(le)$/DO/"
+      - "xform/^(lang)$/DP/"
+      - "xform/^(lai)$/DQ/"
+      - "xform/^(liu)$/DR/"
+      - "xform/^(leng)$/DS/"
+      - "xform/^(lian)$/DT/"
+      - "xform/^(luo)$/DU/"
+      - "xform/^(lie)$/DV/"
+      - "xform/^(lia)$/DW/"
+      - "xform/^(lei)$/DX/"
+      - "xform/^(lao)$/DY/"
+      - "xform/^(lv)$/DZ/"
+      - "xform/^(e)$/EE/"
+      - "xform/^(ei)$/EI/"
+      - "xform/^(en)$/EN/"
+      - "xform/^(er)$/ER/"
+      - "xform/^(eng)$/ES/"
+      - "xform/^(mu)$/FA/"
+      - "xform/^(ming)$/FC/"
+      - "xform/^(mi)$/FE/"
+      - "xform/^(min)$/FF/"
+      - "xform/^(men)$/FI/"
+      - "xform/^(man)$/FJ/"
+      - "xform/^(mou)$/FK/"
+      - "xform/^(miao)$/FL/"
+      - "xform/^(ma)$/FN/"
+      - "xform/^(me)$/FO/"
+      - "xform/^(mang)$/FP/"
+      - "xform/^(mai)$/FQ/"
+      - "xform/^(miu)$/FR/"
+      - "xform/^(meng)$/FS/"
+      - "xform/^(mian)$/FT/"
+      - "xform/^(mo)$/FU/"
+      - "xform/^(mie)$/FV/"
+      - "xform/^(mei)$/FX/"
+      - "xform/^(mao)$/FY/"
+      - "xform/^(bu)$/GA/"
+      - "xform/^(bing)$/GC/"
+      - "xform/^(bi)$/GE/"
+      - "xform/^(bin)$/GF/"
+      - "xform/^(biang)$/GH/"
+      - "xform/^(ben)$/GI/"
+      - "xform/^(ban)$/GJ/"
+      - "xform/^(biao)$/GL/"
+      - "xform/^(ba)$/GN/"
+      - "xform/^(bang)$/GP/"
+      - "xform/^(bai)$/GQ/"
+      - "xform/^(beng)$/GS/"
+      - "xform/^(bian)$/GT/"
+      - "xform/^(bo)$/GU/"
+      - "xform/^(bie)$/GV/"
+      - "xform/^(bei)$/GX/"
+      - "xform/^(bao)$/GY/"
+      - "xform/^(shu)$/HA/"
+      - "xform/^(shun)$/HB/"
+      - "xform/^(shua)$/HC/"
+      - "xform/^(shi)$/HE/"
+      - "xform/^(shuan)$/HG/"
+      - "xform/^(shui)$/HH/"
+      - "xform/^(shen)$/HI/"
+      - "xform/^(shan)$/HJ/"
+      - "xform/^(shou)$/HK/"
+      - "xform/^(sha)$/HN/"
+      - "xform/^(she)$/HO/"
+      - "xform/^(shang)$/HP/"
+      - "xform/^(shai)$/HQ/"
+      - "xform/^(shuai)$/HR/"
+      - "xform/^(sheng)$/HS/"
+      - "xform/^(shuang)$/HT/"
+      - "xform/^(shuo)$/HU/"
+      - "xform/^(shei)$/HX/"
+      - "xform/^(shao)$/HY/"
+      - "xform/^(xu)$/IA/"
+      - "xform/^(xun)$/IB/"
+      - "xform/^(xing)$/IC/"
+      - "xform/^(xi)$/IE/"
+      - "xform/^(xin)$/IF/"
+      - "xform/^(xuan)$/IG/"
+      - "xform/^(xiang)$/IH/"
+      - "xform/^(xiao)$/IL/"
+      - "xform/^(xue)$/IM/"
+      - "xform/^(xiong)$/IN/"
+      - "xform/^(xiu)$/IR/"
+      - "xform/^(xian)$/IT/"
+      - "xform/^(xie)$/IV/"
+      - "xform/^(xia)$/IW/"
+      - "xform/^(tu)$/JA/"
+      - "xform/^(tun)$/JB/"
+      - "xform/^(ting)$/JC/"
+      - "xform/^(tong)$/JD/"
+      - "xform/^(ti)$/JE/"
+      - "xform/^(tuan)$/JG/"
+      - "xform/^(tui)$/JH/"
+      - "xform/^(tan)$/JJ/"
+      - "xform/^(tou)$/JK/"
+      - "xform/^(tiao)$/JL/"
+      - "xform/^(ta)$/JN/"
+      - "xform/^(te)$/JO/"
+      - "xform/^(tang)$/JP/"
+      - "xform/^(tai)$/JQ/"
+      - "xform/^(teng)$/JS/"
+      - "xform/^(tian)$/JT/"
+      - "xform/^(tuo)$/JU/"
+      - "xform/^(tie)$/JV/"
+      - "xform/^(tei)$/JX/"
+      - "xform/^(tao)$/JY/"
+      - "xform/^(cu)$/KA/"
+      - "xform/^(cun)$/KB/"
+      - "xform/^(cong)$/KD/"
+      - "xform/^(ci)$/KE/"
+      - "xform/^(cuan)$/KG/"
+      - "xform/^(cui)$/KH/"
+      - "xform/^(cen)$/KI/"
+      - "xform/^(can)$/KJ/"
+      - "xform/^(cou)$/KK/"
+      - "xform/^(ca)$/KN/"
+      - "xform/^(ce)$/KO/"
+      - "xform/^(cang)$/KP/"
+      - "xform/^(cai)$/KQ/"
+      - "xform/^(ceng)$/KS/"
+      - "xform/^(cuo)$/KU/"
+      - "xform/^(cei)$/KX/"
+      - "xform/^(cao)$/KY/"
+      - "xform/^(wu)$/LA/"
+      - "xform/^(wen)$/LI/"
+      - "xform/^(wan)$/LJ/"
+      - "xform/^(wa)$/LN/"
+      - "xform/^(wang)$/LP/"
+      - "xform/^(wai)$/LQ/"
+      - "xform/^(weng)$/LS/"
+      - "xform/^(wo)$/LU/"
+      - "xform/^(wei)$/LX/"
+      - "xform/^(fu)$/MA/"
+      - "xform/^(fen)$/MI/"
+      - "xform/^(fan)$/MJ/"
+      - "xform/^(fou)$/MK/"
+      - "xform/^(fiao)$/ML/"
+      - "xform/^(fa)$/MN/"
+      - "xform/^(fang)$/MP/"
+      - "xform/^(feng)$/MS/"
+      - "xform/^(fo)$/MU/"
+      - "xform/^(fei)$/MX/"
+      - "xform/^(yu)$/NA/"
+      - "xform/^(yun)$/NB/"
+      - "xform/^(ying)$/NC/"
+      - "xform/^(yong)$/ND/"
+      - "xform/^(yi)$/NE/"
+      - "xform/^(yin)$/NF/"
+      - "xform/^(yuan)$/NG/"
+      - "xform/^(yan)$/NJ/"
+      - "xform/^(you)$/NK/"
+      - "xform/^(yue)$/NM/"
+      - "xform/^(ya)$/NN/"
+      - "xform/^(ye)$/NO/"
+      - "xform/^(yang)$/NP/"
+      - "xform/^(yai)$/NQ/"
+      - "xform/^(yo)$/NU/"
+      - "xform/^(yao)$/NY/"
+      - "xform/^(o)$/OO/"
+      - "xform/^(ou)$/OU/"
+      - "xform/^(chu)$/PA/"
+      - "xform/^(chun)$/PB/"
+      - "xform/^(chua)$/PC/"
+      - "xform/^(chong)$/PD/"
+      - "xform/^(chi)$/PE/"
+      - "xform/^(chuan)$/PG/"
+      - "xform/^(chui)$/PH/"
+      - "xform/^(chen)$/PI/"
+      - "xform/^(chan)$/PJ/"
+      - "xform/^(chou)$/PK/"
+      - "xform/^(cha)$/PN/"
+      - "xform/^(che)$/PO/"
+      - "xform/^(chang)$/PP/"
+      - "xform/^(chai)$/PQ/"
+      - "xform/^(chuai)$/PR/"
+      - "xform/^(cheng)$/PS/"
+      - "xform/^(chuang)$/PT/"
+      - "xform/^(chuo)$/PU/"
+      - "xform/^(chao)$/PY/"
+      - "xform/^(nu)$/QA/"
+      - "xform/^(nun)$/QB/"
+      - "xform/^(ning)$/QC/"
+      - "xform/^(nong)$/QD/"
+      - "xform/^(ni)$/QE/"
+      - "xform/^(nin)$/QF/"
+      - "xform/^(nuan)$/QG/"
+      - "xform/^(niang)$/QH/"
+      - "xform/^(nen)$/QI/"
+      - "xform/^(nan)$/QJ/"
+      - "xform/^(nou)$/QK/"
+      - "xform/^(niao)$/QL/"
+      - "xform/^(nve)$/QM/"
+      - "xform/^(na)$/QN/"
+      - "xform/^(ne)$/QO/"
+      - "xform/^(nang)$/QP/"
+      - "xform/^(nai)$/QQ/"
+      - "xform/^(niu)$/QR/"
+      - "xform/^(neng)$/QS/"
+      - "xform/^(nian)$/QT/"
+      - "xform/^(nuo)$/QU/"
+      - "xform/^(nie)$/QV/"
+      - "xform/^(nia)$/QW/"
+      - "xform/^(nei)$/QX/"
+      - "xform/^(nao)$/QY/"
+      - "xform/^(nv)$/QZ/"
+      - "xform/^(gu)$/RA/"
+      - "xform/^(gun)$/RB/"
+      - "xform/^(gua)$/RC/"
+      - "xform/^(gong)$/RD/"
+      - "xform/^(guan)$/RG/"
+      - "xform/^(gui)$/RH/"
+      - "xform/^(gen)$/RI/"
+      - "xform/^(gan)$/RJ/"
+      - "xform/^(gou)$/RK/"
+      - "xform/^(ga)$/RN/"
+      - "xform/^(ge)$/RO/"
+      - "xform/^(gang)$/RP/"
+      - "xform/^(gai)$/RQ/"
+      - "xform/^(guai)$/RR/"
+      - "xform/^(geng)$/RS/"
+      - "xform/^(guang)$/RT/"
+      - "xform/^(guo)$/RU/"
+      - "xform/^(gei)$/RX/"
+      - "xform/^(gao)$/RY/"
+      - "xform/^(zhu)$/SA/"
+      - "xform/^(zhun)$/SB/"
+      - "xform/^(zhua)$/SC/"
+      - "xform/^(zhong)$/SD/"
+      - "xform/^(zhi)$/SE/"
+      - "xform/^(zhuan)$/SG/"
+      - "xform/^(zhui)$/SH/"
+      - "xform/^(zhen)$/SI/"
+      - "xform/^(zhan)$/SJ/"
+      - "xform/^(zhou)$/SK/"
+      - "xform/^(zha)$/SN/"
+      - "xform/^(zhe)$/SO/"
+      - "xform/^(zhang)$/SP/"
+      - "xform/^(zhai)$/SQ/"
+      - "xform/^(zhuai)$/SR/"
+      - "xform/^(zheng)$/SS/"
+      - "xform/^(zhuang)$/ST/"
+      - "xform/^(zhuo)$/SU/"
+      - "xform/^(zhei)$/SX/"
+      - "xform/^(zhao)$/SY/"
+      - "xform/^(du)$/TA/"
+      - "xform/^(dun)$/TB/"
+      - "xform/^(ding)$/TC/"
+      - "xform/^(dong)$/TD/"
+      - "xform/^(di)$/TE/"
+      - "xform/^(din)$/TF/"
+      - "xform/^(duan)$/TG/"
+      - "xform/^(dui)$/TH/"
+      - "xform/^(den)$/TI/"
+      - "xform/^(dan)$/TJ/"
+      - "xform/^(dou)$/TK/"
+      - "xform/^(diao)$/TL/"
+      - "xform/^(da)$/TN/"
+      - "xform/^(de)$/TO/"
+      - "xform/^(dang)$/TP/"
+      - "xform/^(dai)$/TQ/"
+      - "xform/^(diu)$/TR/"
+      - "xform/^(deng)$/TS/"
+      - "xform/^(dian)$/TT/"
+      - "xform/^(duo)$/TU/"
+      - "xform/^(die)$/TV/"
+      - "xform/^(dia)$/TW/"
+      - "xform/^(dei)$/TX/"
+      - "xform/^(dao)$/TY/"
+      - "xform/^(ju)$/UA/"
+      - "xform/^(jun)$/UB/"
+      - "xform/^(jing)$/UC/"
+      - "xform/^(ji)$/UE/"
+      - "xform/^(jin)$/UF/"
+      - "xform/^(juan)$/UG/"
+      - "xform/^(jiang)$/UH/"
+      - "xform/^(jiao)$/UL/"
+      - "xform/^(jue)$/UM/"
+      - "xform/^(jiong)$/UN/"
+      - "xform/^(jiu)$/UR/"
+      - "xform/^(jian)$/UT/"
+      - "xform/^(jie)$/UV/"
+      - "xform/^(jia)$/UW/"
+      - "xform/^(zu)$/VA/"
+      - "xform/^(zun)$/VB/"
+      - "xform/^(zong)$/VD/"
+      - "xform/^(zi)$/VE/"
+      - "xform/^(zuan)$/VG/"
+      - "xform/^(zui)$/VH/"
+      - "xform/^(zen)$/VI/"
+      - "xform/^(zan)$/VJ/"
+      - "xform/^(zou)$/VK/"
+      - "xform/^(za)$/VN/"
+      - "xform/^(ze)$/VO/"
+      - "xform/^(zang)$/VP/"
+      - "xform/^(zai)$/VQ/"
+      - "xform/^(zeng)$/VS/"
+      - "xform/^(zuo)$/VU/"
+      - "xform/^(zei)$/VX/"
+      - "xform/^(zao)$/VY/"
+      - "xform/^(ru)$/WA/"
+      - "xform/^(run)$/WB/"
+      - "xform/^(rua)$/WC/"
+      - "xform/^(rong)$/WD/"
+      - "xform/^(ri)$/WE/"
+      - "xform/^(ruan)$/WG/"
+      - "xform/^(rui)$/WH/"
+      - "xform/^(ren)$/WI/"
+      - "xform/^(ran)$/WJ/"
+      - "xform/^(rou)$/WK/"
+      - "xform/^(re)$/WO/"
+      - "xform/^(rang)$/WP/"
+      - "xform/^(reng)$/WS/"
+      - "xform/^(ruo)$/WU/"
+      - "xform/^(rao)$/WY/"
+      - "xform/^(pu)$/XA/"
+      - "xform/^(ping)$/XC/"
+      - "xform/^(pi)$/XE/"
+      - "xform/^(pin)$/XF/"
+      - "xform/^(pen)$/XI/"
+      - "xform/^(pan)$/XJ/"
+      - "xform/^(pou)$/XK/"
+      - "xform/^(piao)$/XL/"
+      - "xform/^(pa)$/XN/"
+      - "xform/^(pang)$/XP/"
+      - "xform/^(pai)$/XQ/"
+      - "xform/^(peng)$/XS/"
+      - "xform/^(pian)$/XT/"
+      - "xform/^(po)$/XU/"
+      - "xform/^(pie)$/XV/"
+      - "xform/^(pia)$/XW/"
+      - "xform/^(pei)$/XX/"
+      - "xform/^(pao)$/XY/"
+      - "xform/^(qu)$/YA/"
+      - "xform/^(qun)$/YB/"
+      - "xform/^(qing)$/YC/"
+      - "xform/^(qi)$/YE/"
+      - "xform/^(qin)$/YF/"
+      - "xform/^(quan)$/YG/"
+      - "xform/^(qiang)$/YH/"
+      - "xform/^(qiao)$/YL/"
+      - "xform/^(que)$/YM/"
+      - "xform/^(qiong)$/YN/"
+      - "xform/^(qiu)$/YR/"
+      - "xform/^(qian)$/YT/"
+      - "xform/^(qie)$/YV/"
+      - "xform/^(qia)$/YW/"
+      - "xform/^(su)$/ZA/"
+      - "xform/^(sun)$/ZB/"
+      - "xform/^(song)$/ZD/"
+      - "xform/^(si)$/ZE/"
+      - "xform/^(suan)$/ZG/"
+      - "xform/^(sui)$/ZH/"
+      - "xform/^(sen)$/ZI/"
+      - "xform/^(san)$/ZJ/"
+      - "xform/^(sou)$/ZK/"
+      - "xform/^(sa)$/ZN/"
+      - "xform/^(se)$/ZO/"
+      - "xform/^(sang)$/ZP/"
+      - "xform/^(sai)$/ZQ/"
+      - "xform/^(seng)$/ZS/"
+      - "xform/^(suo)$/ZU/"
+      - "xform/^(sei)$/ZX/"
+      - "xform/^(sao)$/ZY/"
+      # 清除未匹配音节与非法大写组合（纯 ASCII 正则），仅保留两键 Dvorak 码（转小写）及单个大写字母 A..Z
+      - "erase/^[^@].*[^A-Z].*$/"
+      - "erase/^[^@A-Z]/"
+      - "erase/^$|^[A-Z]$|^[A-Z]{3,}$/"
+      - "xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/abcdefghijklmnopqrstuvwxyz/"
+      - "xform/^@//"
+      - "xlit/ⒶⒷⒸⒹⒺⒻⒼⒽⒾⒿⓀⓁⓂⓃⓄⓅⓆⓇⓈⓉⓊⓋⓌⓍⓎⓏ/ABCDEFGHIJKLMNOPQRSTUVWXYZ/"
+      # 严格两键双拼分词：仅在显式输入分词符 ' 时启用单字母简拼（如 a'ba / a'b），
+      # 常规无 ' 连续输入由原生 enable_completion 负责末尾单字母补全（杜绝 1+2 歧义）
+      - "abbrev/^([a-z])[a-z]$/$1'/"

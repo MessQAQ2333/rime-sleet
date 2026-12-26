@@ -2259,8 +2259,13 @@ def scrape_common_words(client: THBWikiClient) -> list[DictItem]:
         if len(cells) >= 6:
             cn_name = cells[0].strip()
             en_abbr = cells[5].split("\n")[0].strip()
-            # Emit iconic English short codes for official games (EoSD, PCB, IN, PoFV, MoF, SA, UFO, TD, DDC, LoLK, HSiFS, WBaWC, UM, UDoALG, FW)
-            if cn_name.startswith("东方") and re.fullmatch(r"[A-Za-z]{2,8}", en_abbr):
+            # Emit iconic English short codes for official games (EoSD, PoFV, MoF, UFO, LoLK, HSiFS, WBaWC, UDoALG, etc.).
+            # Skip 1-2 letter acronyms (IN, MS, SA, TD, HM, UM, FW) and 3-letter pure-consonant codes (LLS, PCB, STB, SWR, DDC, SFW)
+            # that hijack full-pinyin 简拼 or collide with double-pinyin codes.
+            if cn_name.startswith("东方") and (
+                re.fullmatch(r"[A-Za-z]{4,8}", en_abbr)
+                or (re.fullmatch(r"[A-Za-z]{3}", en_abbr) and re.search(r"[aeiouAEIOU]", en_abbr))
+            ):
                 items.append(DictItem(
                     section="常用詞", subsection="官方簡稱", cn=cn_name, jp="",
                     code=en_abbr.lower(), cn_weight=120, jp_weight=0,
@@ -2322,7 +2327,10 @@ def scrape_official_games(client: THBWikiClient) -> list[DictItem]:
         # "DS文花帖，文花帖DS，DS" -> ["文花帖DS", "DS文花帖"])
         cn_shorts = [
             p.strip() for p in re.split(r"[，,、/／\n]", cn_short)
-            if p.strip() and len(p.strip()) >= 2 and p.strip() != cn_main
+            if p.strip()
+            and len(p.strip()) >= 2
+            and not (p.strip().isascii() and len(p.strip()) <= 2)
+            and p.strip() != cn_main
         ]
         # Prefer standard form (e.g. 文花帖DS before DS文花帖)
         cn_shorts.sort(key=lambda x: (1 if x.startswith("DS") else 0))
@@ -3830,6 +3838,9 @@ def render_dictionary(
         if not t or not c or "\t" in t or "\n" in t or "\r" in t:
             return 0
         if not engine.validate_code(c):
+            return 0
+        # Never emit standalone 1-2 letter pure-ASCII codes (e.g. in/td/ds/ms/fw/az/un) that hijack 简拼 or double-pinyin
+        if re.fullmatch(r"[a-z]{1,2}", c):
             return 0
         w = engine.guard_weight(t, max(1, int(raw_weight)))
         if max_weight is not None:

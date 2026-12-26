@@ -3,14 +3,14 @@
 
 # 方案说明
 schema:
-  schema_id: rime_sleet_dv_plain_ordered
-  name: 凍雨拼音·Dvorak 無調非亂序
+  schema_id: rime_sleet_hetu
+  name: 凍雨拼音·八景河圖
   version: "rolling"
   author:
     - Dvel
     - MessQAQ2333
   description: |
-    凍雨拼音·Dvorak 無調 非亂序 有零聲母鍵
+    凍雨拼音·八景河圖 (無調/非亂序/有零聲母)
     https://github.com/MessQAQ2333/rime-sleet
   dependencies:
     - radical_pinyin # 拆字反査（全拼拆字，避免小鶴鍵位衝突）
@@ -85,7 +85,7 @@ grammar:
 
 translator:
   __include: rime_sleet.common:/translator
-  prism: rime_sleet_dv_plain_ordered
+  prism: rime_sleet_hetu
   preedit_format:
     __include: rime_sleet.common:/dvorak_preedit_format
 
@@ -134,13 +134,13 @@ eng_chi_reverse_lookup:
 
 user_dict_set:
   __include: rime_sleet.common:/user_dict_set
-  prism: rime_sleet_dv_plain_ordered
+  prism: rime_sleet_hetu
   preedit_format:
     __include: rime_sleet.common:/dvorak_preedit_format
 
 add_user_dict:
   __include: rime_sleet.common:/add_user_dict
-  prism: rime_sleet_dv_plain_ordered
+  prism: rime_sleet_hetu
   preedit_format:
     __include: rime_sleet.common:/dvorak_preedit_format
     __append:
@@ -156,7 +156,7 @@ key_binder:
 editor:
   __include: rime_sleet.common:/editor
 
-# 拼写设定（Dvorak 無調非亂序雙拼：先去聲調，保護單個大寫字母 A..Z，再依佈局折算為兩鍵）
+# 拼写设定（Dvorak 八景雙拼 01 河圖（無調·非亂序·有零聲母鍵）：先去聲調，保護單個大寫字母 A..Z，再依佈局折算為兩鍵）
 speller:
   alphabet: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA7890`+
   initials: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA
@@ -600,3 +600,6 @@ speller:
       - "xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/abcdefghijklmnopqrstuvwxyz/"
       - "xform/^@//"
       - "xlit/ⒶⒷⒸⒹⒺⒻⒼⒽⒾⒿⓀⓁⓂⓃⓄⓅⓆⓇⓈⓉⓊⓋⓌⓍⓎⓏ/ABCDEFGHIJKLMNOPQRSTUVWXYZ/"
+      # 严格两键双拼分词：仅在显式输入分词符 ' 时启用单字母简拼（如 a'ba / a'b），
+      # 常规无 ' 连续输入由原生 enable_completion 负责末尾单字母补全（杜绝 1+2 歧义）
+      - "abbrev/^([a-z])[a-z]$/$1'/"

@@ -355,13 +355,24 @@ local INPUT_METHOD_MARKER_ORDER = {
 
 local INPUT_METHOD_MD_MARKER = "ⅲ"
 
+local SLEET_DVORAK_SCHEMAS = {
+    rime_sleet_hetu = true,
+    rime_sleet_suhe = true,
+    rime_sleet_xinghui = true,
+    rime_sleet_yedu = true,
+    rime_sleet_shizhai = true,
+    rime_sleet_shane = true,
+    rime_sleet_meixue = true,
+    rime_sleet_chenxia = true,
+}
+
 function wanxiang.get_input_method_type(env)
     local schema_id = env and env.engine and env.engine.schema and env.engine.schema.schema_id or ""
     if schema_id == "rime_sleet" then
         return "pinyin"
     elseif schema_id == "rime_sleet_flypy" then
         return "flypy"
-    elseif schema_id:match("^rime_sleet_dv_") then
+    elseif SLEET_DVORAK_SCHEMAS[schema_id] then
         return "dvorak"
     end
 

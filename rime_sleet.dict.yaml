@@ -10,13 +10,12 @@ import_tables:
   - dicts/GB18030-2022  # 擴充字表
   - dicts/base          # 基礎詞庫
   - dicts/ext           # 擴展詞庫
-  - dicts/cuoyin        # 錯音詞庫
-  - dicts/duoyin        # 多音詞庫
   - dicts/custom        # 自定義詞庫
   - dicts/tencent       # 騰訊詞向量詞庫
+  - dicts/cuoyin        # 錯音詞庫
+  - dicts/duoyin        # 多音詞庫
   - dicts/touhou        # 東方詞庫 (未完工)
   - dicts/zhwiki        # 維基百科詞庫
-# - dicts/zhwikisource  # 維基文庫詞庫
   - dicts/zhwiktionary  # 維基詞典詞庫
   - dicts/moe           # 萌娘百科詞庫
   - dicts/minecraft     # Minecraft 詞庫

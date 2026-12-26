@@ -297,13 +297,14 @@ speller:
   algebra:
     __include: rime_sleet.common:/tone_strip_algebra
     __append:
-      ### 超级简拼
-      - erase/^hm$/
-      - erase/^m$/
-      - erase/^n$/
-      - erase/^ng$/
-      - abbrev/^([a-z]).+$/$1/ # 超级简拼
-      - abbrev/^([zcs]h).+$/$1/ # 超级简拼中，zh ch sh 视为整体
+      ### 超级简拼（清除词库混入的非拼音单/双字母 token，避免 kNormalSpelling 屏蔽单字母与简拼）
+      - erase/^[bcdfghijklmnpqrstuvwxyz]$/ # 保留有效单字母韵母 a/e/o 与大写 A..Z，覆盖原 m/n 规则
+      - erase/^[iuv].*$/ # 清除以小写 i/u/v 开头的外文词条，避免 prefix completion 污染 easy_en/拆字/符号前缀（保留大写 I/U/V）
+      - erase/^(?!(?:ai|an|ao|eh|ei|en|er|ou|ba|bi|bo|bu|ca|ce|ci|cu|da|de|di|du|fa|fe|fo|fu|ga|ge|gu|ha|he|hu|ji|ju|ka|ke|ku|la|le|li|lo|lu|lv|ma|me|mi|mo|mu|na|ne|ni|nu|nv|pa|pi|po|pu|pv|qi|qu|re|ri|ru|sa|se|si|su|ta|te|ti|tu|wa|wo|wu|xi|xu|ya|ye|yi|yo|yu|za|ze|zi|zu)$)[a-z]{2}$/ # 清除 hm/ng 及非拼音双字母缩写
+      - abbrev/^([aoe])(?:i|n|ng|o|u|r|h)$/$1/ # 零声母简拼
+      - abbrev/^([bpmfdtnlgkhjqxzcsryw])(?:a|ai|an|ang|ao|e|ei|en|eng|i|ia|ian|iang|iao|ie|in|ing|iong|iu|o|ong|ou|u|ua|uai|uan|uang|ue|ui|un|uo|v|ve|van)$/$1/ # 声母单字母简拼（不误伤 i/u/v 前缀与非拼音英文词）
+      - abbrev/^([zcs])h(?:a|ai|an|ang|ao|e|ei|en|eng|i|ong|ou|u|ua|uai|uan|uang|ui|un|uo)$/$1/ # zh/ch/sh 单字母简拼
+      - abbrev/^([zcs]h)(?:a|ai|an|ang|ao|e|ei|en|eng|i|ong|ou|u|ua|uai|uan|uang|ui|un|uo)$/$1/ # zh/ch/sh 整体简拼
 
       ### v u 转换
       - derive/^([nl])ve$/$1ue/
